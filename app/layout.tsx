@@ -53,6 +53,9 @@ export const metadata: Metadata = {
       "max-image-preview": "large",
     },
   },
+  verification: {
+    google: "9nW9Jd3Wl0nOUqO2iQc1XRGZaZmAGXfT94PMoaDGcWQ",
+  },
   manifest: "/manifest.webmanifest",
 };
 
