@@ -1,0 +1,195 @@
+export interface ProcessedImageResult {
+  blob: Blob;
+  url: string;
+  sizeBytes: number;
+  width: number;
+  height: number;
+  qualityUsed: number;
+}
+
+export function formatBytes(bytes: number): string {
+  if (bytes < 1024) return `${bytes} B`;
+  const kb = bytes / 1024;
+  return `${kb.toFixed(1)} KB`;
+}
+
+const MAX_IMAGE_BYTES = 25 * 1024 * 1024; // 25 MB safety limit
+
+export function loadImageFromFile(file: File): Promise<HTMLImageElement> {
+  if (!file.type.startsWith("image/")) {
+    return Promise.reject(new Error("Invalid file type. Please select a valid image file."));
+  }
+  if (file.size > MAX_IMAGE_BYTES) {
+    return Promise.reject(new Error("File is too large. Maximum allowed size is 25 MB."));
+  }
+
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = () => {
+      const img = new Image();
+      img.onload = () => resolve(img);
+      img.onerror = () => reject(new Error("Could not decode image file."));
+      img.src = reader.result as string;
+    };
+    reader.onerror = () => reject(new Error("Could not read file."));
+    reader.readAsDataURL(file);
+  });
+}
+
+function canvasToBlob(
+  canvas: HTMLCanvasElement,
+  mimeType: string,
+  quality: number
+): Promise<Blob> {
+  return new Promise((resolve, reject) => {
+    canvas.toBlob(
+      (blob) => {
+        if (!blob) {
+          reject(new Error("Failed to encode image."));
+          return;
+        }
+        resolve(blob);
+      },
+      mimeType,
+      quality
+    );
+  });
+}
+
+export type FitMode = "cover" | "contain" | "stretch";
+
+export function renderImageToCanvas(
+  img: HTMLImageElement,
+  width: number,
+  height: number,
+  fitMode: FitMode = "contain"
+): HTMLCanvasElement {
+  const canvas = document.createElement("canvas");
+  canvas.width = Math.max(1, Math.round(width));
+  canvas.height = Math.max(1, Math.round(height));
+  const ctx = canvas.getContext("2d");
+  if (!ctx) throw new Error("Canvas 2D context unavailable.");
+
+  ctx.fillStyle = "#ffffff";
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+  if (fitMode === "stretch") {
+    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+    return canvas;
+  }
+
+  const imgRatio = img.naturalWidth / img.naturalHeight;
+  const targetRatio = canvas.width / canvas.height;
+
+  let drawW = canvas.width;
+  let drawH = canvas.height;
+  let offsetX = 0;
+  let offsetY = 0;
+
+  if (fitMode === "contain") {
+    if (imgRatio > targetRatio) {
+      drawW = canvas.width;
+      drawH = canvas.width / imgRatio;
+      offsetY = (canvas.height - drawH) / 2;
+    } else {
+      drawH = canvas.height;
+      drawW = canvas.height * imgRatio;
+      offsetX = (canvas.width - drawW) / 2;
+    }
+  } else {
+    // cover
+    if (imgRatio > targetRatio) {
+      drawH = canvas.height;
+      drawW = canvas.height * imgRatio;
+      offsetX = (canvas.width - drawW) / 2;
+    } else {
+      drawW = canvas.width;
+      drawH = canvas.width / imgRatio;
+      offsetY = (canvas.height - drawH) / 2;
+    }
+  }
+
+  ctx.drawImage(img, offsetX, offsetY, drawW, drawH);
+  return canvas;
+}
+
+export async function compressCanvasToTargetKb(
+  canvas: HTMLCanvasElement,
+  targetKb: number,
+  mimeType: "image/jpeg" | "image/png" = "image/jpeg"
+): Promise<ProcessedImageResult> {
+  const targetBytes = targetKb * 1024;
+
+  if (mimeType === "image/png") {
+    const blob = await canvasToBlob(canvas, "image/png", 1);
+    return {
+      blob,
+      url: URL.createObjectURL(blob),
+      sizeBytes: blob.size,
+      width: canvas.width,
+      height: canvas.height,
+      qualityUsed: 1,
+    };
+  }
+
+  let low = 0.08;
+  let high = 0.96;
+  let bestBlob: Blob | null = null;
+  let bestQuality = 0.85;
+
+  for (let i = 0; i < 10; i++) {
+    const mid = (low + high) / 2;
+    const blob = await canvasToBlob(canvas, "image/jpeg", mid);
+
+    if (blob.size <= targetBytes) {
+      bestBlob = blob;
+      bestQuality = mid;
+      low = mid;
+    } else {
+      high = mid;
+    }
+  }
+
+  if (!bestBlob) {
+    bestBlob = await canvasToBlob(canvas, "image/jpeg", 0.06);
+    bestQuality = 0.06;
+  }
+
+  return {
+    blob: bestBlob,
+    url: URL.createObjectURL(bestBlob),
+    sizeBytes: bestBlob.size,
+    width: canvas.width,
+    height: canvas.height,
+    qualityUsed: bestQuality,
+  };
+}
+
+export async function compressPhotoMaintainingRatio(
+  img: HTMLImageElement,
+  targetKb: number
+): Promise<ProcessedImageResult> {
+  const targetBytes = targetKb * 1024;
+  let scale = 1;
+  let lastResult: ProcessedImageResult | null = null;
+
+  // Try full dimensions first, then progressively scale down if photo is huge (e.g., 12MP)
+  for (let attempt = 0; attempt < 5; attempt++) {
+    const w = Math.max(100, Math.round(img.naturalWidth * scale));
+    const h = Math.max(100, Math.round(img.naturalHeight * scale));
+    const canvas = renderImageToCanvas(img, w, h, "contain");
+    const res = await compressCanvasToTargetKb(canvas, targetKb, "image/jpeg");
+    lastResult = res;
+
+    if (res.sizeBytes <= targetBytes) {
+      return res;
+    }
+    URL.revokeObjectURL(res.url);
+    scale *= 0.65;
+  }
+
+  if (!lastResult) {
+    throw new Error("Compression failed.");
+  }
+  return lastResult;
+}
