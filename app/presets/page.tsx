@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   title: "All Exam Photo & Signature Size Presets (OJAS, SSC, UPSC, NEET, PAN)",
   description:
     "Browse official photo and signature pixel dimensions and KB limits for OJAS, GPSC, SSC, UPSC, NEET, IBPS, PAN Card, and Indian Passport.",
+  alternates: { canonical: "/presets" },
 };
 
 export default function PresetsIndexPage() {

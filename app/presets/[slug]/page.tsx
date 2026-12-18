@@ -18,6 +18,7 @@ export async function generateMetadata({ params }: PresetPageProps): Promise<Met
   return {
     title: preset.seoTitle,
     description: preset.seoDescription,
+    alternates: { canonical: `/presets/${slug}` },
   };
 }
 

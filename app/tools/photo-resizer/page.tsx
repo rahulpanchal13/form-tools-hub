@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: "Exam Photo & Signature Resizer (OJAS, SSC, UPSC, NEET, PAN)",
   description:
     "Resize and compress passport photo or signature to exact KB and pixel dimensions for OJAS, GPSC, SSC, UPSC, IBPS, NEET, and PAN forms.",
+  alternates: { canonical: "/tools/photo-resizer" },
 };
 
 export default function PhotoResizerPage() {

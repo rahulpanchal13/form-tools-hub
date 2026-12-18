@@ -3,7 +3,11 @@ import "./globals.css";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 
+const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL || "https://form-tools-hub.formseva.workers.dev";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: {
     default: "FormSeva Hub — Exam & Sarkari Form Tools (Photo, Sign, PDF, Age Calc)",
     template: "%s | FormSeva Hub",
@@ -14,11 +18,41 @@ export const metadata: Metadata = {
     "OJAS photo resizer",
     "GPSC photo 15kb",
     "SSC photo resizer 20kb to 50kb",
+    "UPSC photo resizer",
     "Date on photo maker",
     "Exam age calculator",
     "PDF merger online free",
+    "JPG to PDF converter",
     "Sarkari form tools",
   ],
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    type: "website",
+    locale: "en_IN",
+    url: siteUrl,
+    siteName: "FormSeva Hub",
+    title: "FormSeva Hub — Free Exam & Sarkari Form Tools",
+    description:
+      "Resize photo & signature to exact KB (OJAS 15KB, SSC 20-50KB), add Date on Photo, merge PDFs, and calculate exam age — 100% private in your browser.",
+  },
+  twitter: {
+    card: "summary",
+    title: "FormSeva Hub — Exam & Sarkari Form Tools",
+    description:
+      "Free 1-click Photo/Signature resizer, KB compressor, DOP maker, PDF merger & Age calculator for Indian exams.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-snippet": -1,
+      "max-image-preview": "large",
+    },
+  },
   manifest: "/manifest.webmanifest",
 };
 

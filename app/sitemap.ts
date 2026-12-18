@@ -5,7 +5,8 @@ import { EXAM_PRESETS } from "@/lib/presets";
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://formsevahub.example.com";
+  const baseUrl =
+    process.env.NEXT_PUBLIC_SITE_URL || "https://form-tools-hub.formseva.workers.dev";
 
   const staticRoutes: MetadataRoute.Sitemap = [
     { url: `${baseUrl}/`, changeFrequency: "weekly", priority: 1 },
