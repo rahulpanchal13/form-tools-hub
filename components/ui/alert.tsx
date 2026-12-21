@@ -3,13 +3,15 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
 const alertVariants = cva(
-  "relative w-full rounded-xl border px-4 py-3 text-sm",
+  "relative w-full rounded-lg border px-4 py-3 text-sm",
   {
     variants: {
       variant: {
-        default: "border-indigo-200 bg-indigo-50/70 text-indigo-900",
-        success: "border-emerald-200 bg-emerald-50 text-emerald-900",
-        destructive: "border-rose-200 bg-rose-50 text-rose-800",
+        default: "border-border bg-muted/50 text-foreground",
+        success:
+          "border-emerald-500/30 bg-emerald-500/10 text-emerald-800 dark:text-emerald-300",
+        destructive:
+          "border-destructive/40 bg-destructive/10 text-destructive dark:text-red-400",
       },
     },
     defaultVariants: {

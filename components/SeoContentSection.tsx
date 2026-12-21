@@ -49,14 +49,14 @@ export function SeoContentSection({
         <CardTitle className="text-lg">{title}</CardTitle>
       </CardHeader>
       <CardContent className="space-y-6">
-        <ol className="list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-slate-600">
+        <ol className="list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground">
           {steps.map((step, i) => (
             <li key={i}>{step}</li>
           ))}
         </ol>
 
-        <div className="border-t border-slate-100 pt-5">
-          <h2 className="mb-3 text-lg font-bold text-slate-900">
+        <div className="border-t border-border pt-5">
+          <h2 className="mb-3 text-lg font-bold text-foreground">
             Frequently Asked Questions (FAQ)
           </h2>
           <Accordion type="single" collapsible className="space-y-2">
@@ -70,16 +70,14 @@ export function SeoContentSection({
         </div>
 
         {relatedLinks.length > 0 && (
-          <div className="border-t border-slate-100 pt-4">
-            <h3 className="mb-2 text-xs font-bold uppercase tracking-wider text-slate-500">
+          <div className="border-t border-border pt-4">
+            <h3 className="mb-2 text-xs font-bold uppercase tracking-wider text-muted-foreground">
               Related Form Tools
             </h3>
             <div className="flex flex-wrap gap-2">
               {relatedLinks.map((link) => (
                 <Button key={link.href} variant="outline" size="sm" asChild>
-                  <Link href={link.href} className="text-indigo-700">
-                    {link.label}
-                  </Link>
+                  <Link href={link.href}>{link.label}</Link>
                 </Button>
               ))}
             </div>

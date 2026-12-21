@@ -23,51 +23,51 @@ export function HomeContent() {
 
   return (
     <>
-      {/* Clean Utility Header */}
-      <section className="rounded-xl border border-slate-200 bg-white px-6 py-8 sm:px-8 sm:py-10">
-        <div className="flex items-center gap-2 text-xs font-semibold text-emerald-700">
+      {/* Clean shadcn Header Card */}
+      <Card className="px-6 py-8 sm:px-8 sm:py-10">
+        <div className="flex items-center gap-2 text-xs font-semibold text-emerald-600 dark:text-emerald-400">
           <Lock className="h-3.5 w-3.5" />
           <span>{t.heroBadge}</span>
         </div>
 
-        <h1 className="mt-3 max-w-3xl text-2xl font-bold leading-snug text-slate-900 sm:text-3xl">
+        <h1 className="mt-3 max-w-3xl text-2xl font-bold leading-snug text-foreground sm:text-3xl">
           {t.heroTitle}
         </h1>
-        <p className="mt-2 max-w-2xl text-sm leading-relaxed text-slate-600 sm:text-[15px]">
+        <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-[15px]">
           {t.heroDesc}
         </p>
 
         {/* Quick Exam Presets */}
-        <div className="mt-6 border-t border-slate-100 pt-5">
-          <p className="mb-2.5 text-xs font-semibold uppercase tracking-wider text-slate-500">
+        <div className="mt-6 border-t border-border pt-5">
+          <p className="mb-2.5 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
             {t.quickPresets}
           </p>
           <div className="flex flex-wrap gap-2">
             {EXAM_PRESETS.slice(0, 7).map((preset) => (
-              <Link
-                key={preset.slug}
-                href={`/presets/${preset.slug}`}
-                className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-semibold text-slate-700 transition hover:border-blue-600 hover:bg-blue-50 hover:text-blue-700"
-              >
-                {preset.shortName} ({preset.targetKb}KB)
-              </Link>
+              <Button key={preset.slug} variant="outline" size="sm" asChild>
+                <Link href={`/presets/${preset.slug}`}>
+                  {preset.shortName} ({preset.targetKb}KB)
+                </Link>
+              </Button>
             ))}
-            <Button size="sm" className="bg-blue-700 hover:bg-blue-800" asChild>
+            <Button size="sm" asChild>
               <Link href="/presets">{t.viewAllPresets}</Link>
             </Button>
           </div>
         </div>
-      </section>
+      </Card>
 
       <AdSlot variant="banner" />
 
       {/* Tools Grid */}
       <section>
         <div className="mb-4">
-          <h2 className="text-lg font-bold text-slate-900 sm:text-xl">
+          <h2 className="text-lg font-bold text-foreground sm:text-xl">
             {t.allToolsTitle}
           </h2>
-          <p className="mt-0.5 text-[13px] text-slate-600 sm:text-sm">{t.allToolsSub}</p>
+          <p className="mt-0.5 text-[13px] text-muted-foreground sm:text-sm">
+            {t.allToolsSub}
+          </p>
         </div>
 
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -75,15 +75,15 @@ export function HomeContent() {
             const tr = t.tools[tool.id];
             return (
               <Link key={tool.id} href={tool.href} className="group block h-full">
-                <Card className="flex h-full flex-col justify-between rounded-xl transition hover:border-blue-500 hover:shadow-md">
+                <Card className="flex h-full flex-col justify-between transition hover:border-foreground/40 hover:shadow-md">
                   <CardHeader className="pb-3">
-                    <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-400">
+                    <span className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
                       {tool.category}
                     </span>
-                    <CardTitle className="mt-1 text-[15px] font-semibold group-hover:text-blue-700">
+                    <CardTitle className="mt-1 text-[15px] font-semibold group-hover:underline">
                       {tr?.title ?? tool.title}
                     </CardTitle>
-                    <p className="text-xs font-medium text-emerald-700">
+                    <p className="text-xs font-medium text-emerald-600 dark:text-emerald-400">
                       {tr?.hint ?? tool.gujaratiHint}
                     </p>
                     <CardDescription className="pt-1 text-[13px] leading-relaxed">
@@ -91,7 +91,7 @@ export function HomeContent() {
                     </CardDescription>
                   </CardHeader>
                   <CardContent className="pt-0">
-                    <div className="flex items-center gap-1 text-xs font-bold text-blue-700">
+                    <div className="flex items-center gap-1 text-xs font-semibold text-foreground">
                       <span>{t.openTool}</span>
                       <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-1" />
                     </div>
@@ -104,32 +104,40 @@ export function HomeContent() {
       </section>
 
       {/* Practical Highlights */}
-      <section className="grid gap-4 rounded-xl border border-slate-200 bg-white p-5 md:grid-cols-3 sm:p-6">
-        <div className="flex items-start gap-3">
-          <Lock className="mt-0.5 h-5 w-5 shrink-0 text-emerald-700" />
-          <div>
-            <h3 className="text-sm font-bold text-slate-900">{t.trust1Title}</h3>
-            <p className="mt-1 text-xs leading-relaxed text-slate-600">{t.trust1Desc}</p>
+      <Card>
+        <CardContent className="grid gap-4 p-5 md:grid-cols-3 sm:p-6">
+          <div className="flex items-start gap-3">
+            <Lock className="mt-0.5 h-5 w-5 shrink-0 text-emerald-600 dark:text-emerald-400" />
+            <div>
+              <h3 className="text-sm font-semibold text-foreground">{t.trust1Title}</h3>
+              <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
+                {t.trust1Desc}
+              </p>
+            </div>
           </div>
-        </div>
-        <div className="flex items-start gap-3">
-          <Zap className="mt-0.5 h-5 w-5 shrink-0 text-blue-700" />
-          <div>
-            <h3 className="text-sm font-bold text-slate-900">{t.trust2Title}</h3>
-            <p className="mt-1 text-xs leading-relaxed text-slate-600">{t.trust2Desc}</p>
+          <div className="flex items-start gap-3">
+            <Zap className="mt-0.5 h-5 w-5 shrink-0 text-foreground" />
+            <div>
+              <h3 className="text-sm font-semibold text-foreground">{t.trust2Title}</h3>
+              <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
+                {t.trust2Desc}
+              </p>
+            </div>
           </div>
-        </div>
-        <div className="flex items-start gap-3">
-          <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-slate-700" />
-          <div>
-            <h3 className="text-sm font-bold text-slate-900">{t.trust3Title}</h3>
-            <p className="mt-1 text-xs leading-relaxed text-slate-600">{t.trust3Desc}</p>
+          <div className="flex items-start gap-3">
+            <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-foreground" />
+            <div>
+              <h3 className="text-sm font-semibold text-foreground">{t.trust3Title}</h3>
+              <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
+                {t.trust3Desc}
+              </p>
+            </div>
           </div>
-        </div>
-      </section>
+        </CardContent>
+      </Card>
 
       {/* Official Exam Size Reference Table */}
-      <Card className="rounded-xl">
+      <Card>
         <CardHeader className="sm:px-6 sm:pt-6">
           <CardTitle className="text-lg font-bold">{t.sizeChartTitle}</CardTitle>
           <CardDescription>{t.sizeChartSub}</CardDescription>
@@ -148,18 +156,18 @@ export function HomeContent() {
             <TableBody>
               {EXAM_PRESETS.map((p) => (
                 <TableRow key={p.slug}>
-                  <TableCell className="font-medium text-slate-900">{p.examName}</TableCell>
-                  <TableCell className="text-slate-600">{p.category}</TableCell>
-                  <TableCell className="font-mono text-xs text-slate-700">
+                  <TableCell className="font-medium text-foreground">{p.examName}</TableCell>
+                  <TableCell className="text-muted-foreground">{p.category}</TableCell>
+                  <TableCell className="font-mono text-xs text-muted-foreground">
                     {p.widthPx} × {p.heightPx} px
                   </TableCell>
-                  <TableCell className="text-xs font-semibold text-emerald-700">
+                  <TableCell className="text-xs font-semibold text-emerald-600 dark:text-emerald-400">
                     {p.minKb}–{p.maxKb} KB
                   </TableCell>
                   <TableCell>
                     <Link
                       href={`/presets/${p.slug}`}
-                      className="text-xs font-semibold text-blue-700 hover:underline"
+                      className="text-xs font-semibold text-foreground underline-offset-4 hover:underline"
                     >
                       {t.resizeNow}
                     </Link>
