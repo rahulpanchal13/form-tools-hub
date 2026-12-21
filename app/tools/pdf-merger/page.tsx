@@ -5,6 +5,7 @@ import { PDFDocument } from "pdf-lib";
 import { ArrowDown, ArrowUp, Download, FilePlus2, Layers, Trash2 } from "lucide-react";
 import { formatBytes } from "@/lib/imageUtils";
 import { AdSlot } from "@/components/AdSlot";
+import { SeoContentSection } from "@/components/SeoContentSection";
 
 export default function PdfMergerPage() {
   const [files, setFiles] = useState<File[]>([]);
@@ -194,6 +195,33 @@ export default function PdfMergerPage() {
       </div>
 
       <AdSlot variant="banner" />
+
+      <SeoContentSection
+        title="How to Merge Marksheets & Certificates into One PDF"
+        steps={[
+          "Click 'Add PDF Files' and select 2 or more PDF files (marksheets, LC, caste certificate, Aadhar).",
+          "Use the Up/Down arrows to arrange the pages in the exact order required by the portal.",
+          "Click 'Merge PDFs Now' — everything combines locally in your browser via pdf-lib.",
+          "Download your single merged PDF file.",
+        ]}
+        faqs={[
+          {
+            question: "Are my confidential PDF documents uploaded to any server?",
+            answer:
+              "No. Merging runs 100% inside your browser memory, so your marksheets and certificates never leave your device.",
+          },
+          {
+            question: "Is there any watermark or page limit?",
+            answer:
+              "Zero watermarks and completely free. You can merge multiple documents up to 30 MB per file.",
+          },
+        ]}
+        relatedLinks={[
+          { href: "/tools/jpg-to-pdf", label: "JPG to A4 PDF" },
+          { href: "/tools/kb-compressor", label: "KB Compressor" },
+          { href: "/tools/biodata-maker", label: "Biodata PDF Maker" },
+        ]}
+      />
     </div>
   );
 }

@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { Plus, Trash2 } from "lucide-react";
 import { AdSlot } from "@/components/AdSlot";
+import { SeoContentSection } from "@/components/SeoContentSection";
 
 interface SubjectRow {
   name: string;
@@ -176,6 +177,33 @@ export default function PercentageCgpaPage() {
       </div>
 
       <AdSlot variant="banner" />
+
+      <SeoContentSection
+        title="How to Convert CGPA / SPI to Percentage"
+        steps={[
+          "Enter your CGPA or SPI in the left card.",
+          "Choose your university's conversion formula: 9.5× (CBSE / UGC standard) or 10× (GTU / direct 10-point scale).",
+          "For subject-wise marks, enter Obtained and Max marks on the right card (click '+ Add' for more subjects).",
+          "Copy your exact percentage directly into your exam or admission form.",
+        ]}
+        faqs={[
+          {
+            question: "Which formula does CBSE / UGC use for CGPA to Percentage?",
+            answer:
+              "CBSE and many Indian universities use Percentage = CGPA × 9.5. Some technical universities like GTU use (SPI/CGPA - 0.5) × 10 or × 10 depending on the circular — always check your marksheet back.",
+          },
+          {
+            question: "Can I calculate percentage for 10th or 12th board subjects?",
+            answer:
+              "Yes! Use the Subject Marks & % Calculator on the right to add all your subjects and get the exact total and percentage.",
+          },
+        ]}
+        relatedLinks={[
+          { href: "/tools/age-calculator", label: "Exam Age Calculator" },
+          { href: "/tools/biodata-maker", label: "Biodata PDF Maker" },
+          { href: "/tools/pdf-merger", label: "PDF Merger" },
+        ]}
+      />
     </div>
   );
 }

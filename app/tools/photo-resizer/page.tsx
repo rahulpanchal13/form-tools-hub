@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { PhotoResizerTool } from "@/components/tools/PhotoResizerTool";
+import { SeoContentSection } from "@/components/SeoContentSection";
 
 export const metadata: Metadata = {
   title: "Exam Photo & Signature Resizer (OJAS, SSC, UPSC, NEET, PAN)",
@@ -22,6 +23,34 @@ export default function PhotoResizerPage() {
       </div>
 
       <PhotoResizerTool />
+
+      <SeoContentSection
+        title="How to Resize Photo & Signature for Sarkari Forms"
+        steps={[
+          "Select your exam preset at the top (OJAS, GPSC, SSC, UPSC, NEET, IBPS, PAN, or Passport) or enter custom Width, Height, and Max KB.",
+          "Upload your passport photo or white-paper signature image.",
+          "Choose Fit Mode: 'Crop & Fill' for passport photos, or 'Fit White BG' for signatures.",
+          "Click 'Resize & Compress Now' and download the exact-KB JPG file.",
+        ]}
+        faqs={[
+          {
+            question: "Which fit mode should I use for Signature?",
+            answer:
+              "Use 'Fit White BG' for signatures so your signature is never cropped at the edges and stays centered on a clean white background.",
+          },
+          {
+            question: "Can I resize photo to 15 KB for OJAS or 20–50 KB for SSC?",
+            answer:
+              "Yes! Simply click the 'OJAS / GPSC Photo' or 'SSC Photo' preset button and it will automatically set the exact pixel dimensions and KB limit.",
+          },
+        ]}
+        relatedLinks={[
+          { href: "/tools/kb-compressor", label: "Exact KB Compressor" },
+          { href: "/tools/date-on-photo", label: "Name & Date on Photo" },
+          { href: "/presets/ojas-photo-resizer", label: "OJAS Photo Preset" },
+          { href: "/presets/ssc-photo-resizer", label: "SSC Photo Preset" },
+        ]}
+      />
     </div>
   );
 }

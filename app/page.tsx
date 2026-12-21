@@ -3,6 +3,7 @@ import { ArrowRight, CheckCircle2, ShieldCheck, Zap } from "lucide-react";
 import { TOOLS } from "@/lib/tools";
 import { EXAM_PRESETS } from "@/lib/presets";
 import { AdSlot } from "@/components/AdSlot";
+import { SeoContentSection } from "@/components/SeoContentSection";
 
 export default function HomePage() {
   const jsonLd = {
@@ -152,6 +153,93 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* Official Exam Size Reference Table (High SEO Value) */}
+      <section className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
+        <h2 className="text-xl font-extrabold text-slate-900">
+          Official Exam Photo & Signature Size Chart (2026)
+        </h2>
+        <p className="mt-1 text-sm text-slate-600">
+          Quick reference for pixel dimensions and KB limits required on major Indian
+          exam and government portals. Click any exam to resize in 1 click.
+        </p>
+
+        <div className="mt-4 overflow-x-auto">
+          <table className="w-full min-w-[540px] text-left text-sm">
+            <thead>
+              <tr className="border-b border-slate-200 text-xs font-bold uppercase tracking-wider text-slate-500">
+                <th className="py-3 pr-4">Exam / Portal</th>
+                <th className="py-3 pr-4">Type</th>
+                <th className="py-3 pr-4">Dimensions</th>
+                <th className="py-3 pr-4">File Size</th>
+                <th className="py-3">Quick Tool</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              {EXAM_PRESETS.map((p) => (
+                <tr key={p.slug} className="hover:bg-slate-50">
+                  <td className="py-2.5 pr-4 font-semibold text-slate-900">{p.examName}</td>
+                  <td className="py-2.5 pr-4 text-slate-600">{p.category}</td>
+                  <td className="py-2.5 pr-4 font-mono text-xs text-slate-700">
+                    {p.widthPx} × {p.heightPx} px
+                  </td>
+                  <td className="py-2.5 pr-4 text-xs font-semibold text-emerald-700">
+                    {p.minKb}–{p.maxKb} KB
+                  </td>
+                  <td className="py-2.5">
+                    <Link
+                      href={`/presets/${p.slug}`}
+                      className="text-xs font-bold text-indigo-600 hover:underline"
+                    >
+                      Resize Now →
+                    </Link>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <SeoContentSection
+        title="How to Prepare Documents for Sarkari & Competitive Exam Forms"
+        steps={[
+          "Choose the required tool above (Photo & Signature Resizer, Exact KB Compressor, Date on Photo, or PDF Merger).",
+          "Select your exam preset (e.g. OJAS 15KB, SSC 20-50KB, UPSC, NEET, or PAN) or enter custom dimensions.",
+          "Upload your photo, signature, or PDF directly from your phone or PC — nothing is uploaded to any server.",
+          "Click Process / Compress and download the ready-to-upload JPG or PDF file instantly.",
+        ]}
+        faqs={[
+          {
+            question: "How do I resize a photo under 15 KB for Gujarat OJAS & GPSC?",
+            answer:
+              "Open our OJAS / GPSC Photo Resizer, upload your passport photo, and click Resize & Compress Now. It automatically sets 120×150 px and compresses the JPG under 15 KB.",
+          },
+          {
+            question: "Are my Aadhar card, marksheets, and photos safe on FormSeva Hub?",
+            answer:
+              "Yes, 100% safe. All image resizing, KB compression, and PDF merging happens locally inside your own browser using HTML5 Canvas and pdf-lib. Your files never leave your device.",
+          },
+          {
+            question: "How do I add Name and Date of Photo (DOP) for SSC forms?",
+            answer:
+              "Use our Name & Date on Photo (DOP) Maker, upload your photo, type your name and photo date, and download the JPG with a clean white bottom strip.",
+          },
+          {
+            question: "Can I merge multiple marksheet PDFs into one PDF for free?",
+            answer:
+              "Yes, open the PDF Merger tool, select 2 or more PDF files, arrange their order using the up/down arrows, and click Merge PDFs Now.",
+          },
+        ]}
+        relatedLinks={[
+          { href: "/tools/photo-resizer", label: "Photo & Sign Resizer" },
+          { href: "/presets/ojas-photo-resizer", label: "OJAS 15KB Photo" },
+          { href: "/presets/ssc-photo-resizer", label: "SSC 20-50KB Photo" },
+          { href: "/tools/date-on-photo", label: "Date on Photo (DOP)" },
+          { href: "/tools/pdf-merger", label: "PDF Merger" },
+          { href: "/tools/age-calculator", label: "Exam Age Calculator" },
+        ]}
+      />
     </div>
   );
 }

@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { Printer } from "lucide-react";
 import { AdSlot } from "@/components/AdSlot";
+import { SeoContentSection } from "@/components/SeoContentSection";
 
 export default function BiodataMakerPage() {
   const [data, setData] = useState({
@@ -161,6 +162,31 @@ export default function BiodataMakerPage() {
 
       <div className="no-print">
         <AdSlot variant="banner" />
+        <SeoContentSection
+          title="How to Create a Clean 1-Page Biodata PDF"
+          steps={[
+            "Fill in your personal details, education, skills, and career objective in the left form.",
+            "Watch the live A4 biodata preview update on the right.",
+            "Click 'Print / Save as PDF' at the top right and select 'Save as PDF' as the destination.",
+          ]}
+          faqs={[
+            {
+              question: "Is my personal data saved anywhere?",
+              answer:
+                "No. Everything stays in your browser tab only and is cleared when you close the page.",
+            },
+            {
+              question: "How do I save it as a PDF on mobile or PC?",
+              answer:
+                "Click 'Print / Save as PDF' and choose 'Save as PDF' in your browser's print dialog.",
+            },
+          ]}
+          relatedLinks={[
+            { href: "/tools/photo-resizer", label: "Photo & Sign Resizer" },
+            { href: "/tools/pdf-merger", label: "PDF Merger" },
+            { href: "/tools/percentage-cgpa", label: "Percentage & CGPA Calc" },
+          ]}
+        />
       </div>
     </div>
   );

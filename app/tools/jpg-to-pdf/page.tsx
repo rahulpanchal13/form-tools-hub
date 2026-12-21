@@ -5,6 +5,7 @@ import { PDFDocument } from "pdf-lib";
 import { Download, FileImage, Trash2, Upload } from "lucide-react";
 import { formatBytes } from "@/lib/imageUtils";
 import { AdSlot } from "@/components/AdSlot";
+import { SeoContentSection } from "@/components/SeoContentSection";
 
 async function fileToJpegBytes(file: File): Promise<{ bytes: Uint8Array; width: number; height: number }> {
   const bitmap = await createImageBitmap(file);
@@ -168,6 +169,33 @@ export default function JpgToPdfPage() {
       </div>
 
       <AdSlot variant="banner" />
+
+      <SeoContentSection
+        title="How to Convert JPG / PNG Scans into an A4 PDF"
+        steps={[
+          "Select one or multiple scanned document photos (JPG, PNG, or WebP).",
+          "Verify the page order listed above.",
+          "Click 'Convert to A4 PDF' to fit each image cleanly onto an A4 page with proper margins.",
+          "Download the generated PDF file.",
+        ]}
+        faqs={[
+          {
+            question: "Does it support multiple images in a single PDF?",
+            answer:
+              "Yes! You can select multiple photos at once and each image becomes one neat A4 page in the final PDF.",
+          },
+          {
+            question: "Can I merge this PDF with another existing PDF?",
+            answer:
+              "Yes, after downloading your A4 PDF, you can combine it with other PDFs using our PDF Merger tool.",
+          },
+        ]}
+        relatedLinks={[
+          { href: "/tools/pdf-merger", label: "PDF Merger" },
+          { href: "/tools/kb-compressor", label: "Exact KB Compressor" },
+          { href: "/tools/photo-resizer", label: "Photo & Sign Resizer" },
+        ]}
+      />
     </div>
   );
 }

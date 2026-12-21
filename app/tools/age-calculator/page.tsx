@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Calculator } from "lucide-react";
 import { AdSlot } from "@/components/AdSlot";
+import { SeoContentSection } from "@/components/SeoContentSection";
 
 const RELAXATIONS = [
   { label: "General / Unreserved", extraYears: 0 },
@@ -154,6 +155,33 @@ export default function AgeCalculatorPage() {
       </div>
 
       <AdSlot variant="banner" />
+
+      <SeoContentSection
+        title="How to Calculate Exact Exam Age on Cut-Off Date"
+        steps={[
+          "Select your Date of Birth (DOB) as printed on your 10th marksheet / LC.",
+          "Enter the Cut-Off Date mentioned in the exam notification (e.g., 01-08-2026).",
+          "Enter the General category maximum age limit (e.g., 30, 33, or 35 years).",
+          "Instantly view your exact age in Years, Months, and Days along with OBC (+3 yrs), SC/ST (+5 yrs), and PwBD (+10 yrs) eligibility.",
+        ]}
+        faqs={[
+          {
+            question: "Why do government forms ask for age in Years, Months, and Days?",
+            answer:
+              "Portals like OJAS, GPSC, SSC, and UPSC verify eligibility strictly against a specific cut-off date, down to the exact day.",
+          },
+          {
+            question: "Are category age relaxations automatically calculated?",
+            answer:
+              "Yes, standard central/state relaxations (+3 yrs for OBC/SEBC, +5 yrs for SC/ST, +10 yrs for PwBD) are shown automatically.",
+          },
+        ]}
+        relatedLinks={[
+          { href: "/tools/percentage-cgpa", label: "Percentage & CGPA Calc" },
+          { href: "/tools/photo-resizer", label: "Photo & Sign Resizer" },
+          { href: "/presets/ojas-photo-resizer", label: "OJAS Photo Preset" },
+        ]}
+      />
     </div>
   );
 }

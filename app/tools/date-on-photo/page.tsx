@@ -9,6 +9,7 @@ import {
   ProcessedImageResult,
 } from "@/lib/imageUtils";
 import { AdSlot } from "@/components/AdSlot";
+import { SeoContentSection } from "@/components/SeoContentSection";
 
 export default function DateOnPhotoPage() {
   const [file, setFile] = useState<File | null>(null);
@@ -221,6 +222,33 @@ export default function DateOnPhotoPage() {
       </div>
 
       <AdSlot variant="banner" />
+
+      <SeoContentSection
+        title="How to Add Name & Date of Photo (DOP) for SSC & Railway Exams"
+        steps={[
+          "Upload your passport photo (plain light background recommended).",
+          "Enter your Full Name in capital letters and select the Date of Photo (DOP).",
+          "Set your target file size (default 40 KB works for SSC 20–50 KB limit).",
+          "Click 'Generate DOP Photo' and download the ready-to-upload JPG.",
+        ]}
+        faqs={[
+          {
+            question: "Why do SSC and Railway forms ask for Date on Photo (DOP)?",
+            answer:
+              "Many notifications require a recent photo with the candidate's name and the date the photo was taken printed clearly on a white strip at the bottom.",
+          },
+          {
+            question: "What is the output size of the generated DOP photo?",
+            answer:
+              "The output is 350×450 px JPG compressed under your chosen KB limit (40 KB by default, ideal for SSC's 20–50 KB rule).",
+          },
+        ]}
+        relatedLinks={[
+          { href: "/presets/ssc-photo-resizer", label: "SSC Photo Resizer" },
+          { href: "/presets/ssc-signature-resizer", label: "SSC Signature Resizer" },
+          { href: "/tools/photo-resizer", label: "All Exam Presets" },
+        ]}
+      />
     </div>
   );
 }

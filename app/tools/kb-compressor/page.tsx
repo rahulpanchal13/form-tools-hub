@@ -9,6 +9,7 @@ import {
   ProcessedImageResult,
 } from "@/lib/imageUtils";
 import { AdSlot } from "@/components/AdSlot";
+import { SeoContentSection } from "@/components/SeoContentSection";
 
 const QUICK_TARGETS = [15, 20, 50, 100, 200, 500];
 
@@ -155,6 +156,33 @@ export default function KbCompressorPage() {
       </div>
 
       <AdSlot variant="banner" />
+
+      <SeoContentSection
+        title="How to Compress an Image to Exact KB (15KB, 20KB, 50KB, 100KB)"
+        steps={[
+          "Upload your JPG, PNG, or WebP photo, marksheet, or certificate.",
+          "Pick a quick target size (15 KB, 20 KB, 50 KB, 100 KB, 200 KB) or type any custom KB value.",
+          "Click 'Compress' — your browser automatically optimizes JPEG quality and dimensions while preserving aspect ratio.",
+          "Download the compressed JPG and upload it directly to your exam or govt portal.",
+        ]}
+        faqs={[
+          {
+            question: "Does this compressor change my image aspect ratio?",
+            answer:
+              "No. It maintains your original aspect ratio so marksheets, certificates, and photos never look stretched.",
+          },
+          {
+            question: "Can I reduce a 3MB phone photo down to 20KB or 50KB?",
+            answer:
+              "Yes! Our multi-step compressor automatically scales down huge camera resolutions if needed so even 5MB photos hit 20KB or 50KB cleanly.",
+          },
+        ]}
+        relatedLinks={[
+          { href: "/tools/photo-resizer", label: "Photo & Sign Resizer" },
+          { href: "/tools/jpg-to-pdf", label: "JPG to A4 PDF" },
+          { href: "/presets/ojas-photo-resizer", label: "OJAS 15KB Photo" },
+        ]}
+      />
     </div>
   );
 }
