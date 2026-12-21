@@ -31,7 +31,7 @@ export function Navbar() {
             <FileCheck2 className="h-5 w-5" />
           </div>
           <div>
-            <span className="block text-base font-bold tracking-tight text-slate-900">
+            <span className="block text-[15px] font-bold leading-tight text-slate-900">
               FormSeva Hub
             </span>
             <span className="block text-[11px] font-medium text-slate-500">
@@ -50,9 +50,9 @@ export function Navbar() {
               <Link
                 key={item.href}
                 href={item.href}
-                className={`rounded-lg px-2.5 py-1.5 text-sm font-medium transition ${
+                className={`rounded-lg px-2.5 py-1.5 text-[13px] font-medium transition ${
                   active
-                    ? "bg-indigo-50 text-indigo-700"
+                    ? "bg-blue-50 text-blue-700"
                     : "text-slate-600 hover:bg-slate-100 hover:text-slate-900"
                 }`}
               >

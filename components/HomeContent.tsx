@@ -30,10 +30,10 @@ export function HomeContent() {
           <span>{t.heroBadge}</span>
         </div>
 
-        <h1 className="mt-3 max-w-3xl text-2xl font-bold tracking-tight text-slate-900 sm:text-4xl">
+        <h1 className="mt-3 max-w-3xl text-2xl font-bold leading-snug text-slate-900 sm:text-3xl">
           {t.heroTitle}
         </h1>
-        <p className="mt-2.5 max-w-2xl text-sm leading-relaxed text-slate-600 sm:text-base">
+        <p className="mt-2 max-w-2xl text-sm leading-relaxed text-slate-600 sm:text-[15px]">
           {t.heroDesc}
         </p>
 
@@ -63,11 +63,11 @@ export function HomeContent() {
 
       {/* Tools Grid */}
       <section>
-        <div className="mb-5">
-          <h2 className="text-xl font-bold tracking-tight text-slate-900 sm:text-2xl">
+        <div className="mb-4">
+          <h2 className="text-lg font-bold text-slate-900 sm:text-xl">
             {t.allToolsTitle}
           </h2>
-          <p className="mt-1 text-sm text-slate-600">{t.allToolsSub}</p>
+          <p className="mt-0.5 text-[13px] text-slate-600 sm:text-sm">{t.allToolsSub}</p>
         </div>
 
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -80,13 +80,13 @@ export function HomeContent() {
                     <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-400">
                       {tool.category}
                     </span>
-                    <CardTitle className="mt-1 text-base font-bold group-hover:text-blue-700">
+                    <CardTitle className="mt-1 text-[15px] font-semibold group-hover:text-blue-700">
                       {tr?.title ?? tool.title}
                     </CardTitle>
                     <p className="text-xs font-medium text-emerald-700">
                       {tr?.hint ?? tool.gujaratiHint}
                     </p>
-                    <CardDescription className="pt-1 text-xs leading-relaxed sm:text-sm">
+                    <CardDescription className="pt-1 text-[13px] leading-relaxed">
                       {tr?.desc ?? tool.description}
                     </CardDescription>
                   </CardHeader>
