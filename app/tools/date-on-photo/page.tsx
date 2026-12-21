@@ -13,6 +13,10 @@ import {
 import { ImageCropper } from "@/components/tools/ImageCropper";
 import { AdSlot } from "@/components/AdSlot";
 import { SeoContentSection } from "@/components/SeoContentSection";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
 
 export default function DateOnPhotoPage() {
   const [file, setFile] = useState<File | null>(null);
@@ -63,7 +67,6 @@ export default function DateOnPhotoPage() {
       ctx.fillStyle = "#ffffff";
       ctx.fillRect(0, 0, outW, outH);
 
-      // Draw photo in top area using user crop if available
       const photoAreaH = outH - stripH;
       if (cropArea) {
         const cropped = renderCroppedCanvas(img, cropArea, outW, photoAreaH);
@@ -92,7 +95,6 @@ export default function DateOnPhotoPage() {
         ctx.restore();
       }
 
-      // White strip at bottom
       ctx.fillStyle = "#ffffff";
       ctx.fillRect(0, photoAreaH, outW, stripH);
 
@@ -129,122 +131,114 @@ export default function DateOnPhotoPage() {
   return (
     <div className="mx-auto max-w-4xl space-y-6 px-4 py-8">
       <div>
-        <h1 className="text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">
+        <h1 className="text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
           Name & Date on Photo (DOP) Maker
         </h1>
-        <p className="mt-1.5 text-sm text-slate-600">
+        <p className="mt-1.5 text-sm text-muted-foreground">
           Add a crisp white bottom strip with your Name and Date of Photo (DOP) for SSC,
           Railway, and state government exam forms.
         </p>
       </div>
 
       <div className="grid gap-6 md:grid-cols-2">
-        <div className="space-y-4 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-          <label className="flex cursor-pointer flex-col items-center justify-center rounded-2xl border-2 border-dashed border-slate-300 bg-slate-50 px-4 py-6 text-center hover:border-indigo-400">
-            <Upload className="h-7 w-7 text-indigo-600" />
-            <span className="mt-2 text-sm font-semibold text-slate-800">
-              {file ? file.name : "Upload Passport Photo"}
-            </span>
-            <input
-              type="file"
-              accept="image/*"
-              onChange={(e) => {
-                const f = e.target.files?.[0] ?? null;
-                if (previewUrl) URL.revokeObjectURL(previewUrl);
-                setFile(f);
-                setPreviewUrl(f ? URL.createObjectURL(f) : null);
-                setResult(null);
-              }}
-              className="hidden"
-            />
-          </label>
-
-          {previewUrl && (
-            <ImageCropper
-              imageUrl={previewUrl}
-              aspectRatio={350 / (450 - 74)}
-              onCropChange={handleCropChange}
-            />
-          )}
-
-          <div>
-            <label className="block text-xs font-semibold text-slate-700">
-              Candidate Name
+        <Card>
+          <CardContent className="space-y-4 p-5">
+            <label className="flex cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed border-border bg-muted/40 px-4 py-6 text-center transition hover:border-primary hover:bg-muted/70">
+              <Upload className="h-7 w-7 text-primary" />
+              <span className="mt-2 text-sm font-semibold text-foreground">
+                {file ? file.name : "Upload Passport Photo"}
+              </span>
+              <input
+                type="file"
+                accept="image/*"
+                onChange={(e) => {
+                  const f = e.target.files?.[0] ?? null;
+                  if (previewUrl) URL.revokeObjectURL(previewUrl);
+                  setFile(f);
+                  setPreviewUrl(f ? URL.createObjectURL(f) : null);
+                  setResult(null);
+                }}
+                className="hidden"
+              />
             </label>
-            <input
-              type="text"
-              value={candidateName}
-              onChange={(e) => setCandidateName(e.target.value)}
-              className="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 text-sm font-medium"
-              placeholder="e.g. RAHUL PATEL"
-            />
-          </div>
 
-          <div className="grid grid-cols-2 gap-3">
-            <div>
-              <label className="block text-xs font-semibold text-slate-700">
-                Date of Photo (DOP)
-              </label>
-              <input
-                type="date"
-                value={photoDate}
-                onChange={(e) => setPhotoDate(e.target.value)}
-                className="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 text-sm font-medium"
+            {previewUrl && (
+              <ImageCropper
+                imageUrl={previewUrl}
+                aspectRatio={350 / (450 - 74)}
+                onCropChange={handleCropChange}
+              />
+            )}
+
+            <div className="space-y-1.5">
+              <Label>Candidate Name</Label>
+              <Input
+                type="text"
+                value={candidateName}
+                onChange={(e) => setCandidateName(e.target.value)}
+                placeholder="e.g. RAHUL PATEL"
               />
             </div>
-            <div>
-              <label className="block text-xs font-semibold text-slate-700">
-                Max Size (KB)
-              </label>
-              <input
-                type="number"
-                min={10}
-                max={300}
-                value={targetKb}
-                onChange={(e) => setTargetKb(Number(e.target.value) || 40)}
-                className="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 text-sm font-medium"
-              />
+
+            <div className="grid grid-cols-2 gap-3">
+              <div className="space-y-1.5">
+                <Label>Date of Photo (DOP)</Label>
+                <Input
+                  type="date"
+                  value={photoDate}
+                  onChange={(e) => setPhotoDate(e.target.value)}
+                />
+              </div>
+              <div className="space-y-1.5">
+                <Label>Max Size (KB)</Label>
+                <Input
+                  type="number"
+                  min={10}
+                  max={300}
+                  value={targetKb}
+                  onChange={(e) => setTargetKb(Number(e.target.value) || 40)}
+                />
+              </div>
             </div>
-          </div>
 
-          <button
-            type="button"
-            onClick={handleGenerate}
-            disabled={!file || loading}
-            className="flex w-full items-center justify-center gap-2 rounded-xl bg-indigo-600 px-4 py-3 text-sm font-bold text-white hover:bg-indigo-700 disabled:opacity-50"
-          >
-            <Calendar className="h-4 w-4" />
-            {loading ? "Generating..." : "Generate DOP Photo"}
-          </button>
-        </div>
+            <Button
+              type="button"
+              size="lg"
+              onClick={handleGenerate}
+              disabled={!file || loading}
+              className="w-full"
+            >
+              <Calendar className="h-4 w-4" />
+              {loading ? "Generating..." : "Generate DOP Photo"}
+            </Button>
+          </CardContent>
+        </Card>
 
-        <div className="flex flex-col items-center justify-center rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+        <Card className="flex flex-col items-center justify-center p-5">
           {result ? (
             <>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={result.url}
                 alt="DOP Photo Preview"
-                className="max-h-72 rounded-lg border border-slate-300 shadow-sm"
+                className="max-h-72 rounded-lg border border-border bg-white shadow-sm"
               />
-              <p className="mt-3 text-xs font-semibold text-slate-600">
+              <p className="mt-3 text-xs font-semibold text-muted-foreground">
                 {result.width} × {result.height} px • {formatBytes(result.sizeBytes)}
               </p>
-              <a
-                href={result.url}
-                download={`dop-photo-${targetKb}kb.jpg`}
-                className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-emerald-600 px-4 py-3 text-sm font-bold text-white hover:bg-emerald-700"
-              >
-                <Download className="h-4 w-4" />
-                Download DOP Photo
-              </a>
+              <Button variant="success" size="lg" className="mt-4 w-full" asChild>
+                <a href={result.url} download={`dop-photo-${targetKb}kb.jpg`}>
+                  <Download className="h-4 w-4" />
+                  Download DOP Photo
+                </a>
+              </Button>
             </>
           ) : (
-            <p className="text-center text-xs text-slate-400">
+            <p className="text-center text-xs text-muted-foreground">
               Upload your photo and click Generate to preview Name + DOP strip.
             </p>
           )}
-        </div>
+        </Card>
       </div>
 
       <AdSlot variant="banner" />

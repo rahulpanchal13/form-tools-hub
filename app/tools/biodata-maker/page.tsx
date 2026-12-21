@@ -4,6 +4,11 @@ import { useState } from "react";
 import { Printer } from "lucide-react";
 import { AdSlot } from "@/components/AdSlot";
 import { SeoContentSection } from "@/components/SeoContentSection";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import { Textarea } from "@/components/ui/textarea";
 
 export default function BiodataMakerPage() {
   const [data, setData] = useState({
@@ -28,87 +33,76 @@ export default function BiodataMakerPage() {
     <div className="mx-auto max-w-5xl space-y-6 px-4 py-8">
       <div className="no-print flex flex-wrap items-center justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">
+          <h1 className="text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
             Instant Biodata / Resume PDF Maker
           </h1>
-          <p className="mt-1 text-sm text-slate-600">
+          <p className="mt-1 text-sm text-muted-foreground">
             Fill your details and click Print / Save as PDF for a clean 1-page biodata.
           </p>
         </div>
-        <button
-          type="button"
-          onClick={() => window.print()}
-          className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-4 py-2.5 text-sm font-bold text-white shadow-sm hover:bg-indigo-700"
-        >
+        <Button type="button" size="lg" onClick={() => window.print()}>
           <Printer className="h-4 w-4" />
           Print / Save as PDF
-        </button>
+        </Button>
       </div>
 
       <div className="grid gap-6 lg:grid-cols-2">
-        {/* Form */}
-        <div className="no-print space-y-3 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-          <h2 className="text-base font-bold text-slate-900">Enter Your Details</h2>
-          {(
-            [
-              ["fullName", "Full Name"],
-              ["dob", "Date of Birth"],
-              ["gender", "Gender"],
-              ["phone", "Mobile Number"],
-              ["email", "Email ID"],
-              ["address", "City / Address"],
-              ["languages", "Languages Known"],
-            ] as const
-          ).map(([key, label]) => (
-            <div key={key}>
-              <label className="block text-xs font-semibold text-slate-600">{label}</label>
-              <input
-                type="text"
-                value={data[key]}
-                onChange={(e) => update(key, e.target.value)}
-                className="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 text-sm"
+        <Card className="no-print">
+          <CardHeader>
+            <CardTitle>Enter Your Details</CardTitle>
+          </CardHeader>
+          <CardContent className="space-y-3">
+            {(
+              [
+                ["fullName", "Full Name"],
+                ["dob", "Date of Birth"],
+                ["gender", "Gender"],
+                ["phone", "Mobile Number"],
+                ["email", "Email ID"],
+                ["address", "City / Address"],
+                ["languages", "Languages Known"],
+              ] as const
+            ).map(([key, label]) => (
+              <div key={key} className="space-y-1">
+                <Label>{label}</Label>
+                <Input
+                  type="text"
+                  value={data[key]}
+                  onChange={(e) => update(key, e.target.value)}
+                />
+              </div>
+            ))}
+            <div className="space-y-1">
+              <Label>Education Qualification</Label>
+              <Textarea
+                rows={2}
+                value={data.education}
+                onChange={(e) => update("education", e.target.value)}
               />
             </div>
-          ))}
-          <div>
-            <label className="block text-xs font-semibold text-slate-600">
-              Education Qualification
-            </label>
-            <textarea
-              rows={2}
-              value={data.education}
-              onChange={(e) => update("education", e.target.value)}
-              className="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 text-sm"
-            />
-          </div>
-          <div>
-            <label className="block text-xs font-semibold text-slate-600">
-              Skills / Experience
-            </label>
-            <textarea
-              rows={2}
-              value={data.skills}
-              onChange={(e) => update("skills", e.target.value)}
-              className="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 text-sm"
-            />
-          </div>
-          <div>
-            <label className="block text-xs font-semibold text-slate-600">
-              Career Objective
-            </label>
-            <textarea
-              rows={2}
-              value={data.objective}
-              onChange={(e) => update("objective", e.target.value)}
-              className="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 text-sm"
-            />
-          </div>
-        </div>
+            <div className="space-y-1">
+              <Label>Skills / Experience</Label>
+              <Textarea
+                rows={2}
+                value={data.skills}
+                onChange={(e) => update("skills", e.target.value)}
+              />
+            </div>
+            <div className="space-y-1">
+              <Label>Career Objective</Label>
+              <Textarea
+                rows={2}
+                value={data.objective}
+                onChange={(e) => update("objective", e.target.value)}
+              />
+            </div>
+          </CardContent>
+        </Card>
 
-        {/* Printable A4 Preview */}
-        <div className="rounded-2xl border border-slate-300 bg-white p-8 shadow-sm">
+        {/* Printable A4 Sheet (always crisp white paper) */}
+        <div className="rounded-xl border border-border bg-white p-8 text-slate-900 shadow-xs">
           <div className="border-b-2 border-slate-900 pb-4">
-            <h2 className="text-2xl font-extrabold uppercase tracking-wide text-slate-900">
+            <h2 className="text-2xl font-bold uppercase tracking-wide text-slate-900">
               {data.fullName}
             </h2>
             <p className="mt-1 text-sm text-slate-600">
@@ -118,14 +112,14 @@ export default function BiodataMakerPage() {
 
           <div className="mt-5 space-y-4 text-sm text-slate-800">
             <div>
-              <h3 className="text-xs font-bold uppercase tracking-wider text-indigo-700">
+              <h3 className="text-xs font-bold uppercase tracking-wider text-blue-700">
                 Career Objective
               </h3>
               <p className="mt-1 leading-relaxed">{data.objective}</p>
             </div>
 
             <div>
-              <h3 className="text-xs font-bold uppercase tracking-wider text-indigo-700">
+              <h3 className="text-xs font-bold uppercase tracking-wider text-blue-700">
                 Personal Details
               </h3>
               <div className="mt-1.5 grid grid-cols-2 gap-y-1 text-sm">
@@ -139,14 +133,14 @@ export default function BiodataMakerPage() {
             </div>
 
             <div>
-              <h3 className="text-xs font-bold uppercase tracking-wider text-indigo-700">
+              <h3 className="text-xs font-bold uppercase tracking-wider text-blue-700">
                 Education Qualification
               </h3>
               <p className="mt-1 leading-relaxed">{data.education}</p>
             </div>
 
             <div>
-              <h3 className="text-xs font-bold uppercase tracking-wider text-indigo-700">
+              <h3 className="text-xs font-bold uppercase tracking-wider text-blue-700">
                 Key Skills
               </h3>
               <p className="mt-1 leading-relaxed">{data.skills}</p>

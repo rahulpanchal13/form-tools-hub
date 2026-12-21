@@ -13,10 +13,10 @@ export default function PhotoResizerPage() {
   return (
     <div className="mx-auto max-w-5xl px-4 py-8">
       <div className="mb-6">
-        <h1 className="text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">
+        <h1 className="text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
           Exam Photo & Signature Resizer
         </h1>
-        <p className="mt-1.5 text-sm text-slate-600">
+        <p className="mt-1.5 text-sm text-muted-foreground">
           1-click presets for OJAS, GPSC, SSC, UPSC, NEET, IBPS, PAN & Passport. 100%
           client-side — your photo never leaves your device.
         </p>

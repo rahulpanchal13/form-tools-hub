@@ -150,12 +150,12 @@ export function PhotoResizerTool({ initialPresetSlug }: PhotoResizerToolProps) {
             <CardTitle>{t.step2Title}</CardTitle>
           </CardHeader>
           <CardContent className="space-y-5">
-            <label className="flex cursor-pointer flex-col items-center justify-center rounded-2xl border-2 border-dashed border-slate-300 bg-slate-50 px-4 py-8 text-center transition hover:border-indigo-400 hover:bg-indigo-50/30">
-              <Upload className="h-8 w-8 text-indigo-600" />
-              <span className="mt-2 text-sm font-semibold text-slate-800">
+            <label className="flex cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed border-border bg-muted/40 px-4 py-8 text-center transition hover:border-primary hover:bg-muted/70">
+              <Upload className="h-8 w-8 text-primary" />
+              <span className="mt-2 text-sm font-semibold text-foreground">
                 {sourceFile ? sourceFile.name : t.uploadLabel}
               </span>
-              <span className="mt-1 text-xs text-slate-500">
+              <span className="mt-1 text-xs text-muted-foreground">
                 JPG, PNG, WebP • Original:{" "}
                 {sourceFile ? formatBytes(sourceFile.size) : "Any size"}
               </span>
@@ -254,14 +254,14 @@ export function PhotoResizerTool({ initialPresetSlug }: PhotoResizerToolProps) {
             <CardTitle>{t.step3Title}</CardTitle>
           </CardHeader>
           <CardContent className="flex flex-1 flex-col justify-between space-y-4">
-            <div className="flex min-h-[240px] flex-col items-center justify-center rounded-2xl border border-slate-200 bg-slate-50 p-4">
+            <div className="flex min-h-[240px] flex-col items-center justify-center rounded-xl border border-border bg-muted/40 p-4">
               {result ? (
                 <>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={result.url}
                     alt="Resized output"
-                    className="max-h-56 rounded-lg border border-slate-300 bg-white object-contain shadow-sm"
+                    className="max-h-56 rounded-lg border border-border bg-white object-contain shadow-sm"
                   />
                   <div className="mt-3 flex flex-wrap items-center justify-center gap-2">
                     <Badge variant="success">Size: {formatBytes(result.sizeBytes)}</Badge>
@@ -272,7 +272,7 @@ export function PhotoResizerTool({ initialPresetSlug }: PhotoResizerToolProps) {
                   </div>
                 </>
               ) : (
-                <div className="text-center text-slate-400">
+                <div className="text-center text-muted-foreground">
                   <ImageIcon className="mx-auto h-10 w-10 opacity-50" />
                   <p className="mt-2 text-xs">
                     Your resized photo/signature will appear here.

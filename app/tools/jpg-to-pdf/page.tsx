@@ -6,8 +6,13 @@ import { Download, FileImage, Trash2, Upload } from "lucide-react";
 import { formatBytes } from "@/lib/imageUtils";
 import { AdSlot } from "@/components/AdSlot";
 import { SeoContentSection } from "@/components/SeoContentSection";
+import { Alert } from "@/components/ui/alert";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
 
-async function fileToJpegBytes(file: File): Promise<{ bytes: Uint8Array; width: number; height: number }> {
+async function fileToJpegBytes(
+  file: File
+): Promise<{ bytes: Uint8Array; width: number; height: number }> {
   const bitmap = await createImageBitmap(file);
   const canvas = document.createElement("canvas");
   canvas.width = bitmap.width;
@@ -84,89 +89,94 @@ export default function JpgToPdfPage() {
   return (
     <div className="mx-auto max-w-4xl space-y-6 px-4 py-8">
       <div>
-        <h1 className="text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">
+        <h1 className="text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
           JPG / PNG to A4 PDF Converter
         </h1>
-        <p className="mt-1.5 text-sm text-slate-600">
+        <p className="mt-1.5 text-sm text-muted-foreground">
           Turn mobile-scanned marksheets, certificates, or photos into a clean A4 PDF
           ready for upload.
         </p>
       </div>
 
-      <div className="space-y-5 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-        <label className="flex cursor-pointer flex-col items-center justify-center rounded-2xl border-2 border-dashed border-slate-300 bg-slate-50 px-4 py-8 text-center hover:border-indigo-400">
-          <Upload className="h-8 w-8 text-indigo-600" />
-          <span className="mt-2 text-sm font-semibold text-slate-800">
-            Select One or Multiple Images (JPG, PNG, WebP)
-          </span>
-          <input
-            type="file"
-            accept="image/*"
-            multiple
-            onChange={(e) => {
-              const selected = Array.from(e.target.files ?? []);
-              if (selected.length) {
-                setImages((prev) => [...prev, ...selected]);
-                setPdfUrl(null);
-              }
-              e.target.value = "";
-            }}
-            className="hidden"
-          />
-        </label>
+      <Card>
+        <CardContent className="space-y-5 p-6">
+          <label className="flex cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed border-border bg-muted/40 px-4 py-8 text-center transition hover:border-primary hover:bg-muted/70">
+            <Upload className="h-8 w-8 text-primary" />
+            <span className="mt-2 text-sm font-semibold text-foreground">
+              Select One or Multiple Images (JPG, PNG, WebP)
+            </span>
+            <input
+              type="file"
+              accept="image/*"
+              multiple
+              onChange={(e) => {
+                const selected = Array.from(e.target.files ?? []);
+                if (selected.length) {
+                  setImages((prev) => [...prev, ...selected]);
+                  setPdfUrl(null);
+                }
+                e.target.value = "";
+              }}
+              className="hidden"
+            />
+          </label>
 
-        {images.length > 0 && (
-          <div className="space-y-2">
-            {images.map((img, i) => (
-              <div
-                key={`${img.name}-${i}`}
-                className="flex items-center justify-between rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2"
-              >
-                <span className="truncate text-sm font-medium text-slate-800">
-                  Page {i + 1}: {img.name} ({formatBytes(img.size)})
-                </span>
-                <button
-                  type="button"
-                  onClick={() => {
-                    setImages((prev) => prev.filter((_, idx) => idx !== i));
-                    setPdfUrl(null);
-                  }}
-                  className="rounded-lg p-1 text-rose-600 hover:bg-rose-50"
+          {images.length > 0 && (
+            <div className="space-y-2">
+              {images.map((img, i) => (
+                <div
+                  key={`${img.name}-${i}`}
+                  className="flex items-center justify-between rounded-lg border border-border bg-muted/40 px-3.5 py-2"
                 >
-                  <Trash2 className="h-4 w-4" />
-                </button>
-              </div>
-            ))}
-          </div>
-        )}
-
-        <button
-          type="button"
-          onClick={handleConvert}
-          disabled={!images.length || loading}
-          className="flex w-full items-center justify-center gap-2 rounded-xl bg-indigo-600 px-4 py-3 text-sm font-bold text-white hover:bg-indigo-700 disabled:opacity-50"
-        >
-          <FileImage className="h-4 w-4" />
-          {loading ? "Creating A4 PDF..." : "Convert to A4 PDF"}
-        </button>
-
-        {pdfUrl && (
-          <div className="flex flex-col items-center justify-between gap-3 rounded-2xl border border-emerald-200 bg-emerald-50 p-4 sm:flex-row">
-            <div>
-              <p className="text-sm font-bold text-emerald-900">A4 PDF Ready!</p>
-              <p className="text-xs text-emerald-700">Size: {formatBytes(pdfSize)}</p>
+                  <span className="truncate text-sm font-medium text-foreground">
+                    Page {i + 1}: {img.name} ({formatBytes(img.size)})
+                  </span>
+                  <Button
+                    type="button"
+                    variant="ghost"
+                    size="icon"
+                    onClick={() => {
+                      setImages((prev) => prev.filter((_, idx) => idx !== i));
+                      setPdfUrl(null);
+                    }}
+                    className="text-destructive hover:text-destructive"
+                  >
+                    <Trash2 className="h-4 w-4" />
+                  </Button>
+                </div>
+              ))}
             </div>
-            <a
-              href={pdfUrl}
-              download="documents-a4.pdf"
-              className="inline-flex items-center gap-2 rounded-xl bg-emerald-600 px-4 py-2.5 text-sm font-bold text-white hover:bg-emerald-700"
-            >
-              <Download className="h-4 w-4" />
-              Download PDF
-            </a>
-          </div>
-        )}
-      </div>
+          )}
+
+          <Button
+            type="button"
+            size="lg"
+            onClick={handleConvert}
+            disabled={!images.length || loading}
+            className="w-full"
+          >
+            <FileImage className="h-4 w-4" />
+            {loading ? "Creating A4 PDF..." : "Convert to A4 PDF"}
+          </Button>
+
+          {pdfUrl && (
+            <Alert variant="success">
+              <div className="flex flex-col items-center justify-between gap-3 sm:flex-row">
+                <div>
+                  <p className="text-sm font-bold">A4 PDF Ready!</p>
+                  <p className="text-xs opacity-80">Size: {formatBytes(pdfSize)}</p>
+                </div>
+                <Button variant="success" asChild>
+                  <a href={pdfUrl} download="documents-a4.pdf">
+                    <Download className="h-4 w-4" />
+                    Download PDF
+                  </a>
+                </Button>
+              </div>
+            </Alert>
+          )}
+        </CardContent>
+      </Card>
 
       <AdSlot variant="banner" />
 

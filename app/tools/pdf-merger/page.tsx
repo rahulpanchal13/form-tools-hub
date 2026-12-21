@@ -6,6 +6,9 @@ import { ArrowDown, ArrowUp, Download, FilePlus2, Layers, Trash2 } from "lucide-
 import { formatBytes } from "@/lib/imageUtils";
 import { AdSlot } from "@/components/AdSlot";
 import { SeoContentSection } from "@/components/SeoContentSection";
+import { Alert } from "@/components/ui/alert";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
 
 export default function PdfMergerPage() {
   const [files, setFiles] = useState<File[]>([]);
@@ -51,7 +54,7 @@ export default function PdfMergerPage() {
     setLoading(true);
     setError(null);
     try {
-      const MAX_PDF_BYTES = 30 * 1024 * 1024; // 30 MB per PDF safety limit
+      const MAX_PDF_BYTES = 30 * 1024 * 1024;
       const mergedPdf = await PDFDocument.create();
       for (const file of files) {
         if (file.type !== "application/pdf" && !file.name.toLowerCase().endsWith(".pdf")) {
@@ -84,115 +87,118 @@ export default function PdfMergerPage() {
   return (
     <div className="mx-auto max-w-4xl space-y-6 px-4 py-8">
       <div>
-        <h1 className="text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">
+        <h1 className="text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
           PDF Merger & Page Reorder
         </h1>
-        <p className="mt-1.5 text-sm text-slate-600">
+        <p className="mt-1.5 text-sm text-muted-foreground">
           Combine Marksheets, Caste Certificate, LC, and Aadhar into one single PDF for
           govt portals. 100% private in your browser.
         </p>
       </div>
 
-      <div className="space-y-5 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-        <label className="flex cursor-pointer flex-col items-center justify-center rounded-2xl border-2 border-dashed border-slate-300 bg-slate-50 px-4 py-8 text-center hover:border-indigo-400">
-          <FilePlus2 className="h-8 w-8 text-indigo-600" />
-          <span className="mt-2 text-sm font-semibold text-slate-800">
-            Click to Add PDF Files (2 or more)
-          </span>
-          <span className="mt-1 text-xs text-slate-500">
-            You can add multiple files at once or one by one
-          </span>
-          <input
-            type="file"
-            accept="application/pdf"
-            multiple
-            onChange={handleAddFiles}
-            className="hidden"
-          />
-        </label>
+      <Card>
+        <CardContent className="space-y-5 p-6">
+          <label className="flex cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed border-border bg-muted/40 px-4 py-8 text-center transition hover:border-primary hover:bg-muted/70">
+            <FilePlus2 className="h-8 w-8 text-primary" />
+            <span className="mt-2 text-sm font-semibold text-foreground">
+              Click to Add PDF Files (2 or more)
+            </span>
+            <span className="mt-1 text-xs text-muted-foreground">
+              You can add multiple files at once or one by one
+            </span>
+            <input
+              type="file"
+              accept="application/pdf"
+              multiple
+              onChange={handleAddFiles}
+              className="hidden"
+            />
+          </label>
 
-        {files.length > 0 && (
-          <div className="space-y-2">
-            <p className="text-xs font-semibold uppercase tracking-wider text-slate-500">
-              Selected PDFs ({files.length}) — Arrange order
-            </p>
-            {files.map((file, idx) => (
-              <div
-                key={`${file.name}-${idx}`}
-                className="flex items-center justify-between rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2.5"
-              >
-                <div className="min-w-0 pr-3">
-                  <p className="truncate text-sm font-semibold text-slate-800">
-                    {idx + 1}. {file.name}
-                  </p>
-                  <p className="text-xs text-slate-500">{formatBytes(file.size)}</p>
-                </div>
-                <div className="flex items-center gap-1">
-                  <button
-                    type="button"
-                    onClick={() => moveFile(idx, -1)}
-                    disabled={idx === 0}
-                    className="rounded-lg border border-slate-200 bg-white p-1.5 text-slate-600 hover:bg-slate-100 disabled:opacity-40"
-                    title="Move Up"
-                  >
-                    <ArrowUp className="h-4 w-4" />
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => moveFile(idx, 1)}
-                    disabled={idx === files.length - 1}
-                    className="rounded-lg border border-slate-200 bg-white p-1.5 text-slate-600 hover:bg-slate-100 disabled:opacity-40"
-                    title="Move Down"
-                  >
-                    <ArrowDown className="h-4 w-4" />
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => removeFile(idx)}
-                    className="rounded-lg border border-rose-200 bg-white p-1.5 text-rose-600 hover:bg-rose-50"
-                    title="Remove"
-                  >
-                    <Trash2 className="h-4 w-4" />
-                  </button>
-                </div>
-              </div>
-            ))}
-          </div>
-        )}
-
-        {error && (
-          <p className="rounded-xl bg-rose-50 px-3 py-2 text-xs text-rose-700">{error}</p>
-        )}
-
-        <button
-          type="button"
-          onClick={handleMerge}
-          disabled={files.length < 2 || loading}
-          className="flex w-full items-center justify-center gap-2 rounded-xl bg-indigo-600 px-4 py-3 text-sm font-bold text-white shadow-sm hover:bg-indigo-700 disabled:opacity-50"
-        >
-          <Layers className="h-4 w-4" />
-          {loading ? "Merging PDFs..." : "Merge PDFs Now"}
-        </button>
-
-        {mergedUrl && (
-          <div className="flex flex-col items-center justify-between gap-3 rounded-2xl border border-emerald-200 bg-emerald-50 p-4 sm:flex-row">
-            <div>
-              <p className="text-sm font-bold text-emerald-900">PDF Merged Successfully!</p>
-              <p className="text-xs text-emerald-700">
-                Final Size: {formatBytes(mergedSize)}
+          {files.length > 0 && (
+            <div className="space-y-2">
+              <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+                Selected PDFs ({files.length}) — Arrange order
               </p>
+              {files.map((file, idx) => (
+                <div
+                  key={`${file.name}-${idx}`}
+                  className="flex items-center justify-between rounded-lg border border-border bg-muted/40 px-3.5 py-2.5"
+                >
+                  <div className="min-w-0 pr-3">
+                    <p className="truncate text-sm font-semibold text-foreground">
+                      {idx + 1}. {file.name}
+                    </p>
+                    <p className="text-xs text-muted-foreground">{formatBytes(file.size)}</p>
+                  </div>
+                  <div className="flex items-center gap-1">
+                    <Button
+                      type="button"
+                      variant="outline"
+                      size="icon"
+                      onClick={() => moveFile(idx, -1)}
+                      disabled={idx === 0}
+                      title="Move Up"
+                    >
+                      <ArrowUp className="h-4 w-4" />
+                    </Button>
+                    <Button
+                      type="button"
+                      variant="outline"
+                      size="icon"
+                      onClick={() => moveFile(idx, 1)}
+                      disabled={idx === files.length - 1}
+                      title="Move Down"
+                    >
+                      <ArrowDown className="h-4 w-4" />
+                    </Button>
+                    <Button
+                      type="button"
+                      variant="outline"
+                      size="icon"
+                      onClick={() => removeFile(idx)}
+                      className="text-destructive hover:text-destructive"
+                      title="Remove"
+                    >
+                      <Trash2 className="h-4 w-4" />
+                    </Button>
+                  </div>
+                </div>
+              ))}
             </div>
-            <a
-              href={mergedUrl}
-              download="merged-documents.pdf"
-              className="inline-flex items-center gap-2 rounded-xl bg-emerald-600 px-4 py-2.5 text-sm font-bold text-white hover:bg-emerald-700"
-            >
-              <Download className="h-4 w-4" />
-              Download Merged PDF
-            </a>
-          </div>
-        )}
-      </div>
+          )}
+
+          {error && <Alert variant="destructive">{error}</Alert>}
+
+          <Button
+            type="button"
+            size="lg"
+            onClick={handleMerge}
+            disabled={files.length < 2 || loading}
+            className="w-full"
+          >
+            <Layers className="h-4 w-4" />
+            {loading ? "Merging PDFs..." : "Merge PDFs Now"}
+          </Button>
+
+          {mergedUrl && (
+            <Alert variant="success">
+              <div className="flex flex-col items-center justify-between gap-3 sm:flex-row">
+                <div>
+                  <p className="text-sm font-bold">PDF Merged Successfully!</p>
+                  <p className="text-xs opacity-80">Final Size: {formatBytes(mergedSize)}</p>
+                </div>
+                <Button variant="success" asChild>
+                  <a href={mergedUrl} download="merged-documents.pdf">
+                    <Download className="h-4 w-4" />
+                    Download Merged PDF
+                  </a>
+                </Button>
+              </div>
+            </Alert>
+          )}
+        </CardContent>
+      </Card>
 
       <AdSlot variant="banner" />
 

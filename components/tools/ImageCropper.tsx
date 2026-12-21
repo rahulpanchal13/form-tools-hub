@@ -120,8 +120,8 @@ export function ImageCropper({
   }
 
   return (
-    <div className="space-y-3 rounded-xl border border-slate-200 bg-slate-50 p-3">
-      <div className="flex items-center justify-between text-xs text-slate-600">
+    <div className="space-y-3 rounded-xl border border-border bg-muted/40 p-3">
+      <div className="flex items-center justify-between text-xs text-muted-foreground">
         <span className="font-medium">Drag photo to adjust crop</span>
         <div className="flex items-center gap-1">
           <Button
@@ -192,7 +192,7 @@ export function ImageCropper({
 
       {/* Zoom Slider */}
       <div className="flex items-center gap-2 px-2">
-        <ZoomOut className="h-4 w-4 shrink-0 text-slate-500" />
+        <ZoomOut className="h-4 w-4 shrink-0 text-muted-foreground" />
         <input
           type="range"
           min={1}
@@ -200,11 +200,11 @@ export function ImageCropper({
           step={0.05}
           value={zoom}
           onChange={(e) => setZoom(Number(e.target.value))}
-          className="h-1.5 w-full cursor-pointer accent-blue-700"
+          className="h-1.5 w-full cursor-pointer accent-primary"
           aria-label="Zoom"
         />
-        <ZoomIn className="h-4 w-4 shrink-0 text-slate-500" />
-        <span className="w-10 text-right text-xs font-medium text-slate-600">
+        <ZoomIn className="h-4 w-4 shrink-0 text-muted-foreground" />
+        <span className="w-10 text-right text-xs font-medium text-muted-foreground">
           {zoom.toFixed(1)}x
         </span>
       </div>
