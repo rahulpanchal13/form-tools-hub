@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
+import { LanguageProvider } from "@/components/LanguageProvider";
 
 const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL || "https://form-tools-hub.formseva.workers.dev";
@@ -84,9 +85,11 @@ export default function RootLayout({
         ) : null}
       </head>
       <body className="flex min-h-full flex-col bg-slate-50 text-slate-900">
-        <Navbar />
-        <main className="flex-1">{children}</main>
-        <Footer />
+        <LanguageProvider>
+          <Navbar />
+          <main className="flex-1">{children}</main>
+          <Footer />
+        </LanguageProvider>
       </body>
     </html>
   );

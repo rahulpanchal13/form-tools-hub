@@ -1,0 +1,304 @@
+export type Lang = "en" | "gu" | "hi";
+
+export const LANG_LABELS: Record<Lang, string> = {
+  en: "EN",
+  gu: "ગુજ",
+  hi: "हिं",
+};
+
+export interface Translations {
+  brandSub: string;
+  privacyBadge: string;
+  navAllTools: string;
+  navPhotoSign: string;
+  navKbCompressor: string;
+  navPdfMerger: string;
+  navAgeCalc: string;
+  navPresets: string;
+  heroBadge: string;
+  heroTitle: string;
+  heroDesc: string;
+  quickPresets: string;
+  viewAllPresets: string;
+  allToolsTitle: string;
+  allToolsSub: string;
+  openTool: string;
+  trust1Title: string;
+  trust1Desc: string;
+  trust2Title: string;
+  trust2Desc: string;
+  trust3Title: string;
+  trust3Desc: string;
+  sizeChartTitle: string;
+  sizeChartSub: string;
+  resizeNow: string;
+  footerDesc: string;
+  footerPopular: string;
+  footerPresets: string;
+  step1Title: string;
+  step2Title: string;
+  step3Title: string;
+  uploadLabel: string;
+  processBtn: string;
+  processingBtn: string;
+  downloadJpg: string;
+  tools: Record<string, { title: string; hint: string; desc: string }>;
+}
+
+export const TRANSLATIONS: Record<Lang, Translations> = {
+  en: {
+    brandSub: "Exam & Sarkari Form Tools",
+    privacyBadge: "100% Private (No Upload)",
+    navAllTools: "All Tools",
+    navPhotoSign: "Photo & Sign",
+    navKbCompressor: "KB Compressor",
+    navPdfMerger: "PDF Merger",
+    navAgeCalc: "Age Calc",
+    navPresets: "Exam Presets",
+    heroBadge: "100% Free • Zero Login • Files Never Leave Your Phone",
+    heroTitle: "Sarkari & Exam Form Tools in One Click",
+    heroDesc:
+      "Resize Photo & Signature (15KB–50KB) for OJAS, GPSC, SSC, UPSC, NEET, IBPS, PAN & Passport, add Date on Photo (DOP), merge PDFs, and calculate exact exam age.",
+    quickPresets: "Quick Exam Presets:",
+    viewAllPresets: "View All Presets →",
+    allToolsTitle: "All Essential Form Tools",
+    allToolsSub: "Fast, mobile-friendly tools designed for Indian competitive exams & portals.",
+    openTool: "Open Tool",
+    trust1Title: "100% Document Privacy",
+    trust1Desc:
+      "All image & PDF processing runs inside your own browser. We never upload or store your Aadhar, marksheets, or photos.",
+    trust2Title: "Exact KB Precision",
+    trust2Desc:
+      "Smart compression hits strict portal limits like OJAS 15KB or SSC 20–50KB in seconds without blurry output.",
+    trust3Title: "Works on Mobile & PC",
+    trust3Desc:
+      "Installable as an Android/Desktop PWA app. Fill forms smoothly from your phone anytime.",
+    sizeChartTitle: "Official Exam Photo & Signature Size Chart (2026)",
+    sizeChartSub:
+      "Quick reference for pixel dimensions and KB limits required on major Indian exam portals. Click any exam to resize in 1 click.",
+    resizeNow: "Resize Now →",
+    footerDesc:
+      "Free, fast, and 100% browser-based tools for students and job seekers filling OJAS, GPSC, SSC, UPSC, NEET, IBPS, PAN, and Passport forms. Your photos and documents never leave your device.",
+    footerPopular: "Popular Tools",
+    footerPresets: "Exam Presets",
+    step1Title: "1. Select Exam Preset (1-Click Auto Size)",
+    step2Title: "2. Upload & Adjust Settings",
+    step3Title: "3. Output Preview & Download",
+    uploadLabel: "Click to upload Photo or Signature",
+    processBtn: "Resize & Compress Now",
+    processingBtn: "Processing...",
+    downloadJpg: "Download JPG",
+    tools: {
+      "photo-resizer": {
+        title: "Exam Photo & Signature Resizer",
+        hint: "1-click size for OJAS, SSC, UPSC, NEET, PAN",
+        desc: "Resize photo or signature to exact pixel dimensions and target KB (15KB, 20-50KB, 100KB) using official exam presets.",
+      },
+      "kb-compressor": {
+        title: "Exact KB Image Compressor",
+        hint: "Reduce photo/document size in exact KB",
+        desc: "Compress any JPG, PNG, or WebP image to an exact target size (15KB, 20KB, 50KB, 100KB, 200KB) without losing clarity.",
+      },
+      "date-on-photo": {
+        title: "Name & Date on Photo (DOP)",
+        hint: "Add Name & Date of Photo (DOP) strip",
+        desc: "Add a clean white strip with your Name and Date of Photo (DOP) as required in SSC, Railway, and state govt exams.",
+      },
+      "pdf-merger": {
+        title: "PDF Merger & Page Reorder",
+        hint: "Combine marksheets & certificates into 1 PDF",
+        desc: "Combine multiple PDF documents into a single clean PDF file, reorder pages, and download instantly.",
+      },
+      "jpg-to-pdf": {
+        title: "JPG / PNG to PDF Converter",
+        hint: "Convert scanned photos into A4 PDF",
+        desc: "Convert one or multiple scanned document photos into a crisp A4 or auto-fit PDF ready for portal upload.",
+      },
+      "age-calculator": {
+        title: "Exam Age & Eligibility Calculator",
+        hint: "Calculate exact age on cut-off date",
+        desc: "Calculate your exact age in Years, Months, and Days as of any exam cut-off date, plus check category age relaxation.",
+      },
+      "percentage-cgpa": {
+        title: "Percentage & CGPA Calculator",
+        hint: "Convert CGPA to % & calculate subject total",
+        desc: "Convert CGPA/SPI to Percentage (9.5 or 10x scale) and calculate total obtained marks & percentage for form entry.",
+      },
+      "biodata-maker": {
+        title: "Instant Biodata / Resume PDF",
+        hint: "Create clean 1-page Job/Sarkari Biodata PDF",
+        desc: "Fill a simple form to generate and print/save a clean, professional 1-page Biodata or Resume PDF.",
+      },
+    },
+  },
+  gu: {
+    brandSub: "પરીક્ષા અને સરકારી ફોર્મ ટૂલ્સ",
+    privacyBadge: "100% સુરક્ષિત (નો અપલોડ)",
+    navAllTools: "બધા ટૂલ્સ",
+    navPhotoSign: "ફોટો અને સહી",
+    navKbCompressor: "KB કોમ્પ્રેસર",
+    navPdfMerger: "PDF મર્જર",
+    navAgeCalc: "ઉંમર કેલ્ક્યુલેટર",
+    navPresets: "પરીક્ષા પ્રીસેટ્સ",
+    heroBadge: "100% ફ્રી • લોગિન વગર • ફાઇલ ફોનમાં જ રહેશે",
+    heroTitle: "સરકારી અને પરીક્ષા ફોર્મ ટૂલ્સ એક ક્લિકમાં",
+    heroDesc:
+      "OJAS, GPSC, SSC, UPSC, NEET, IBPS, PAN અને Passport ફોર્મ માટે ફોટો/સહી સાઇઝ (15KB–50KB), ફોટો પર તારીખ (DOP), PDF મર્જ અને ઉંમર ગણતરી — બધું એક જ જગ્યાએ.",
+    quickPresets: "ઝડપી પરીક્ષા પ્રીસેટ્સ:",
+    viewAllPresets: "બધા પ્રીસેટ્સ જુઓ →",
+    allToolsTitle: "બધા જરૂરી ફોર્મ ટૂલ્સ",
+    allToolsSub: "ભારતીય સ્પર્ધાત્મક પરીક્ષાઓ અને પોર્ટલ માટે ઝડપી અને મોબાઇલ-ફ્રેન્ડલી ટૂલ્સ.",
+    openTool: "ટૂલ ખોલો",
+    trust1Title: "100% ડોક્યુમેન્ટ પ્રાઇવસી",
+    trust1Desc:
+      "બધું પ્રોસેસિંગ તમારા બ્રાઉઝરમાં જ થાય છે. તમારું આધાર, માર્કશીટ કે ફોટો ક્યારેય સર્વર પર અપલોડ થતા નથી.",
+    trust2Title: "ચોક્કસ KB સાઇઝ",
+    trust2Desc:
+      "OJAS 15KB કે SSC 20–50KB જેવી ચુસ્ત પોર્ટલ લિમિટમાં ક્વોલિટી બગડ્યા વગર સેકન્ડોમાં સેટ થાય છે.",
+    trust3Title: "મોબાઇલ અને PC બંનેમાં ચાલે",
+    trust3Desc:
+      "ફોનમાં જ સરળતાથી વાપરી શકાય અને PWA એપ તરીકે ઇન્સ્ટોલ પણ કરી શકાય છે.",
+    sizeChartTitle: "ઓફિશિયલ પરીક્ષા ફોટો અને સહી સાઇઝ ચાર્ટ (2026)",
+    sizeChartSub:
+      "મુખ્ય પરીક્ષાઓ માટે જરૂરી પિક્સેલ અને KB સાઇઝની યાદી. 1 ક્લિકમાં રિસાઇઝ કરવા પરીક્ષા પર ક્લિક કરો.",
+    resizeNow: "રિસાઇઝ કરો →",
+    footerDesc:
+      "OJAS, GPSC, SSC, UPSC, NEET, IBPS, PAN અને Passport ફોર્મ ભરતા વિદ્યાર્થીઓ માટે ફ્રી અને 100% બ્રાઉઝર-આધારિત ટૂલ્સ. તમારા ડોક્યુમેન્ટ્સ તમારા ડિવાઇસની બહાર જતા નથી.",
+    footerPopular: "લોકપ્રિય ટૂલ્સ",
+    footerPresets: "પરીક્ષા પ્રીસેટ્સ",
+    step1Title: "1. પરીક્ષા પ્રીસેટ પસંદ કરો (1-ક્લિક ઓટો સાઇઝ)",
+    step2Title: "2. અપલોડ કરો અને સેટિંગ્સ બદલો",
+    step3Title: "3. આઉટપુટ પ્રિવ્યુ અને ડાઉનલોડ",
+    uploadLabel: "ફોટો અથવા સહી અપલોડ કરવા ક્લિક કરો",
+    processBtn: "રિસાઇઝ અને કોમ્પ્રેસ કરો",
+    processingBtn: "પ્રોસેસ થઈ રહ્યું છે...",
+    downloadJpg: "JPG ડાઉનલોડ કરો",
+    tools: {
+      "photo-resizer": {
+        title: "પરીક્ષા ફોટો અને સહી રિસાઇઝર",
+        hint: "OJAS, SSC, UPSC, NEET, PAN માટે 1-ક્લિક સાઇઝ",
+        desc: "ઓફિશિયલ પ્રીસેટ્સથી ફોટો કે સહીને ચોક્કસ પિક્સેલ અને KB (15KB, 20-50KB, 100KB) માં સેટ કરો.",
+      },
+      "kb-compressor": {
+        title: "ચોક્કસ KB ઇમેજ કોમ્પ્રેસર",
+        hint: "ફોટો કે ડોક્યુમેન્ટની સાઇઝ ચોક્કસ KB માં ઘટાડો",
+        desc: "કોઈપણ JPG, PNG કે WebP ઇમેજને સ્પષ્ટતા જાળવીને 15KB, 20KB, 50KB, 100KB માં કોમ્પ્રેસ કરો.",
+      },
+      "date-on-photo": {
+        title: "ફોટો પર નામ અને તારીખ (DOP)",
+        hint: "ફોટો નીચે નામ અને Date of Photo (DOP) લખો",
+        desc: "SSC, રેલવે અને સરકારી પરીક્ષાઓ માટે ફોટો નીચે સફેદ પટ્ટીમાં નામ અને તારીખ ઉમેરો.",
+      },
+      "pdf-merger": {
+        title: "PDF મર્જર અને પેજ ઓર્ડર",
+        hint: "માર્કશીટ અને સર્ટિફિકેટ 1 PDF માં જોડો",
+        desc: "એકથી વધુ PDF ફાઇલોને એક PDF માં જોડો, પેજ ઉપર-નીચે ગોઠવો અને તરત ડાઉનલોડ કરો.",
+      },
+      "jpg-to-pdf": {
+        title: "JPG / PNG થી A4 PDF કન્વર્ટર",
+        hint: "સ્કેન કરેલા ફોટામાંથી A4 PDF બનાવો",
+        desc: "મોબાઇલથી પાડેલા ડોક્યુમેન્ટના ફોટાને પોર્ટલ અપલોડ માટે ચોખ્ખી A4 PDF માં ફેરવો.",
+      },
+      "age-calculator": {
+        title: "પરીક્ષા ઉંમર અને પાત્રતા કેલ્ક્યુલેટર",
+        hint: "કટ-ઓફ તારીખ મુજબ ચોક્કસ ઉંમર ગણો",
+        desc: "કોઈપણ કટ-ઓફ તારીખ મુજબ વર્ષ, મહિના અને દિવસમાં ઉંમર ગણો અને કેટેગરી છૂટછાટ તપાસો.",
+      },
+      "percentage-cgpa": {
+        title: "ટકાવારી અને CGPA કેલ્ક્યુલેટર",
+        hint: "CGPA માંથી % અને વિષયોના કુલ ગુણ ગણો",
+        desc: "CGPA/SPI ને ટકાવારીમાં (9.5x કે 10x) ફેરવો અને વિષય મુજબ કુલ ગુણ તથા ટકા ગણો.",
+      },
+      "biodata-maker": {
+        title: "ઇન્સ્ટન્ટ બાયોડેટા / રિઝ્યુમ PDF",
+        hint: "1 મિનિટમાં ક્લીન જોબ/સરકારી બાયોડેટા PDF",
+        desc: "સરળ ફોર્મ ભરીને 1-પેજનો પ્રોફેશનલ બાયોડેટા અથવા રિઝ્યુમ PDF પ્રિન્ટ/સેવ કરો.",
+      },
+    },
+  },
+  hi: {
+    brandSub: "परीक्षा और सरकारी फॉर्म टूल्स",
+    privacyBadge: "100% सुरक्षित (नो अपलोड)",
+    navAllTools: "सभी टूल्स",
+    navPhotoSign: "फोटो और साइन",
+    navKbCompressor: "KB कंप्रेसर",
+    navPdfMerger: "PDF मर्जर",
+    navAgeCalc: "आयु कैलकुलेटर",
+    navPresets: "परीक्षा प्रीसेट्स",
+    heroBadge: "100% फ्री • बिना लॉगिन • फाइलें फोन में ही रहेंगी",
+    heroTitle: "सरकारी और परीक्षा फॉर्म टूल्स एक क्लिक में",
+    heroDesc:
+      "OJAS, GPSC, SSC, UPSC, NEET, IBPS, PAN और Passport के लिए फोटो/साइन साइज (15KB–50KB), फोटो पर तारीख (DOP), PDF मर्ज और उम्र की गणना एक ही जगह।",
+    quickPresets: "त्वरित परीक्षा प्रीसेट्स:",
+    viewAllPresets: "सभी प्रीसेट्स देखें →",
+    allToolsTitle: "सभी जरूरी फॉर्म टूल्स",
+    allToolsSub: "भारतीय प्रतियोगी परीक्षाओं और सरकारी पोर्टल्स के लिए तेज़ व मोबाइल-फ्रेंडली टूल्स।",
+    openTool: "टूल खोलें",
+    trust1Title: "100% डॉक्यूमेंट प्राइवेसी",
+    trust1Desc:
+      "सारा काम आपके ब्राउज़र में ही होता है। आपका आधार, मार्कशीट या फोटो कभी सर्वर पर अपलोड नहीं होता।",
+    trust2Title: "सटीक KB साइज",
+    trust2Desc:
+      "OJAS 15KB या SSC 20–50KB जैसी सख्त पोर्टल सीमा में बिना धुंधले हुए सेकंडों में सेट करें।",
+    trust3Title: "मोबाइल और PC दोनों पर",
+    trust3Desc:
+      "अपने फोन से कभी भी आसानी से फॉर्म भरें और PWA ऐप के रूप में इंस्टॉल करें।",
+    sizeChartTitle: "आधिकारिक परीक्षा फोटो और साइन साइज चार्ट (2026)",
+    sizeChartSub:
+      "प्रमुख भारतीय परीक्षाओं के लिए पिक्सेल और KB सीमा की सूची। 1 क्लिक में रिसाइज करने के लिए क्लिक करें।",
+    resizeNow: "रिसाइज करें →",
+    footerDesc:
+      "OJAS, GPSC, SSC, UPSC, NEET, IBPS, PAN और Passport फॉर्म भरने वाले छात्रों के लिए 100% फ्री ब्राउज़र-आधारित टूल्स। आपके दस्तावेज़ कभी आपके डिवाइस से बाहर नहीं जाते।",
+    footerPopular: "लोकप्रिय टूल्स",
+    footerPresets: "परीक्षा प्रीसेट्स",
+    step1Title: "1. परीक्षा प्रीसेट चुनें (1-क्लिक ऑटो साइज)",
+    step2Title: "2. अपलोड करें और सेटिंग्स बदलें",
+    step3Title: "3. आउटपुट प्रीव्यू और डाउनलोड",
+    uploadLabel: "फोटो या हस्ताक्षर अपलोड करने के लिए क्लिक करें",
+    processBtn: "रिसाइज और कंप्रेस करें",
+    processingBtn: "प्रोसेस हो रहा है...",
+    downloadJpg: "JPG डाउनलोड करें",
+    tools: {
+      "photo-resizer": {
+        title: "परीक्षा फोटो और हस्ताक्षर रिसाइजर",
+        hint: "OJAS, SSC, UPSC, NEET, PAN के लिए 1-क्लिक साइज",
+        desc: "आधिकारिक प्रीसेट से फोटो या साइन को सटीक पिक्सेल और KB (15KB, 20-50KB, 100KB) में बदलें।",
+      },
+      "kb-compressor": {
+        title: "सटीक KB इमेज कंप्रेसर",
+        hint: "फोटो या डॉक्यूमेंट का साइज सटीक KB में कम करें",
+        desc: "किसी भी JPG, PNG या WebP इमेज को स्पष्टता बनाए रखते हुए 15KB, 20KB, 50KB, 100KB में कंप्रेस करें।",
+      },
+      "date-on-photo": {
+        title: "फोटो पर नाम और तारीख (DOP)",
+        hint: "फोटो पर नाम और Date of Photo (DOP) लिखें",
+        desc: "SSC, रेलवे और सरकारी परीक्षाओं के लिए फोटो के नीचे सफेद पट्टी पर नाम और तारीख जोड़ें।",
+      },
+      "pdf-merger": {
+        title: "PDF मर्जर और पेज रीऑर्डर",
+        hint: "मार्कशीट और सर्टिफिकेट 1 PDF में जोड़ें",
+        desc: "एक से अधिक PDF फाइलों को एक साफ PDF में जोड़ें, पेज क्रम बदलें और तुरंत डाउनलोड करें।",
+      },
+      "jpg-to-pdf": {
+        title: "JPG / PNG से A4 PDF कन्वर्टर",
+        hint: "स्कैन किए गए फोटो से A4 PDF बनाएं",
+        desc: "मोबाइल से खींचे गए डॉक्यूमेंट फोटो को पोर्टल अपलोड के लिए साफ A4 PDF में बदलें।",
+      },
+      "age-calculator": {
+        title: "परीक्षा आयु और पात्रता कैलकुलेटर",
+        hint: "कट-ऑफ तारीख के अनुसार सटीक उम्र निकालें",
+        desc: "किसी भी कट-ऑफ तारीख पर वर्ष, माह और दिन में उम्र जानें और श्रेणी छूट जांचें।",
+      },
+      "percentage-cgpa": {
+        title: "प्रतिशत और CGPA कैलकुलेटर",
+        hint: "CGPA से % और विषयों के कुल अंक गिनें",
+        desc: "CGPA/SPI को प्रतिशत (9.5x या 10x) में बदलें और विषयवार कुल अंक व प्रतिशत निकालें।",
+      },
+      "biodata-maker": {
+        title: "इंस्टेंट बायोडाटा / रिज्यूमे PDF",
+        hint: "1 मिनट में साफ जॉब/सरकारी बायोडाटा PDF",
+        desc: "आसान फॉर्म भरकर 1-पेज का प्रोफेशनल बायोडाटा या रिज्यूमे PDF प्रिंट/सेव करें।",
+      },
+    },
+  },
+};

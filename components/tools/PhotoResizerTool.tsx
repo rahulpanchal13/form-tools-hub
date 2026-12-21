@@ -12,12 +12,14 @@ import {
   renderImageToCanvas,
 } from "@/lib/imageUtils";
 import { AdSlot } from "@/components/AdSlot";
+import { useLanguage } from "@/components/LanguageProvider";
 
 interface PhotoResizerToolProps {
   initialPresetSlug?: string;
 }
 
 export function PhotoResizerTool({ initialPresetSlug }: PhotoResizerToolProps) {
+  const { t } = useLanguage();
   const defaultPreset =
     EXAM_PRESETS.find((p) => p.slug === initialPresetSlug) ?? EXAM_PRESETS[0];
 
@@ -94,7 +96,7 @@ export function PhotoResizerTool({ initialPresetSlug }: PhotoResizerToolProps) {
         <div className="mb-3 flex items-center justify-between gap-2">
           <h2 className="flex items-center gap-2 text-base font-bold text-slate-900">
             <Sparkles className="h-4 w-4 text-indigo-600" />
-            1. Select Exam Preset (1-Click Auto Size)
+            {t.step1Title}
           </h2>
           <span className="text-xs text-slate-500">Or customize below</span>
         </div>
@@ -130,14 +132,12 @@ export function PhotoResizerTool({ initialPresetSlug }: PhotoResizerToolProps) {
       <div className="grid gap-6 lg:grid-cols-2">
         {/* Input & Controls */}
         <div className="space-y-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-          <h2 className="text-base font-bold text-slate-900">
-            2. Upload & Adjust Settings
-          </h2>
+          <h2 className="text-base font-bold text-slate-900">{t.step2Title}</h2>
 
           <label className="flex cursor-pointer flex-col items-center justify-center rounded-2xl border-2 border-dashed border-slate-300 bg-slate-50 px-4 py-8 text-center transition hover:border-indigo-400 hover:bg-indigo-50/30">
             <Upload className="h-8 w-8 text-indigo-600" />
             <span className="mt-2 text-sm font-semibold text-slate-800">
-              {sourceFile ? sourceFile.name : "Click to upload Photo or Signature"}
+              {sourceFile ? sourceFile.name : t.uploadLabel}
             </span>
             <span className="mt-1 text-xs text-slate-500">
               JPG, PNG, WebP • Original:{" "}
@@ -232,16 +232,14 @@ export function PhotoResizerTool({ initialPresetSlug }: PhotoResizerToolProps) {
             className="flex w-full items-center justify-center gap-2 rounded-xl bg-indigo-600 px-4 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-indigo-700 disabled:cursor-not-allowed disabled:opacity-50"
           >
             <RefreshCw className={`h-4 w-4 ${processing ? "animate-spin" : ""}`} />
-            {processing ? "Processing..." : "Resize & Compress Now"}
+            {processing ? t.processingBtn : t.processBtn}
           </button>
         </div>
 
         {/* Output Preview */}
         <div className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
           <div>
-            <h2 className="text-base font-bold text-slate-900">
-              3. Output Preview & Download
-            </h2>
+            <h2 className="text-base font-bold text-slate-900">{t.step3Title}</h2>
 
             <div className="mt-4 flex min-h-[240px] flex-col items-center justify-center rounded-2xl border border-slate-200 bg-slate-50 p-4">
               {result ? (
@@ -282,7 +280,7 @@ export function PhotoResizerTool({ initialPresetSlug }: PhotoResizerToolProps) {
               className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-emerald-600 px-4 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-emerald-700"
             >
               <Download className="h-4 w-4" />
-              Download JPG ({formatBytes(result.sizeBytes)})
+              {t.downloadJpg} ({formatBytes(result.sizeBytes)})
             </a>
           )}
         </div>
