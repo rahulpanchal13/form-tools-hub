@@ -113,6 +113,60 @@ export function renderImageToCanvas(
   return canvas;
 }
 
+export interface CropArea {
+  x: number;
+  y: number;
+  width: number;
+  height: number;
+  rotation?: number; // 0, 90, 180, 270
+}
+
+export function renderCroppedCanvas(
+  img: HTMLImageElement,
+  crop: CropArea,
+  outWidth: number,
+  outHeight: number
+): HTMLCanvasElement {
+  const rotation = ((crop.rotation ?? 0) % 360 + 360) % 360;
+
+  // First draw rotated source onto an intermediate canvas if rotated
+  let sourceCanvas: HTMLCanvasElement | HTMLImageElement = img;
+  if (rotation !== 0) {
+    const rotCanvas = document.createElement("canvas");
+    const swap = rotation === 90 || rotation === 270;
+    rotCanvas.width = swap ? img.naturalHeight : img.naturalWidth;
+    rotCanvas.height = swap ? img.naturalWidth : img.naturalHeight;
+    const rctx = rotCanvas.getContext("2d");
+    if (!rctx) throw new Error("Canvas 2D context unavailable.");
+    rctx.translate(rotCanvas.width / 2, rotCanvas.height / 2);
+    rctx.rotate((rotation * Math.PI) / 180);
+    rctx.drawImage(img, -img.naturalWidth / 2, -img.naturalHeight / 2);
+    sourceCanvas = rotCanvas;
+  }
+
+  const canvas = document.createElement("canvas");
+  canvas.width = Math.max(1, Math.round(outWidth));
+  canvas.height = Math.max(1, Math.round(outHeight));
+  const ctx = canvas.getContext("2d");
+  if (!ctx) throw new Error("Canvas 2D context unavailable.");
+
+  ctx.fillStyle = "#ffffff";
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+  ctx.drawImage(
+    sourceCanvas,
+    crop.x,
+    crop.y,
+    crop.width,
+    crop.height,
+    0,
+    0,
+    canvas.width,
+    canvas.height
+  );
+  return canvas;
+}
+
 export async function compressCanvasToTargetKb(
   canvas: HTMLCanvasElement,
   targetKb: number,

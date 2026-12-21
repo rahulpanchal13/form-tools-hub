@@ -1,16 +1,19 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import { Download, Image as ImageIcon, RefreshCw, Sparkles, Upload } from "lucide-react";
+import { useCallback, useEffect, useState } from "react";
+import { Download, Image as ImageIcon, RefreshCw, Upload } from "lucide-react";
 import { EXAM_PRESETS, ExamPreset } from "@/lib/presets";
 import {
   compressCanvasToTargetKb,
+  CropArea,
   FitMode,
   formatBytes,
   loadImageFromFile,
   ProcessedImageResult,
+  renderCroppedCanvas,
   renderImageToCanvas,
 } from "@/lib/imageUtils";
+import { ImageCropper } from "@/components/tools/ImageCropper";
 import { AdSlot } from "@/components/AdSlot";
 import { useLanguage } from "@/components/LanguageProvider";
 import { Alert } from "@/components/ui/alert";
@@ -37,9 +40,14 @@ export function PhotoResizerTool({ initialPresetSlug }: PhotoResizerToolProps) {
 
   const [sourceFile, setSourceFile] = useState<File | null>(null);
   const [sourcePreview, setSourcePreview] = useState<string | null>(null);
+  const [cropArea, setCropArea] = useState<CropArea | null>(null);
   const [result, setResult] = useState<ProcessedImageResult | null>(null);
   const [processing, setProcessing] = useState(false);
   const [error, setError] = useState<string | null>(null);
+
+  const handleCropChange = useCallback((crop: CropArea) => {
+    setCropArea(crop);
+  }, []);
 
   const activePreset: ExamPreset | undefined = EXAM_PRESETS.find(
     (p) => p.slug === selectedSlug
@@ -82,7 +90,10 @@ export function PhotoResizerTool({ initialPresetSlug }: PhotoResizerToolProps) {
     setError(null);
     try {
       const img = await loadImageFromFile(sourceFile);
-      const canvas = renderImageToCanvas(img, widthPx, heightPx, fitMode);
+      const canvas =
+        fitMode === "cover" && cropArea
+          ? renderCroppedCanvas(img, cropArea, widthPx, heightPx)
+          : renderImageToCanvas(img, widthPx, heightPx, fitMode);
       const processed = await compressCanvasToTargetKb(canvas, targetKb, "image/jpeg");
       setResult((prev) => {
         if (prev?.url) URL.revokeObjectURL(prev.url);
@@ -101,10 +112,7 @@ export function PhotoResizerTool({ initialPresetSlug }: PhotoResizerToolProps) {
       <Card>
         <CardHeader className="pb-3">
           <div className="flex items-center justify-between gap-2">
-            <CardTitle className="flex items-center gap-2">
-              <Sparkles className="h-4 w-4 text-indigo-600" />
-              {t.step1Title}
-            </CardTitle>
+            <CardTitle>{t.step1Title}</CardTitle>
             <span className="text-xs text-slate-500">Or customize below</span>
           </div>
         </CardHeader>
@@ -158,6 +166,14 @@ export function PhotoResizerTool({ initialPresetSlug }: PhotoResizerToolProps) {
                 className="hidden"
               />
             </label>
+
+            {sourcePreview && fitMode === "cover" && (
+              <ImageCropper
+                imageUrl={sourcePreview}
+                aspectRatio={Math.max(0.2, widthPx / Math.max(1, heightPx))}
+                onCropChange={handleCropChange}
+              />
+            )}
 
             <div className="grid grid-cols-3 gap-3">
               <div className="space-y-1.5">

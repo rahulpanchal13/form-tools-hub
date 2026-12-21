@@ -1,23 +1,32 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { Calendar, Download, Upload } from "lucide-react";
 import {
   compressCanvasToTargetKb,
+  CropArea,
   formatBytes,
   loadImageFromFile,
   ProcessedImageResult,
+  renderCroppedCanvas,
 } from "@/lib/imageUtils";
+import { ImageCropper } from "@/components/tools/ImageCropper";
 import { AdSlot } from "@/components/AdSlot";
 import { SeoContentSection } from "@/components/SeoContentSection";
 
 export default function DateOnPhotoPage() {
   const [file, setFile] = useState<File | null>(null);
+  const [previewUrl, setPreviewUrl] = useState<string | null>(null);
+  const [cropArea, setCropArea] = useState<CropArea | null>(null);
   const [candidateName, setCandidateName] = useState("RAHUL PATEL");
   const [photoDate, setPhotoDate] = useState("2026-01-01");
   const [targetKb, setTargetKb] = useState(40);
   const [result, setResult] = useState<ProcessedImageResult | null>(null);
   const [loading, setLoading] = useState(false);
+
+  const handleCropChange = useCallback((crop: CropArea) => {
+    setCropArea(crop);
+  }, []);
 
   useEffect(() => {
     setPhotoDate(new Date().toISOString().slice(0, 10));
@@ -25,9 +34,10 @@ export default function DateOnPhotoPage() {
 
   useEffect(() => {
     return () => {
+      if (previewUrl) URL.revokeObjectURL(previewUrl);
       if (result?.url) URL.revokeObjectURL(result.url);
     };
-  }, [result?.url]);
+  }, [previewUrl, result?.url]);
 
   function formatDisplayDate(iso: string) {
     if (!iso) return "";
@@ -53,29 +63,34 @@ export default function DateOnPhotoPage() {
       ctx.fillStyle = "#ffffff";
       ctx.fillRect(0, 0, outW, outH);
 
-      // Draw photo in top area (cover)
+      // Draw photo in top area using user crop if available
       const photoAreaH = outH - stripH;
-      const imgRatio = img.naturalWidth / img.naturalHeight;
-      const areaRatio = outW / photoAreaH;
-      let drawW = outW;
-      let drawH = photoAreaH;
-      let ox = 0;
-      let oy = 0;
-      if (imgRatio > areaRatio) {
-        drawH = photoAreaH;
-        drawW = photoAreaH * imgRatio;
-        ox = (outW - drawW) / 2;
+      if (cropArea) {
+        const cropped = renderCroppedCanvas(img, cropArea, outW, photoAreaH);
+        ctx.drawImage(cropped, 0, 0);
       } else {
-        drawW = outW;
-        drawH = outW / imgRatio;
-        oy = (photoAreaH - drawH) / 2;
+        const imgRatio = img.naturalWidth / img.naturalHeight;
+        const areaRatio = outW / photoAreaH;
+        let drawW = outW;
+        let drawH = photoAreaH;
+        let ox = 0;
+        let oy = 0;
+        if (imgRatio > areaRatio) {
+          drawH = photoAreaH;
+          drawW = photoAreaH * imgRatio;
+          ox = (outW - drawW) / 2;
+        } else {
+          drawW = outW;
+          drawH = outW / imgRatio;
+          oy = (photoAreaH - drawH) / 2;
+        }
+        ctx.save();
+        ctx.beginPath();
+        ctx.rect(0, 0, outW, photoAreaH);
+        ctx.clip();
+        ctx.drawImage(img, ox, oy, drawW, drawH);
+        ctx.restore();
       }
-      ctx.save();
-      ctx.beginPath();
-      ctx.rect(0, 0, outW, photoAreaH);
-      ctx.clip();
-      ctx.drawImage(img, ox, oy, drawW, drawH);
-      ctx.restore();
 
       // White strip at bottom
       ctx.fillStyle = "#ffffff";
@@ -134,12 +149,23 @@ export default function DateOnPhotoPage() {
               type="file"
               accept="image/*"
               onChange={(e) => {
-                setFile(e.target.files?.[0] ?? null);
+                const f = e.target.files?.[0] ?? null;
+                if (previewUrl) URL.revokeObjectURL(previewUrl);
+                setFile(f);
+                setPreviewUrl(f ? URL.createObjectURL(f) : null);
                 setResult(null);
               }}
               className="hidden"
             />
           </label>
+
+          {previewUrl && (
+            <ImageCropper
+              imageUrl={previewUrl}
+              aspectRatio={350 / (450 - 74)}
+              onCropChange={handleCropChange}
+            />
+          )}
 
           <div>
             <label className="block text-xs font-semibold text-slate-700">

@@ -27,7 +27,7 @@ export function Navbar() {
     <header className="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-4 py-3">
         <Link href="/" className="flex items-center gap-2.5">
-          <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-indigo-600 text-white shadow-sm">
+          <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-blue-700 text-white">
             <FileCheck2 className="h-5 w-5" />
           </div>
           <div>
@@ -75,9 +75,9 @@ export function Navbar() {
                 key={code}
                 type="button"
                 onClick={() => setLang(code)}
-                className={`rounded-lg px-2 py-1 text-xs font-bold transition ${
+                className={`rounded-md px-2 py-1 text-xs font-bold transition ${
                   lang === code
-                    ? "bg-indigo-600 text-white shadow-sm"
+                    ? "bg-blue-700 text-white"
                     : "text-slate-600 hover:text-slate-900"
                 }`}
               >
