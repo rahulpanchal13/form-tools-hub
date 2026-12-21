@@ -13,6 +13,12 @@ import {
 } from "@/lib/imageUtils";
 import { AdSlot } from "@/components/AdSlot";
 import { useLanguage } from "@/components/LanguageProvider";
+import { Alert } from "@/components/ui/alert";
+import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
 
 interface PhotoResizerToolProps {
   initialPresetSlug?: string;
@@ -92,156 +98,147 @@ export function PhotoResizerTool({ initialPresetSlug }: PhotoResizerToolProps) {
   return (
     <div className="space-y-6">
       {/* Preset Selector */}
-      <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-        <div className="mb-3 flex items-center justify-between gap-2">
-          <h2 className="flex items-center gap-2 text-base font-bold text-slate-900">
-            <Sparkles className="h-4 w-4 text-indigo-600" />
-            {t.step1Title}
-          </h2>
-          <span className="text-xs text-slate-500">Or customize below</span>
-        </div>
+      <Card>
+        <CardHeader className="pb-3">
+          <div className="flex items-center justify-between gap-2">
+            <CardTitle className="flex items-center gap-2">
+              <Sparkles className="h-4 w-4 text-indigo-600" />
+              {t.step1Title}
+            </CardTitle>
+            <span className="text-xs text-slate-500">Or customize below</span>
+          </div>
+        </CardHeader>
+        <CardContent className="space-y-3">
+          <div className="flex flex-wrap gap-2">
+            {EXAM_PRESETS.map((preset) => {
+              const isSelected = preset.slug === selectedSlug;
+              return (
+                <Button
+                  key={preset.slug}
+                  type="button"
+                  size="sm"
+                  variant={isSelected ? "default" : "outline"}
+                  onClick={() => applyPreset(preset.slug)}
+                >
+                  {preset.shortName}
+                </Button>
+              );
+            })}
+          </div>
 
-        <div className="flex flex-wrap gap-2">
-          {EXAM_PRESETS.map((preset) => {
-            const isSelected = preset.slug === selectedSlug;
-            return (
-              <button
-                key={preset.slug}
-                type="button"
-                onClick={() => applyPreset(preset.slug)}
-                className={`rounded-xl border px-3 py-1.5 text-xs font-semibold transition ${
-                  isSelected
-                    ? "border-indigo-600 bg-indigo-600 text-white shadow-sm"
-                    : "border-slate-200 bg-slate-50 text-slate-700 hover:border-indigo-300 hover:bg-indigo-50"
-                }`}
-              >
-                {preset.shortName}
-              </button>
-            );
-          })}
-        </div>
-
-        {activePreset && (
-          <p className="mt-3 rounded-xl bg-indigo-50/70 px-3.5 py-2 text-xs font-medium text-indigo-900">
-            <strong>{activePreset.examName}:</strong> {activePreset.notes}
-          </p>
-        )}
-      </div>
+          {activePreset && (
+            <Alert variant="default" className="text-xs font-medium">
+              <strong>{activePreset.examName}:</strong> {activePreset.notes}
+            </Alert>
+          )}
+        </CardContent>
+      </Card>
 
       {/* Main Workspace */}
       <div className="grid gap-6 lg:grid-cols-2">
         {/* Input & Controls */}
-        <div className="space-y-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-          <h2 className="text-base font-bold text-slate-900">{t.step2Title}</h2>
-
-          <label className="flex cursor-pointer flex-col items-center justify-center rounded-2xl border-2 border-dashed border-slate-300 bg-slate-50 px-4 py-8 text-center transition hover:border-indigo-400 hover:bg-indigo-50/30">
-            <Upload className="h-8 w-8 text-indigo-600" />
-            <span className="mt-2 text-sm font-semibold text-slate-800">
-              {sourceFile ? sourceFile.name : t.uploadLabel}
-            </span>
-            <span className="mt-1 text-xs text-slate-500">
-              JPG, PNG, WebP • Original:{" "}
-              {sourceFile ? formatBytes(sourceFile.size) : "Any size"}
-            </span>
-            <input
-              type="file"
-              accept="image/*"
-              onChange={handleFileChange}
-              className="hidden"
-            />
-          </label>
-
-          <div className="grid grid-cols-3 gap-3">
-            <div>
-              <label className="block text-xs font-semibold text-slate-600">
-                Width (px)
-              </label>
+        <Card>
+          <CardHeader>
+            <CardTitle>{t.step2Title}</CardTitle>
+          </CardHeader>
+          <CardContent className="space-y-5">
+            <label className="flex cursor-pointer flex-col items-center justify-center rounded-2xl border-2 border-dashed border-slate-300 bg-slate-50 px-4 py-8 text-center transition hover:border-indigo-400 hover:bg-indigo-50/30">
+              <Upload className="h-8 w-8 text-indigo-600" />
+              <span className="mt-2 text-sm font-semibold text-slate-800">
+                {sourceFile ? sourceFile.name : t.uploadLabel}
+              </span>
+              <span className="mt-1 text-xs text-slate-500">
+                JPG, PNG, WebP • Original:{" "}
+                {sourceFile ? formatBytes(sourceFile.size) : "Any size"}
+              </span>
               <input
-                type="number"
-                min={20}
-                max={3000}
-                value={widthPx}
-                onChange={(e) => setWidthPx(Number(e.target.value) || 120)}
-                className="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 text-sm font-medium focus:border-indigo-500 focus:outline-none"
+                type="file"
+                accept="image/*"
+                onChange={handleFileChange}
+                className="hidden"
               />
-            </div>
-            <div>
-              <label className="block text-xs font-semibold text-slate-600">
-                Height (px)
-              </label>
-              <input
-                type="number"
-                min={20}
-                max={3000}
-                value={heightPx}
-                onChange={(e) => setHeightPx(Number(e.target.value) || 150)}
-                className="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 text-sm font-medium focus:border-indigo-500 focus:outline-none"
-              />
-            </div>
-            <div>
-              <label className="block text-xs font-semibold text-slate-600">
-                Max Size (KB)
-              </label>
-              <input
-                type="number"
-                min={5}
-                max={2000}
-                value={targetKb}
-                onChange={(e) => setTargetKb(Number(e.target.value) || 15)}
-                className="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 text-sm font-medium focus:border-indigo-500 focus:outline-none"
-              />
-            </div>
-          </div>
-
-          <div>
-            <label className="block text-xs font-semibold text-slate-600">
-              Fit Mode
             </label>
-            <div className="mt-1.5 grid grid-cols-3 gap-2">
-              {(["cover", "contain", "stretch"] as FitMode[]).map((mode) => (
-                <button
-                  key={mode}
-                  type="button"
-                  onClick={() => setFitMode(mode)}
-                  className={`rounded-xl border px-3 py-2 text-xs font-semibold capitalize transition ${
-                    fitMode === mode
-                      ? "border-indigo-600 bg-indigo-50 text-indigo-700"
-                      : "border-slate-200 text-slate-600 hover:bg-slate-50"
-                  }`}
-                >
-                  {mode === "cover"
-                    ? "Crop & Fill"
-                    : mode === "contain"
-                    ? "Fit White BG"
-                    : "Stretch"}
-                </button>
-              ))}
+
+            <div className="grid grid-cols-3 gap-3">
+              <div className="space-y-1.5">
+                <Label>Width (px)</Label>
+                <Input
+                  type="number"
+                  min={20}
+                  max={3000}
+                  value={widthPx}
+                  onChange={(e) => setWidthPx(Number(e.target.value) || 120)}
+                />
+              </div>
+              <div className="space-y-1.5">
+                <Label>Height (px)</Label>
+                <Input
+                  type="number"
+                  min={20}
+                  max={3000}
+                  value={heightPx}
+                  onChange={(e) => setHeightPx(Number(e.target.value) || 150)}
+                />
+              </div>
+              <div className="space-y-1.5">
+                <Label>Max Size (KB)</Label>
+                <Input
+                  type="number"
+                  min={5}
+                  max={2000}
+                  value={targetKb}
+                  onChange={(e) => setTargetKb(Number(e.target.value) || 15)}
+                />
+              </div>
             </div>
-          </div>
 
-          {error && (
-            <p className="rounded-xl bg-rose-50 px-3 py-2 text-xs font-medium text-rose-700">
-              {error}
-            </p>
-          )}
+            <div className="space-y-1.5">
+              <Label>Fit Mode</Label>
+              <div className="grid grid-cols-3 gap-2">
+                {(["cover", "contain", "stretch"] as FitMode[]).map((mode) => (
+                  <Button
+                    key={mode}
+                    type="button"
+                    size="sm"
+                    variant={fitMode === mode ? "default" : "outline"}
+                    onClick={() => setFitMode(mode)}
+                  >
+                    {mode === "cover"
+                      ? "Crop & Fill"
+                      : mode === "contain"
+                      ? "Fit White BG"
+                      : "Stretch"}
+                  </Button>
+                ))}
+              </div>
+            </div>
 
-          <button
-            type="button"
-            onClick={handleProcess}
-            disabled={processing || !sourceFile}
-            className="flex w-full items-center justify-center gap-2 rounded-xl bg-indigo-600 px-4 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-indigo-700 disabled:cursor-not-allowed disabled:opacity-50"
-          >
-            <RefreshCw className={`h-4 w-4 ${processing ? "animate-spin" : ""}`} />
-            {processing ? t.processingBtn : t.processBtn}
-          </button>
-        </div>
+            {error && (
+              <Alert variant="destructive" className="text-xs font-medium">
+                {error}
+              </Alert>
+            )}
+
+            <Button
+              type="button"
+              size="lg"
+              onClick={handleProcess}
+              disabled={processing || !sourceFile}
+              className="w-full"
+            >
+              <RefreshCw className={`h-4 w-4 ${processing ? "animate-spin" : ""}`} />
+              {processing ? t.processingBtn : t.processBtn}
+            </Button>
+          </CardContent>
+        </Card>
 
         {/* Output Preview */}
-        <div className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-          <div>
-            <h2 className="text-base font-bold text-slate-900">{t.step3Title}</h2>
-
-            <div className="mt-4 flex min-h-[240px] flex-col items-center justify-center rounded-2xl border border-slate-200 bg-slate-50 p-4">
+        <Card className="flex flex-col justify-between">
+          <CardHeader>
+            <CardTitle>{t.step3Title}</CardTitle>
+          </CardHeader>
+          <CardContent className="flex flex-1 flex-col justify-between space-y-4">
+            <div className="flex min-h-[240px] flex-col items-center justify-center rounded-2xl border border-slate-200 bg-slate-50 p-4">
               {result ? (
                 <>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -250,16 +247,12 @@ export function PhotoResizerTool({ initialPresetSlug }: PhotoResizerToolProps) {
                     alt="Resized output"
                     className="max-h-56 rounded-lg border border-slate-300 bg-white object-contain shadow-sm"
                   />
-                  <div className="mt-3 flex flex-wrap items-center justify-center gap-2 text-xs font-semibold">
-                    <span className="rounded-full bg-emerald-100 px-2.5 py-1 text-emerald-800">
-                      Size: {formatBytes(result.sizeBytes)}
-                    </span>
-                    <span className="rounded-full bg-slate-200 px-2.5 py-1 text-slate-700">
+                  <div className="mt-3 flex flex-wrap items-center justify-center gap-2">
+                    <Badge variant="success">Size: {formatBytes(result.sizeBytes)}</Badge>
+                    <Badge variant="secondary">
                       {result.width} × {result.height} px
-                    </span>
-                    <span className="rounded-full bg-indigo-100 px-2.5 py-1 text-indigo-800">
-                      JPG
-                    </span>
+                    </Badge>
+                    <Badge variant="default">JPG</Badge>
                   </div>
                 </>
               ) : (
@@ -271,19 +264,20 @@ export function PhotoResizerTool({ initialPresetSlug }: PhotoResizerToolProps) {
                 </div>
               )}
             </div>
-          </div>
 
-          {result && (
-            <a
-              href={result.url}
-              download={`${selectedSlug}-${widthPx}x${heightPx}.jpg`}
-              className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-emerald-600 px-4 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-emerald-700"
-            >
-              <Download className="h-4 w-4" />
-              {t.downloadJpg} ({formatBytes(result.sizeBytes)})
-            </a>
-          )}
-        </div>
+            {result && (
+              <Button variant="success" size="lg" className="w-full" asChild>
+                <a
+                  href={result.url}
+                  download={`${selectedSlug}-${widthPx}x${heightPx}.jpg`}
+                >
+                  <Download className="h-4 w-4" />
+                  {t.downloadJpg} ({formatBytes(result.sizeBytes)})
+                </a>
+              </Button>
+            )}
+          </CardContent>
+        </Card>
       </div>
 
       <AdSlot variant="banner" />

@@ -7,6 +7,17 @@ import { EXAM_PRESETS } from "@/lib/presets";
 import { AdSlot } from "@/components/AdSlot";
 import { SeoContentSection } from "@/components/SeoContentSection";
 import { useLanguage } from "@/components/LanguageProvider";
+import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from "@/components/ui/table";
 
 export function HomeContent() {
   const { t } = useLanguage();
@@ -42,12 +53,9 @@ export function HomeContent() {
                 {preset.shortName} ({preset.targetKb}KB)
               </Link>
             ))}
-            <Link
-              href="/presets"
-              className="rounded-xl bg-emerald-500 px-3 py-1.5 text-xs font-bold text-white transition hover:bg-emerald-400"
-            >
-              {t.viewAllPresets}
-            </Link>
+            <Button variant="success" size="sm" asChild>
+              <Link href="/presets">{t.viewAllPresets}</Link>
+            </Button>
           </div>
         </div>
       </section>
@@ -69,36 +77,30 @@ export function HomeContent() {
           {TOOLS.map((tool) => {
             const tr = t.tools[tool.id];
             return (
-              <Link
-                key={tool.id}
-                href={tool.href}
-                className="group flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-indigo-300 hover:shadow-md"
-              >
-                <div>
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="rounded-full bg-indigo-50 px-2.5 py-0.5 text-[11px] font-bold text-indigo-700">
-                      {tool.category}
-                    </span>
-                    <span className="rounded-full bg-amber-50 px-2.5 py-0.5 text-[11px] font-semibold text-amber-700">
-                      {tool.badge}
-                    </span>
-                  </div>
-
-                  <h3 className="mt-3 text-lg font-bold text-slate-900 group-hover:text-indigo-700">
-                    {tr?.title ?? tool.title}
-                  </h3>
-                  <p className="mt-1 text-xs font-semibold text-emerald-700">
-                    {tr?.hint ?? tool.gujaratiHint}
-                  </p>
-                  <p className="mt-2 text-sm leading-relaxed text-slate-600">
-                    {tr?.desc ?? tool.description}
-                  </p>
-                </div>
-
-                <div className="mt-4 flex items-center gap-1 text-sm font-bold text-indigo-600">
-                  <span>{t.openTool}</span>
-                  <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" />
-                </div>
+              <Link key={tool.id} href={tool.href} className="group block h-full">
+                <Card className="flex h-full flex-col justify-between transition hover:-translate-y-0.5 hover:border-indigo-300 hover:shadow-md">
+                  <CardHeader>
+                    <div className="flex items-center justify-between gap-2">
+                      <Badge variant="default">{tool.category}</Badge>
+                      <Badge variant="warning">{tool.badge}</Badge>
+                    </div>
+                    <CardTitle className="mt-2 text-lg group-hover:text-indigo-700">
+                      {tr?.title ?? tool.title}
+                    </CardTitle>
+                    <p className="text-xs font-semibold text-emerald-700">
+                      {tr?.hint ?? tool.gujaratiHint}
+                    </p>
+                    <CardDescription className="pt-1 leading-relaxed">
+                      {tr?.desc ?? tool.description}
+                    </CardDescription>
+                  </CardHeader>
+                  <CardContent className="pt-0">
+                    <div className="flex items-center gap-1 text-sm font-bold text-indigo-600">
+                      <span>{t.openTool}</span>
+                      <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" />
+                    </div>
+                  </CardContent>
+                </Card>
               </Link>
             );
           })}
@@ -106,71 +108,76 @@ export function HomeContent() {
       </section>
 
       {/* Trust & Features */}
-      <section className="grid gap-5 rounded-3xl border border-slate-200 bg-white p-6 shadow-sm md:grid-cols-3 sm:p-8">
-        <div className="flex items-start gap-3">
-          <ShieldCheck className="mt-0.5 h-6 w-6 shrink-0 text-emerald-600" />
-          <div>
-            <h3 className="font-bold text-slate-900">{t.trust1Title}</h3>
-            <p className="mt-1 text-xs leading-relaxed text-slate-600">{t.trust1Desc}</p>
+      <Card className="rounded-3xl p-2">
+        <CardContent className="grid gap-6 p-5 md:grid-cols-3 sm:p-6">
+          <div className="flex items-start gap-3">
+            <ShieldCheck className="mt-0.5 h-6 w-6 shrink-0 text-emerald-600" />
+            <div>
+              <h3 className="font-bold text-slate-900">{t.trust1Title}</h3>
+              <p className="mt-1 text-xs leading-relaxed text-slate-600">{t.trust1Desc}</p>
+            </div>
           </div>
-        </div>
-        <div className="flex items-start gap-3">
-          <Zap className="mt-0.5 h-6 w-6 shrink-0 text-indigo-600" />
-          <div>
-            <h3 className="font-bold text-slate-900">{t.trust2Title}</h3>
-            <p className="mt-1 text-xs leading-relaxed text-slate-600">{t.trust2Desc}</p>
+          <div className="flex items-start gap-3">
+            <Zap className="mt-0.5 h-6 w-6 shrink-0 text-indigo-600" />
+            <div>
+              <h3 className="font-bold text-slate-900">{t.trust2Title}</h3>
+              <p className="mt-1 text-xs leading-relaxed text-slate-600">{t.trust2Desc}</p>
+            </div>
           </div>
-        </div>
-        <div className="flex items-start gap-3">
-          <CheckCircle2 className="mt-0.5 h-6 w-6 shrink-0 text-amber-600" />
-          <div>
-            <h3 className="font-bold text-slate-900">{t.trust3Title}</h3>
-            <p className="mt-1 text-xs leading-relaxed text-slate-600">{t.trust3Desc}</p>
+          <div className="flex items-start gap-3">
+            <CheckCircle2 className="mt-0.5 h-6 w-6 shrink-0 text-amber-600" />
+            <div>
+              <h3 className="font-bold text-slate-900">{t.trust3Title}</h3>
+              <p className="mt-1 text-xs leading-relaxed text-slate-600">{t.trust3Desc}</p>
+            </div>
           </div>
-        </div>
-      </section>
+        </CardContent>
+      </Card>
 
       {/* Official Exam Size Reference Table */}
-      <section className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
-        <h2 className="text-xl font-extrabold text-slate-900">{t.sizeChartTitle}</h2>
-        <p className="mt-1 text-sm text-slate-600">{t.sizeChartSub}</p>
-
-        <div className="mt-4 overflow-x-auto">
-          <table className="w-full min-w-[540px] text-left text-sm">
-            <thead>
-              <tr className="border-b border-slate-200 text-xs font-bold uppercase tracking-wider text-slate-500">
-                <th className="py-3 pr-4">Exam / Portal</th>
-                <th className="py-3 pr-4">Type</th>
-                <th className="py-3 pr-4">Dimensions</th>
-                <th className="py-3 pr-4">File Size</th>
-                <th className="py-3">Quick Tool</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-slate-100">
+      <Card className="rounded-3xl">
+        <CardHeader className="sm:px-8 sm:pt-7">
+          <CardTitle className="text-xl font-extrabold">{t.sizeChartTitle}</CardTitle>
+          <CardDescription>{t.sizeChartSub}</CardDescription>
+        </CardHeader>
+        <CardContent className="sm:px-8 sm:pb-7">
+          <Table className="min-w-[540px]">
+            <TableHeader>
+              <TableRow>
+                <TableHead>Exam / Portal</TableHead>
+                <TableHead>Type</TableHead>
+                <TableHead>Dimensions</TableHead>
+                <TableHead>File Size</TableHead>
+                <TableHead>Quick Tool</TableHead>
+              </TableRow>
+            </TableHeader>
+            <TableBody>
               {EXAM_PRESETS.map((p) => (
-                <tr key={p.slug} className="hover:bg-slate-50">
-                  <td className="py-2.5 pr-4 font-semibold text-slate-900">{p.examName}</td>
-                  <td className="py-2.5 pr-4 text-slate-600">{p.category}</td>
-                  <td className="py-2.5 pr-4 font-mono text-xs text-slate-700">
+                <TableRow key={p.slug}>
+                  <TableCell className="font-semibold text-slate-900">{p.examName}</TableCell>
+                  <TableCell className="text-slate-600">{p.category}</TableCell>
+                  <TableCell className="font-mono text-xs text-slate-700">
                     {p.widthPx} × {p.heightPx} px
-                  </td>
-                  <td className="py-2.5 pr-4 text-xs font-semibold text-emerald-700">
-                    {p.minKb}–{p.maxKb} KB
-                  </td>
-                  <td className="py-2.5">
+                  </TableCell>
+                  <TableCell>
+                    <Badge variant="success">
+                      {p.minKb}–{p.maxKb} KB
+                    </Badge>
+                  </TableCell>
+                  <TableCell>
                     <Link
                       href={`/presets/${p.slug}`}
                       className="text-xs font-bold text-indigo-600 hover:underline"
                     >
                       {t.resizeNow}
                     </Link>
-                  </td>
-                </tr>
+                  </TableCell>
+                </TableRow>
               ))}
-            </tbody>
-          </table>
-        </div>
-      </section>
+            </TableBody>
+          </Table>
+        </CardContent>
+      </Card>
 
       <SeoContentSection
         title="How to Prepare Documents for Sarkari & Competitive Exam Forms"
