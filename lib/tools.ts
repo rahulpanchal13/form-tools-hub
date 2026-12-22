@@ -229,4 +229,24 @@ export const TOOLS: ToolMeta[] = [
     badge: "Pro",
     category: "PDF & Docs",
   },
+  {
+    id: "thumb-declaration",
+    href: "/tools/thumb-declaration",
+    title: "Thumb & Declaration Resizer",
+    gujaratiHint: "IBPS, SBI, NEET mate 240x240 Thumb & 800x400 Declaration",
+    description:
+      "1-click resizer for Left Thumb Impression (20-50KB) and Hand-Written Declaration (50-100KB) with paper whitening.",
+    badge: "Bank/NEET",
+    category: "Image & Photo",
+  },
+  {
+    id: "qr-generator",
+    href: "/tools/qr-generator",
+    title: "QR Code Generator (Link / UPI)",
+    gujaratiHint: "Resume link, Drive folder, ke UPI payment QR banavo",
+    description:
+      "Generate high-resolution static QR codes for website links, Drive documents, text, or UPI payments.",
+    badge: "Free",
+    category: "Calculators",
+  },
 ];

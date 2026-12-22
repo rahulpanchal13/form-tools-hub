@@ -1425,4 +1425,134 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "thumb-declaration": {
+    en: {
+      title: "How to Resize Thumb Impression & Declaration for IBPS / NEET",
+      steps: [
+        "Select IBPS Left Thumb (240×240 px, 20–50KB) or IBPS Declaration (800×400 px, 50–100KB).",
+        "Upload your white-paper thumb impression or hand-written declaration photo.",
+        "Keep 'Auto-Whiten Paper Background' checked to remove grey shadows.",
+        "Click Resize & Compress Now and download the exact JPG.",
+      ],
+      faqs: [
+        {
+          question: "Should the hand-written declaration be in capital letters?",
+          answer:
+            "No. IBPS/SBI notifications require the declaration to be written in English in running handwriting (NOT in ALL CAPS).",
+        },
+        {
+          question: "Which ink should be used for Left Thumb Impression?",
+          answer:
+            "Use blue or black ink stamp pad on clean white paper and upload in JPG format.",
+        },
+      ],
+    },
+    gu: {
+      title: "IBPS / NEET માટે થમ્બ ઇમ્પ્રેશન અને ડિક્લેરેશન કેવી રીતે રિસાઇઝ કરવું",
+      steps: [
+        "IBPS Left Thumb (240×240 px, 20–50KB) અથવા IBPS Declaration (800×400 px, 50–100KB) પસંદ કરો.",
+        "સફેદ કાગળ પર કરેલા અંગૂઠાના નિશાન કે હેન્ડ-રિટન ડિક્લેરેશનનો ફોટો અપલોડ કરો.",
+        "ગ્રે શેડો દૂર કરવા 'Auto-Whiten Paper Background' ચાલુ રાખો.",
+        "Resize & Compress Now દબાવીને ચોક્કસ JPG ડાઉનલોડ કરો.",
+      ],
+      faqs: [
+        {
+          question: "શું હેન્ડ-રિટન ડિક્લેરેશન કેપિટલ અક્ષરોમાં લખવું જોઈએ?",
+          answer:
+            "ના. IBPS/SBI માં ડિક્લેરેશન સાદી રનિંગ હેન્ડરાઇટિંગમાં જ લખવું જરૂરી હોય છે (ALL CAPS માં નહીં).",
+        },
+        {
+          question: "અંગૂઠાના નિશાન માટે કઈ શાહી વાપરવી?",
+          answer:
+            "સફેદ કાગળ પર બ્લુ કે કાળા સ્ટેમ્પ પેડથી અંગૂઠાનું નિશાન પાડીને JPG ફોર્મેટમાં અપલોડ કરો.",
+        },
+      ],
+    },
+    hi: {
+      title: "IBPS / NEET के लिए थंब इम्प्रेशन और डिक्लेरेशन कैसे रिसाइज करें",
+      steps: [
+        "IBPS Left Thumb (240×240 px, 20–50KB) या IBPS Declaration (800×400 px, 50–100KB) चुनें।",
+        "सफेद कागज पर अंगूठे के निशान या हस्तलिखित घोषणा का फोटो अपलोड करें।",
+        "ग्रे छाया हटाने के लिए 'Auto-Whiten Paper Background' चालू रखें।",
+        "Resize & Compress Now पर क्लिक करके सटीक JPG डाउनलोड करें।",
+      ],
+      faqs: [
+        {
+          question: "क्या हस्तलिखित घोषणा बड़े अक्षरों (ALL CAPS) में होनी चाहिए?",
+          answer:
+            "नहीं। IBPS/SBI परीक्षाओं में घोषणा सामान्य रनिंग हैंडराइटिंग में लिखी होनी चाहिए (ALL CAPS में नहीं)।",
+        },
+        {
+          question: "अंगूठे के निशान के लिए कौन सी स्याही उपयोग करें?",
+          answer:
+            "सफेद कागज पर नीले या काले स्टैम्प पैड से निशान लगाकर JPG में अपलोड करें।",
+        },
+      ],
+    },
+  },
+  "qr-generator": {
+    en: {
+      title: "How to Create a Free QR Code for Links or UPI",
+      steps: [
+        "Choose 'Website / Text / Drive' or 'UPI Payment QR'.",
+        "Enter your link (such as your resume or portfolio URL) or UPI ID.",
+        "Pick QR color and resolution (512 px or 1024 px for printing).",
+        "Click Download QR PNG — your QR code never expires!",
+      ],
+      faqs: [
+        {
+          question: "Do these QR codes ever expire?",
+          answer:
+            "No! Static QR codes encode your link or UPI ID directly, so they work forever with zero limits.",
+        },
+        {
+          question: "Is my UPI ID or link saved on any server?",
+          answer:
+            "No. QR generation runs 100% locally inside your own browser.",
+        },
+      ],
+    },
+    gu: {
+      title: "લિંક કે UPI માટે ફ્રી QR કોડ કેવી રીતે બનાવવો",
+      steps: [
+        "'Website / Text / Drive' અથવા 'UPI Payment QR' પસંદ કરો.",
+        "તમારી લિંક (જેમ કે રિઝ્યુમ કે ડ્રાઇવ લિંક) અથવા UPI ID નાખો.",
+        "QR કલર અને રિઝોલ્યુશન (પ્રિન્ટ માટે 512 px કે 1024 px) પસંદ કરો.",
+        "Download QR PNG દબાવો — આ QR કોડ ક્યારેય એક્સપાયર થતો નથી!",
+      ],
+      faqs: [
+        {
+          question: "શું આ QR કોડ ક્યારેય એક્સપાયર થાય છે?",
+          answer:
+            "ના! આ સ્ટેટિક QR કોડ છે, જે હંમેશા માટે ફ્રીમાં કામ કરે છે.",
+        },
+        {
+          question: "શું મારો UPI ID કે લિંક કોઈ સર્વર પર સેવ થાય છે?",
+          answer:
+            "ના. QR કોડ તમારા બ્રાઉઝરમાં જ જનરેટ થાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "लिंक या UPI के लिए फ्री QR कोड कैसे बनाएं",
+      steps: [
+        "'Website / Text / Drive' या 'UPI Payment QR' चुनें।",
+        "अपना लिंक (जैसे रिज्यूमे या ड्राइव लिंक) या UPI ID दर्ज करें।",
+        "QR रंग और रेज़ोल्यूशन (प्रिंटिंग के लिए 512 px या 1024 px) चुनें।",
+        "Download QR PNG पर क्लिक करें — यह QR कोड कभी एक्सपायर नहीं होता!",
+      ],
+      faqs: [
+        {
+          question: "क्या ये QR कोड कभी एक्सपायर होते हैं?",
+          answer:
+            "नहीं! स्टैटिक QR कोड हमेशा के लिए काम करते हैं।",
+        },
+        {
+          question: "क्या मेरी UPI ID या लिंक किसी सर्वर पर सेव होता है?",
+          answer:
+            "नहीं। QR कोड पूरी तरह आपके ब्राउज़र में ही बनता है।",
+        },
+      ],
+    },
+  },
 };

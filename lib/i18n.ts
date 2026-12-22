@@ -239,6 +239,16 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Place digital signature on any PDF page without printing",
         desc: "Add your signature image onto any PDF page locally in your browser and download the signed PDF.",
       },
+      "thumb-declaration": {
+        title: "Thumb & Declaration Resizer",
+        hint: "IBPS, SBI, NEET Left Thumb (240×240) & Declaration (800×400)",
+        desc: "Resize Left Thumb Impression and Hand-Written Declaration to exact exam portal pixels and KB.",
+      },
+      "qr-generator": {
+        title: "QR Code Generator (Link / UPI)",
+        hint: "Create static QR codes for Resume, Drive, or UPI",
+        desc: "Generate high-resolution QR codes for website links, Drive documents, text, or UPI payments.",
+      },
     },
   },
   gu: {
@@ -427,6 +437,16 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "પ્રિન્ટ કાઢ્યા વગર કોઈપણ PDF પર સહી લગાવો",
         desc: "તમારા બ્રાઉઝરમાં જ કોઈપણ PDF પેજ પર ડિજિટલ સહી લગાવીને Signed PDF ડાઉનલોડ કરો.",
       },
+      "thumb-declaration": {
+        title: "થમ્બ અને ડિક્લેરેશન રિસાઇઝર",
+        hint: "IBPS, SBI, NEET માટે 240×240 થમ્બ અને 800×400 ડિક્લેરેશન",
+        desc: "લેફ્ટ થમ્બ ઇમ્પ્રેશન અને હેન્ડ-રિટન ડિક્લેરેશનને સફેદ બેકગ્રાઉન્ડ સાથે ચોક્કસ KB માં સેટ કરો.",
+      },
+      "qr-generator": {
+        title: "QR કોડ જનરેટર (Link / UPI)",
+        hint: "વેબસાઇટ, રિઝ્યુમ લિંક કે UPI પેમેન્ટ QR બનાવો",
+        desc: "કોઈપણ લિંક, ટેક્સ્ટ કે UPI ID માટે હાઇ-રિઝોલ્યુશન QR કોડ ફ્રીમાં બનાવો.",
+      },
     },
   },
   hi: {
@@ -614,6 +634,16 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "PDF साइनर (PDF पर हस्ताक्षर करें)",
         hint: "बिना प्रिंट निकाले किसी भी PDF पर हस्ताक्षर लगाएं",
         desc: "अपने ब्राउज़र में किसी भी PDF पेज पर डिजिटल हस्ताक्षर लगाकर Signed PDF डाउनलोड करें।",
+      },
+      "thumb-declaration": {
+        title: "थंब और डिक्लेरेशन रिसाइजर",
+        hint: "IBPS, SBI, NEET के लिए 240×240 थंब और 800×400 डिक्लेरेशन",
+        desc: "बाएं अंगूठे के निशान और हस्तलिखित घोषणा को साफ सफेद बैकग्राउंड के साथ सटीक KB में बदलें।",
+      },
+      "qr-generator": {
+        title: "QR कोड जनरेटर (Link / UPI)",
+        hint: "वेबसाइट, रिज्यूमे लिंक या UPI पेमेंट QR बनाएं",
+        desc: "वेबसाइट लिंक, ड्राइव डॉक्यूमेंट, टेक्स्ट या UPI पेमेंट के लिए हाई-रेज़ोल्यूशन QR कोड बनाएं।",
       },
     },
   },
