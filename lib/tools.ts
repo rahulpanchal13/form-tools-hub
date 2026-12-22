@@ -1009,4 +1009,34 @@ export const TOOLS: ToolMeta[] = [
     badge: "Web Lab",
     category: "Calculators",
   },
+  {
+    id: "mental-maths-drill",
+    href: "/tools/mental-maths-drill",
+    title: "60s Mental Maths Drill",
+    gujaratiHint: "SSC, Bank & CAT speed vadhava 60-second fast Maths Quiz",
+    description:
+      "Practice fast addition, subtraction, multiplication, and squares in 60 seconds.",
+    badge: "Speed",
+    category: "Calculators",
+  },
+  {
+    id: "multi-exam-age-checker",
+    href: "/tools/multi-exam-age-checker",
+    title: "All-Exam Age Eligibility",
+    gujaratiHint: "1 DOB parthi UPSC, GPSC, SSC, IBPS & Police age limit check",
+    description:
+      "Check age eligibility across GPSC, UPSC, SSC, IBPS, Police, and NEET in 1 click.",
+    badge: "Sarkari",
+    category: "Calculators",
+  },
+  {
+    id: "trig-calculator",
+    href: "/tools/trig-calculator",
+    title: "Trigonometry & Table (0–360°)",
+    gujaratiHint: "Sin, Cos, Tan, Cosec, Sec, Cot & 0°–180° standard values table",
+    description:
+      "Calculate all 6 trig ratios in Degrees/Radians plus a quick standard angles table.",
+    badge: "Maths",
+    category: "Calculators",
+  },
 ];

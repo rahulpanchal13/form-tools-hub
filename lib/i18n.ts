@@ -629,6 +629,21 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Escape & unescape HTML < > & entities safely locally",
         desc: "Escape or unescape HTML entities (<, >, &, quotes) locally in your browser.",
       },
+      "mental-maths-drill": {
+        title: "60s Mental Maths Drill",
+        hint: "Boost arithmetic calculation speed in 60 seconds",
+        desc: "Practice fast addition, subtraction, multiplication, and squares in 60 seconds.",
+      },
+      "multi-exam-age-checker": {
+        title: "All-Exam Age Eligibility",
+        hint: "Check UPSC, GPSC, SSC, IBPS & Police age limit in 1 click",
+        desc: "Check age eligibility across GPSC, UPSC, SSC, IBPS, Police, and NEET in 1 click.",
+      },
+      "trig-calculator": {
+        title: "Trigonometry & Table (0–360°)",
+        hint: "Sin, Cos, Tan, Cosec, Sec, Cot & standard angles table",
+        desc: "Calculate all 6 trig ratios in Degrees/Radians plus a quick standard angles table.",
+      },
     },
   },
   gu: {
@@ -1207,6 +1222,21 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "વેબ લેબ માટે HTML < > & કોડ સુરક્ષિત રીતે Escape કરો",
         desc: "તમારા બ્રાઉઝરમાં HTML એન્ટિટીઝ (<, >, &, quotes) Escape કે Unescape કરો.",
       },
+      "mental-maths-drill": {
+        title: "60-સેકન્ડ મેન્ટલ મેથ્સ ડ્રિલ",
+        hint: "SSC, બેંક અને CAT માટે ગણતરીની ઝડપ વધારો",
+        desc: "60 સેકન્ડમાં સરવાળા, બાદબાકી, ગુણાકાર અને વર્ગના પ્રશ્નો સોલ્વ કરો.",
+      },
+      "multi-exam-age-checker": {
+        title: "બધી પરીક્ષા ઉંમર લાયકાત ચેકર",
+        hint: "એક DOB પરથી UPSC, GPSC, SSC, IBPS અને પોલીસ વયમર્યાદા તપાસો",
+        desc: "તમારી જન્મ તારીખથી બધી મુખ્ય સરકારી પરીક્ષાઓની વય લાયકાત 1-ક્લિકમાં જુઓ.",
+      },
+      "trig-calculator": {
+        title: "ત્રિકોણમિતિ (Trigonometry) ટેબલ",
+        hint: "Sin, Cos, Tan, Cosec, Sec, Cot અને 0°–180° ટેબલ",
+        desc: "કોઈ પણ ખૂણા માટે 6 ત્રિકોણમિતિ મૂલ્યો અને સ્ટાન્ડર્ડ એંગલ ટેબલ જુઓ.",
+      },
     },
   },
   hi: {
@@ -1784,6 +1814,21 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "HTML एस्केप / अनएस्केप",
         hint: "वेब लैब के लिए HTML < > & टैग्स सुरक्षित Escape करें",
         desc: "अपने ब्राउज़र में HTML एंटिटीज़ (<, >, &, quotes) Escape या Unescape करें।",
+      },
+      "mental-maths-drill": {
+        title: "60-सेकंड मेंटल मैथ्स ड्रिल",
+        hint: "SSC, बैंक और CAT के लिए गणना की रफ्तार बढ़ाएं",
+        desc: "60 सेकंड में जोड़, घटाव, गुणा और वर्ग के तेज प्रश्न हल करें।",
+      },
+      "multi-exam-age-checker": {
+        title: "सभी परीक्षा आयु पात्रता चेकर",
+        hint: "एक DOB से UPSC, GPSC, SSC, IBPS और पुलिस आयु सीमा जांचें",
+        desc: "अपनी जन्मतिथि से सभी प्रमुख सरकारी परीक्षाओं की आयु पात्रता 1-क्लिक में देखें।",
+      },
+      "trig-calculator": {
+        title: "त्रिकोणमिति (Trigonometry) टेबल",
+        hint: "Sin, Cos, Tan, Cosec, Sec, Cot व मानक कोण तालिका",
+        desc: "किसी भी कोण के लिए 6 त्रिकोणमिति अनुपात और मानक कोण टेबल देखें।",
       },
     },
   },

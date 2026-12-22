@@ -6117,4 +6117,176 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "mental-maths-drill": {
+    en: {
+      title: "How to Improve Calculation Speed with Mental Maths Drill",
+      steps: [
+        "Click Start 60s Drill.",
+        "Type the answer and press Enter (or Next) to jump immediately to the next question.",
+        "Track your score and accuracy % after 60 seconds.",
+      ],
+      faqs: [
+        {
+          question: "Which types of questions are included?",
+          answer:
+            "Two-digit addition, subtraction, multiplication, and squares (11² to 29²).",
+        },
+        {
+          question: "Does it work on mobile keyboards?",
+          answer: "Yes, the numeric keypad opens automatically on phones.",
+        },
+      ],
+    },
+    gu: {
+      title: "મેન્ટલ મેથ્સ ડ્રિલથી ગણતરીની ઝડપ કેવી રીતે વધારવી",
+      steps: [
+        "Start 60s Drill બટન દબાવો.",
+        "જવાબ લખીને Enter દબાવો જેથી તરત જ આગળનો પ્રશ્ન આવે.",
+        "60 સેકન્ડ પછી તમારો કુલ સ્કોર અને Accuracy % જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "કયા પ્રકારના પ્રશ્નો પૂછાય છે?",
+          answer: "બે અંકના સરવાળા, બાદબાકી, ગુણાકાર અને 11² થી 29² ના વર્ગ.",
+        },
+        {
+          question: "શું મોબાઇલમાં સરળતાથી ચાલે?",
+          answer: "હા, મોબાઇલમાં નંબર કીપેડ આપમેળે ખુલે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "मेंटल मैथ्स ड्रिल से गणना की गति कैसे बढ़ाएं",
+      steps: [
+        "Start 60s Drill पर क्लिक करें।",
+        "जवाब लिखकर Enter दबाएं ताकि तुरंत अगला प्रश्न आए।",
+        "60 सेकंड बाद अपना कुल स्कोर और सटीकता % देखें।",
+      ],
+      faqs: [
+        {
+          question: "किस प्रकार के प्रश्न शामिल हैं?",
+          answer: "दो अंकों का जोड़, घटाव, गुणा और वर्ग (11² से 29²)।",
+        },
+        {
+          question: "क्या यह मोबाइल पर आसानी से चलता है?",
+          answer: "हाँ, फोन में नंबर कीपैड अपने आप खुलता है।",
+        },
+      ],
+    },
+  },
+  "multi-exam-age-checker": {
+    en: {
+      title: "How to Check Age Eligibility for Multiple Sarkari Exams",
+      steps: [
+        "Enter your Date of Birth and the reference cut-off date.",
+        "Select your Category (GEN, OBC +3 yrs, or SC/ST +5 yrs).",
+        "Instantly see your eligibility across UPSC, GPSC, SSC, IBPS, Police, and NEET.",
+      ],
+      faqs: [
+        {
+          question: "Should I still verify the official exam notification?",
+          answer:
+            "Yes, always verify exact cut-off dates and post-specific age limits in the official recruitment notification.",
+        },
+        {
+          question: "Does NEET UG have an upper age limit?",
+          answer:
+            "As per NMC rules, there is currently no upper age limit for NEET UG.",
+        },
+      ],
+    },
+    gu: {
+      title: "બધી સરકારી પરીક્ષાઓની ઉંમર લાયકાત કેવી રીતે તપાસવી",
+      steps: [
+        "તમારી જન્મ તારીખ (DOB) અને ગણતરીની તારીખ નાખો.",
+        "તમારી કેટેગરી પસંદ કરો (GEN, OBC +3 વર્ષ, SC/ST +5 વર્ષ).",
+        "તરત જ UPSC, GPSC, SSC, IBPS, પોલીસ અને NEET માટે લાયકાત જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "શું સત્તાવાર નોટિફિકેશન પણ જોવું જોઈએ?",
+          answer: "હા, દરેક ભરતીની ચોક્કસ કટ-ઓફ તારીખ સત્તાવાર જાહેરાતમાં તપાસવી.",
+        },
+        {
+          question: "શું NEET UG માટે મહત્તમ ઉંમર મર્યાદા છે?",
+          answer: "હાલના નિયમો મુજબ NEET UG માટે ઉપલી વય મર્યાદા નથી.",
+        },
+      ],
+    },
+    hi: {
+      title: "सभी सरकारी परीक्षाओं की आयु पात्रता कैसे जांचें",
+      steps: [
+        "अपनी जन्मतिथि (DOB) और संदर्भ तिथि दर्ज करें।",
+        "अपनी श्रेणी चुनें (GEN, OBC +3 वर्ष, SC/ST +5 वर्ष)।",
+        "तुरंत UPSC, GPSC, SSC, IBPS, पुलिस और NEET की पात्रता देखें।",
+      ],
+      faqs: [
+        {
+          question: "क्या आधिकारिक अधिसूचना भी जांचनी चाहिए?",
+          answer: "हाँ, हमेशा आधिकारिक भर्ती नोटिफिकेशन में सटीक कट-ऑफ तिथि जांचें।",
+        },
+        {
+          question: "क्या NEET UG के लिए अधिकतम आयु सीमा है?",
+          answer: "वर्तमान नियमों के अनुसार NEET UG के लिए कोई ऊपरी आयु सीमा नहीं है।",
+        },
+      ],
+    },
+  },
+  "trig-calculator": {
+    en: {
+      title: "How to Find Trigonometric Ratios & Standard Values",
+      steps: [
+        "Enter any angle in Degrees or Radians.",
+        "Instantly view all 6 trigonometric ratios: sin, cos, tan, cosec, sec, and cot.",
+        "Use the Standard Angles table below for quick exam revision.",
+      ],
+      faqs: [
+        {
+          question: "How do I convert Degrees to Radians?",
+          answer: "Multiply degrees by π / 180 (e.g. 90° = π/2 ≈ 1.5708 rad).",
+        },
+        {
+          question: "Why is tan(90°) undefined?",
+          answer:
+            "Because tan(θ) = sin(θ) / cos(θ) and cos(90°) = 0, dividing by zero is undefined.",
+        },
+      ],
+    },
+    gu: {
+      title: "ત્રિકોણમિતિ મૂલ્યો અને સ્ટાન્ડર્ડ ટેબલ કેવી રીતે વાપરવું",
+      steps: [
+        "Degrees અથવા Radians માં કોઈ પણ ખૂણો નાખો.",
+        "તરત જ sin, cos, tan, cosec, sec, cot ના મૂલ્યો જુઓ.",
+        "પરીક્ષાના રિવિઝન માટે નીચેનું Standard Table વાપરો.",
+      ],
+      faqs: [
+        {
+          question: "Degrees ને Radians માં કેવી રીતે ફેરવવું?",
+          answer: "ડિગ્રીને π / 180 વડે ગુણો.",
+        },
+        {
+          question: "tan(90°) કેમ અવ્યાખ્યાયિત (∞) છે?",
+          answer: "કારણ કે cos(90°) = 0 થાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "त्रिकोणमिति अनुपात और मानक कोण टेबल कैसे देखें",
+      steps: [
+        "Degrees या Radians में कोई भी कोण दर्ज करें।",
+        "तुरंत sin, cos, tan, cosec, sec और cot के मान देखें।",
+        "त्वरित रिवीजन के लिए नीचे दी गई Standard Table उपयोग करें।",
+      ],
+      faqs: [
+        {
+          question: "Degrees को Radians में कैसे बदलें?",
+          answer: "डिग्री को π / 180 से गुणा करें।",
+        },
+        {
+          question: "tan(90°) अनिर्धारित (∞) क्यों होता है?",
+          answer: "क्योंकि cos(90°) = 0 होता है।",
+        },
+      ],
+    },
+  },
 };

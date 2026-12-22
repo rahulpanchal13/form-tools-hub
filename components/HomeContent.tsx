@@ -175,7 +175,7 @@ export function HomeContent() {
             <Input
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Search tools (PDF, OJAS, Age...)"
+              placeholder="Search 100+ tools (SGPA, OJAS, PDF...)"
               className="pl-9 pr-8"
               aria-label="Search tools"
             />
