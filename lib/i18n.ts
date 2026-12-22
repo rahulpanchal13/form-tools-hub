@@ -549,6 +549,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Translate Text ↔ Morse Code & play dot-dash audio",
         desc: "Translate Text ↔ Morse Code and play dot-dash audio tones in your browser.",
       },
+      "csv-table-converter": {
+        title: "CSV to Markdown & JSON",
+        hint: "Convert Excel / CSV rows into Markdown Tables or JSON",
+        desc: "Convert CSV or Excel tab-separated data into Markdown Tables or JSON arrays locally.",
+      },
+      "color-converter": {
+        title: "Color Picker (HEX/RGB/HSL)",
+        hint: "Visual color picker & HEX ↔ RGB ↔ HSL CSS converter",
+        desc: "Pick colors visually and convert between HEX, RGB, and HSL CSS values in 1 click.",
+      },
+      "aspect-ratio-calculator": {
+        title: "Aspect Ratio & Resize Calc",
+        hint: "Find 16:9, 4:5 ratios & proportional photo dimensions",
+        desc: "Calculate simplified Aspect Ratio and proportional resize dimensions without distortion.",
+      },
+      "url-encoder": {
+        title: "URL Encoder & Slug Maker",
+        hint: "Encode/decode URL strings & generate clean URL slugs",
+        desc: "Encode/decode URL strings and convert titles into clean URL slugs locally.",
+      },
     },
   },
   gu: {
@@ -1047,6 +1067,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "NCC અને ઇલેક્ટ્રોનિક્સ માટે Text ↔ Morse + ઓડિયો બીપ",
         desc: "ટેક્સ્ટને મોર્સ કોડમાં ફેરવો અને બ્રાઉઝરમાં જ ઓડિયો સિગ્નલ સાંભળો.",
       },
+      "csv-table-converter": {
+        title: "CSV થી માર્કડાઉન અને JSON",
+        hint: "Excel / CSV ડેટાને Markdown Table કે JSON માં બદલો",
+        desc: "CSV અથવા Excel કોપી કરેલા ડેટાને તરત જ Markdown Table કે JSON માં ફેરવો.",
+      },
+      "color-converter": {
+        title: "કલર પિકર (HEX/RGB/HSL)",
+        hint: "વેબ ડિઝાઇન અને PPT માટે HEX, RGB, HSL કલર કન્વર્ટર",
+        desc: "કોઈ પણ કલર પસંદ કરી તેનો HEX, RGB અને HSL CSS કોડ 1-ક્લિકમાં કોપી કરો.",
+      },
+      "aspect-ratio-calculator": {
+        title: "એસ્પેક્ટ રેશિયો અને રિસાઇઝ કેલ્ક્યુલેટર",
+        hint: "ફોટો, પોસ્ટર અને સ્લાઇડ માટે 16:9, 4:5 રેશિયો ગણો",
+        desc: "ફોટો કે પોસ્ટરને ખેંચાયા વગર રિસાઇઝ કરવા માટે ચોક્કસ Width અને Height ગણો.",
+      },
+      "url-encoder": {
+        title: "URL એન્કોડર અને સ્લગ મેકર",
+        hint: "વેબ લેબ માટે URL Encode/Decode અને SEO Slug બનાવો",
+        desc: "URL ક્વેરી સ્ટ્રિંગ Encode/Decode કરો અને ટાઇટલમાંથી ક્લીન URL Slug બનાવો.",
+      },
     },
   },
   hi: {
@@ -1544,6 +1584,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "मोर्स कोड और ऑडियो बीप",
         hint: "NCC व इलेक्ट्रॉनिक्स के लिए Text ↔ Morse + ऑडियो बीप",
         desc: "टेक्स्ट को मोर्स कोड में बदलें और ब्राउज़र में ही ऑडियो टोन सुनें।",
+      },
+      "csv-table-converter": {
+        title: "CSV से मार्कडाउन और JSON",
+        hint: "Excel / CSV डेटा को Markdown Table या JSON में बदलें",
+        desc: "CSV या Excel से कॉपी किए गए डेटा को तुरंत Markdown Table या JSON में बदलें।",
+      },
+      "color-converter": {
+        title: "कलर पिकर (HEX/RGB/HSL)",
+        hint: "वेब डिज़ाइन और PPT के लिए HEX, RGB, HSL कलर कन्वर्टर",
+        desc: "किसी भी रंग को चुनकर उसका HEX, RGB और HSL CSS कोड 1-क्लिक में कॉपी करें।",
+      },
+      "aspect-ratio-calculator": {
+        title: "एस्पेक्ट रेशियो और रीसाइज़ कैलकुलेटर",
+        hint: "फोटो, पोस्टर और स्लाइड के लिए 16:9, 4:5 रेशियो निकालें",
+        desc: "फोटो को बिना खिंचे रीसाइज़ करने के लिए सटीक Width और Height गिनें।",
+      },
+      "url-encoder": {
+        title: "URL एनकोडर और स्लग मेकर",
+        hint: "वेब लैब के लिए URL Encode/Decode और SEO Slug बनाएं",
+        desc: "URL क्वेरी स्ट्रिंग Encode/Decode करें और टाइटल से साफ URL Slug बनाएं।",
       },
     },
   },

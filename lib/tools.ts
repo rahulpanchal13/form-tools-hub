@@ -849,4 +849,44 @@ export const TOOLS: ToolMeta[] = [
     badge: "Audio",
     category: "Calculators",
   },
+  {
+    id: "csv-table-converter",
+    href: "/tools/csv-table-converter",
+    title: "CSV to Markdown & JSON",
+    gujaratiHint: "Excel/CSV data ne Markdown Table (README) ke JSON ma badlo",
+    description:
+      "Convert CSV or Excel tab-separated data into Markdown Tables or JSON arrays locally.",
+    badge: "Docs",
+    category: "PDF & Docs",
+  },
+  {
+    id: "color-converter",
+    href: "/tools/color-converter",
+    title: "Color Picker (HEX/RGB/HSL)",
+    gujaratiHint: "Web Design lab & PPT mate Color Picker + HEX, RGB, HSL copy",
+    description:
+      "Pick colors visually and convert between HEX, RGB, and HSL CSS values in 1 click.",
+    badge: "Design",
+    category: "Image & Photo",
+  },
+  {
+    id: "aspect-ratio-calculator",
+    href: "/tools/aspect-ratio-calculator",
+    title: "Aspect Ratio & Resize Calc",
+    gujaratiHint: "Poster, Photo & Slide mate 16:9, 4:5 ratio & proportional height",
+    description:
+      "Calculate simplified Aspect Ratio and proportional resize dimensions without distortion.",
+    badge: "Photo",
+    category: "Image & Photo",
+  },
+  {
+    id: "url-encoder",
+    href: "/tools/url-encoder",
+    title: "URL Encoder & Slug Maker",
+    gujaratiHint: "Web & API lab mate URL Encode/Decode & SEO Slug generator",
+    description:
+      "Encode/decode URL strings and convert titles into clean URL slugs locally.",
+    badge: "Web Lab",
+    category: "Calculators",
+  },
 ];

@@ -5204,4 +5204,233 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "csv-table-converter": {
+    en: {
+      title: "How to Convert CSV or Excel to Markdown Table / JSON",
+      steps: [
+        "Paste comma-separated (CSV) or tab-separated (copied from Excel) rows on the left.",
+        "Pick Markdown Table or JSON Array format.",
+        "Click Copy to paste into your README.md, project report, or code.",
+      ],
+      faqs: [
+        {
+          question: "Does this work when copying cells directly from Excel?",
+          answer:
+            "Yes, Excel copies cells separated by tabs, which are automatically detected and converted.",
+        },
+        {
+          question: "Is my table data uploaded anywhere?",
+          answer: "No, all conversion runs locally in your browser.",
+        },
+      ],
+    },
+    gu: {
+      title: "CSV કે Excel ને Markdown Table / JSON માં કેવી રીતે બદલવું",
+      steps: [
+        "ડાબી બાજુ CSV અથવા Excel માંથી કોપી કરેલી લાઇનો પેસ્ટ કરો.",
+        "Markdown Table કે JSON Array પસંદ કરો.",
+        "Copy દબાવીને README કે રિપોર્ટમાં પેસ્ટ કરો.",
+      ],
+      faqs: [
+        {
+          question: "શું Excel માંથી સીધું કોપી કરીને પેસ્ટ કરી શકાય?",
+          answer: "હા, Excel ની ટેબ-સેપરેટેડ લાઇનો આપમેળે કન્વર્ટ થાય છે.",
+        },
+        {
+          question: "શું મારો ડેટા સર્વર પર જાય છે?",
+          answer: "ના, બધું જ તમારા બ્રાઉઝરમાં લોકલી થાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "CSV या Excel को Markdown Table / JSON में कैसे बदलें",
+      steps: [
+        "बाईं ओर CSV या Excel से कॉपी की गई पंक्तियां पेस्ट करें।",
+        "Markdown Table या JSON Array चुनें।",
+        "Copy दबाकर अपने README या कोड में पेस्ट करें।",
+      ],
+      faqs: [
+        {
+          question: "क्या Excel से सीधे कॉपी करके पेस्ट कर सकते हैं?",
+          answer: "हाँ, Excel के टैब-सेपरेटेड कॉलम अपने आप बदल जाते हैं।",
+        },
+        {
+          question: "क्या मेरा डेटा कहीं अपलोड होता है?",
+          answer: "नहीं, सब कुछ आपके ब्राउज़र में लोकली होता है।",
+        },
+      ],
+    },
+  },
+  "color-converter": {
+    en: {
+      title: "How to Pick & Convert HEX, RGB, and HSL Colors",
+      steps: [
+        "Use the color picker box or enter a 6-digit HEX code (e.g. #2563EB).",
+        "Instantly view the equivalent RGB and HSL CSS values.",
+        "Click the Copy icon next to any format to paste into your CSS.",
+      ],
+      faqs: [
+        {
+          question: "Which color format is best for CSS?",
+          answer:
+            "All three (HEX, RGB, and HSL) work in all modern browsers; HSL is easiest for adjusting lightness and saturation.",
+        },
+        {
+          question: "Does this work offline?",
+          answer: "Yes, it runs 100% locally in your browser.",
+        },
+      ],
+    },
+    gu: {
+      title: "HEX, RGB અને HSL કલર કેવી રીતે પસંદ અને કન્વર્ટ કરવા",
+      steps: [
+        "કલર પિકર બોક્સ વાપરો અથવા HEX કોડ લખો (જેમ કે #2563EB).",
+        "તરત જ RGB અને HSL વેલ્યુ જુઓ.",
+        "Copy આઇકોન દબાવીને CSS માં પેસ્ટ કરો.",
+      ],
+      faqs: [
+        {
+          question: "CSS માટે કયું ફોર્મેટ શ્રેષ્ઠ છે?",
+          answer: "ત્રણેય ફોર્મેટ ચાલે છે; HSL થી બ્રાઇટનેસ બદલવી સરળ પડે છે.",
+        },
+        {
+          question: "શું તે ઓફલાઇન ચાલે છે?",
+          answer: "હા, 100% તમારા બ્રાઉઝરમાં ચાલે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "HEX, RGB और HSL कलर कैसे चुनें और बदलें",
+      steps: [
+        "कलर पिकर बॉक्स का उपयोग करें या 6-अंक का HEX कोड डालें।",
+        "तुरंत RGB और HSL CSS कोड देखें।",
+        "Copy आइकन दबाकर अपने CSS में पेस्ट करें।",
+      ],
+      faqs: [
+        {
+          question: "CSS के लिए कौन सा कलर फॉर्मेट बेहतर है?",
+          answer: "तीनों आधुनिक ब्राउज़र में चलते हैं; HSL से शेड बदलना आसान होता है।",
+        },
+        {
+          question: "क्या यह ऑफलाइन काम करता है?",
+          answer: "हाँ, यह 100% आपके ब्राउज़र में लोकली चलता है।",
+        },
+      ],
+    },
+  },
+  "aspect-ratio-calculator": {
+    en: {
+      title: "How to Calculate Aspect Ratio & Proportional Dimensions",
+      steps: [
+        "Enter Original Width and Original Height (or pick a preset like Full HD, 4:5, Passport, or A4).",
+        "Enter your desired Target Width to calculate the exact matching Height.",
+        "Use these dimensions in our Photo Resizer so your image never looks stretched.",
+      ],
+      faqs: [
+        {
+          question: "Why is keeping the same aspect ratio important?",
+          answer:
+            "Resizing with the same ratio prevents photos, faces, and posters from looking squished or stretched.",
+        },
+        {
+          question: "What is Instagram's 4:5 portrait ratio in pixels?",
+          answer: "1080 × 1350 px is the standard 4:5 Instagram post size.",
+        },
+      ],
+    },
+    gu: {
+      title: "એસ્પેક્ટ રેશિયો અને રિસાઇઝ સાઇઝ કેવી રીતે ગણવી",
+      steps: [
+        "Original Width અને Height નાખો (અથવા Full HD, 4:5, Passport પ્રીસેટ પસંદ કરો).",
+        "નવી Width નાખો એટલે ચોક્કસ Height આપમેળે મળશે.",
+        "ફોટો ખેંચાયા વગર રિસાઇઝ કરવા માટે આ સાઇઝ વાપરો.",
+      ],
+      faqs: [
+        {
+          question: "સમાન Aspect Ratio કેમ જરૂરી છે?",
+          answer: "તેનાથી ફોટો કે પોસ્ટર દબાયેલો કે ખેંચાયેલો દેખાતો નથી.",
+        },
+        {
+          question: "Instagram 4:5 સાઇઝ કેટલી હોય છે?",
+          answer: "1080 × 1350 px.",
+        },
+      ],
+    },
+    hi: {
+      title: "एस्पेक्ट रेशियो और रीसाइज़ साइज कैसे निकालें",
+      steps: [
+        "Original Width और Height डालें (या Full HD, 4:5, Passport प्रीसेट चुनें)।",
+        "नई Target Width डालते ही सटीक Height अपने आप निकल आएगी।",
+        "फोटो को बिना खिंचे रीसाइज़ करने के लिए इन मापों का उपयोग करें।",
+      ],
+      faqs: [
+        {
+          question: "समान Aspect Ratio क्यों जरूरी है?",
+          answer: "इससे फोटो या पोस्टर खिंचा या दबा हुआ नहीं दिखता।",
+        },
+        {
+          question: "Instagram 4:5 पोर्ट्रेट साइज क्या है?",
+          answer: "1080 × 1350 px।",
+        },
+      ],
+    },
+  },
+  "url-encoder": {
+    en: {
+      title: "How to Encode, Decode & Create URL Slugs",
+      steps: [
+        "Paste a URL, query parameter, or article title.",
+        "Click URL Encode (%20), URL Decode, or Convert to URL Slug.",
+        "Click Copy to use the result in your web project or API.",
+      ],
+      faqs: [
+        {
+          question: "What is URL encoding used for?",
+          answer:
+            "It replaces spaces and special characters with %XX sequences so URLs and API query strings work safely.",
+        },
+        {
+          question: "What is a URL slug?",
+          answer:
+            "A clean, lowercase, hyphen-separated string (e.g. college-exam-notes-2026) used in web page URLs.",
+        },
+      ],
+    },
+    gu: {
+      title: "URL Encode, Decode અને Slug કેવી રીતે બનાવવો",
+      steps: [
+        "URL, ક્વેરી સ્ટ્રિંગ કે ટાઇટલ પેસ્ટ કરો.",
+        "URL Encode, URL Decode, કે Convert to URL Slug દબાવો.",
+        "Copy દબાવીને તમારા વેબ પ્રોજેક્ટમાં વાપરો.",
+      ],
+      faqs: [
+        {
+          question: "URL Encoding શેના માટે વપરાય છે?",
+          answer: "સ્પેસ અને સ્પેશિયલ અક્ષરોને %20 જેવા સુરક્ષિત કોડમાં ફેરવવા માટે.",
+        },
+        {
+          question: "URL Slug શું છે?",
+          answer: "વેબ પેજ લિંક માટે હાઇફન (-) સાથેનું નાનું અને સ્વચ્છ નામ.",
+        },
+      ],
+    },
+    hi: {
+      title: "URL Encode, Decode और Slug कैसे बनाएं",
+      steps: [
+        "URL, क्वेरी पैरामीटर या शीर्षक पेस्ट करें।",
+        "URL Encode, URL Decode, या Convert to URL Slug पर क्लिक करें।",
+        "Copy दबाकर अपने वेब प्रोजेक्ट में उपयोग करें।",
+      ],
+      faqs: [
+        {
+          question: "URL Encoding क्यों उपयोग होती है?",
+          answer: "यह स्पेस और विशेष चिह्नों को %20 जैसे सुरक्षित कोड में बदलती है।",
+        },
+        {
+          question: "URL Slug क्या होता है?",
+          answer: "वेब पेज लिंक के लिए छोटे अक्षरों और हाइफन (-) वाला साफ नाम।",
+        },
+      ],
+    },
+  },
 };
