@@ -5661,4 +5661,233 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "exif-privacy-remover": {
+    en: {
+      title: "How to Remove EXIF & GPS Metadata from Photos",
+      steps: [
+        "Select any photo taken from your phone or camera.",
+        "Your browser automatically redraws the pixels onto a fresh HTML5 Canvas, removing all EXIF, GPS coordinates, and device tags.",
+        "Click Download Clean JPG for a privacy-safe photo.",
+      ],
+      faqs: [
+        {
+          question: "What personal info is hidden inside phone photos?",
+          answer:
+            "Smartphone photos often store exact GPS latitude/longitude, camera model, and date/time in EXIF headers.",
+        },
+        {
+          question: "Does this reduce image dimensions?",
+          answer: "No, it preserves the exact original pixel width and height.",
+        },
+      ],
+    },
+    gu: {
+      title: "ફોટામાંથી EXIF અને GPS લોકેશન કેવી રીતે હટાવવું",
+      steps: [
+        "તમારા ફોન કે કેમેરાનો ફોટો પસંદ કરો.",
+        "બ્રાઉઝર આપમેળે બધો EXIF અને GPS ડેટા દૂર કરી સ્વચ્છ JPG બનાવશે.",
+        "Download Clean JPG દબાવીને સેવ કરો.",
+      ],
+      faqs: [
+        {
+          question: "ફોટામાં કઈ અંગત માહિતી છુપાયેલી હોય છે?",
+          answer: "ફોનના ફોટામાં GPS લોકેશન, મોબાઇલ મોડલ અને તારીખ હોઈ શકે છે.",
+        },
+        {
+          question: "શું ફોટાની ક્વોલિટી કે સાઇઝ ઘટે છે?",
+          answer: "ના, મૂળ Width અને Height જળવાઈ રહે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "फोटो से EXIF और GPS मेटाडेटा कैसे हटाएं",
+      steps: [
+        "अपने फोन या कैमरे से ली गई कोई भी फोटो चुनें।",
+        "आपका ब्राउज़र सभी EXIF, GPS लोकेशन और डिवाइस टैग हटाकर साफ JPG बनाएगा।",
+        "Download Clean JPG पर क्लिक करके सेव करें।",
+      ],
+      faqs: [
+        {
+          question: "फोन की फोटो में क्या छिपा होता है?",
+          answer: "स्मार्टफोन फोटो में अक्सर सटीक GPS लोकेशन, कैमरा मॉडल और समय सेव होता है।",
+        },
+        {
+          question: "क्या इससे फोटो की डायमेंशन कम होती है?",
+          answer: "नहीं, मूल पिक्सेल चौड़ाई और ऊंचाई बनी रहती है।",
+        },
+      ],
+    },
+  },
+  "weighted-grade-calculator": {
+    en: {
+      title: "How to Calculate Weighted Course Grades",
+      steps: [
+        "Enter each grading component (Assignments, Labs, Mid-Sem, Final Exam).",
+        "Enter your percentage score and the syllabus weight (%) for each.",
+        "Instantly view your normalized weighted course percentage.",
+      ],
+      faqs: [
+        {
+          question: "What if my weights don't add up to 100% yet?",
+          answer:
+            "The calculator normalizes by your Total Weight so you can see your current standing mid-semester.",
+        },
+        {
+          question: "Can I add extra quizzes or attendance marks?",
+          answer: "Yes, click Add Row to include any number of components.",
+        },
+      ],
+    },
+    gu: {
+      title: "વેઇટેડ કોર્સ ગ્રેડ કેવી રીતે ગણવો",
+      steps: [
+        "Assignments, Labs, Mid-Sem અને Final Exam ના નામ નાખો.",
+        "દરેકના સ્કોર (%) અને સિલેબસ વેઇટેજ (%) નાખો.",
+        "તરત જ કુલ વેઇટેડ ટકાવારી જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "જો વેઇટેજનો સરવાળો 100% ન હોય તો?",
+          answer: "કેલ્ક્યુલેટર કુલ વેઇટેજ મુજબ નોર્મલાઇઝ કરીને વર્તમાન ટકા બતાવે છે.",
+        },
+        {
+          question: "શું વધુ કોમ્પોનન્ટ ઉમેરી શકાય?",
+          answer: "હા, Add Row બટનથી ઉમેરી શકાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "वेटेड कोर्स ग्रेड कैसे कैलकुलेट करें",
+      steps: [
+        "Assignments, Labs, Mid-Sem और Final Exam के नाम दर्ज करें।",
+        "प्रत्येक का स्कोर (%) और वेटेज (%) डालें।",
+        "तुरंत अपना कुल वेटेड कोर्स प्रतिशत देखें।",
+      ],
+      faqs: [
+        {
+          question: "यदि वेटेज का योग 100% न हो तो?",
+          answer: "कैलकुलेटर कुल वेटेज के हिसाब से नॉर्मलाइज़ करके वर्तमान स्कोर दिखाता है।",
+        },
+        {
+          question: "क्या अतिरिक्त क्विज़ जोड़ सकते हैं?",
+          answer: "हाँ, Add Row बटन से कितने भी घटक जोड़ सकते हैं।",
+        },
+      ],
+    },
+  },
+  "study-hours-allocator": {
+    en: {
+      title: "How to Allocate Daily Study Hours by Subject Difficulty",
+      steps: [
+        "Enter how many hours per day you can study (e.g. 6 hours).",
+        "Add your subjects and mark each as Easy (1×), Medium (2×), or Hard (3×).",
+        "Follow the automatically calculated daily time split for balanced preparation.",
+      ],
+      faqs: [
+        {
+          question: "How are weights assigned to Easy, Medium, and Hard?",
+          answer:
+            "Easy gets weight 1, Medium gets weight 2, and Hard gets weight 3, so tougher subjects receive 3× more time than easy ones.",
+        },
+        {
+          question: "Can I use this with the Pomodoro Study Timer?",
+          answer:
+            "Yes, allocate your hours here and run focused sessions with our Study Timer.",
+        },
+      ],
+    },
+    gu: {
+      title: "વિષય મુજબ રોજના અભ્યાસના કલાક કેવી રીતે વહેંચવા",
+      steps: [
+        "તમે રોજ કેટલા કલાક વાંચી શકો છો તે નાખો (દા.ત. 6 કલાક).",
+        "વિષયો ઉમેરીને Easy, Medium, કે Hard પસંદ કરો.",
+        "દરેક વિષયને ફાળવેલો સમય તરત જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "Easy, Medium અને Hard ને કેવી રીતે સમય મળે છે?",
+          answer: "Easy ને 1×, Medium ને 2× અને Hard વિષયને 3× સમય મળે છે.",
+        },
+        {
+          question: "શું Study Timer સાથે વાપરી શકાય?",
+          answer: "હા, અહીંથી સમય નક્કી કરી Study Timer થી અભ્યાસ કરી શકાય.",
+        },
+      ],
+    },
+    hi: {
+      title: "विषय की कठिनाई के अनुसार पढ़ाई के घंटे कैसे बांटें",
+      steps: [
+        "रोजाना कुल पढ़ाई के घंटे दर्ज करें (जैसे 6 घंटे)।",
+        "विषय जोड़कर Easy, Medium या Hard चुनें।",
+        "हर विषय के लिए तय समय तुरंत देखें।",
+      ],
+      faqs: [
+        {
+          question: "Easy, Medium और Hard को समय कैसे मिलता है?",
+          answer: "Easy को 1×, Medium को 2× और Hard विषय को 3× समय मिलता है।",
+        },
+        {
+          question: "क्या इसे Study Timer के साथ उपयोग कर सकते हैं?",
+          answer: "हाँ, यहाँ समय तय करके हमारे Study Timer से पढ़ाई करें।",
+        },
+      ],
+    },
+  },
+  "number-properties": {
+    en: {
+      title: "How to Check Prime, Armstrong, Palindrome & Divisors",
+      steps: [
+        "Enter any whole number between 0 and 1,000,000.",
+        "Instantly see Prime/Composite, Even/Odd, Perfect Square, Palindrome, and Armstrong badges.",
+        "View Sum of Digits and the complete list of Divisors.",
+      ],
+      faqs: [
+        {
+          question: "What is an Armstrong number?",
+          answer:
+            "A number equal to the sum of its own digits raised to the power of the number of digits (e.g. 153 = 1³ + 5³ + 3³).",
+        },
+        {
+          question: "Is 1 a prime number?",
+          answer: "No, 1 is neither prime nor composite; 2 is the smallest prime.",
+        },
+      ],
+    },
+    gu: {
+      title: "Prime, Armstrong, Palindrome અને Divisors કેવી રીતે તપાસવા",
+      steps: [
+        "0 થી 1,000,000 વચ્ચેની કોઈ પણ સંખ્યા નાખો.",
+        "તરત જ Prime, Even/Odd, Perfect Square, Palindrome અને Armstrong જુઓ.",
+        "નીચે અંકોનો સરવાળો અને બધા અવયવો (Divisors) જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "Armstrong સંખ્યા કોને કહેવાય?",
+          answer: "જે સંખ્યા તેના અંકોની ઘાતના સરવાળા બરાબર હોય (જેમ કે 153 = 1³ + 5³ + 3³).",
+        },
+        {
+          question: "શું 1 અવિભાજ્ય (Prime) સંખ્યા છે?",
+          answer: "ના, સૌથી નાની Prime સંખ્યા 2 છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "Prime, Armstrong, Palindrome और Divisors कैसे जांचें",
+      steps: [
+        "0 से 1,000,000 के बीच कोई भी पूर्ण संख्या दर्ज करें।",
+        "तुरंत Prime, Even/Odd, Perfect Square, Palindrome और Armstrong बैज देखें।",
+        "अंकों का योग और सभी भाजक (Divisors) जांचें।",
+      ],
+      faqs: [
+        {
+          question: "Armstrong संख्या क्या होती है?",
+          answer: "ऐसी संख्या जो अपने अंकों की घात के योग के बराबर हो (जैसे 153 = 1³ + 5³ + 3³)।",
+        },
+        {
+          question: "क्या 1 अभाज्य (Prime) संख्या है?",
+          answer: "नहीं, सबसे छोटी अभाज्य संख्या 2 है।",
+        },
+      ],
+    },
+  },
 };

@@ -929,4 +929,44 @@ export const TOOLS: ToolMeta[] = [
     badge: "CS / IT",
     category: "Calculators",
   },
+  {
+    id: "exif-privacy-remover",
+    href: "/tools/exif-privacy-remover",
+    title: "Photo EXIF & GPS Remover",
+    gujaratiHint: "Upload pehla photo mathi GPS Location & Camera EXIF data kadho",
+    description:
+      "Strip hidden EXIF metadata, GPS coordinates, and device info from photos locally.",
+    badge: "Privacy",
+    category: "Image & Photo",
+  },
+  {
+    id: "weighted-grade-calculator",
+    href: "/tools/weighted-grade-calculator",
+    title: "Weighted Course Grade Calc",
+    gujaratiHint: "Assignment, Lab, Mid-Sem & Final weightage mujab grade gano",
+    description:
+      "Calculate weighted course percentage from Assignments, Labs, Mid-Sem, and Finals.",
+    badge: "College",
+    category: "Calculators",
+  },
+  {
+    id: "study-hours-allocator",
+    href: "/tools/study-hours-allocator",
+    title: "Study Hours Allocator",
+    gujaratiHint: "Easy/Medium/Hard subject mujab daily study kalak divide karo",
+    description:
+      "Automatically split daily study hours across subjects based on difficulty.",
+    badge: "Exam Prep",
+    category: "Calculators",
+  },
+  {
+    id: "number-properties",
+    href: "/tools/number-properties",
+    title: "Prime & Number Properties",
+    gujaratiHint: "Prime, Armstrong, Palindrome, Square & Divisors 1-click ma",
+    description:
+      "Check Prime, Perfect Square, Armstrong, Palindrome, Digit Sum, and Divisors.",
+    badge: "Maths",
+    category: "Calculators",
+  },
 ];

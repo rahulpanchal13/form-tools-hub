@@ -589,6 +589,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Encode UTF-8 text to Base64 & decode Base64 locally",
         desc: "Encode UTF-8 text to Base64 or decode Base64 strings back to text locally.",
       },
+      "exif-privacy-remover": {
+        title: "Photo EXIF & GPS Remover",
+        hint: "Strip hidden GPS location & camera EXIF data from photos",
+        desc: "Strip hidden EXIF metadata, GPS coordinates, and device info from photos locally.",
+      },
+      "weighted-grade-calculator": {
+        title: "Weighted Course Grade Calc",
+        hint: "Calculate weighted course % from Assignments, Midsem & Finals",
+        desc: "Calculate weighted course percentage from Assignments, Labs, Mid-Sem, and Finals.",
+      },
+      "study-hours-allocator": {
+        title: "Study Hours Allocator",
+        hint: "Split daily study hours by Easy, Medium & Hard subjects",
+        desc: "Automatically split daily study hours across subjects based on difficulty.",
+      },
+      "number-properties": {
+        title: "Prime & Number Properties",
+        hint: "Check Prime, Armstrong, Palindrome, Square & Divisors",
+        desc: "Check Prime, Perfect Square, Armstrong, Palindrome, Digit Sum, and Divisors.",
+      },
     },
   },
   gu: {
@@ -1127,6 +1147,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "CS અને વેબ લેબ માટે Text ↔ Base64 કન્વર્ટ કરો",
         desc: "UTF-8 ટેક્સ્ટને Base64 માં અને Base64 ને પાછું ટેક્સ્ટમાં બ્રાઉઝરમાં ફેરવો.",
       },
+      "exif-privacy-remover": {
+        title: "ફોટો EXIF અને GPS પ્રાઇવસી રિમૂવર",
+        hint: "અપલોડ પહેલા ફોટામાંથી GPS લોકેશન અને EXIF ડેટા હટાવો",
+        desc: "તમારા ફોટામાંથી છુપાયેલ GPS લોકેશન અને કેમેરાની વિગતો બ્રાઉઝરમાં લોકલી દૂર કરો.",
+      },
+      "weighted-grade-calculator": {
+        title: "વેઇટેડ કોર્સ ગ્રેડ કેલ્ક્યુલેટર",
+        hint: "અસાઇનમેન્ટ, લેબ, મિડ-સેમ અને ફાઇનલ મુજબ ગ્રેડ ગણો",
+        desc: "અલગ-અલગ વેઇટેજ (%) ધરાવતા કોર્સના કુલ ટકા તરત જ ગણો.",
+      },
+      "study-hours-allocator": {
+        title: "સ્ટડી અવર્સ એલોકેટર",
+        hint: "Easy / Medium / Hard વિષય મુજબ રોજના કલાક વહેંચો",
+        desc: "વિષયની મુશ્કેલી મુજબ તમારા રોજના અભ્યાસના કલાકો આપમેળે વહેંચો.",
+      },
+      "number-properties": {
+        title: "પ્રાઇમ અને નંબર પ્રોપર્ટીઝ",
+        hint: "Prime, Armstrong, Palindrome અને Divisors 1-ક્લિકમાં",
+        desc: "કોઈ પણ પૂર્ણાંક માટે Prime, Perfect Square, Armstrong અને અવયવો તપાસો.",
+      },
     },
   },
   hi: {
@@ -1664,6 +1704,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "Base64 एनकोडर और डिकोडर",
         hint: "CS और वेब लैब के लिए Text ↔ Base64 बदलें",
         desc: "UTF-8 टेक्स्ट को Base64 में और Base64 को वापस टेक्स्ट में बदलें।",
+      },
+      "exif-privacy-remover": {
+        title: "फोटो EXIF और GPS प्राइवेसी रिमूवर",
+        hint: "अपलोड से पहले फोटो से GPS लोकेशन और EXIF डेटा हटाएं",
+        desc: "अपनी फोटो से छिपी GPS लोकेशन और डिवाइस जानकारी ब्राउज़र में लोकली हटाएं।",
+      },
+      "weighted-grade-calculator": {
+        title: "वेटेड कोर्स ग्रेड कैलकुलेटर",
+        hint: "असाइनमेंट, लैब, मिड-सेम और फाइनल वेटेज से ग्रेड गिनें",
+        desc: "अलग-अलग वेटेज (%) वाले कोर्स का कुल प्रतिशत तुरंत निकालें।",
+      },
+      "study-hours-allocator": {
+        title: "स्टडी आवर्स एलोकेटर",
+        hint: "Easy / Medium / Hard विषय के अनुसार रोजाना घंटे बांटें",
+        desc: "विषय की कठिनाई के आधार पर अपने रोजाना पढ़ाई के घंटे अपने आप बांटें।",
+      },
+      "number-properties": {
+        title: "प्राइम और नंबर प्रॉपर्टीज",
+        hint: "Prime, Armstrong, Palindrome और Divisors 1-क्लिक में",
+        desc: "किसी भी संख्या के लिए Prime, Perfect Square, Armstrong और भाजक जांचें।",
       },
     },
   },
