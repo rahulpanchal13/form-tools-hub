@@ -2296,4 +2296,252 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "pdf-page-numbers": {
+    en: {
+      title: "How to Add Page Numbers or Rotate a PDF Online",
+      steps: [
+        "Upload your PDF file (project report, assignment, or scanned notes).",
+        "Choose Page 1 of N or simple numbering, pick Bottom Center/Right/Top Right, and optionally skip the cover page.",
+        "Optionally select 90°/180°/270° rotation, click Apply Changes to PDF, and download instantly.",
+      ],
+      faqs: [
+        {
+          question: "Can I skip numbering on my assignment cover page?",
+          answer:
+            "Yes, enable Skip Cover Page (Page 1) so numbering starts cleanly from your second page.",
+        },
+        {
+          question: "Are my PDFs uploaded to any server?",
+          answer:
+            "No, all page numbering and rotation happens locally in your browser using pdf-lib.",
+        },
+      ],
+    },
+    gu: {
+      title: "PDF માં પેજ નંબર કેવી રીતે મૂકવા અને પેજ રોટેટ કેવી રીતે કરવા",
+      steps: [
+        "તમારી PDF ફાઇલ (પ્રોજેક્ટ રિપોર્ટ કે સ્કેન કરેલી નોટ્સ) અપલોડ કરો.",
+        "Page 1 of N કે 1, 2, 3 ફોર્મેટ પસંદ કરો અને જરૂર હોય તો Cover Page છોડો.",
+        "જરૂર હોય તો 90°/180° રોટેશન પસંદ કરી PDF ડાઉનલોડ કરો.",
+      ],
+      faqs: [
+        {
+          question: "શું હું કવર પેજ પર નંબર છોડી શકું?",
+          answer:
+            "હા, Skip Cover Page (Page 1) ચાલુ કરવાથી બીજા પેજથી નંબરિંગ શરૂ થશે.",
+        },
+        {
+          question: "શું મારી PDF સર્વર પર અપલોડ થાય છે?",
+          answer:
+            "ના, બધું કામ તમારા બ્રાઉઝરમાં લોકલી થાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "PDF में पेज नंबर कैसे जोड़ें और पेज कैसे रोटेट करें",
+      steps: [
+        "अपनी PDF फाइल (प्रोजेक्ट रिपोर्ट या नोट्स) अपलोड करें।",
+        "Page 1 of N या 1, 2, 3 स्टाइल चुनें और चाहें तो कवर पेज छोड़ दें।",
+        "जरूरत हो तो 90°/180° रोटेशन चुनें और अपडेटेड PDF डाउनलोड करें।",
+      ],
+      faqs: [
+        {
+          question: "क्या मैं कवर पेज पर नंबरिंग छोड़ सकता हूँ?",
+          answer:
+            "हाँ, Skip Cover Page (Page 1) ऑन करने पर दूसरे पेज से नंबर शुरू होंगे।",
+        },
+        {
+          question: "क्या मेरी PDF फाइल सर्वर पर जाती है?",
+          answer:
+            "नहीं, सारी प्रोसेसिंग आपके ब्राउज़र में लोकली होती है।",
+        },
+      ],
+    },
+  },
+  "education-loan-emi": {
+    en: {
+      title: "How to Calculate Your Education Loan EMI",
+      steps: [
+        "Enter your required Education Loan Amount (or tap quick presets like ₹4L, ₹7.5L, ₹15L, ₹25L).",
+        "Enter the bank's annual interest rate (% p.a.) and repayment tenure in years.",
+        "Instantly check your monthly EMI, total interest, and total repayment amount.",
+      ],
+      faqs: [
+        {
+          question: "Does Indian education loan interest qualify for tax deduction?",
+          answer:
+            "Yes, under Section 80E of the Income Tax Act, the entire interest paid on a recognized education loan is tax-deductible for up to 8 years.",
+        },
+        {
+          question: "What is the typical tenure for student loans in India?",
+          answer:
+            "Most Indian banks offer 5 to 15 years of repayment tenure after the course + moratorium period.",
+        },
+      ],
+    },
+    gu: {
+      title: "એજ્યુકેશન લોન EMI કેવી રીતે ગણવો",
+      steps: [
+        "તમારી જરૂરી લોનની રકમ નાખો (અથવા ₹4L, ₹7.5L, ₹15L પ્રીસેટ પસંદ કરો).",
+        "બેંકનો વાર્ષિક વ્યાજ દર (%) અને લોનના વર્ષ નાખો.",
+        "તરત જ માસિક EMI, કુલ વ્યાજ અને કુલ ચૂકવવાની રકમ જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "શું એજ્યુકેશન લોનના વ્યાજ પર ટેક્સમાં છૂટ મળે છે?",
+          answer:
+            "હા, કલમ 80E હેઠળ એજ્યુકેશન લોનના વ્યાજ પર 8 વર્ષ સુધી ટેક્સ છૂટ મળે છે.",
+        },
+        {
+          question: "લોન ચૂકવવાનો સમયગાળો સામાન્ય રીતે કેટલો હોય છે?",
+          answer:
+            "ભારતની મોટાભાગની બેંકો 5 થી 15 વર્ષનો સમયગાળો આપે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "एजुकेशन लोन EMI कैसे कैलकुलेट करें",
+      steps: [
+        "अपनी लोन राशि दर्ज करें (या ₹4L, ₹7.5L, ₹15L प्रीसेट चुनें)।",
+        "बैंक की वार्षिक ब्याज दर (%) और लोन की अवधि (वर्षों में) डालें।",
+        "तुरंत मासिक EMI, कुल ब्याज और कुल भुगतान राशि देखें।",
+      ],
+      faqs: [
+        {
+          question: "क्या एजुकेशन लोन के ब्याज पर टैक्स छूट मिलती है?",
+          answer:
+            "हाँ, आयकर की धारा 80E के तहत 8 साल तक पूरे ब्याज पर टैक्स डिडक्शन मिलता है।",
+        },
+        {
+          question: "भारत में स्टूडेंट लोन की अवधि कितनी होती है?",
+          answer:
+            "ज्यादातर बैंक कोर्स पूरा होने के बाद 5 से 15 साल तक की रिपेमेंट अवधि देते हैं।",
+        },
+      ],
+    },
+  },
+  "flashcards": {
+    en: {
+      title: "How to Use Study Flashcards for Fast Exam Revision",
+      steps: [
+        "Tap the flashcard to flip between Question and Answer.",
+        "Click Mark Mastered once you remember a topic well, and use Next/Prev to revise.",
+        "Add your own formulas, GK facts, or viva questions below — everything stays saved in your browser.",
+      ],
+      faqs: [
+        {
+          question: "Will my flashcards stay saved if I refresh the page?",
+          answer:
+            "Yes, all cards and mastered progress are saved locally in your browser's localStorage.",
+        },
+        {
+          question: "Do I need to create an account?",
+          answer:
+            "No, FormSeva Hub requires zero login and works offline as an installed PWA.",
+        },
+      ],
+    },
+    gu: {
+      title: "પરીક્ષાના રિવિઝન માટે સ્ટડી ફ્લેશકાર્ડ્સ કેવી રીતે વાપરવા",
+      steps: [
+        "પ્રશ્ન અને જવાબ જોવા માટે કાર્ડ પર ક્લિક કરો.",
+        "યાદ રહી ગયેલા ટોપિક માટે Mark Mastered દબાવો.",
+        "નીચે તમારા પોતાના પ્રશ્નો અને સૂત્રો ઉમેરો — તે બ્રાઉઝરમાં સેવ રહેશે.",
+      ],
+      faqs: [
+        {
+          question: "શું પેજ રિફ્રેશ કરવાથી મારા કાર્ડ્સ જતા રહેશે?",
+          answer:
+            "ના, તમારા બધા ફ્લેશકાર્ડ્સ બ્રાઉઝરના localStorage માં સેવ રહે છે.",
+        },
+        {
+          question: "શું લોગિન કરવાની જરૂર છે?",
+          answer:
+            "ના, કોઈ લોગિન વગર બિલકુલ ફ્રી અને ઓફલાઇન પણ ચાલે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "तेज रिवीजन के लिए स्टडी फ्लैशकार्ड्स का उपयोग कैसे करें",
+      steps: [
+        "सवाल और जवाब देखने के लिए कार्ड पर क्लिक करें।",
+        "जो टॉपिक याद हो जाए उस पर Mark Mastered दबाएं।",
+        "नीचे अपने खुद के प्रश्न या फॉर्मूले जोड़ें — सब ब्राउज़र में सेव रहेगा।",
+      ],
+      faqs: [
+        {
+          question: "क्या पेज रिफ्रेश करने पर मेरे कार्ड्स हट जाएंगे?",
+          answer:
+            "नहीं, सभी कार्ड्स आपके ब्राउज़र के localStorage में सुरक्षित सेव रहते हैं।",
+        },
+        {
+          question: "क्या इसमें लॉगिन करना पड़ता है?",
+          answer:
+            "नहीं, बिना किसी लॉगिन के यह पूरी तरह फ्री है।",
+        },
+      ],
+    },
+  },
+  "hostel-budget": {
+    en: {
+      title: "How to Manage Your Hostel / PG Monthly Student Budget",
+      steps: [
+        "Enter your Monthly Allowance (pocket money) and Days Left in the month.",
+        "Log your Mess, PG Rent, Books/Xerox, and Travel expenses as you spend.",
+        "Check your Remaining Balance and Safe Daily Spend limit instantly.",
+      ],
+      faqs: [
+        {
+          question: "Is my expense data stored on any server?",
+          answer:
+            "No, all expenses and budget numbers are saved locally inside your own browser's localStorage.",
+        },
+        {
+          question: "How is Safe Daily Spend calculated?",
+          answer:
+            "It divides your Remaining Balance by the Days Left in the month so you never run out of money before month-end.",
+        },
+      ],
+    },
+    gu: {
+      title: "હોસ્ટેલ / PG નો મહિનાનો ખર્ચ કેવી રીતે મેનેજ કરવો",
+      steps: [
+        "તમારી મહિનાની પોકેટ મની અને મહિનાના બાકી દિવસો નાખો.",
+        "મેસ, ભાડું, બુક્સ/ઝેરોક્ષ અને મુસાફરીનો ખર્ચ ઉમેરતા રહો.",
+        "તરત જ બાકી બેલેન્સ અને રોજની ખર્ચ મર્યાદા (Safe Daily Spend) જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "શું મારો ખર્ચનો ડેટા કોઈ સર્વર પર જાય છે?",
+          answer:
+            "ના, તમારો બધો ડેટા તમારા જ બ્રાઉઝરમાં લોકલી સેવ રહે છે.",
+        },
+        {
+          question: "Safe Daily Spend કેવી રીતે ગણાય છે?",
+          answer:
+            "બાકી રહેલા પૈસાને મહિનાના બાકી દિવસો વડે ભાગીને રોજની મર્યાદા બતાવે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "हॉस्टल / PG का मासिक छात्र बजट कैसे संभालें",
+      steps: [
+        "अपना मासिक पॉकेट मनी और महीने के बचे हुए दिन दर्ज करें।",
+        "मेस, किराया, किताबें/जेरॉक्स और यात्रा का खर्च जोड़ते जाएं।",
+        "तुरंत बचा हुआ बैलेंस और रोजाना खर्च की सेफ लिमिट देखें।",
+      ],
+      faqs: [
+        {
+          question: "क्या मेरा खर्च डेटा किसी सर्वर पर जाता है?",
+          answer:
+            "नहीं, आपका सारा डेटा आपके ब्राउज़र के localStorage में लोकली सेव रहता है।",
+        },
+        {
+          question: "Safe Daily Spend कैसे निकलता है?",
+          answer:
+            "बचे हुए बैलेंस को महीने के बचे दिनों से भाग देकर रोजाना की सुरक्षित खर्च सीमा दिखाई जाती है।",
+        },
+      ],
+    },
+  },
 };

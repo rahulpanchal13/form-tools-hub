@@ -369,4 +369,44 @@ export const TOOLS: ToolMeta[] = [
     badge: "Projects",
     category: "Calculators",
   },
+  {
+    id: "pdf-page-numbers",
+    href: "/tools/pdf-page-numbers",
+    title: "PDF Page Numbers & Rotate",
+    gujaratiHint: "Project report PDF ma Page 1, 2, 3 mukvo & pages rotate karo",
+    description:
+      "Add clean page numbers (Page 1 of N) to PDFs and rotate sideways or upside-down pages locally.",
+    badge: "PDF",
+    category: "PDF & Docs",
+  },
+  {
+    id: "education-loan-emi",
+    href: "/tools/education-loan-emi",
+    title: "Education Loan EMI Calc",
+    gujaratiHint: "B.Tech, MBBS, MBA ke Abroad study loan no monthly EMI gano",
+    description:
+      "Calculate monthly EMI, total interest, and repayment amount for Indian & abroad education loans.",
+    badge: "Students",
+    category: "Calculators",
+  },
+  {
+    id: "flashcards",
+    href: "/tools/flashcards",
+    title: "Study Flashcards Deck",
+    gujaratiHint: "GPSC, UPSC, NEET & viva revision mate flip flashcards banavo",
+    description:
+      "Create and revise interactive Question & Answer flashcards saved locally in your browser.",
+    badge: "Revision",
+    category: "Calculators",
+  },
+  {
+    id: "hostel-budget",
+    href: "/tools/hostel-budget",
+    title: "Hostel / PG Budget Tracker",
+    gujaratiHint: "Mess, rent & daily kharch track kari baki budget gano",
+    description:
+      "Track monthly student allowance, mess bills, rent, and books to see your safe daily spend limit.",
+    badge: "Hostel",
+    category: "Calculators",
+  },
 ];

@@ -309,6 +309,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "1-click APA, MLA & IEEE references for project reports",
         desc: "Generate accurate APA, MLA, and IEEE citations for websites, books, and research papers in 1 click.",
       },
+      "pdf-page-numbers": {
+        title: "PDF Page Numbers & Rotate",
+        hint: "Add Page 1 of N numbers & rotate sideways PDF pages",
+        desc: "Add clean page numbers (Page 1 of N) to PDFs and rotate sideways or upside-down pages locally.",
+      },
+      "education-loan-emi": {
+        title: "Education Loan EMI Calc",
+        hint: "Estimate monthly EMI & interest for higher study loans",
+        desc: "Calculate monthly EMI, total interest, and repayment amount for Indian & abroad education loans.",
+      },
+      "flashcards": {
+        title: "Study Flashcards Deck",
+        hint: "Interactive flip Q&A cards for fast exam revision",
+        desc: "Create and revise interactive Question & Answer flashcards saved locally in your browser.",
+      },
+      "hostel-budget": {
+        title: "Hostel / PG Budget Tracker",
+        hint: "Track mess, rent & daily expenses from pocket money",
+        desc: "Track monthly student allowance, mess bills, rent, and books to see your safe daily spend limit.",
+      },
     },
   },
   gu: {
@@ -567,6 +587,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "પ્રોજેક્ટ રિપોર્ટ માટે 1-ક્લિક APA, MLA, IEEE રેફરન્સ",
         desc: "કોલેજ પ્રોજેક્ટ રિપોર્ટ કે રિસર્ચ પેપર માટે વેબસાઇટ, બુક અને જર્નલના APA, MLA, IEEE રેફરન્સ બનાવો.",
       },
+      "pdf-page-numbers": {
+        title: "PDF પેજ નંબર અને રોટેટ",
+        hint: "પ્રોજેક્ટ PDF માં Page 1 of N નંબર અને પેજ રોટેટ કરો",
+        desc: "PDF ફાઇલમાં સ્વચ્છ પેજ નંબર લગાવો અને આડા-ઊંધા પેજ 90°/180° રોટેટ કરો — 100% પ્રાઇવેટ.",
+      },
+      "education-loan-emi": {
+        title: "એજ્યુકેશન લોન EMI કેલ્ક્યુલેટર",
+        hint: "ઉચ્ચ અભ્યાસ લોનનો માસિક EMI અને વ્યાજ ગણો",
+        desc: "B.Tech, MBBS, MBA કે વિદેશ અભ્યાસ માટે એજ્યુકેશન લોનનો માસિક EMI અને કુલ વ્યાજ ગણો.",
+      },
+      "flashcards": {
+        title: "સ્ટડી ફ્લેશકાર્ડ્સ (રિવિઝન)",
+        hint: "GPSC, UPSC, NEET માટે ફ્લિપ Q&A ફ્લેશકાર્ડ્સ બનાવો",
+        desc: "પરીક્ષાના ઝડપી રિવિઝન માટે Question અને Answer ફ્લેશકાર્ડ્સ બનાવો અને બ્રાઉઝરમાં સેવ રાખો.",
+      },
+      "hostel-budget": {
+        title: "હોસ્ટેલ / PG બજેટ ટ્રેકર",
+        hint: "મેસ, ભાડું અને રોજનો ખર્ચ ટ્રેક કરી બાકી બજેટ જુઓ",
+        desc: "મહિનાની પોકેટ મનીમાંથી મેસ, ભાડું અને બુક્સનો ખર્ચ ટ્રેક કરી રોજની ખર્ચ મર્યાદા જાણો.",
+      },
     },
   },
   hi: {
@@ -824,6 +864,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "APA / MLA / IEEE साइटेशन मेकर",
         hint: "प्रोजेक्ट रिपोर्ट के लिए 1-क्लिक APA, MLA, IEEE रेफरेंस",
         desc: "कॉलेज प्रोजेक्ट रिपोर्ट या रिसर्च पेपर के लिए वेबसाइट, किताब और जर्नल के APA, MLA, IEEE रेफरेंस बनाएं।",
+      },
+      "pdf-page-numbers": {
+        title: "PDF पेज नंबर और रोटेट",
+        hint: "प्रोजेक्ट PDF में Page 1 of N नंबर लगाएं और पेज घुमाएं",
+        desc: "PDF में साफ पेज नंबर जोड़ें और टेढ़े या उलटे स्कैन किए गए पेज 90°/180° घुमाएं।",
+      },
+      "education-loan-emi": {
+        title: "एजुकेशन लोन EMI कैलकुलेटर",
+        hint: "उच्च शिक्षा लोन की मासिक EMI और कुल ब्याज गिनें",
+        desc: "B.Tech, MBBS, MBA या विदेश पढ़ाई के लिए एजुकेशन लोन की मासिक EMI और कुल भुगतान गिनें।",
+      },
+      "flashcards": {
+        title: "स्टडी फ्लैशकार्ड्स (रिवीजन)",
+        hint: "GPSC, UPSC, NEET के लिए फ्लिप Q&A फ्लैशकार्ड्स",
+        desc: "तेज परीक्षा रिवीजन के लिए प्रश्न-उत्तर फ्लैशकार्ड्स बनाएं और ब्राउज़र में सेव रखें।",
+      },
+      "hostel-budget": {
+        title: "हॉस्टल / PG बजट ट्रैकर",
+        hint: "मेस, किराया और रोजाना खर्च ट्रैक कर बचा बजट देखें",
+        desc: "महीने के पॉकेट मनी से मेस, रेंट और किताबों का खर्च ट्रैक कर रोजाना सेफ लिमिट जानें।",
       },
     },
   },
