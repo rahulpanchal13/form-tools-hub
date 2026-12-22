@@ -1069,4 +1069,44 @@ export const TOOLS: ToolMeta[] = [
     badge: "Maths",
     category: "Calculators",
   },
+  {
+    id: "bitwise-calculator",
+    href: "/tools/bitwise-calculator",
+    title: "Bitwise Operator Calc",
+    gujaratiHint: "C/C++/Java mate AND (&), OR (|), XOR (^), << & >> Binary/Decimal",
+    description:
+      "Compute Bitwise AND, OR, XOR, Left Shift, and Right Shift in Binary & Decimal.",
+    badge: "CS / IT",
+    category: "Calculators",
+  },
+  {
+    id: "speech-timer-calculator",
+    href: "/tools/speech-timer-calculator",
+    title: "Seminar & Speech Timer",
+    gujaratiHint: "Seminar ke viva script paste kari speaking minutes & slides gano",
+    description:
+      "Estimate exact speaking duration (Slow/Normal/Fast) and slide count from your script.",
+    badge: "Seminar",
+    category: "PDF & Docs",
+  },
+  {
+    id: "stipend-calculator",
+    href: "/tools/stipend-calculator",
+    title: "Internship Stipend Calc",
+    gujaratiHint: "Monthly stipend parthi daily, hourly & 6-month total earning gano",
+    description:
+      "Calculate daily rate, hourly pay, and total 3/6/12-month earnings from your stipend.",
+    badge: "Intern",
+    category: "Calculators",
+  },
+  {
+    id: "password-strength",
+    href: "/tools/password-strength",
+    title: "Password Strength Checker",
+    gujaratiHint: "Exam portal password strong che ke nahi te 100% offline check karo",
+    description:
+      "Verify password strength against OJAS, SSC, UPSC & NTA security rules offline.",
+    badge: "Security",
+    category: "Calculators",
+  },
 ];

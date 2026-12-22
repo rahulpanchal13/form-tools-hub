@@ -6463,4 +6463,233 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "bitwise-calculator": {
+    en: {
+      title: "How to Use the Bitwise Operator Calculator",
+      steps: [
+        "Enter two integers A and B, plus the bit shift count.",
+        "Inspect the Binary representations of A and B.",
+        "View AND, OR, XOR, Left Shift, and Right Shift results in both Binary and Decimal.",
+      ],
+      faqs: [
+        {
+          question: "What does Left Shift (<< 1) do?",
+          answer:
+            "Shifting left by 1 bit multiplies an integer by 2 (e.g. 5 << 1 = 10).",
+        },
+        {
+          question: "What is the difference between & and ^ (XOR)?",
+          answer:
+            "AND (&) gives 1 only when both bits are 1; XOR (^) gives 1 when the two bits are different.",
+        },
+      ],
+    },
+    gu: {
+      title: "બિટવાઇઝ ઓપરેટર કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "બે સંખ્યા A અને B તથા Shift Bits નાખો.",
+        "A અને B નું Binary સ્વરૂપ જુઓ.",
+        "તરત જ AND, OR, XOR, Left Shift અને Right Shift ના જવાબ જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "Left Shift (<< 1) શું કરે છે?",
+          answer: "ડાબી બાજુ 1 બિટ શિફ્ટ કરવાથી સંખ્યા 2 વડે ગુણાય છે.",
+        },
+        {
+          question: "& અને ^ (XOR) વચ્ચે શું તફાવત છે?",
+          answer: "બંને બિટ 1 હોય તો & 1 આપે છે; બંને બિટ અલગ હોય તો ^ 1 આપે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "बिटवाइज ऑपरेटर कैलकुलेटर का उपयोग कैसे करें",
+      steps: [
+        "दो पूर्णांक A और B तथा शिफ्ट बिट्स दर्ज करें।",
+        "A और B का बाइनरी रूप देखें।",
+        "तुरंत AND, OR, XOR, Left Shift और Right Shift परिणाम देखें।",
+      ],
+      faqs: [
+        {
+          question: "Left Shift (<< 1) क्या करता है?",
+          answer: "1 बिट बाईं ओर शिफ्ट करने से संख्या 2 से गुणा हो जाती है।",
+        },
+        {
+          question: "& और ^ (XOR) में क्या अंतर है?",
+          answer: "दोनों बिट 1 होने पर & 1 देता है; दोनों बिट अलग होने पर ^ 1 देता है।",
+        },
+      ],
+    },
+  },
+  "speech-timer-calculator": {
+    en: {
+      title: "How to Estimate Seminar & Speech Duration",
+      steps: [
+        "Paste your presentation, viva, or elocution script into the text box.",
+        "Check your speaking time at Slow (110 WPM), Normal (135 WPM), and Fast (160 WPM) speeds.",
+        "Use the Estimated PPT Slides count to plan your deck pacing.",
+      ],
+      faqs: [
+        {
+          question: "What is the ideal speaking speed for college seminars?",
+          answer:
+            "Around 125 to 140 words per minute (Normal) is clear and easy for examiners to follow.",
+        },
+        {
+          question: "Is my script saved or uploaded anywhere?",
+          answer: "No, all word counting runs locally inside your browser.",
+        },
+      ],
+    },
+    gu: {
+      title: "સેમિનાર અને સ્પીચનો સમય કેવી રીતે ગણવો",
+      steps: [
+        "તમારી સ્પીચ કે વાઇવા સ્ક્રિપ્ટ ટેક્સ્ટ બોક્સમાં પેસ્ટ કરો.",
+        "Slow, Normal અને Fast સ્પીડ મુજબ બોલવાનો સમય જુઓ.",
+        "અંદાજિત PPT સ્લાઇડ્સની સંખ્યા તપાસો.",
+      ],
+      faqs: [
+        {
+          question: "સેમિનાર માટે યોગ્ય સ્પીડ કેટલી ગણાય?",
+          answer: "મિનિટે 125 થી 140 શબ્દો (Normal) સૌથી સ્પષ્ટ ગણાય છે.",
+        },
+        {
+          question: "શું મારી સ્ક્રિપ્ટ ક્યાંય સેવ થાય છે?",
+          answer: "ના, બધું જ તમારા બ્રાઉઝરમાં લોકલી થાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "सेमिनार और स्पीच का समय कैसे निकालें",
+      steps: [
+        "अपनी सेमिनार या वाइवा स्क्रिप्ट बॉक्स में पेस्ट करें।",
+        "Slow, Normal और Fast गति के अनुसार बोलने का समय देखें।",
+        "अनुमानित PPT स्लाइड्स की संख्या जांचें।",
+      ],
+      faqs: [
+        {
+          question: "सेमिनार के लिए सही बोलने की गति क्या है?",
+          answer: "लगभग 125 से 140 शब्द प्रति मिनट (Normal) सबसे स्पष्ट मानी जाती है।",
+        },
+        {
+          question: "क्या मेरी स्क्रिप्ट कहीं अपलोड होती है?",
+          answer: "नहीं, सब कुछ आपके ब्राउज़र में लोकली चलता है।",
+        },
+      ],
+    },
+  },
+  "stipend-calculator": {
+    en: {
+      title: "How to Calculate Internship Stipend & Hourly Rate",
+      steps: [
+        "Enter your Monthly Stipend (₹), Working Days per month, and Hours per day.",
+        "Select the internship duration (3, 6, or 12 months).",
+        "View your Total Earnings, Daily Rate, and Hourly Rate immediately.",
+      ],
+      faqs: [
+        {
+          question: "Is internship stipend taxable in India?",
+          answer:
+            "Generally, stipends treated as scholarship for education are exempt, while salary-like stipends are taxed only if total annual income exceeds the basic exemption limit.",
+        },
+        {
+          question: "How many working days are in a typical 5-day week?",
+          answer: "Around 21 to 22 working days per month.",
+        },
+      ],
+    },
+    gu: {
+      title: "ઇન્ટર્નશિપ સ્ટાઇપેન્ડ અને કલાક દીઠ દર કેવી રીતે ગણવો",
+      steps: [
+        "તમારું માસિક સ્ટાઇપેન્ડ (₹), મહિનાના કામકાજના દિવસો અને કલાક નાખો.",
+        "ઇન્ટર્નશિપનો સમયગાળો (3, 6, કે 12 મહિના) પસંદ કરો.",
+        "તરત જ કુલ કમાણી, Daily Rate અને Hourly Rate જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "5-દિવસના અઠવાડિયામાં મહિને કેટલા કામકાજના દિવસો ગણાય?",
+          answer: "આશરે 21 થી 22 દિવસ.",
+        },
+        {
+          question: "શું આ પાર્ટ-ટાઇમ જોબ માટે પણ ચાલે?",
+          answer: "હા, કલાક અને દિવસો બદલીને પાર્ટ-ટાઇમ આવક ગણી શકાય.",
+        },
+      ],
+    },
+    hi: {
+      title: "इंटर्नशिप स्टाइपेंड और प्रति घंटा दर कैसे गिनें",
+      steps: [
+        "अपना मासिक स्टाइपेंड (₹), महीने के कार्यदिवस और प्रतिदिन घंटे दर्ज करें।",
+        "इंटर्नशिप की अवधि (3, 6, या 12 माह) चुनें।",
+        "तुरंत कुल कमाई, दैनिक दर और प्रति घंटा दर देखें।",
+      ],
+      faqs: [
+        {
+          question: "5-दिन के सप्ताह में महीने में कितने कार्यदिवस होते हैं?",
+          answer: "लगभग 21 से 22 दिन।",
+        },
+        {
+          question: "क्या यह पार्ट-टाइम जॉब के लिए भी उपयोगी है?",
+          answer: "हाँ, घंटे और दिन बदलकर पार्ट-टाइम कमाई भी गिन सकते हैं।",
+        },
+      ],
+    },
+  },
+  "password-strength": {
+    en: {
+      title: "How to Check Exam Portal Password Strength",
+      steps: [
+        "Type a password you plan to use for an exam or college portal.",
+        "Verify all 6 security rules (Length, Uppercase, Lowercase, Number, Symbol, No weak patterns).",
+        "Need a fresh password? Try our Exam Portal Password Generator.",
+      ],
+      faqs: [
+        {
+          question: "Is my typed password sent over the internet?",
+          answer:
+            "Never. All checks run 100% locally in your browser with zero network requests.",
+        },
+        {
+          question: "What password length is recommended for exam portals?",
+          answer: "10 to 14 characters with mixed symbols and numbers is ideal.",
+        },
+      ],
+    },
+    gu: {
+      title: "પરીક્ષા પોર્ટલ પાસવર્ડ સ્ટ્રેન્થ કેવી રીતે તપાસવી",
+      steps: [
+        "તમારો પાસવર્ડ બોક્સમાં લખો.",
+        "બધા 6 સુરક્ષા નિયમો (લંબાઈ, Uppercase, Lowercase, નંબર, સિમ્બોલ) ચેક કરો.",
+        "નવો પાસવર્ડ બનાવવા અમારો Password Generator વાપરો.",
+      ],
+      faqs: [
+        {
+          question: "શું મારો પાસવર્ડ ઇન્ટરનેટ પર મોકલાય છે?",
+          answer: "ક્યારેય નહીં, બધું જ 100% ઓફલાઇન તમારા બ્રાઉઝરમાં ચેક થાય છે.",
+        },
+        {
+          question: "કેટલા અક્ષરનો પાસવર્ડ શ્રેષ્ઠ ગણાય?",
+          answer: "10 થી 14 અક્ષરો શ્રેષ્ઠ ગણાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "परीक्षा पोर्टल पासवर्ड की मजबूती कैसे जांचें",
+      steps: [
+        "अपना पासवर्ड बॉक्स में टाइप करें।",
+        "सभी 6 सुरक्षा नियम (लंबाई, Uppercase, Lowercase, अंक, चिह्न) जांचें।",
+        "नया पासवर्ड बनाने के लिए हमारा Password Generator उपयोग करें।",
+      ],
+      faqs: [
+        {
+          question: "क्या मेरा पासवर्ड इंटरनेट पर भेजा जाता है?",
+          answer: "बिल्कुल नहीं, सभी जांच 100% लोकली आपके ब्राउज़र में होती हैं।",
+        },
+        {
+          question: "कितने अक्षरों का पासवर्ड सुरक्षित माना जाता है?",
+          answer: "10 से 14 अक्षरों का मिश्रित पासवर्ड सबसे बेहतर है।",
+        },
+      ],
+    },
+  },
 };

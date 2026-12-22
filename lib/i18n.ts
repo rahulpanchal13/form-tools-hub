@@ -659,6 +659,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Compare old vs new scores for % increase or decrease",
         desc: "Calculate exact percentage increase or decrease between two test scores or values.",
       },
+      "bitwise-calculator": {
+        title: "Bitwise Operator Calc",
+        hint: "Compute AND (&), OR (|), XOR (^) & bit shifts in Binary",
+        desc: "Compute Bitwise AND, OR, XOR, Left Shift, and Right Shift in Binary & Decimal.",
+      },
+      "speech-timer-calculator": {
+        title: "Seminar & Speech Timer",
+        hint: "Calculate speaking minutes & slides from your script",
+        desc: "Estimate exact speaking duration (Slow/Normal/Fast) and slide count from your script.",
+      },
+      "stipend-calculator": {
+        title: "Internship Stipend Calc",
+        hint: "Daily, hourly & 6-month total earnings from stipend",
+        desc: "Calculate daily rate, hourly pay, and total 3/6/12-month earnings from your stipend.",
+      },
+      "password-strength": {
+        title: "Password Strength Checker",
+        hint: "Check exam portal password rules 100% offline",
+        desc: "Verify password strength against OJAS, SSC, UPSC & NTA security rules offline.",
+      },
     },
   },
   gu: {
@@ -1267,6 +1287,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "જૂના અને નવા સ્કોર વચ્ચે કેટલા % વધારો-ઘટાડો થયો તે ગણો",
         desc: "બે પરીક્ષા સ્કોર કે કિંમત વચ્ચેનો ચોક્કસ % વધારો કે ઘટાડો ગણો.",
       },
+      "bitwise-calculator": {
+        title: "બિટવાઇઝ ઓપરેટર કેલ્ક્યુલેટર",
+        hint: "C/C++/Java માટે AND (&), OR (|), XOR (^), << અને >> ગણો",
+        desc: "બે સંખ્યાના Bitwise AND, OR, XOR અને Shift Binary + Decimal માં જુઓ.",
+      },
+      "speech-timer-calculator": {
+        title: "સેમિનાર અને સ્પીચ ટાઇમર",
+        hint: "સ્પીચ સ્ક્રિપ્ટ પરથી બોલવાનો સમય અને PPT સ્લાઇડ ગણો",
+        desc: "તમારી સેમિનાર કે વાઇવા સ્ક્રિપ્ટ પરથી Slow, Normal અને Fast સમય ગણો.",
+      },
+      "stipend-calculator": {
+        title: "ઇન્ટર્નશિપ સ્ટાઇપેન્ડ કેલ્ક્યુલેટર",
+        hint: "માસિક સ્ટાઇપેન્ડ પરથી રોજ, કલાક અને 6 મહિનાની આવક ગણો",
+        desc: "ઇન્ટર્નશિપ કે પાર્ટ-ટાઇમ જોબનો Daily, Hourly અને કુલ પગાર ગણો.",
+      },
+      "password-strength": {
+        title: "પાસવર્ડ સ્ટ્રેન્થ ચેકર",
+        hint: "પરીક્ષા પોર્ટલ માટે પાસવર્ડ મજબૂત છે કે નહીં તે ઓફલાઇન તપાસો",
+        desc: "OJAS, SSC, UPSC અને NTA નિયમો મુજબ પાસવર્ડ સુરક્ષા ઓફલાઇન તપાસો.",
+      },
     },
   },
   hi: {
@@ -1874,6 +1914,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "अंक सुधार (% बदलाव) कैलकुलेटर",
         hint: "पुराने बनाम नए स्कोर में कितने % बढ़त/गिरावट हुई, गिनें",
         desc: "दो परीक्षा स्कोर या मानों के बीच सटीक % वृद्धि या कमी निकालें।",
+      },
+      "bitwise-calculator": {
+        title: "बिटवाइज ऑपरेटर कैलकुलेटर",
+        hint: "C/C++/Java के लिए AND (&), OR (|), XOR (^), << व >> गिनें",
+        desc: "दो संख्याओं का Bitwise AND, OR, XOR और Shift बाइनरी व डेसिमल में देखें।",
+      },
+      "speech-timer-calculator": {
+        title: "सेमिनार और स्पीच टाइमर",
+        hint: "स्पीच स्क्रिप्ट से बोलने का समय और स्लाइड्स गिनें",
+        desc: "अपनी सेमिनार या वाइवा स्क्रिप्ट से Slow, Normal और Fast बोलने का समय निकालें।",
+      },
+      "stipend-calculator": {
+        title: "इंटर्नशिप स्टाइपेंड कैलकुलेटर",
+        hint: "मासिक स्टाइपेंड से दैनिक, प्रति घंटा व 6 माह की कमाई गिनें",
+        desc: "इंटर्नशिप या पार्ट-टाइम काम से Daily, Hourly और कुल कमाई निकालें।",
+      },
+      "password-strength": {
+        title: "पासवर्ड स्ट्रेंथ चेकर",
+        hint: "परीक्षा पोर्टल पासवर्ड कितना मजबूत है, ऑफलाइन जांचें",
+        desc: "OJAS, SSC, UPSC और NTA नियमों के अनुसार पासवर्ड सुरक्षा ऑफलाइन जांचें।",
       },
     },
   },
