@@ -889,4 +889,44 @@ export const TOOLS: ToolMeta[] = [
     badge: "Web Lab",
     category: "Calculators",
   },
+  {
+    id: "gpa-scale-converter",
+    href: "/tools/gpa-scale-converter",
+    title: "10-Pt CGPA to 4.0 US GPA",
+    gujaratiHint: "USA, Canada & Germany admission mate CGPA ↔ 4.0 GPA convert karo",
+    description:
+      "Estimate 4.0 US GPA and German Bavarian Grade from Indian 10-Point CGPA or %.",
+    badge: "Abroad",
+    category: "Calculators",
+  },
+  {
+    id: "vector-calculator",
+    href: "/tools/vector-calculator",
+    title: "3D Vector (Dot & Cross)",
+    gujaratiHint: "Physics & Mechanics mate A·B, A×B, Magnitude & Angle θ gano",
+    description:
+      "Compute Dot Product, Cross Product, Magnitudes, and Angle between two 3D vectors.",
+    badge: "Physics",
+    category: "Calculators",
+  },
+  {
+    id: "text-diff",
+    href: "/tools/text-diff",
+    title: "Text & Code Diff Checker",
+    gujaratiHint: "Essay ke coding na 2 versions compare kari changes check karo",
+    description:
+      "Compare two texts or code snippets line-by-line and highlight added/removed lines.",
+    badge: "Compare",
+    category: "PDF & Docs",
+  },
+  {
+    id: "base64-encoder",
+    href: "/tools/base64-encoder",
+    title: "Base64 Encoder & Decoder",
+    gujaratiHint: "CS & Web lab mate UTF-8 Text ↔ Base64 encode/decode karo",
+    description:
+      "Encode UTF-8 text to Base64 or decode Base64 strings back to text locally.",
+    badge: "CS / IT",
+    category: "Calculators",
+  },
 ];

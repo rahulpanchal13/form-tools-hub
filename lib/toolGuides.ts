@@ -5433,4 +5433,232 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "gpa-scale-converter": {
+    en: {
+      title: "How to Convert 10-Point CGPA to 4.0 US & German GPA",
+      steps: [
+        "Select 10-Point CGPA or Percentage (%) as your input.",
+        "Enter your overall university score.",
+        "View your estimated 4.0 US GPA and German Modified Bavarian Grade.",
+      ],
+      faqs: [
+        {
+          question: "What is a good German grade on the 1.0–4.0 scale?",
+          answer:
+            "In Germany, 1.0 is the highest grade and 4.0 is the minimum passing grade; anything below 2.0 is considered very good.",
+        },
+        {
+          question: "Do US universities require official WES evaluation?",
+          answer:
+            "Many US/Canadian universities accept self-reported 10-point CGPA or request an official WES evaluation during admission.",
+        },
+      ],
+    },
+    gu: {
+      title: "10-પોઇન્ટ CGPA ને 4.0 US અને જર્મન GPA માં કેવી રીતે બદલવો",
+      steps: [
+        "10-Point CGPA અથવા Percentage (%) પસંદ કરો.",
+        "તમારો કુલ યુનિવર્સિટી સ્કોર નાખો.",
+        "તરત જ અંદાજિત 4.0 US GPA અને German Grade જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "જર્મનીમાં 1.0–4.0 સ્કેલ પર સારો ગ્રેડ કયો ગણાય?",
+          answer: "જર્મનીમાં 1.0 શ્રેષ્ઠ અને 4.0 પાસિંગ ગ્રેડ છે; 2.0 થી ઓછો ગ્રેડ ખૂબ સારો ગણાય છે.",
+        },
+        {
+          question: "શું US યુનિવર્સિટીમાં WES જરૂરી હોય છે?",
+          answer: "ઘણી યુનિવર્સિટી સેલ્ફ-રિપોર્ટેડ CGPA સ્વીકારે છે અથવા WES માંગે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "10-पॉइंट CGPA को 4.0 US और जर्मन GPA में कैसे बदलें",
+      steps: [
+        "10-Point CGPA या Percentage (%) चुनें।",
+        "अपना कुल यूनिवर्सिटी स्कोर दर्ज करें।",
+        "तुरंत अनुमानित 4.0 US GPA और German Grade देखें।",
+      ],
+      faqs: [
+        {
+          question: "जर्मनी में 1.0–4.0 स्केल पर अच्छा ग्रेड क्या है?",
+          answer: "जर्मनी में 1.0 सर्वोच्च और 4.0 पासिंग ग्रेड है; 2.0 से कम बहुत अच्छा माना जाता है।",
+        },
+        {
+          question: "क्या US यूनिवर्सिटी में WES जरूरी होता है?",
+          answer: "कई यूनिवर्सिटी सेल्फ-रिपोर्टेड CGPA स्वीकार करती हैं या WES मांगती हैं।",
+        },
+      ],
+    },
+  },
+  "vector-calculator": {
+    en: {
+      title: "How to Calculate Dot Product, Cross Product & Angle",
+      steps: [
+        "Enter the i, j, k components of Vector A and Vector B.",
+        "Instantly view Dot Product (scalar) and Cross Product (vector).",
+        "Check Magnitudes |A|, |B| and Angle θ between the two vectors.",
+      ],
+      faqs: [
+        {
+          question: "When are two vectors perpendicular?",
+          answer:
+            "When their Dot Product (A · B) equals 0, the angle between them is 90°.",
+        },
+        {
+          question: "Can I use this for 2D vectors?",
+          answer: "Yes, simply leave the third (k) component as 0.",
+        },
+      ],
+    },
+    gu: {
+      title: "3D વેક્ટરનો Dot Product, Cross Product અને Angle કેવી રીતે ગણવો",
+      steps: [
+        "વેક્ટર A અને વેક્ટર B ના i, j, k ઘટકો નાખો.",
+        "તરત જ Dot Product (A·B) અને Cross Product (A×B) જુઓ.",
+        "નીચે |A|, |B| અને ખૂણો θ તપાસો.",
+      ],
+      faqs: [
+        {
+          question: "બે વેક્ટર લંબ (Perpendicular) ક્યારે હોય?",
+          answer: "જ્યારે તેમનો Dot Product (A · B) = 0 થાય ત્યારે ખૂણો 90° હોય છે.",
+        },
+        {
+          question: "શું 2D વેક્ટર માટે વાપરી શકાય?",
+          answer: "હા, ત્રીજો ઘટક (k) 0 રાખો.",
+        },
+      ],
+    },
+    hi: {
+      title: "3D वेक्टर का Dot Product, Cross Product और Angle कैसे निकालें",
+      steps: [
+        "वेक्टर A और वेक्टर B के i, j, k घटक दर्ज करें।",
+        "तुरंत Dot Product (A·B) और Cross Product (A×B) देखें।",
+        "परिमाण |A|, |B| और कोण θ जांचें।",
+      ],
+      faqs: [
+        {
+          question: "दो वेक्टर लंबवत (Perpendicular) कब होते हैं?",
+          answer: "जब उनका Dot Product (A · B) = 0 हो, तब कोण 90° होता है।",
+        },
+        {
+          question: "क्या इसे 2D वेक्टर के लिए उपयोग कर सकते हैं?",
+          answer: "हाँ, तीसरा घटक (k) 0 रखें।",
+        },
+      ],
+    },
+  },
+  "text-diff": {
+    en: {
+      title: "How to Compare Two Texts or Code Snippets",
+      steps: [
+        "Paste the Original version on the left and the Modified version on the right.",
+        "View line-by-line differences highlighted in green (+) and red (−).",
+        "Check the summary badges for exact Same, Added, and Removed line counts.",
+      ],
+      faqs: [
+        {
+          question: "Is my code or essay uploaded to a server?",
+          answer: "No, comparison runs 100% locally inside your browser.",
+        },
+        {
+          question: "Can I compare JSON, SQL, or Java/Python code?",
+          answer: "Yes, any plain text or programming code works cleanly.",
+        },
+      ],
+    },
+    gu: {
+      title: "બે ટેક્સ્ટ કે કોડની સરખામણી કેવી રીતે કરવી",
+      steps: [
+        "ડાબી બાજુ Original અને જમણી બાજુ Modified ટેક્સ્ટ પેસ્ટ કરો.",
+        "લીલા (+) અને લાલ (−) રંગમાં લાઇન-બાય-લાઇન ફેરફારો જુઓ.",
+        "ઉપર Same, Added અને Removed લાઇનની સંખ્યા જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "શું મારો કોડ કે નિબંધ સર્વર પર જાય છે?",
+          answer: "ના, સરખામણી 100% તમારા બ્રાઉઝરમાં જ થાય છે.",
+        },
+        {
+          question: "શું JSON, SQL કે Python કોડ સરખાવી શકાય?",
+          answer: "હા, કોઈ પણ ટેક્સ્ટ કે કોડ સરખાવી શકાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "दो टेक्स्ट या कोड की तुलना कैसे करें",
+      steps: [
+        "बाईं ओर Original और दाईं ओर Modified टेक्स्ट पेस्ट करें।",
+        "हरे (+) और लाल (−) रंग में लाइन-दर-लाइन अंतर देखें।",
+        "ऊपर Same, Added और Removed लाइनों की संख्या देखें।",
+      ],
+      faqs: [
+        {
+          question: "क्या मेरा कोड या निबंध सर्वर पर जाता है?",
+          answer: "नहीं, तुलना 100% आपके ब्राउज़र में लोकली होती है।",
+        },
+        {
+          question: "क्या JSON, SQL या Python कोड की तुलना कर सकते हैं?",
+          answer: "हाँ, किसी भी प्लेन टेक्स्ट या कोड की तुलना की जा सकती है।",
+        },
+      ],
+    },
+  },
+  "base64-encoder": {
+    en: {
+      title: "How to Encode & Decode Base64 Strings",
+      steps: [
+        "Paste plain text or a Base64-encoded string into the editor.",
+        "Click Encode to Base64 or Decode from Base64.",
+        "Click Copy to paste the result into your code or API request.",
+      ],
+      faqs: [
+        {
+          question: "Does this support Unicode / Gujarati / Hindi text?",
+          answer:
+            "Yes, it uses UTF-8 TextEncoder and TextDecoder so all Unicode characters encode and decode safely.",
+        },
+        {
+          question: "Is my data sent anywhere?",
+          answer: "No, encoding and decoding run 100% locally in your browser.",
+        },
+      ],
+    },
+    gu: {
+      title: "Base64 Encode અને Decode કેવી રીતે કરવું",
+      steps: [
+        "એડિટરમાં સાદો ટેક્સ્ટ અથવા Base64 સ્ટ્રિંગ પેસ્ટ કરો.",
+        "Encode to Base64 કે Decode from Base64 દબાવો.",
+        "Copy દબાવીને તમારા કોડમાં વાપરો.",
+      ],
+      faqs: [
+        {
+          question: "શું આ ગુજરાતી કે હિન્દી ટેક્સ્ટ સપોર્ટ કરે છે?",
+          answer: "હા, UTF-8 સપોર્ટ હોવાથી બધા યુનિકોડ અક્ષરો સલામત રીતે કન્વર્ટ થાય છે.",
+        },
+        {
+          question: "શું મારો ડેટા સર્વર પર જાય છે?",
+          answer: "ના, બધું જ તમારા બ્રાઉઝરમાં લોકલી થાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "Base64 Encode और Decode कैसे करें",
+      steps: [
+        "एडिटर में सादा टेक्स्ट या Base64 स्ट्रिंग पेस्ट करें।",
+        "Encode to Base64 या Decode from Base64 दबाएं।",
+        "Copy दबाकर अपने कोड में पेस्ट करें।",
+      ],
+      faqs: [
+        {
+          question: "क्या यह हिंदी या गुजराती टेक्स्ट सपोर्ट करता है?",
+          answer: "हाँ, UTF-8 सपोर्ट के कारण सभी यूनिकोड अक्षर सही से बदलते हैं।",
+        },
+        {
+          question: "क्या मेरा डेटा कहीं भेजा जाता है?",
+          answer: "नहीं, यह 100% आपके ब्राउज़र में लोकली चलता है।",
+        },
+      ],
+    },
+  },
 };

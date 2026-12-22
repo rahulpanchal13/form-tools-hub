@@ -569,6 +569,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Encode/decode URL strings & generate clean URL slugs",
         desc: "Encode/decode URL strings and convert titles into clean URL slugs locally.",
       },
+      "gpa-scale-converter": {
+        title: "10-Pt CGPA to 4.0 US GPA",
+        hint: "Convert 10-point CGPA or % to 4.0 US & German GPA",
+        desc: "Estimate 4.0 US GPA and German Bavarian Grade from Indian 10-Point CGPA or %.",
+      },
+      "vector-calculator": {
+        title: "3D Vector (Dot & Cross)",
+        hint: "Compute Dot Product, Cross Product, |A|, |B| & Angle θ",
+        desc: "Compute Dot Product, Cross Product, Magnitudes, and Angle between two 3D vectors.",
+      },
+      "text-diff": {
+        title: "Text & Code Diff Checker",
+        hint: "Compare 2 versions of text or code line-by-line",
+        desc: "Compare two texts or code snippets line-by-line and highlight added/removed lines.",
+      },
+      "base64-encoder": {
+        title: "Base64 Encoder & Decoder",
+        hint: "Encode UTF-8 text to Base64 & decode Base64 locally",
+        desc: "Encode UTF-8 text to Base64 or decode Base64 strings back to text locally.",
+      },
     },
   },
   gu: {
@@ -1087,6 +1107,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "વેબ લેબ માટે URL Encode/Decode અને SEO Slug બનાવો",
         desc: "URL ક્વેરી સ્ટ્રિંગ Encode/Decode કરો અને ટાઇટલમાંથી ક્લીન URL Slug બનાવો.",
       },
+      "gpa-scale-converter": {
+        title: "10-Pt CGPA થી 4.0 US GPA",
+        hint: "USA, Canada અને Germany માટે CGPA ↔ 4.0 GPA કન્વર્ટ કરો",
+        desc: "ભારતીય 10-પોઇન્ટ CGPA કે % માંથી 4.0 US GPA અને German Grade ગણો.",
+      },
+      "vector-calculator": {
+        title: "3D વેક્ટર (Dot અને Cross)",
+        hint: "ફિઝિક્સ અને મિકેનિક્સ માટે A·B, A×B અને Angle θ ગણો",
+        desc: "બે 3D વેક્ટરના Dot Product, Cross Product અને ખૂણો θ તરત ગણો.",
+      },
+      "text-diff": {
+        title: "ટેક્સ્ટ અને કોડ કમ્પેર (Diff)",
+        hint: "નિબંધ કે કોડના 2 વર્ઝન સરખાવી ફેરફારો જુઓ",
+        desc: "બે ટેક્સ્ટ કે કોડને લાઇન-બાય-લાઇન સરખાવી ઉમેરેલી કે હટાવેલી લાઇનો જુઓ.",
+      },
+      "base64-encoder": {
+        title: "Base64 એન્કોડર અને ડિકોડર",
+        hint: "CS અને વેબ લેબ માટે Text ↔ Base64 કન્વર્ટ કરો",
+        desc: "UTF-8 ટેક્સ્ટને Base64 માં અને Base64 ને પાછું ટેક્સ્ટમાં બ્રાઉઝરમાં ફેરવો.",
+      },
     },
   },
   hi: {
@@ -1604,6 +1644,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "URL एनकोडर और स्लग मेकर",
         hint: "वेब लैब के लिए URL Encode/Decode और SEO Slug बनाएं",
         desc: "URL क्वेरी स्ट्रिंग Encode/Decode करें और टाइटल से साफ URL Slug बनाएं।",
+      },
+      "gpa-scale-converter": {
+        title: "10-Pt CGPA से 4.0 US GPA",
+        hint: "USA, Canada और Germany के लिए CGPA ↔ 4.0 GPA बदलें",
+        desc: "भारतीय 10-पॉइंट CGPA या % से 4.0 US GPA और German Grade निकालें।",
+      },
+      "vector-calculator": {
+        title: "3D वेक्टर (Dot और Cross)",
+        hint: "फिजिक्स और मैकेनिक्स के लिए A·B, A×B और Angle θ गिनें",
+        desc: "दो 3D वेक्टर का Dot Product, Cross Product और कोण θ तुरंत निकालें।",
+      },
+      "text-diff": {
+        title: "टेक्स्ट और कोड कम्पेयर (Diff)",
+        hint: "निबंध या कोड के 2 वर्जन तुलना कर बदलाव देखें",
+        desc: "दो टेक्स्ट या कोड की लाइन-दर-लाइन तुलना करके जुड़े/हटे हिस्से देखें।",
+      },
+      "base64-encoder": {
+        title: "Base64 एनकोडर और डिकोडर",
+        hint: "CS और वेब लैब के लिए Text ↔ Base64 बदलें",
+        desc: "UTF-8 टेक्स्ट को Base64 में और Base64 को वापस टेक्स्ट में बदलें।",
       },
     },
   },
