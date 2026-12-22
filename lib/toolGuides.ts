@@ -2544,4 +2544,252 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "omr-grader": {
+    en: {
+      title: "How to Use the Online MCQ OMR Sheet Checker",
+      steps: [
+        "Select your exam marking scheme (NEET +4/-1, SSC +2/-0.5, GPSC +1/-0.25) and set total questions.",
+        "Tap A/B/C/D circles for your marked answers and select the official Answer Key on the right.",
+        "Instantly view your Final Score, Correct/Wrong count, and Accuracy %.",
+      ],
+      faqs: [
+        {
+          question: "Does it support negative marking?",
+          answer:
+            "Yes, you can choose presets or enter any custom positive and negative marking values.",
+        },
+        {
+          question: "Can I unmark a bubble if I clicked by mistake?",
+          answer:
+            "Yes, simply tap the selected A/B/C/D circle again to clear your response.",
+        },
+      ],
+    },
+    gu: {
+      title: "ઓનલાઈન MCQ OMR શીટ ચેકર કેવી રીતે વાપરવું",
+      steps: [
+        "તમારી પરીક્ષાની માર્કિંગ સ્કીમ (NEET +4/-1, SSC +2/-0.5, GPSC +1/-0.25) પસંદ કરો.",
+        "તમારા જવાબ માટે A/B/C/D ગોળ દબાવો અને જમણી બાજુ Answer Key પસંદ કરો.",
+        "તરત જ ફાઇનલ સ્કોર, સાચા/ખોટા જવાબ અને ચોકસાઈ (Accuracy %) જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "શું તેમાં નેગેટિવ માર્કિંગ ગણાય છે?",
+          answer:
+            "હા, પ્રીસેટ્સ ઉપરાંત તમે કોઈ પણ કસ્ટમ પ્લસ/માઇનસ માર્ક્સ નાખી શકો છો.",
+        },
+        {
+          question: "ભૂલથી ક્લિક થયેલ બબલ કેવી રીતે હટાવવું?",
+          answer:
+            "ફરીથી તે જ A/B/C/D બટન પર ક્લિક કરવાથી જવાબ ક્લિયર થઈ જશે.",
+        },
+      ],
+    },
+    hi: {
+      title: "ऑनलाइन MCQ OMR शीट चेकर का उपयोग कैसे करें",
+      steps: [
+        "अपनी परीक्षा की मार्किंग स्कीम (NEET +4/-1, SSC +2/-0.5, GPSC +1/-0.25) चुनें।",
+        "अपने उत्तर के लिए A/B/C/D चुनें और दाईं ओर आधिकारिक Answer Key भरें।",
+        "तुरंत फाइनल स्कोर, सही/गलत संख्या और सटीकता (Accuracy %) देखें।",
+      ],
+      faqs: [
+        {
+          question: "क्या इसमें नेगेटिव मार्किंग शामिल है?",
+          answer:
+            "हाँ, प्रीसेट के अलावा आप कोई भी कस्टम पॉजिटिव और नेगेटिव अंक दर्ज कर सकते हैं।",
+        },
+        {
+          question: "गलती से चुना गया विकल्प कैसे हटाएं?",
+          answer:
+            "उसी A/B/C/D गोले पर दोबारा टैप करने से जवाब हट जाता है।",
+        },
+      ],
+    },
+  },
+  "merit-calculator": {
+    en: {
+      title: "How to Calculate Combined Board + Entrance Merit Score",
+      steps: [
+        "Enter your 12th Board theory marks (e.g. PCM/PCB out of 300) and total marks.",
+        "Enter your Entrance Exam score (e.g. GUJCET out of 120) and total marks.",
+        "Pick the weightage ratio (50% : 50% or 60% : 40%) to view your combined merit score.",
+      ],
+      faqs: [
+        {
+          question: "What weightage does ACPC Gujarat use for GUJCET + Board?",
+          answer:
+            "ACPC commonly uses a 50% Board Theory + 50% GUJCET percentile/marks weightage formula (check the latest official brochure for your year).",
+        },
+        {
+          question: "Can I use this for other state CET exams?",
+          answer:
+            "Yes, you can enter any Board total and Entrance total with 50:50, 60:40, or 40:60 weightage.",
+        },
+      ],
+    },
+    gu: {
+      title: "બોર્ડ + એન્ટ્રન્સ મેરિટ સ્કોર કેવી રીતે ગણવો",
+      steps: [
+        "ધોરણ 12 બોર્ડના થિયરી માર્ક્સ અને કુલ માર્ક્સ નાખો.",
+        "GUJCET કે અન્ય એન્ટ્રન્સ પરીક્ષાના માર્ક્સ નાખો.",
+        "50%:50% કે 60%:40% વેઇટેજ પસંદ કરી કુલ મેરિટ સ્કોર જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "શું આ ACPC ગુજરાત મેરિટ માટે ઉપયોગી છે?",
+          answer:
+            "હા, બોર્ડ અને GUJCET ના 50-50% વેઇટેજ મુજબ અંદાજિત મેરિટ સ્કોર ગણી શકાય છે.",
+        },
+        {
+          question: "શું અન્ય રાજ્યની CET પરીક્ષા માટે પણ ચાલે?",
+          answer:
+            "હા, કોઈ પણ બોર્ડ અને એન્ટ્રન્સ કુલ માર્ક્સ નાખીને ગણતરી કરી શકાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "बोर्ड + एंट्रेंस मेरिट स्कोर कैसे निकालें",
+      steps: [
+        "12वीं बोर्ड के थ्योरी अंक और कुल अंक दर्ज करें।",
+        "GUJCET या अन्य एंट्रेंस परीक्षा के अंक डालें।",
+        "50%:50% या 60%:40% वेटेज चुनकर अपना संयुक्त मेरिट स्कोर देखें।",
+      ],
+      faqs: [
+        {
+          question: "क्या यह ACPC गुजरात मेरिट के लिए उपयोगी है?",
+          answer:
+            "हाँ, बोर्ड और GUJCET के 50-50% वेटेज से अनुमानित मेरिट स्कोर निकाला जा सकता है।",
+        },
+        {
+          question: "क्या अन्य राज्य की CET परीक्षाओं के लिए भी काम करता है?",
+          answer:
+            "हाँ, किसी भी बोर्ड और एंट्रेंस के कुल अंकों के साथ इसका उपयोग किया जा सकता है।",
+        },
+      ],
+    },
+  },
+  "pdf-to-text": {
+    en: {
+      title: "How to Extract and Copy Text from a PDF",
+      steps: [
+        "Upload any text-based PDF (syllabus, lecture notes, e-book, or assignment).",
+        "Wait 1–2 seconds while your browser extracts text from every page locally.",
+        "Click Copy All Text or Download .TXT to save your notes.",
+      ],
+      faqs: [
+        {
+          question: "Does this work on scanned image PDFs?",
+          answer:
+            "This tool extracts selectable text layers from digital PDFs. If a PDF is purely a camera photo without text, it will appear blank.",
+        },
+        {
+          question: "Are my PDF files uploaded anywhere?",
+          answer:
+            "No, extraction runs 100% inside your own browser with zero server uploads.",
+        },
+      ],
+    },
+    gu: {
+      title: "PDF માંથી ટેક્સ્ટ કેવી રીતે કાઢવો અને કોપી કરવો",
+      steps: [
+        "તમારી PDF ફાઇલ (સિલેબસ, નોટ્સ, ઈ-બુક) અપલોડ કરો.",
+        "તમારું બ્રાઉઝર લોકલી બધા પેજનો ટેક્સ્ટ કાઢી આપશે.",
+        "Copy All Text અથવા Download .TXT દબાવીને સેવ કરો.",
+      ],
+      faqs: [
+        {
+          question: "શું મારી PDF સર્વર પર અપલોડ થાય છે?",
+          answer:
+            "ના, 100% ટેક્સ્ટ એક્સટ્રેક્શન તમારા બ્રાઉઝરમાં જ થાય છે.",
+        },
+        {
+          question: "જો PDF માત્ર ફોટાથી બનેલી હોય તો?",
+          answer:
+            "આ ટૂલ ડિજિટલ PDF માંથી સિલેક્ટેબલ ટેક્સ્ટ કાઢે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "PDF से टेक्स्ट कैसे निकालें और कॉपी करें",
+      steps: [
+        "अपनी PDF फाइल (सिलेबस, नोट्स, ई-बुक) अपलोड करें।",
+        "आपका ब्राउज़र लोकली सभी पेज से टेक्स्ट निकाल लेगा।",
+        "Copy All Text या Download .TXT पर क्लिक करके सेव करें।",
+      ],
+      faqs: [
+        {
+          question: "क्या मेरी PDF फाइल सर्वर पर जाती है?",
+          answer:
+            "नहीं, सारा काम आपके ब्राउज़र में ही लोकली होता है।",
+        },
+        {
+          question: "अगर PDF केवल कैमरा फोटो से बनी हो तो?",
+          answer:
+            "यह टूल डिजिटल PDF से सेलेक्टेबल टेक्स्ट लेयर निकालता है।",
+        },
+      ],
+    },
+  },
+  "unit-converter": {
+    en: {
+      title: "How to Use the Science & Engineering Unit Converter",
+      steps: [
+        "Select a measurement category (Length, Mass, Temperature, Data, Area, or Speed).",
+        "Enter your value and choose the From and To units.",
+        "View the instant converted value or tap Swap to reverse units.",
+      ],
+      faqs: [
+        {
+          question: "Does Data converter use 1024 binary units?",
+          answer:
+            "Yes, 1 KB = 1024 Bytes, 1 MB = 1024 KB, and 1 GB = 1024 MB.",
+        },
+        {
+          question: "Can I convert Celsius to Kelvin for Physics problems?",
+          answer:
+            "Yes, select the Temperature tab to convert accurately between °C, °F, and Kelvin.",
+        },
+      ],
+    },
+    gu: {
+      title: "સાયન્સ અને એન્જિનિયરિંગ યુનિટ કન્વર્ટર કેવી રીતે વાપરવું",
+      steps: [
+        "કેટેગરી પસંદ કરો (Length, Mass, Temperature, Data, Area, Speed).",
+        "વેલ્યુ નાખો અને From / To યુનિટ પસંદ કરો.",
+        "તરત જ જવાબ જુઓ અથવા Swap દબાવીને યુનિટ ઉલટાવો.",
+      ],
+      faqs: [
+        {
+          question: "શું Data કન્વર્ટરમાં 1 KB = 1024 Bytes ગણાય છે?",
+          answer:
+            "હા, 1 KB = 1024 B, 1 MB = 1024 KB, અને 1 GB = 1024 MB મુજબ ગણતરી થાય છે.",
+        },
+        {
+          question: "શું ફિઝિક્સ માટે Celsius થી Kelvin કન્વર્ટ થાય?",
+          answer:
+            "હા, Temperature ટેબમાં °C, °F અને Kelvin વચ્ચે ચોક્કસ કન્વર્ઝન થાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "साइंस और इंजीनियरिंग यूनिट कन्वर्टर का उपयोग कैसे करें",
+      steps: [
+        "कैटेगरी चुनें (Length, Mass, Temperature, Data, Area, Speed)।",
+        "अपनी संख्या दर्ज करें और From व To यूनिट चुनें।",
+        "तुरंत परिणाम देखें या Swap दबाकर यूनिट बदलें।",
+      ],
+      faqs: [
+        {
+          question: "क्या Data कन्वर्टर 1024 बाइनरी यूनिट का उपयोग करता है?",
+          answer:
+            "हाँ, 1 KB = 1024 Bytes, 1 MB = 1024 KB और 1 GB = 1024 MB के हिसाब से गणना होती है।",
+        },
+        {
+          question: "क्या फिजिक्स के लिए Celsius को Kelvin में बदल सकते हैं?",
+          answer:
+            "हाँ, Temperature टैब चुनकर °C, °F और Kelvin में सटीक रूपांतरण करें।",
+        },
+      ],
+    },
+  },
 };

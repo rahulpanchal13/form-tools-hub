@@ -409,4 +409,44 @@ export const TOOLS: ToolMeta[] = [
     badge: "Hostel",
     category: "Calculators",
   },
+  {
+    id: "omr-grader",
+    href: "/tools/omr-grader",
+    title: "MCQ OMR Sheet Checker",
+    gujaratiHint: "NEET, JEE, SSC, GPSC mock test OMR + Negative Marking checker",
+    description:
+      "Mark A/B/C/D OMR bubbles, enter Answer Key, and calculate exact score with negative marking.",
+    badge: "Mock Test",
+    category: "Calculators",
+  },
+  {
+    id: "merit-calculator",
+    href: "/tools/merit-calculator",
+    title: "Board + Entrance Merit Calc",
+    gujaratiHint: "12th Board + GUJCET / CET 50-50 ya 60-40 merit score gano",
+    description:
+      "Calculate your combined admission merit percentage from 12th Board and Entrance Exam marks.",
+    badge: "Admission",
+    category: "Calculators",
+  },
+  {
+    id: "pdf-to-text",
+    href: "/tools/pdf-to-text",
+    title: "PDF to Text Extractor",
+    gujaratiHint: "Syllabus ke notes PDF mathi badho text 1-click ma copy karo",
+    description:
+      "Extract selectable text from PDF notes, syllabus, or e-books and download as .TXT locally.",
+    badge: "PDF",
+    category: "PDF & Docs",
+  },
+  {
+    id: "unit-converter",
+    href: "/tools/unit-converter",
+    title: "Science Unit Converter",
+    gujaratiHint: "Length, Mass, Temp, KB/MB/GB, Area & Speed unit badlo",
+    description:
+      "Instant unit converter for Length, Mass, Temperature, Data Storage, Area, and Speed.",
+    badge: "Science",
+    category: "Calculators",
+  },
 ];

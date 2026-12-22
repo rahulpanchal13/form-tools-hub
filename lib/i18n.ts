@@ -329,6 +329,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Track mess, rent & daily expenses from pocket money",
         desc: "Track monthly student allowance, mess bills, rent, and books to see your safe daily spend limit.",
       },
+      "omr-grader": {
+        title: "MCQ OMR Sheet Checker",
+        hint: "Practice A/B/C/D OMR bubbles & check negative marking score",
+        desc: "Mark A/B/C/D OMR bubbles, enter Answer Key, and calculate exact score with negative marking.",
+      },
+      "merit-calculator": {
+        title: "Board + Entrance Merit Calc",
+        hint: "50-50 or 60-40 Board + GUJCET/CET admission merit score",
+        desc: "Calculate your combined admission merit percentage from 12th Board and Entrance Exam marks.",
+      },
+      "pdf-to-text": {
+        title: "PDF to Text Extractor",
+        hint: "Extract & copy clean text from PDF notes locally",
+        desc: "Extract selectable text from PDF notes, syllabus, or e-books and download as .TXT locally.",
+      },
+      "unit-converter": {
+        title: "Science Unit Converter",
+        hint: "Convert Length, Mass, Temp, KB/MB/GB, Area & Speed",
+        desc: "Instant unit converter for Length, Mass, Temperature, Data Storage, Area, and Speed.",
+      },
     },
   },
   gu: {
@@ -607,6 +627,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "મેસ, ભાડું અને રોજનો ખર્ચ ટ્રેક કરી બાકી બજેટ જુઓ",
         desc: "મહિનાની પોકેટ મનીમાંથી મેસ, ભાડું અને બુક્સનો ખર્ચ ટ્રેક કરી રોજની ખર્ચ મર્યાદા જાણો.",
       },
+      "omr-grader": {
+        title: "MCQ OMR શીટ ચેકર",
+        hint: "NEET, JEE, SSC, GPSC મોક ટેસ્ટ OMR અને નેગેટિવ માર્કિંગ ચેકર",
+        desc: "A/B/C/D OMR બબલ્સ માર્ક કરો, આન્સર કી નાખો અને નેગેટિવ માર્કિંગ સાથે ચોક્કસ સ્કોર જાણો.",
+      },
+      "merit-calculator": {
+        title: "બોર્ડ + એન્ટ્રન્સ મેરિટ કેલ્ક્યુલેટર",
+        hint: "ધો. 12 બોર્ડ + GUJCET / CET 50-50 કે 60-40 મેરિટ ગણો",
+        desc: "ધોરણ 12 બોર્ડ અને એન્ટ્રન્સ પરીક્ષાના માર્ક્સ પરથી એડમિશન મેરિટ ટકાવારી ગણો.",
+      },
+      "pdf-to-text": {
+        title: "PDF થી ટેક્સ્ટ એક્સટ્રેક્ટર",
+        hint: "સિલેબસ કે નોટ્સ PDF માંથી બધો ટેક્સ્ટ 1-ક્લિકમાં કોપી કરો",
+        desc: "કોઈ પણ PDF નોટ્સ કે ઈ-બુકમાંથી ટેક્સ્ટ કાઢીને કોપી કરો અથવા .TXT ડાઉનલોડ કરો.",
+      },
+      "unit-converter": {
+        title: "સાયન્સ યુનિટ કન્વર્ટર",
+        hint: "Length, Mass, Temp, KB/MB/GB, Area અને Speed કન્વર્ટ કરો",
+        desc: "વિજ્ઞાન અને એન્જિનિયરિંગના વિદ્યાર્થીઓ માટે ઝડપી યુનિટ કન્વર્ટર.",
+      },
     },
   },
   hi: {
@@ -884,6 +924,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "हॉस्टल / PG बजट ट्रैकर",
         hint: "मेस, किराया और रोजाना खर्च ट्रैक कर बचा बजट देखें",
         desc: "महीने के पॉकेट मनी से मेस, रेंट और किताबों का खर्च ट्रैक कर रोजाना सेफ लिमिट जानें।",
+      },
+      "omr-grader": {
+        title: "MCQ OMR शीट चेकर",
+        hint: "NEET, JEE, SSC, GPSC मॉक टेस्ट OMR और नेगेटिव मार्किंग चेकर",
+        desc: "A/B/C/D OMR बबल्स मार्क करें, आंसर की डालें और नेगेटिव मार्किंग के साथ सटीक स्कोर देखें।",
+      },
+      "merit-calculator": {
+        title: "बोर्ड + एंट्रेंस मेरिट कैलकुलेटर",
+        hint: "12वीं बोर्ड + GUJCET / CET 50-50 या 60-40 मेरिट गिनें",
+        desc: "12वीं बोर्ड और एंट्रेंस परीक्षा के अंकों से एडमिशन मेरिट प्रतिशत निकालें।",
+      },
+      "pdf-to-text": {
+        title: "PDF से टेक्स्ट एक्सट्रैक्टर",
+        hint: "सिलेबस या नोट्स PDF से पूरा टेक्स्ट 1-क्लिक में कॉपी करें",
+        desc: "किसी भी PDF नोट्स या ई-बुक से टेक्स्ट निकालकर कॉपी करें या .TXT डाउनलोड करें।",
+      },
+      "unit-converter": {
+        title: "साइंस यूनिट कन्वर्टर",
+        hint: "Length, Mass, Temp, KB/MB/GB, Area और Speed बदलें",
+        desc: "विज्ञान और इंजीनियरिंग छात्रों के लिए तेज और फ्री यूनिट कन्वर्टर।",
       },
     },
   },
