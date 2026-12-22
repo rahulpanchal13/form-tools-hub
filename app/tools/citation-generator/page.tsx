@@ -13,7 +13,7 @@ type SourceType = "website" | "book" | "journal";
 
 export default function CitationGeneratorPage() {
   const [sourceType, setSourceType] = useState<SourceType>("website");
-  const [author, setAuthor] = useState("Patel, A.");
+  const [author, setAuthor] = useState("Author, A.");
   const [year, setYear] = useState("2026");
   const [title, setTitle] = useState("Introduction to Machine Learning Pipelines");
   const [publisher, setPublisher] = useState("IEEE Xplore / TechDocs");
@@ -99,7 +99,7 @@ export default function CitationGeneratorPage() {
 
           <div className="grid gap-4 sm:grid-cols-3">
             <div className="space-y-1.5 sm:col-span-2">
-              <Label htmlFor="cit-author">Author(s) (e.g. Sharma, R. K.)</Label>
+              <Label htmlFor="cit-author">Author(s) (e.g. Author, A. B.)</Label>
               <Input
                 id="cit-author"
                 value={author}

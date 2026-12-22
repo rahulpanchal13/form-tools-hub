@@ -14,18 +14,18 @@ type DocKind = "ASSIGNMENT" | "LAB PRACTICAL FILE" | "PROJECT REPORT";
 export default function FrontPageMakerPage() {
   const [docKind, setDocKind] = useState<DocKind>("ASSIGNMENT");
   const [form, setForm] = useState({
-    university: "Gujarat Technological University (GTU)",
-    college: "L.D. College of Engineering",
-    department: "Department of Computer Engineering",
-    subjectName: "Data Structures & Algorithms",
-    subjectCode: "3130702",
-    topicTitle: "Assignment – 1: Trees, Graphs & Sorting",
-    studentName: "Aarav Patel",
-    enrollmentNo: "230280107045",
-    semester: "Semester 3",
+    university: "Your University Name",
+    college: "Your College / Institute Name",
+    department: "Department of Computer Science",
+    subjectName: "Subject Name",
+    subjectCode: "SUB101",
+    topicTitle: "Assignment – 1: Topic Title",
+    studentName: "XYZ",
+    enrollmentNo: "0123456789",
+    semester: "Semester 1",
     academicYear: "2026 – 2027",
-    submittedTo: "Prof. R. K. Sharma",
-    submissionDate: "22-12-2026",
+    submittedTo: "Prof. ABC",
+    submissionDate: "DD-MM-YYYY",
   });
 
   function update(key: keyof typeof form, val: string) {

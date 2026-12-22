@@ -12,7 +12,7 @@ import { Label } from "@/components/ui/label";
 
 export default function SelfAttestPage() {
   const [file, setFile] = useState<File | null>(null);
-  const [signerName, setSignerName] = useState("Aarav Patel");
+  const [signerName, setSignerName] = useState("XYZ");
   const [attestDate, setAttestDate] = useState("22-12-2026");
   const [watermarkText, setWatermarkText] = useState("FOR ADMISSION PURPOSE ONLY");
   const [addSelfAttest, setAddSelfAttest] = useState(true);
