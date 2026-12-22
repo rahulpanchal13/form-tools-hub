@@ -109,4 +109,34 @@ export const TOOLS: ToolMeta[] = [
     badge: "Studio Saver",
     category: "Image & Photo",
   },
+  {
+    id: "pdf-compressor",
+    href: "/tools/pdf-compressor",
+    title: "Exact KB PDF Compressor",
+    gujaratiHint: "Marksheet PDF ni size 100KB / 200KB / 500KB karo",
+    description:
+      "Reduce large scanned marksheet and certificate PDFs under 100KB, 200KB, or 500KB right inside your browser.",
+    badge: "High Demand",
+    category: "PDF & Docs",
+  },
+  {
+    id: "typing-test",
+    href: "/tools/typing-test",
+    title: "English & Gujarati Typing Test",
+    gujaratiHint: "GSSSB & Clerk exam mate WPM typing practice",
+    description:
+      "Practice 1-min, 2-min, or 5-min English & Gujarati typing speed tests with live WPM and accuracy percentage.",
+    badge: "Practice",
+    category: "Calculators",
+  },
+  {
+    id: "dv-checklist",
+    href: "/tools/dv-checklist",
+    title: "Document Verification Checklist",
+    gujaratiHint: "Exam DV mate badha documents ni saveable list",
+    description:
+      "Interactive Document Verification checklist for 10th, 12th, LC, Caste, NCL, EWS, and Aadhar with print support.",
+    badge: "Helpful",
+    category: "PDF & Docs",
+  },
 ];

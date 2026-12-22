@@ -175,6 +175,21 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Create printable 8 or 20 passport photos sheet",
         desc: "Generate a 300 DPI printable 4×6 (8 photos) or A4 (20 photos) passport photo sheet with cut lines.",
       },
+      "pdf-compressor": {
+        title: "Exact KB PDF Compressor",
+        hint: "Compress PDF marksheets under 100KB / 200KB / 500KB",
+        desc: "Reduce large scanned marksheet and certificate PDFs under 100KB, 200KB, or 500KB locally in your browser.",
+      },
+      "typing-test": {
+        title: "English & Gujarati Typing Test",
+        hint: "Practice WPM & accuracy for GSSSB & Clerk exams",
+        desc: "Take 1-min, 2-min, or 5-min English and Gujarati typing speed tests with live WPM and accuracy tracking.",
+      },
+      "dv-checklist": {
+        title: "Document Verification Checklist",
+        hint: "Interactive DV checklist with auto-save & print",
+        desc: "Check off 10th, 12th, LC, Caste, NCL, EWS, and Aadhar documents before exam verification.",
+      },
     },
   },
   gu: {
@@ -301,6 +316,21 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "1 ફોટામાંથી 8 કે 20 પાસપોર્ટ ફોટાની પ્રિન્ટ શીટ",
         desc: "કટ લાઇન સાથે 300 DPI પ્રિન્ટેબલ 4×6 (8 ફોટા) અથવા A4 (20 ફોટા) શીટ 1 ક્લિકમાં બનાવો.",
       },
+      "pdf-compressor": {
+        title: "ચોક્કસ KB PDF કોમ્પ્રેસર",
+        hint: "માર્કશીટ PDF ની સાઇઝ 100KB / 200KB / 500KB કરો",
+        desc: "મોટી સ્કેન કરેલી માર્કશીટ અને સર્ટિફિકેટ PDF ને તમારા જ બ્રાઉઝરમાં 100KB, 200KB કે 500KB થી ઓછી કરો.",
+      },
+      "typing-test": {
+        title: "અંગ્રેજી અને ગુજરાતી ટાઇપિંગ ટેસ્ટ",
+        hint: "GSSSB અને ક્લાર્ક પરીક્ષા માટે WPM પ્રેક્ટિસ",
+        desc: "1, 2 કે 5 મિનિટની અંગ્રેજી અને ગુજરાતી ટાઇપિંગ સ્પીડ ટેસ્ટ લાઇવ WPM અને ચોકસાઈ સાથે આપો.",
+      },
+      "dv-checklist": {
+        title: "ડોક્યુમેન્ટ વેરિફિકેશન (DV) ચેકલિસ્ટ",
+        hint: "પરીક્ષા DV માટે બધા ડોક્યુમેન્ટની સેવેબલ યાદી",
+        desc: "10th, 12th, LC, જાતિ, નોન-ક્રિમી લેયર, EWS અને આધારની પ્રિન્ટેબલ ચેકલિસ્ટ.",
+      },
     },
   },
   hi: {
@@ -426,6 +456,21 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "पासपोर्ट फोटो शीट (4×6 / A4)",
         hint: "1 फोटो से 8 या 20 पासपोर्ट फोटो की प्रिंट शीट",
         desc: "कट लाइन के साथ 300 DPI प्रिंटेबल 4×6 (8 फोटो) या A4 (20 फोटो) शीट 1 क्लिक में बनाएं।",
+      },
+      "pdf-compressor": {
+        title: "सटीक KB PDF कंप्रेसर",
+        hint: "मार्कशीट PDF का साइज 100KB / 200KB / 500KB करें",
+        desc: "बड़ी स्कैन की गई मार्कशीट और सर्टिफिकेट PDF को अपने ही ब्राउज़र में 100KB, 200KB या 500KB से कम करें।",
+      },
+      "typing-test": {
+        title: "अंग्रेजी और गुजराती टाइपिंग टेस्ट",
+        hint: "GSSSB व क्लर्क परीक्षा के लिए WPM प्रैक्टिस",
+        desc: "लाइव WPM और सटीकता के साथ 1, 2 या 5 मिनट का अंग्रेजी व गुजराती टाइपिंग स्पीड टेस्ट दें।",
+      },
+      "dv-checklist": {
+        title: "डॉक्यूमेंट वेरिफिकेशन (DV) चेकलिस्ट",
+        hint: "परीक्षा DV के लिए सभी दस्तावेजों की सेवेबल लिस्ट",
+        desc: "10वीं, 12वीं, LC, जाति, NCL, EWS और आधार दस्तावेजों की प्रिंटेबल चेकलिस्ट।",
       },
     },
   },

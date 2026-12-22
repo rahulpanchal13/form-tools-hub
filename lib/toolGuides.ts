@@ -654,4 +654,199 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "pdf-compressor": {
+    en: {
+      title: "How to Compress a PDF Under 200KB or 500KB Online",
+      steps: [
+        "Upload your large PDF file (marksheet, certificate, or merged document).",
+        "Choose a target size (100 KB, 200 KB, 300 KB, 500 KB, or custom KB).",
+        "Click 'Compress PDF' — your browser optimizes each page locally.",
+        "Download the reduced-size PDF ready for OJAS, GPSC, SSC, or UPSC upload.",
+      ],
+      faqs: [
+        {
+          question: "Are my PDFs uploaded to any server during compression?",
+          answer:
+            "No! All PDF rendering and compression happens 100% inside your own browser.",
+        },
+        {
+          question: "Why do govt portals ask for PDF under 200KB or 500KB?",
+          answer:
+            "Portals limit file sizes to save server space. Our tool shrinks heavy scanned PDFs while keeping text readable.",
+        },
+      ],
+    },
+    gu: {
+      title: "PDF ફાઇલને 200KB કે 500KB થી ઓછી કેવી રીતે કરવી",
+      steps: [
+        "તમારી મોટી PDF ફાઇલ (માર્કશીટ, સર્ટિફિકેટ, કે મર્જ કરેલી PDF) અપલોડ કરો.",
+        "જરૂરી સાઇઝ (100 KB, 200 KB, 300 KB, 500 KB, કે કસ્ટમ KB) પસંદ કરો.",
+        "'Compress PDF' પર ક્લિક કરો — બ્રાઉઝરમાં જ દરેક પેજ ઓપ્ટિમાઇઝ થશે.",
+        "OJAS, GPSC, SSC કે UPSC માટે તૈયાર નાની PDF ડાઉનલોડ કરો.",
+      ],
+      faqs: [
+        {
+          question: "શું PDF કોમ્પ્રેસ કરતી વખતે ફાઇલ સર્વર પર અપલોડ થાય છે?",
+          answer:
+            "ના! બધું પ્રોસેસિંગ 100% તમારા બ્રાઉઝરમાં જ થાય છે.",
+        },
+        {
+          question: "સરકારી પોર્ટલ 200KB કે 500KB થી ઓછી PDF કેમ માંગે છે?",
+          answer:
+            "પોર્ટલ પર ફાઇલ અપલોડ ઝડપી થાય તે માટે સાઇઝ લિમિટ હોય છે. અમારું ટૂલ વાંચી શકાય તેવી ક્વોલિટી સાથે સાઇઝ ઘટાડે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "PDF फाइल को 200KB या 500KB से कम कैसे करें",
+      steps: [
+        "अपनी बड़ी PDF फाइल (मार्कशीट, सर्टिफिकेट या मर्ज की गई PDF) अपलोड करें।",
+        "लक्ष्य साइज चुनें (100 KB, 200 KB, 300 KB, 500 KB या कस्टम KB)।",
+        "'Compress PDF' पर क्लिक करें — आपका ब्राउज़र हर पेज को लोकली ऑप्टिमाइज़ करेगा।",
+        "OJAS, GPSC, SSC या UPSC अपलोड के लिए तैयार PDF डाउनलोड करें।",
+      ],
+      faqs: [
+        {
+          question: "क्या PDF कंप्रेस करते समय फाइल सर्वर पर अपलोड होती है?",
+          answer:
+            "नहीं! पूरी प्रक्रिया 100% आपके ब्राउज़र के अंदर ही होती है।",
+        },
+        {
+          question: "सरकारी पोर्टल 200KB या 500KB से कम PDF क्यों मांगते हैं?",
+          answer:
+            "तेज़ अपलोड और स्टोरेज के लिए पोर्टल साइज लिमिट रखते हैं। हमारा टूल पढ़ने योग्य क्वालिटी के साथ साइज कम करता है।",
+        },
+      ],
+    },
+  },
+  "typing-test": {
+    en: {
+      title: "How to Practice for Clerk & GSSSB Typing Speed Test",
+      steps: [
+        "Choose English or ગુજરાતી and select your test duration (1 Min, 2 Min, or 5 Min).",
+        "Click inside the typing box and start typing — the countdown timer begins automatically.",
+        "Green letters show correct keystrokes and red highlights show mistakes.",
+        "Check your final WPM (Words Per Minute) and Accuracy % when the timer ends.",
+      ],
+      faqs: [
+        {
+          question: "What typing speed is required in GSSSB / Clerk exams?",
+          answer:
+            "Most clerk and court exams require 25–35 WPM in English or 20–25 WPM in Gujarati with high accuracy.",
+        },
+        {
+          question: "How is WPM calculated?",
+          answer:
+            "Standard Gross/Net WPM counts 5 characters as 1 word, divided by the elapsed minutes.",
+        },
+      ],
+    },
+    gu: {
+      title: "ક્લાર્ક અને GSSSB ટાઇપિંગ સ્પીડ ટેસ્ટની પ્રેક્ટિસ કેવી રીતે કરવી",
+      steps: [
+        "English અથવા ગુજરાતી પસંદ કરો અને સમય (1 Min, 2 Min, કે 5 Min) નક્કી કરો.",
+        "ટાઇપિંગ બોક્સમાં ક્લિક કરીને લખવાનું શરૂ કરો — ટાઇમર આપમેળે ચાલુ થઈ જશે.",
+        "સાચા અક્ષરો લીલા રંગમાં અને ભૂલો લાલ રંગમાં દેખાશે.",
+        "સમય પૂરો થાય એટલે તમારી WPM સ્પીડ અને Accuracy % જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "GSSSB / ક્લાર્ક પરીક્ષામાં કેટલી ટાઇપિંગ સ્પીડ જોઈએ?",
+          answer:
+            "મોટાભાગની પરીક્ષાઓમાં અંગ્રેજીમાં 25–35 WPM અથવા ગુજરાતીમાં 20–25 WPM સ્પીડ જરૂરી હોય છે.",
+        },
+        {
+          question: "WPM કેવી રીતે ગણાય છે?",
+          answer:
+            "દરેક 5 સાચા અક્ષરોને 1 શબ્દ ગણીને કુલ મિનિટ વડે ભાગાકાર કરવામાં આવે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "क्लर्क और GSSSB टाइपिंग स्पीड टेस्ट का अभ्यास कैसे करें",
+      steps: [
+        "English या ગુજરાતી चुनें और समय (1 Min, 2 Min, या 5 Min) चुनें।",
+        "टाइपिंग बॉक्स में लिखना शुरू करें — टाइमर अपने आप शुरू हो जाएगा।",
+        "सही अक्षर हरे रंग में और गलतियां लाल रंग में दिखेंगी।",
+        "समय समाप्त होने पर अपनी अंतिम WPM और Accuracy % देखें।",
+      ],
+      faqs: [
+        {
+          question: "GSSSB / क्लर्क परीक्षाओं में कितनी टाइपिंग स्पीड चाहिए होती है?",
+          answer:
+            "अधिकांश क्लर्क और कोर्ट परीक्षाओं में अंग्रेजी में 25–35 WPM या गुजराती में 20–25 WPM की आवश्यकता होती है।",
+        },
+        {
+          question: "WPM की गणना कैसे की जाती है?",
+          answer:
+            "मानक नियम के अनुसार 5 अक्षरों को 1 शब्द मानकर कुल मिनटों से विभाजित किया जाता है।",
+        },
+      ],
+    },
+  },
+  "dv-checklist": {
+    en: {
+      title: "How to Prepare Your Document Verification File",
+      steps: [
+        "Tick each document above as you collect the original and 2 self-attested photocopies.",
+        "Add any exam-specific document using the '+ Add' box at the bottom.",
+        "Your progress stays saved automatically in your browser even if you close the tab.",
+        "Click 'Print List' to keep a printed copy inside your document folder.",
+      ],
+      faqs: [
+        {
+          question: "How many photocopy sets should I carry for DV?",
+          answer:
+            "Always carry all Original documents along with at least 2 self-attested photocopy sets and 4–6 passport size photos.",
+        },
+        {
+          question: "Is my checklist saved if I refresh the page?",
+          answer:
+            "Yes, your ticks and custom items are stored locally in your browser's localStorage.",
+        },
+      ],
+    },
+    gu: {
+      title: "ડોક્યુમેન્ટ વેરિફિકેશન (DV) ફાઇલ કેવી રીતે તૈયાર કરવી",
+      steps: [
+        "ઓરિજિનલ ડોક્યુમેન્ટ અને 2 સેલ્ફ-અટેસ્ટેડ ઝેરોક્ષ સેટ તૈયાર થાય તેમ ઉપર ટીક કરતા જાઓ.",
+        "જો કોઈ વધારાનું ડોક્યુમેન્ટ હોય તો નીચે '+ Add' થી ઉમેરો.",
+        "તમારી યાદી બ્રાઉઝરમાં આપમેળે સેવ રહે છે.",
+        "'Print List' દબાવીને પ્રિન્ટ કાઢી ફાઇલમાં રાખો.",
+      ],
+      faqs: [
+        {
+          question: "DV માં કેટલા ઝેરોક્ષ સેટ લઈ જવા જોઈએ?",
+          answer:
+            "હંમેશા બધા ઓરિજિનલ ડોક્યુમેન્ટ સાથે ઓછામાં ઓછા 2 સેલ્ફ-અટેસ્ટેડ ઝેરોક્ષ સેટ અને 4–6 પાસપોર્ટ ફોટા રાખો.",
+        },
+        {
+          question: "શું પેજ રિફ્રેશ કરતા ટીક કરેલી યાદી જતી રહેશે?",
+          answer:
+            "ના, તમારું ચેકલિસ્ટ તમારા બ્રાઉઝરમાં લોકલી સેવ રહે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "डॉक्यूमेंट वेरिफिकेशन (DV) फाइल कैसे तैयार करें",
+      steps: [
+        "जैसे-जैसे मूल दस्तावेज़ और 2 स्व-सत्यापित फोटोकॉपी सेट तैयार हों, ऊपर टिक करें।",
+        "कोई अतिरिक्त दस्तावेज़ जोड़ने के लिए नीचे '+ Add' का उपयोग करें।",
+        "आपकी प्रगति आपके ब्राउज़र में अपने आप सेव रहती है।",
+        "'Print List' पर क्लिक करके प्रिंट कॉपी अपने फोल्डर में रखें।",
+      ],
+      faqs: [
+        {
+          question: "DV के लिए कितने फोटोकॉपी सेट ले जाने चाहिए?",
+          answer:
+            "हमेशा सभी मूल दस्तावेज़ों के साथ कम से कम 2 स्व-सत्यापित फोटोकॉपी सेट और 4–6 पासपोर्ट फोटो साथ रखें।",
+        },
+        {
+          question: "क्या पेज रिफ्रेश करने पर मेरी चेकलिस्ट हट जाएगी?",
+          answer:
+            "नहीं, आपके टिक और कस्टम आइटम ब्राउज़र के localStorage में सेव रहते हैं।",
+        },
+      ],
+    },
+  },
 };
