@@ -263,6 +263,7 @@ export default function PhotoSheetPage() {
       <AdSlot variant="banner" />
 
       <SeoContentSection
+        toolId="photo-sheet"
         title="How to Make a Printable Passport Photo Sheet at Home"
         steps={[
           "Upload your passport photo and adjust the crop frame (3.5×4.5 cm standard ratio).",

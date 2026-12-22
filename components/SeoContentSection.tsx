@@ -10,6 +10,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { useLanguage } from "@/components/LanguageProvider";
+import { TOOL_GUIDES } from "@/lib/toolGuides";
 
 export interface FaqItem {
   question: string;
@@ -17,6 +18,7 @@ export interface FaqItem {
 }
 
 interface SeoContentSectionProps {
+  toolId?: string;
   title: string;
   steps: string[];
   faqs: FaqItem[];
@@ -24,12 +26,19 @@ interface SeoContentSectionProps {
 }
 
 export function SeoContentSection({
+  toolId,
   title,
   steps,
   faqs,
   relatedLinks = [],
 }: SeoContentSectionProps) {
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
+
+  const localized = toolId ? TOOL_GUIDES[toolId]?.[lang] : undefined;
+  const activeTitle = localized?.title ?? title;
+  const activeSteps = localized?.steps ?? steps;
+  const activeFaqs = localized?.faqs ?? faqs;
+
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -50,11 +59,11 @@ export function SeoContentSection({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       <CardHeader>
-        <CardTitle className="text-lg">{title}</CardTitle>
+        <CardTitle className="text-lg">{activeTitle}</CardTitle>
       </CardHeader>
       <CardContent className="space-y-6">
         <ol className="list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-muted-foreground">
-          {steps.map((step, i) => (
+          {activeSteps.map((step, i) => (
             <li key={i}>{step}</li>
           ))}
         </ol>
@@ -64,7 +73,7 @@ export function SeoContentSection({
             {t.faqHeading}
           </h2>
           <Accordion type="single" collapsible className="space-y-2">
-            {faqs.map((faq, i) => (
+            {activeFaqs.map((faq, i) => (
               <AccordionItem key={i} value={`faq-${i}`}>
                 <AccordionTrigger>{faq.question}</AccordionTrigger>
                 <AccordionContent>{faq.answer}</AccordionContent>

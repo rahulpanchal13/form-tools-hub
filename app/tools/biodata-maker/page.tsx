@@ -12,15 +12,15 @@ import { Textarea } from "@/components/ui/textarea";
 
 export default function BiodataMakerPage() {
   const [data, setData] = useState({
-    fullName: "Aarav Patel",
-    dob: "15-05-2001",
+    fullName: "XYZ",
+    dob: "01-01-2000",
     gender: "Male",
-    phone: "+91 98765 43210",
-    email: "aarav.patel@example.com",
-    address: "Ahmedabad, Gujarat",
-    education: "B.E. / B.Tech (Computer Engineering) — 8.4 CGPA (2023)",
-    skills: "MS Office, Gujarati & English Typing, Tally, Basic Accounting",
-    languages: "Gujarati, Hindi, English",
+    phone: "0123456789",
+    email: "xyz@example.com",
+    address: "Your City, State",
+    education: "B.E. / B.Tech — 8.4 CGPA (2023)",
+    skills: "MS Office, Typing, Tally, Basic Accounting",
+    languages: "English, Hindi, Gujarati",
     objective:
       "Seeking a responsible position where I can apply my administrative, technical, and communication skills effectively.",
   });
@@ -157,6 +157,7 @@ export default function BiodataMakerPage() {
       <div className="no-print">
         <AdSlot variant="banner" />
         <SeoContentSection
+          toolId="biodata-maker"
           title="How to Create a Clean 1-Page Biodata PDF"
           steps={[
             "Fill in your personal details, education, skills, and career objective in the left form.",

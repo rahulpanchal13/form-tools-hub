@@ -248,6 +248,7 @@ export default function SignatureCleanerPage() {
       <AdSlot variant="banner" />
 
       <SeoContentSection
+        toolId="signature-cleaner"
         title="How to Make Signature Background Pure White Online"
         steps={[
           "Sign on plain white paper with a dark pen and take a clear photo.",

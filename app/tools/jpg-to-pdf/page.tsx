@@ -181,6 +181,7 @@ export default function JpgToPdfPage() {
       <AdSlot variant="banner" />
 
       <SeoContentSection
+        toolId="jpg-to-pdf"
         title="How to Convert JPG / PNG Scans into an A4 PDF"
         steps={[
           "Select one or multiple scanned document photos (JPG, PNG, or WebP).",

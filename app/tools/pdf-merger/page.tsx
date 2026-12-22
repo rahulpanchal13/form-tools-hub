@@ -203,6 +203,7 @@ export default function PdfMergerPage() {
       <AdSlot variant="banner" />
 
       <SeoContentSection
+        toolId="pdf-merger"
         title="How to Merge Marksheets & Certificates into One PDF"
         steps={[
           "Click 'Add PDF Files' and select 2 or more PDF files (marksheets, LC, caste certificate, Aadhar).",

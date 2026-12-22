@@ -25,6 +25,7 @@ export default function PhotoResizerPage() {
       <PhotoResizerTool />
 
       <SeoContentSection
+        toolId="photo-resizer"
         title="How to Resize Photo & Signature for Sarkari Forms"
         steps={[
           "Select your exam preset at the top (OJAS, GPSC, SSC, UPSC, NEET, IBPS, PAN, or Passport) or enter custom Width, Height, and Max KB.",

@@ -1,0 +1,657 @@
+import { Lang } from "@/lib/i18n";
+
+export interface ToolGuideContent {
+  title: string;
+  steps: string[];
+  faqs: { question: string; answer: string }[];
+}
+
+export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
+  "photo-resizer": {
+    en: {
+      title: "How to Resize Photo & Signature for Sarkari Forms",
+      steps: [
+        "Select your exam preset at the top (OJAS, GPSC, SSC, UPSC, NEET, IBPS, PAN, or Passport) or enter custom Width, Height, and Max KB.",
+        "Upload your passport photo or white-paper signature image.",
+        "Use the interactive Crop & Zoom box to frame your photo, or choose 'Fit White BG' for signatures.",
+        "Click 'Resize & Compress Now' and download the exact-KB JPG file.",
+      ],
+      faqs: [
+        {
+          question: "Which fit mode should I use for Signature?",
+          answer:
+            "Use 'Fit White BG' for signatures so your signature is never cropped at the edges and stays centered on a clean white background.",
+        },
+        {
+          question: "Can I resize photo to 15 KB for OJAS or 20–50 KB for SSC?",
+          answer:
+            "Yes! Simply click the 'OJAS / GPSC Photo' or 'SSC Photo' preset button and it will automatically set the exact pixel dimensions and KB limit.",
+        },
+      ],
+    },
+    gu: {
+      title: "સરકારી ફોર્મ માટે ફોટો અને સહી કેવી રીતે રિસાઇઝ કરવી",
+      steps: [
+        "ઉપરથી તમારી પરીક્ષાનો પ્રીસેટ પસંદ કરો (OJAS, GPSC, SSC, UPSC, NEET, IBPS, PAN, Passport) અથવા કસ્ટમ Width, Height અને Max KB નાખો.",
+        "તમારો પાસપોર્ટ ફોટો અથવા સફેદ કાગળ પર કરેલી સહી અપલોડ કરો.",
+        "ફોટો માટે Crop અને Zoom સેટ કરો, અથવા સહી માટે 'Fit White BG' પસંદ કરો.",
+        "'રિસાઇઝ અને કોમ્પ્રેસ કરો' બટન દબાવીને ચોક્કસ KB ની JPG ફાઇલ ડાઉનલોડ કરો.",
+      ],
+      faqs: [
+        {
+          question: "સહી (Signature) માટે કયો Fit Mode વાપરવો?",
+          answer:
+            "સહી માટે 'Fit White BG' વાપરો જેથી સહીની કિનારીઓ કપાય નહીં અને સફેદ બેકગ્રાઉન્ડમાં વચ્ચે રહે.",
+        },
+        {
+          question: "શું હું OJAS માટે 15 KB કે SSC માટે 20–50 KB ફોટો બનાવી શકું?",
+          answer:
+            "હા! ફક્ત 'OJAS / GPSC Photo' કે 'SSC Photo' પ્રીસેટ પર ક્લિક કરો, તે આપમેળે ચોક્કસ પિક્સેલ અને KB સેટ કરી દેશે.",
+        },
+      ],
+    },
+    hi: {
+      title: "सरकारी फॉर्म के लिए फोटो और हस्ताक्षर कैसे रिसाइज करें",
+      steps: [
+        "ऊपर से अपना परीक्षा प्रीसेट चुनें (OJAS, GPSC, SSC, UPSC, NEET, IBPS, PAN, Passport) या कस्टम Width, Height और Max KB दर्ज करें।",
+        "अपना पासपोर्ट फोटो या सफेद कागज पर किया गया हस्ताक्षर अपलोड करें।",
+        "फोटो के लिए Crop और Zoom सेट करें, या हस्ताक्षर के लिए 'Fit White BG' चुनें।",
+        "'रिसाइज और कंप्रेस करें' पर क्लिक करके सटीक KB की JPG फाइल डाउनलोड करें।",
+      ],
+      faqs: [
+        {
+          question: "हस्ताक्षर (Signature) के लिए कौन सा Fit Mode चुनना चाहिए?",
+          answer:
+            "हस्ताक्षर के लिए 'Fit White BG' चुनें ताकि हस्ताक्षर किनारों से कटे नहीं और सफेद बैकग्राउंड पर साफ दिखे।",
+        },
+        {
+          question: "क्या मैं OJAS के लिए 15 KB या SSC के लिए 20–50 KB फोटो बना सकता हूँ?",
+          answer:
+            "हाँ! बस 'OJAS / GPSC Photo' या 'SSC Photo' प्रीसेट पर क्लिक करें, यह अपने आप सटीक पिक्सेल और KB सेट कर देगा।",
+        },
+      ],
+    },
+  },
+  "kb-compressor": {
+    en: {
+      title: "How to Compress an Image to Exact KB (15KB, 20KB, 50KB, 100KB)",
+      steps: [
+        "Upload your JPG, PNG, or WebP photo, marksheet, or certificate.",
+        "Pick a quick target size (15 KB, 20 KB, 50 KB, 100 KB, 200 KB) or type any custom KB value.",
+        "Click 'Compress' — your browser automatically optimizes JPEG quality and dimensions while preserving aspect ratio.",
+        "Download the compressed JPG and upload it directly to your exam or govt portal.",
+      ],
+      faqs: [
+        {
+          question: "Does this compressor change my image aspect ratio?",
+          answer:
+            "No. It maintains your original aspect ratio so marksheets, certificates, and photos never look stretched.",
+        },
+        {
+          question: "Can I reduce a 3MB phone photo down to 20KB or 50KB?",
+          answer:
+            "Yes! Our multi-step compressor automatically scales down huge camera resolutions if needed so even 5MB photos hit 20KB or 50KB cleanly.",
+        },
+      ],
+    },
+    gu: {
+      title: "ફોટો કે ડોક્યુમેન્ટને ચોક્કસ KB (15KB, 20KB, 50KB, 100KB) માં કેવી રીતે ઘટાડવો",
+      steps: [
+        "તમારો JPG, PNG કે WebP ફોટો, માર્કશીટ અથવા સર્ટિફિકેટ અપલોડ કરો.",
+        "જરૂરી સાઇઝ પસંદ કરો (15 KB, 20 KB, 50 KB, 100 KB, 200 KB) અથવા કસ્ટમ KB લખો.",
+        "'Compress' પર ક્લિક કરો — બ્રાઉઝર ઓરિજિનલ રેશિયો જાળવીને ચોક્કસ KB માં ફાઇલ બનાવી દેશે.",
+        "તૈયાર JPG ડાઉનલોડ કરીને પોર્ટલ પર અપલોડ કરો.",
+      ],
+      faqs: [
+        {
+          question: "શું આ કોમ્પ્રેસરથી ફોટાનો રેશિયો બદલાઈ જાય છે?",
+          answer:
+            "ના. તે તમારો ઓરિજિનલ રેશિયો જાળવી રાખે છે જેથી માર્કશીટ કે ફોટો ખેંચાયેલો ન દેખાય.",
+        },
+        {
+          question: "શું 3MB નો મોબાઇલ ફોટો 20KB કે 50KB માં થઈ શકે?",
+          answer:
+            "હા! અમારું મલ્ટી-સ્ટેપ કોમ્પ્રેસર મોટા કેમેરા રિઝોલ્યુશનને પણ સરળતાથી 20KB કે 50KB માં લાવી દે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "इमेज को सटीक KB (15KB, 20KB, 50KB, 100KB) में कैसे कंप्रेस करें",
+      steps: [
+        "अपना JPG, PNG या WebP फोटो, मार्कशीट या सर्टिफिकेट अपलोड करें।",
+        "लक्ष्य साइज चुनें (15 KB, 20 KB, 50 KB, 100 KB, 200 KB) या कस्टम KB लिखें।",
+        "'Compress' पर क्लिक करें — ब्राउज़र बिना आकार बिगाड़े सटीक KB में फाइल बना देगा।",
+        "कंप्रेस की गई JPG डाउनलोड करें और पोर्टल पर अपलोड करें।",
+      ],
+      faqs: [
+        {
+          question: "क्या यह कंप्रेसर फोटो का अनुपात (aspect ratio) बदलता है?",
+          answer:
+            "नहीं। यह मूल अनुपात को बनाए रखता है ताकि मार्कशीट और फोटो खिंचे हुए न दिखें।",
+        },
+        {
+          question: "क्या 3MB के मोबाइल फोटो को 20KB या 50KB में बदला जा सकता है?",
+          answer:
+            "हाँ! हमारा मल्टी-स्टेप कंप्रेसर बड़े कैमरा फोटो को भी साफ-सुथरे तरीके से 20KB या 50KB में बदल देता है।",
+        },
+      ],
+    },
+  },
+  "date-on-photo": {
+    en: {
+      title: "How to Add Name & Date of Photo (DOP) for SSC & Railway Exams",
+      steps: [
+        "Upload your passport photo and adjust the crop frame.",
+        "Enter your Full Name in capital letters and select the Date of Photo (DOP).",
+        "Set your target file size (default 40 KB works for SSC 20–50 KB limit).",
+        "Click 'Generate DOP Photo' and download the ready-to-upload JPG.",
+      ],
+      faqs: [
+        {
+          question: "Why do SSC and Railway forms ask for Date on Photo (DOP)?",
+          answer:
+            "Many notifications require a recent photo with the candidate's name and the date the photo was taken printed clearly on a white strip at the bottom.",
+        },
+        {
+          question: "What is the output size of the generated DOP photo?",
+          answer:
+            "The output is 350×450 px JPG compressed under your chosen KB limit (40 KB by default, ideal for SSC's 20–50 KB rule).",
+        },
+      ],
+    },
+    gu: {
+      title: "SSC અને રેલવે માટે ફોટો પર નામ અને તારીખ (DOP) કેવી રીતે ઉમેરવી",
+      steps: [
+        "તમારો પાસપોર્ટ ફોટો અપલોડ કરો અને ક્રોપ ફ્રેમ સેટ કરો.",
+        "કેપિટલ અક્ષરોમાં તમારું પૂરું નામ અને ફોટો પાડ્યાની તારીખ (DOP) નાખો.",
+        "ફાઇલ સાઇઝ (ડિફોલ્ટ 40 KB — SSC ની 20–50 KB લિમિટ માટે પરફેક્ટ) સેટ કરો.",
+        "'Generate DOP Photo' પર ક્લિક કરીને તૈયાર JPG ડાઉનલોડ કરો.",
+      ],
+      faqs: [
+        {
+          question: "SSC અને રેલવે ફોર્મમાં ફોટો પર તારીખ (DOP) કેમ માંગે છે?",
+          answer:
+            "ઘણી ભરતીઓમાં તાજેતરનો ફોટો અને તેની નીચે સફેદ પટ્ટીમાં નામ તથા તારીખ લખેલી હોવી ફરજિયાત હોય છે.",
+        },
+        {
+          question: "બનેલા DOP ફોટાની સાઇઝ કેટલી હોય છે?",
+          answer:
+            "આઉટપુટ 350×450 px JPG હોય છે અને તમારી નક્કી કરેલી KB લિમિટ (ડિફોલ્ટ 40 KB) ની અંદર બને છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "SSC और रेलवे परीक्षाओं के लिए फोटो पर नाम और तारीख (DOP) कैसे जोड़ें",
+      steps: [
+        "अपना पासपोर्ट फोटो अपलोड करें और क्रॉप फ्रेम सेट करें।",
+        "बड़े अक्षरों में अपना पूरा नाम और फोटो की तारीख (DOP) चुनें।",
+        "फाइल साइज सेट करें (डिफ़ॉल्ट 40 KB SSC की 20–50 KB सीमा के लिए उपयुक्त है)।",
+        "'Generate DOP Photo' पर क्लिक करें और तैयार JPG डाउनलोड करें।",
+      ],
+      faqs: [
+        {
+          question: "SSC और रेलवे फॉर्म में फोटो पर तारीख (DOP) क्यों मांगी जाती है?",
+          answer:
+            "कई परीक्षाओं में हाल ही में खींची गई फोटो के नीचे सफेद पट्टी पर नाम और तारीख छपी होना अनिवार्य होता है।",
+        },
+        {
+          question: "बने हुए DOP फोटो का साइज क्या होता है?",
+          answer:
+            "आउटपुट 350×450 px JPG होता है और आपकी चुनी हुई KB सीमा (डिफ़ॉल्ट 40 KB) के अंदर बनता है।",
+        },
+      ],
+    },
+  },
+  "pdf-merger": {
+    en: {
+      title: "How to Merge Marksheets & Certificates into One PDF",
+      steps: [
+        "Click 'Add PDF Files' and select 2 or more PDF files (marksheets, LC, caste certificate, Aadhar).",
+        "Use the Up/Down arrows to arrange the pages in the exact order required by the portal.",
+        "Click 'Merge PDFs Now' — everything combines locally in your browser via pdf-lib.",
+        "Download your single merged PDF file.",
+      ],
+      faqs: [
+        {
+          question: "Are my confidential PDF documents uploaded to any server?",
+          answer:
+            "No. Merging runs 100% inside your browser memory, so your marksheets and certificates never leave your device.",
+        },
+        {
+          question: "Is there any watermark or page limit?",
+          answer:
+            "Zero watermarks and completely free. You can merge multiple documents up to 30 MB per file.",
+        },
+      ],
+    },
+    gu: {
+      title: "માર્કશીટ અને સર્ટિફિકેટ્સને 1 PDF માં કેવી રીતે જોડવા",
+      steps: [
+        "'Add PDF Files' પર ક્લિક કરીને 2 કે વધુ PDF ફાઇલો પસંદ કરો (માર્કશીટ, LC, જાતિનો દાખલો, આધાર).",
+        "ઉપર-નીચેના એરો વડે પેજનો ક્રમ ગોઠવો.",
+        "'Merge PDFs Now' પર ક્લિક કરો — બધું તમારા બ્રાઉઝરમાં જ મર્જ થશે.",
+        "તૈયાર સિંગલ PDF ફાઇલ ડાઉનલોડ કરો.",
+      ],
+      faqs: [
+        {
+          question: "શું મારા ડોક્યુમેન્ટ PDF સર્વર પર અપલોડ થાય છે?",
+          answer:
+            "ના. મર્જિંગ 100% તમારા બ્રાઉઝરમાં જ થાય છે, તેથી તમારી ફાઇલો ક્યારેય બહાર જતી નથી.",
+        },
+        {
+          question: "શું તેમાં કોઈ વોટરમાર્ક કે ફી છે?",
+          answer:
+            "બિલકુલ ફ્રી અને વોટરમાર્ક વગર. તમે ફાઇલ દીઠ 30 MB સુધીની PDF જોડી શકો છો.",
+        },
+      ],
+    },
+    hi: {
+      title: "मार्कशीट और सर्टिफिकेट को एक PDF में कैसे जोड़ें",
+      steps: [
+        "'Add PDF Files' पर क्लिक करें और 2 या अधिक PDF फाइलें चुनें।",
+        "ऊपर/नीचे के तीर से पेज का सही क्रम सेट करें।",
+        "'Merge PDFs Now' पर क्लिक करें — सब कुछ आपके ब्राउज़र में ही जुड़ जाएगा।",
+        "अपनी मर्ज की गई सिंगल PDF डाउनलोड करें।",
+      ],
+      faqs: [
+        {
+          question: "क्या मेरे गोपनीय PDF दस्तावेज़ किसी सर्वर पर अपलोड होते हैं?",
+          answer:
+            "नहीं। मर्जिंग 100% आपके ब्राउज़र में होती है, आपकी फाइलें कभी डिवाइस से बाहर नहीं जातीं।",
+        },
+        {
+          question: "क्या इसमें कोई वॉटरमार्क या शुल्क है?",
+          answer:
+            "बिल्कुल फ्री और बिना किसी वॉटरमार्क के। आप प्रति फाइल 30 MB तक के PDF जोड़ सकते हैं।",
+        },
+      ],
+    },
+  },
+  "jpg-to-pdf": {
+    en: {
+      title: "How to Convert JPG / PNG Scans into an A4 PDF",
+      steps: [
+        "Select one or multiple scanned document photos (JPG, PNG, or WebP).",
+        "Verify the page order listed above.",
+        "Click 'Convert to A4 PDF' to fit each image cleanly onto an A4 page with proper margins.",
+        "Download the generated PDF file.",
+      ],
+      faqs: [
+        {
+          question: "Does it support multiple images in a single PDF?",
+          answer:
+            "Yes! You can select multiple photos at once and each image becomes one neat A4 page in the final PDF.",
+        },
+        {
+          question: "Can I merge this PDF with another existing PDF?",
+          answer:
+            "Yes, after downloading your A4 PDF, you can combine it with other PDFs using our PDF Merger tool.",
+        },
+      ],
+    },
+    gu: {
+      title: "JPG / PNG ફોટાને A4 PDF માં કેવી રીતે કન્વર્ટ કરવા",
+      steps: [
+        "એક અથવા વધુ સ્કેન કરેલા ડોક્યુમેન્ટ ફોટા (JPG, PNG, WebP) પસંદ કરો.",
+        "ઉપર આપેલ પેજ ઓર્ડર તપાસો.",
+        "'Convert to A4 PDF' પર ક્લિક કરો જેથી દરેક ફોટો યોગ્ય માર્જિન સાથે A4 પેજ પર સેટ થાય.",
+        "તૈયાર PDF ફાઇલ ડાઉનલોડ કરો.",
+      ],
+      faqs: [
+        {
+          question: "શું એક જ PDF માં ઘણા ફોટા ઉમેરી શકાય?",
+          answer:
+            "હા! તમે એકસાથે ઘણા ફોટા પસંદ કરી શકો છો અને દરેક ફોટો અલગ A4 પેજ બની જશે.",
+        },
+        {
+          question: "શું હું આ PDF ને બીજી PDF સાથે મર્જ કરી શકું?",
+          answer:
+            "હા, A4 PDF ડાઉનલોડ કર્યા પછી અમારા PDF Merger ટૂલથી બીજી PDF સાથે જોડી શકો છો.",
+        },
+      ],
+    },
+    hi: {
+      title: "JPG / PNG स्कैन फोटो को A4 PDF में कैसे बदलें",
+      steps: [
+        "एक या एक से अधिक स्कैन किए गए दस्तावेज़ फोटो (JPG, PNG, WebP) चुनें।",
+        "ऊपर दिए गए पेज क्रम की जांच करें।",
+        "'Convert to A4 PDF' पर क्लिक करें ताकि हर फोटो साफ मार्जिन के साथ A4 पेज पर सेट हो जाए।",
+        "तैयार PDF फाइल डाउनलोड करें।",
+      ],
+      faqs: [
+        {
+          question: "क्या एक ही PDF में कई फोटो जोड़े जा सकते हैं?",
+          answer:
+            "हाँ! आप एक साथ कई फोटो चुन सकते हैं और हर फोटो एक अलग A4 पेज बन जाएगा।",
+        },
+        {
+          question: "क्या मैं इस PDF को किसी अन्य PDF के साथ मर्ज कर सकता हूँ?",
+          answer:
+            "हाँ, A4 PDF डाउनलोड करने के बाद आप हमारे PDF Merger टूल से इसे अन्य PDF के साथ जोड़ सकते हैं।",
+        },
+      ],
+    },
+  },
+  "age-calculator": {
+    en: {
+      title: "How to Calculate Exact Exam Age on Cut-Off Date",
+      steps: [
+        "Select your Date of Birth (DOB) as printed on your 10th marksheet / LC.",
+        "Enter the Cut-Off Date mentioned in the exam notification (e.g., 01-08-2026).",
+        "Enter the General category maximum age limit (e.g., 30, 33, or 35 years).",
+        "Instantly view your exact age in Years, Months, and Days along with OBC (+3 yrs), SC/ST (+5 yrs), and PwBD (+10 yrs) eligibility.",
+      ],
+      faqs: [
+        {
+          question: "Why do government forms ask for age in Years, Months, and Days?",
+          answer:
+            "Portals like OJAS, GPSC, SSC, and UPSC verify eligibility strictly against a specific cut-off date, down to the exact day.",
+        },
+        {
+          question: "Are category age relaxations automatically calculated?",
+          answer:
+            "Yes, standard central/state relaxations (+3 yrs for OBC/SEBC, +5 yrs for SC/ST, +10 yrs for PwBD) are shown automatically.",
+        },
+      ],
+    },
+    gu: {
+      title: "કટ-ઓફ તારીખ મુજબ પરીક્ષાની ચોક્કસ ઉંમર કેવી રીતે ગણવી",
+      steps: [
+        "તમારી 10મી માર્કશીટ / LC મુજબ જન્મ તારીખ (DOB) પસંદ કરો.",
+        "ભરતી નોટિફિકેશનમાં આપેલી કટ-ઓફ તારીખ નાખો.",
+        "જનરલ કેટેગરીની મહત્તમ ઉંમર મર્યાદા (દા.ત. 30, 33 કે 35 વર્ષ) નાખો.",
+        "તરત જ વર્ષ, મહિના અને દિવસમાં ચોક્કસ ઉંમર તથા OBC (+3), SC/ST (+5) અને PwBD (+10) પાત્રતા જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "સરકારી ફોર્મમાં વર્ષ, મહિના અને દિવસમાં ઉંમર કેમ પૂછાય છે?",
+          answer:
+            "OJAS, GPSC, SSC અને UPSC જેવા પોર્ટલ નક્કી કરેલી કટ-ઓફ તારીખ મુજબ દિવસ સુધીની ચોક્કસ ઉંમર તપાસે છે.",
+        },
+        {
+          question: "શું કેટેગરી મુજબ ઉંમરની છૂટછાટ આપમેળે ગણાય છે?",
+          answer:
+            "હા, OBC/SEBC (+3 વર્ષ), SC/ST (+5 વર્ષ) અને PwBD (+10 વર્ષ) ની છૂટછાટ આપમેળે બતાવવામાં આવે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "कट-ऑफ तारीख के अनुसार परीक्षा की सटीक उम्र कैसे निकालें",
+      steps: [
+        "अपनी 10वीं की मार्कशीट के अनुसार जन्म तिथि (DOB) चुनें।",
+        "परीक्षा नोटिफिकेशन में दी गई कट-ऑफ तारीख दर्ज करें।",
+        "सामान्य श्रेणी की अधिकतम आयु सीमा (जैसे 30, 33 या 35 वर्ष) दर्ज करें।",
+        "तुरंत वर्ष, माह और दिन में सटीक उम्र तथा OBC (+3), SC/ST (+5), PwBD (+10) पात्रता देखें।",
+      ],
+      faqs: [
+        {
+          question: "सरकारी फॉर्म में वर्ष, माह और दिन में उम्र क्यों पूछी जाती है?",
+          answer:
+            "OJAS, GPSC, SSC और UPSC जैसे पोर्टल एक निश्चित कट-ऑफ तारीख तक सटीक दिन के अनुसार पात्रता जांचते हैं।",
+        },
+        {
+          question: "क्या श्रेणी के अनुसार आयु छूट अपने आप गिनी जाती है?",
+          answer:
+            "हाँ, OBC/SEBC (+3 वर्ष), SC/ST (+5 वर्ष) और PwBD (+10 वर्ष) की छूट अपने आप दिखाई जाती है।",
+        },
+      ],
+    },
+  },
+  "percentage-cgpa": {
+    en: {
+      title: "How to Convert CGPA / SPI to Percentage",
+      steps: [
+        "Enter your CGPA or SPI in the left card.",
+        "Choose your university's conversion formula: 9.5× (CBSE / UGC standard) or 10× (GTU / direct 10-point scale).",
+        "For subject-wise marks, enter Obtained and Max marks on the right card (click '+ Add' for more subjects).",
+        "Copy your exact percentage directly into your exam or admission form.",
+      ],
+      faqs: [
+        {
+          question: "Which formula does CBSE / UGC use for CGPA to Percentage?",
+          answer:
+            "CBSE and many Indian universities use Percentage = CGPA × 9.5. Always check your marksheet back for your specific university rule.",
+        },
+        {
+          question: "Can I calculate percentage for 10th or 12th board subjects?",
+          answer:
+            "Yes! Use the Subject Marks & % Calculator on the right to add all your subjects and get the exact total and percentage.",
+        },
+      ],
+    },
+    gu: {
+      title: "CGPA / SPI માંથી ટકાવારી (%) કેવી રીતે કાઢવી",
+      steps: [
+        "ડાબી બાજુના કાર્ડમાં તમારો CGPA અથવા SPI નાખો.",
+        "તમારી યુનિવર્સિટીનો ફોર્મ્યુલા પસંદ કરો: 9.5× (CBSE / UGC) અથવા 10× (GTU / ડાયરેક્ટ).",
+        "વિષય મુજબ ગુણ ગણવા જમણી બાજુ મેળવેલ અને કુલ ગુણ નાખો ('+ Add' થી વધુ વિષયો ઉમેરો).",
+        "ચોક્કસ ટકાવારી કોપી કરીને તમારા ફોર્મમાં ભરો.",
+      ],
+      faqs: [
+        {
+          question: "CBSE / UGC માં CGPA થી ટકાવારી માટે કયો ફોર્મ્યુલા વપરાય છે?",
+          answer:
+            "CBSE અને ઘણી યુનિવર્સિટીઓ Percentage = CGPA × 9.5 વાપરે છે. ચોક્કસ નિયમ માટે તમારી માર્કશીટની પાછળ તપાસો.",
+        },
+        {
+          question: "શું 10મા કે 12મા બોર્ડના વિષયોની ટકાવારી ગણી શકાય?",
+          answer:
+            "હા! જમણી બાજુના Subject Marks Calculator માં બધા વિષયો ઉમેરીને કુલ ગુણ અને ટકા મેળવી શકો છો.",
+        },
+      ],
+    },
+    hi: {
+      title: "CGPA / SPI से प्रतिशत (%) कैसे निकालें",
+      steps: [
+        "बाईं ओर के कार्ड में अपना CGPA या SPI दर्ज करें।",
+        "अपने विश्वविद्यालय का फॉर्मूला चुनें: 9.5× (CBSE / UGC) या 10× (GTU / डायरेक्ट)।",
+        "विषयवार अंकों के लिए दाईं ओर प्राप्त और अधिकतम अंक दर्ज करें ('+ Add' से और विषय जोड़ें)।",
+        "सटीक प्रतिशत कॉपी करके अपने परीक्षा या प्रवेश फॉर्म में भरें।",
+      ],
+      faqs: [
+        {
+          question: "CBSE / UGC में CGPA से प्रतिशत के लिए कौन सा फॉर्मूला उपयोग होता है?",
+          answer:
+            "CBSE और कई भारतीय विश्वविद्यालय Percentage = CGPA × 9.5 का उपयोग करते हैं।",
+        },
+        {
+          question: "क्या 10वीं या 12वीं बोर्ड के विषयों का प्रतिशत निकाला जा सकता है?",
+          answer:
+            "हाँ! दाईं ओर के Subject Marks Calculator में सभी विषय जोड़कर कुल अंक और प्रतिशत प्राप्त करें।",
+        },
+      ],
+    },
+  },
+  "biodata-maker": {
+    en: {
+      title: "How to Create a Clean 1-Page Biodata PDF",
+      steps: [
+        "Replace the sample details (XYZ, 0123456789) with your own personal details, education, and skills.",
+        "Watch the live A4 biodata preview update on the right.",
+        "Click 'Print / Save as PDF' at the top right and select 'Save as PDF' as the destination.",
+      ],
+      faqs: [
+        {
+          question: "Is my personal data saved anywhere?",
+          answer:
+            "No. Everything stays in your browser tab only and is cleared when you close the page.",
+        },
+        {
+          question: "How do I save it as a PDF on mobile or PC?",
+          answer:
+            "Click 'Print / Save as PDF' and choose 'Save as PDF' in your browser's print dialog.",
+        },
+      ],
+    },
+    gu: {
+      title: "1-પેજનો ક્લીન બાયોડેટા PDF કેવી રીતે બનાવવો",
+      steps: [
+        "ડાબી બાજુના ફોર્મમાં સેમ્પલ વિગતો (XYZ, 0123456789) બદલીને તમારી પોતાની વિગતો, અભ્યાસ અને સ્કિલ્સ ભરો.",
+        "જમણી બાજુ લાઇવ A4 બાયોડેટા પ્રિવ્યુ જુઓ.",
+        "ઉપર 'Print / Save as PDF' પર ક્લિક કરો અને 'Save as PDF' પસંદ કરીને સેવ કરો.",
+      ],
+      faqs: [
+        {
+          question: "શું મારી અંગત માહિતી ક્યાંય સેવ થાય છે?",
+          answer:
+            "ના. બધો ડેટા ફક્ત તમારા બ્રાઉઝર ટેબમાં જ રહે છે અને પેજ બંધ કરતા જ સાફ થઈ જાય છે.",
+        },
+        {
+          question: "મોબાઇલ કે PC માં PDF તરીકે કેવી રીતે સેવ કરવું?",
+          answer:
+            "'Print / Save as PDF' પર ક્લિક કરો અને પ્રિન્ટ ઓપ્શનમાં 'Save as PDF' પસંદ કરો.",
+        },
+      ],
+    },
+    hi: {
+      title: "1-पेज का साफ बायोडाटा PDF कैसे बनाएं",
+      steps: [
+        "बाईं ओर फॉर्म में सैंपल जानकारी (XYZ, 0123456789) बदलकर अपनी जानकारी, शिक्षा और कौशल भरें।",
+        "दाईं ओर लाइव A4 बायोडाटा प्रीव्यू देखें।",
+        "ऊपर 'Print / Save as PDF' पर क्लिक करें और 'Save as PDF' चुनकर सेव करें।",
+      ],
+      faqs: [
+        {
+          question: "क्या मेरी व्यक्तिगत जानकारी कहीं सेव होती है?",
+          answer:
+            "नहीं। सब कुछ केवल आपके ब्राउज़र टैब में रहता है और पेज बंद करते ही हट जाता है।",
+        },
+        {
+          question: "मोबाइल या PC में PDF के रूप में कैसे सेव करें?",
+          answer:
+            "'Print / Save as PDF' पर क्लिक करें और प्रिंट विकल्प में 'Save as PDF' चुनें।",
+        },
+      ],
+    },
+  },
+  "signature-cleaner": {
+    en: {
+      title: "How to Make Signature Background Pure White Online",
+      steps: [
+        "Sign on plain white paper with a dark pen and take a clear photo.",
+        "Upload the signature photo above and adjust the Whiteness Threshold slider if needed.",
+        "Set Max Size (e.g., 15 KB for OJAS/GPSC or 20 KB for SSC) and click Clean Signature Background.",
+        "Download the crisp white-background JPG ready for portal upload.",
+      ],
+      faqs: [
+        {
+          question: "Why do exam portals reject phone-clicked signature photos?",
+          answer:
+            "Phone cameras add grey shadows on paper. Portals require a bright white background and dark, clear ink.",
+        },
+        {
+          question: "Does this work for blue pen signatures too?",
+          answer:
+            "Yes! Choose 'Black Ink' to convert blue/black ink to sharp black, or 'Original' to keep blue ink while turning the paper pure white.",
+        },
+      ],
+    },
+    gu: {
+      title: "સહીનો ફોટો પ્યોર વ્હાઇટ બેકગ્રાઉન્ડમાં કેવી રીતે બનાવવો",
+      steps: [
+        "સફેદ કાગળ પર ઘાટી પેનથી સહી કરીને સ્પષ્ટ ફોટો પાડો.",
+        "સહીનો ફોટો અપલોડ કરો અને જરૂર મુજબ Whiteness Threshold સ્લાઇડર સેટ કરો.",
+        "Max Size (દા.ત. OJAS માટે 15 KB કે SSC માટે 20 KB) નાખી 'Clean Signature Background' દબાવો.",
+        "ચોખ્ખા સફેદ બેકગ્રાઉન્ડ વાળી JPG ડાઉનલોડ કરો.",
+      ],
+      faqs: [
+        {
+          question: "ફોનથી પાડેલો સહીનો ફોટો પોર્ટલ કેમ રિજેક્ટ કરે છે?",
+          answer:
+            "ફોનના કેમેરાથી કાગળ પર ગ્રે શેડો આવી જાય છે. પોર્ટલને એકદમ સફેદ બેકગ્રાઉન્ડ અને ઘાટી સહી જોઈએ છે.",
+        },
+        {
+          question: "શું બ્લુ પેનની સહી પણ સાફ થઈ શકે?",
+          answer:
+            "હા! ઘાટા કાળા માટે 'Black Ink' પસંદ કરો અથવા બ્લુ રંગ જાળવવા 'Original' પસંદ કરો.",
+        },
+      ],
+    },
+    hi: {
+      title: "हस्ताक्षर (Signature) का बैकग्राउंड शुद्ध सफेद कैसे बनाएं",
+      steps: [
+        "सादे सफेद कागज पर गहरे पेन से हस्ताक्षर करके साफ फोटो लें।",
+        "हस्ताक्षर फोटो अपलोड करें और जरूरत के अनुसार Whiteness Threshold स्लाइडर सेट करें।",
+        "Max Size (जैसे OJAS के लिए 15 KB या SSC के लिए 20 KB) डालें और 'Clean Signature Background' पर क्लिक करें।",
+        "शुद्ध सफेद बैकग्राउंड वाली JPG डाउनलोड करें।",
+      ],
+      faqs: [
+        {
+          question: "परीक्षा पोर्टल फोन से खींचे गए हस्ताक्षर क्यों रिजेक्ट कर देते हैं?",
+          answer:
+            "फोन के कैमरे से कागज पर ग्रे छाया आ जाती है। पोर्टल को साफ सफेद बैकग्राउंड और गहरी स्याही चाहिए होती है।",
+        },
+        {
+          question: "क्या यह नीले पेन के हस्ताक्षर पर भी काम करता है?",
+          answer:
+            "हाँ! गहरे काले के लिए 'Black Ink' चुनें या नीला रंग बनाए रखने के लिए 'Original' चुनें।",
+        },
+      ],
+    },
+  },
+  "photo-sheet": {
+    en: {
+      title: "How to Make a Printable Passport Photo Sheet at Home",
+      steps: [
+        "Upload your passport photo and adjust the crop frame (3.5×4.5 cm standard ratio).",
+        "Select 4×6 Sheet (8 photos — standard studio photo paper) or A4 Sheet (20 photos).",
+        "Click Generate Printable Sheet and download the high-resolution 300 DPI JPG.",
+        "Print it on glossy photo paper at any local print shop for ₹5–₹10.",
+      ],
+      faqs: [
+        {
+          question: "What is the resolution of the generated photo sheet?",
+          answer:
+            "4×6 sheets are generated at 1800×1200 px (300 DPI) and A4 sheets at 2480×3508 px (300 DPI), matching professional photo lab print quality.",
+        },
+        {
+          question: "What size is each passport photo on the sheet?",
+          answer:
+            "Each photo is 3.5 cm × 4.5 cm (413×531 px at 300 DPI), the standard Indian passport and exam form size.",
+        },
+      ],
+    },
+    gu: {
+      title: "ઘરે બેઠા પ્રિન્ટેબલ પાસપોર્ટ ફોટો શીટ કેવી રીતે બનાવવી",
+      steps: [
+        "તમારો પાસપોર્ટ ફોટો અપલોડ કરો અને 3.5×4.5 cm રેશિયોમાં ક્રોપ સેટ કરો.",
+        "4×6 Sheet (8 ફોટા — સ્ટુડિયો પેપર) અથવા A4 Sheet (20 ફોટા) પસંદ કરો.",
+        "'Generate Printable Sheet' દબાવીને 300 DPI JPG ડાઉનલોડ કરો.",
+        "નજીકની કોઈપણ પ્રિન્ટ શોપ પર ₹5–₹10 માં પ્રિન્ટ કઢાવી લો.",
+      ],
+      faqs: [
+        {
+          question: "આ ફોટો શીટની ક્વોલિટી (Resolution) કેટલી હોય છે?",
+          answer:
+            "4×6 શીટ 1800×1200 px (300 DPI) અને A4 શીટ 2480×3508 px (300 DPI) પર બને છે, જે સ્ટુડિયો પ્રિન્ટ જેવી જ હોય છે.",
+        },
+        {
+          question: "શીટમાં દરેક પાસપોર્ટ ફોટાની સાઇઝ કેટલી હોય છે?",
+          answer:
+            "દરેક ફોટો 3.5 cm × 4.5 cm (413×531 px @ 300 DPI) નો હોય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "घर बैठे प्रिंटेबल पासपोर्ट फोटो शीट कैसे बनाएं",
+      steps: [
+        "अपना पासपोर्ट फोटो अपलोड करें और 3.5×4.5 cm अनुपात में क्रॉप सेट करें।",
+        "4×6 Sheet (8 फोटो — स्टूडियो पेपर) या A4 Sheet (20 फोटो) चुनें।",
+        "'Generate Printable Sheet' पर क्लिक करें और 300 DPI JPG डाउनलोड करें।",
+        "किसी भी नजदीकी प्रिंट शॉप से ₹5–₹10 में प्रिंट निकलवा लें।",
+      ],
+      faqs: [
+        {
+          question: "इस फोटो शीट की प्रिंट क्वालिटी (Resolution) क्या होती है?",
+          answer:
+            "4×6 शीट 1800×1200 px (300 DPI) और A4 शीट 2480×3508 px (300 DPI) पर बनती है, जो बिल्कुल स्टूडियो जैसी होती है।",
+        },
+        {
+          question: "शीट में प्रत्येक पासपोर्ट फोटो का साइज क्या होता है?",
+          answer:
+            "हर फोटो 3.5 cm × 4.5 cm (413×531 px @ 300 DPI) का होता है।",
+        },
+      ],
+    },
+  },
+};

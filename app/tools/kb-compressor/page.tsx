@@ -157,6 +157,7 @@ export default function KbCompressorPage() {
       <AdSlot variant="banner" />
 
       <SeoContentSection
+        toolId="kb-compressor"
         title="How to Compress an Image to Exact KB (15KB, 20KB, 50KB, 100KB)"
         steps={[
           "Upload your JPG, PNG, or WebP photo, marksheet, or certificate.",

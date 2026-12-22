@@ -154,6 +154,7 @@ export default function AgeCalculatorPage() {
       <AdSlot variant="banner" />
 
       <SeoContentSection
+        toolId="age-calculator"
         title="How to Calculate Exact Exam Age on Cut-Off Date"
         steps={[
           "Select your Date of Birth (DOB) as printed on your 10th marksheet / LC.",

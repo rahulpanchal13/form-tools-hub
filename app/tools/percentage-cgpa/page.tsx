@@ -176,6 +176,7 @@ export default function PercentageCgpaPage() {
       <AdSlot variant="banner" />
 
       <SeoContentSection
+        toolId="percentage-cgpa"
         title="How to Convert CGPA / SPI to Percentage"
         steps={[
           "Enter your CGPA or SPI in the left card.",

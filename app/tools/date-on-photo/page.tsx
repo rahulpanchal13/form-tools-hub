@@ -22,7 +22,7 @@ export default function DateOnPhotoPage() {
   const [file, setFile] = useState<File | null>(null);
   const [previewUrl, setPreviewUrl] = useState<string | null>(null);
   const [cropArea, setCropArea] = useState<CropArea | null>(null);
-  const [candidateName, setCandidateName] = useState("RAHUL PATEL");
+  const [candidateName, setCandidateName] = useState("XYZ");
   const [photoDate, setPhotoDate] = useState("2026-01-01");
   const [targetKb, setTargetKb] = useState(40);
   const [result, setResult] = useState<ProcessedImageResult | null>(null);
@@ -176,7 +176,7 @@ export default function DateOnPhotoPage() {
                 type="text"
                 value={candidateName}
                 onChange={(e) => setCandidateName(e.target.value)}
-                placeholder="e.g. RAHUL PATEL"
+                placeholder="e.g. XYZ"
               />
             </div>
 
@@ -244,6 +244,7 @@ export default function DateOnPhotoPage() {
       <AdSlot variant="banner" />
 
       <SeoContentSection
+        toolId="date-on-photo"
         title="How to Add Name & Date of Photo (DOP) for SSC & Railway Exams"
         steps={[
           "Upload your passport photo (plain light background recommended).",
