@@ -569,4 +569,44 @@ export const TOOLS: ToolMeta[] = [
     badge: "Savings",
     category: "Calculators",
   },
+  {
+    id: "rank-estimator",
+    href: "/tools/rank-estimator",
+    title: "Percentile to Rank Calc",
+    gujaratiHint: "JEE, GUJCET, CAT percentile parthi expected rank check karo",
+    description:
+      "Estimate your expected All-India or State Rank from your exam percentile and total candidates.",
+    badge: "Rank",
+    category: "Calculators",
+  },
+  {
+    id: "statistics-calculator",
+    href: "/tools/statistics-calculator",
+    title: "Mean, Median & Std Dev",
+    gujaratiHint: "Stats & Lab readings mate Mean, Median, Mode & Std Dev gano",
+    description:
+      "Calculate Mean, Median, Mode, Variance, and Standard Deviation from any list of numbers.",
+    badge: "Stats",
+    category: "Calculators",
+  },
+  {
+    id: "leave-letter-maker",
+    href: "/tools/leave-letter-maker",
+    title: "Leave & Bonafide Letter",
+    gujaratiHint: "Medical leave, exam leave & bonafide request letter 1-click ma",
+    description:
+      "Generate formal college/school leave applications and bonafide request letters to copy or print.",
+    badge: "Letter",
+    category: "PDF & Docs",
+  },
+  {
+    id: "scientific-calculator",
+    href: "/tools/scientific-calculator",
+    title: "Scientific Calculator",
+    gujaratiHint: "Sin, Cos, Tan, Log, Ln, √, xʸ & History sathe scientific calc",
+    description:
+      "Online Scientific Calculator with trig, log, powers, factorials, DEG/RAD, and history.",
+    badge: "Science",
+    category: "Calculators",
+  },
 ];

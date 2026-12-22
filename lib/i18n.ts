@@ -409,6 +409,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "See how monthly pocket-money savings grow over time",
         desc: "Calculate how monthly student savings grow over time with compound returns.",
       },
+      "rank-estimator": {
+        title: "Percentile to Rank Calc",
+        hint: "Estimate expected rank from JEE, GUJCET or CAT percentile",
+        desc: "Estimate your expected All-India or State Rank from your exam percentile and total candidates.",
+      },
+      "statistics-calculator": {
+        title: "Mean, Median & Std Dev",
+        hint: "Instant Mean, Median, Mode, Variance & Std. Deviation",
+        desc: "Calculate Mean, Median, Mode, Variance, and Standard Deviation from any list of numbers.",
+      },
+      "leave-letter-maker": {
+        title: "Leave & Bonafide Letter",
+        hint: "Generate Medical Leave, Event Leave & Bonafide letters",
+        desc: "Generate formal college/school leave applications and bonafide request letters to copy or print.",
+      },
+      "scientific-calculator": {
+        title: "Scientific Calculator",
+        hint: "Sin, Cos, Tan, Log, Ln, √, xʸ with DEG/RAD & History",
+        desc: "Online Scientific Calculator with trig, log, powers, factorials, DEG/RAD, and history.",
+      },
     },
   },
   gu: {
@@ -767,6 +787,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "પોકેટ મનીમાંથી મહિને ₹500–₹2000 બચતનું વળતર ગણો",
         desc: "મહિનાની નાની બચત કે સ્ટાઇપેન્ડ કમ્પાઉન્ડિંગથી કેટલી વધશે તે ગણો.",
       },
+      "rank-estimator": {
+        title: "પર્સન્ટાઇલ થી રેન્ક કેલ્ક્યુલેટર",
+        hint: "JEE, GUJCET, CAT પર્સન્ટાઇલ પરથી અંદાજિત રેન્ક જાણો",
+        desc: "તમારા પર્સન્ટાઇલ અને કુલ ઉમેદવારો પરથી અંદાજિત રેન્ક ગણો.",
+      },
+      "statistics-calculator": {
+        title: "Mean, Median, Mode અને Std Dev",
+        hint: "આંકડાશાસ્ત્ર અને લેબ રીડિંગ માટે Mean, Median, Mode ગણો",
+        desc: "કોઈ પણ નંબર લિસ્ટમાંથી Mean, Median, Mode, Variance અને Standard Deviation ગણો.",
+      },
+      "leave-letter-maker": {
+        title: "રજા અને બોનાફાઇડ લેટર મેકર",
+        hint: "મેડિકલ રજા, પરીક્ષા રજા અને બોનાફાઇડ અરજી 1-ક્લિકમાં બનાવો",
+        desc: "કોલેજ કે શાળા માટે ફોર્મલ રજા ચિઠ્ઠી અને બોનાફાઇડ અરજી કોપી કે પ્રિન્ટ કરો.",
+      },
+      "scientific-calculator": {
+        title: "સાયન્ટિફિક કેલ્ક્યુલેટર",
+        hint: "Sin, Cos, Tan, Log, Ln, √, xʸ અને History સાથે",
+        desc: "DEG/RAD મોડ અને હિસ્ટ્રી સાથે ઓનલાઇન સાયન્ટિફિક કેલ્ક્યુલેટર.",
+      },
     },
   },
   hi: {
@@ -1124,6 +1164,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "स्टूडेंट SIP और बचत कैलकुलेटर",
         hint: "पॉकेट मनी से मासिक ₹500–₹2000 बचत की ग्रोथ गिनें",
         desc: "मासिक छात्र बचत या स्टाइपेंड कंपाउंडिंग के साथ कितना बढ़ेगा, यह देखें।",
+      },
+      "rank-estimator": {
+        title: "परसेंटाइल से रैंक कैलकुलेटर",
+        hint: "JEE, GUJCET, CAT परसेंटाइल से अनुमानित रैंक निकालें",
+        desc: "अपने परसेंटाइल और कुल छात्रों की संख्या से अनुमानित रैंक गिनें।",
+      },
+      "statistics-calculator": {
+        title: "Mean, Median, Mode और Std Dev",
+        hint: "सांख्यिकी और लैब डेटा के लिए Mean, Median, Mode गिनें",
+        desc: "किसी भी संख्या सूची से Mean, Median, Mode, Variance और Standard Deviation निकालें।",
+      },
+      "leave-letter-maker": {
+        title: "छुट्टी और बोनाफाइड लेटर मेकर",
+        hint: "मेडिकल लीव, परीक्षा छुट्टी और बोनाफाइड आवेदन 1-क्लिक में",
+        desc: "स्कूल या कॉलेज के लिए औपचारिक छुट्टी आवेदन और बोनाफाइड पत्र बनाएं।",
+      },
+      "scientific-calculator": {
+        title: "साइंटिफिक कैलकुलेटर",
+        hint: "Sin, Cos, Tan, Log, Ln, √, xʸ और History के साथ",
+        desc: "DEG/RAD मोड और कैलकुलेशन हिस्ट्री के साथ ऑनलाइन साइंटिफिक कैलकुलेटर।",
       },
     },
   },

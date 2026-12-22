@@ -3536,4 +3536,252 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "rank-estimator": {
+    en: {
+      title: "How to Estimate Rank from Percentile",
+      steps: [
+        "Enter your exam Percentile (e.g. 96.50).",
+        "Enter the Total Appeared Candidates or pick a quick preset (GUJCET, CAT, JEE Main).",
+        "Instantly see your approximate rank using the standard percentile formula.",
+      ],
+      faqs: [
+        {
+          question: "What formula is used to estimate rank from percentile?",
+          answer:
+            "Expected Rank = ((100 - Percentile) / 100) × Total Candidates + 1.",
+        },
+        {
+          question: "Is this the exact official rank?",
+          answer:
+            "It gives a close mathematical estimate; official ranks also depend on tie-breaking rules and multi-session normalization.",
+        },
+      ],
+    },
+    gu: {
+      title: "પર્સન્ટાઇલ પરથી અંદાજિત રેન્ક કેવી રીતે ગણવો",
+      steps: [
+        "તમારો પરીક્ષાનો પર્સન્ટાઇલ નાખો (દા.ત. 96.50).",
+        "કુલ બેઠેલા વિદ્યાર્થીઓની સંખ્યા નાખો અથવા પ્રીસેટ પસંદ કરો (GUJCET, CAT, JEE).",
+        "તરત જ તમારો અંદાજિત રેન્ક જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "પર્સન્ટાઇલ પરથી રેન્ક ગણવાનો ફોર્મ્યુલા શું છે?",
+          answer:
+            "Expected Rank = ((100 - Percentile) / 100) × Total Candidates + 1.",
+        },
+        {
+          question: "શું આ સત્તાવાર રેન્ક છે?",
+          answer:
+            "આ ગાણિતિક અંદાજ આપે છે; સત્તાવાર રેન્ક ટાઇ-બ્રેકિંગ નિયમો પર આધાર રાખે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "परसेंटाइल से अनुमानित रैंक कैसे निकालें",
+      steps: [
+        "अपना परीक्षा परसेंटाइल दर्ज करें (जैसे 96.50)।",
+        "कुल परीक्षार्थियों की संख्या डालें या प्रीसेट चुनें (GUJCET, CAT, JEE)।",
+        "तुरंत अपनी अनुमानित रैंक देखें।",
+      ],
+      faqs: [
+        {
+          question: "परसेंटाइल से रैंक निकालने का सूत्र क्या है?",
+          answer:
+            "Expected Rank = ((100 - Percentile) / 100) × Total Candidates + 1।",
+        },
+        {
+          question: "क्या यह सटीक आधिकारिक रैंक है?",
+          answer:
+            "यह एक करीबी गणितीय अनुमान है; आधिकारिक रैंक टाई-ब्रेकिंग नियमों पर निर्भर करती है।",
+        },
+      ],
+    },
+  },
+  "statistics-calculator": {
+    en: {
+      title: "How to Calculate Mean, Median, Mode & Standard Deviation",
+      steps: [
+        "Enter or paste your numbers separated by commas or spaces.",
+        "Instantly view Mean, Median, Mode, Count, Sum, and Range.",
+        "Check both Population (σ) and Sample (s) Standard Deviation plus Variance.",
+      ],
+      faqs: [
+        {
+          question: "What is the difference between Population and Sample Std. Dev?",
+          answer:
+            "Population divides by N, while Sample divides by (N - 1) for unbiased estimation from a sample.",
+        },
+        {
+          question: "Can I paste numbers directly from Excel or a table?",
+          answer:
+            "Yes, spaces, commas, semicolons, and newlines are all supported automatically.",
+        },
+      ],
+    },
+    gu: {
+      title: "Mean, Median, Mode અને Standard Deviation કેવી રીતે ગણવું",
+      steps: [
+        "તમારા આંકડા અલ્પવિરામ કે સ્પેસથી અલગ કરીને નાખો.",
+        "તરત જ Mean, Median, Mode, Count અને Range જુઓ.",
+        "Population (σ) અને Sample (s) Standard Deviation તથા Variance તપાસો.",
+      ],
+      faqs: [
+        {
+          question: "Population અને Sample Std. Dev માં શું તફાવત છે?",
+          answer:
+            "Population માં N વડે અને Sample માં (N - 1) વડે ભાગવામાં આવે છે.",
+        },
+        {
+          question: "શું Excel માંથી કોપી કરીને પેસ્ટ કરી શકાય?",
+          answer:
+            "હા, સ્પેસ, કોમા અને નવી લાઇન બધું જ આપમેળે સપોર્ટ થાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "Mean, Median, Mode और Standard Deviation कैसे निकालें",
+      steps: [
+        "अपनी संख्याएं कॉमा या स्पेस से अलग करके दर्ज करें।",
+        "तुरंत Mean, Median, Mode, Count और Range देखें।",
+        "Population (σ) और Sample (s) Standard Deviation व Variance जांचें।",
+      ],
+      faqs: [
+        {
+          question: "Population और Sample Std. Dev में क्या अंतर है?",
+          answer:
+            "Population में N से और Sample में (N - 1) से भाग दिया जाता है।",
+        },
+        {
+          question: "क्या Excel से कॉपी करके पेस्ट कर सकते हैं?",
+          answer:
+            "हाँ, स्पेस, कॉमा और नई लाइन सभी अपने आप सपोर्ट होते हैं।",
+        },
+      ],
+    },
+  },
+  "leave-letter-maker": {
+    en: {
+      title: "How to Generate a College Leave or Bonafide Request Letter",
+      steps: [
+        "Choose Medical Leave, Exam/Event Leave, or Bonafide Request.",
+        "Enter your Name, Roll Number, Class/Semester, College Name, and Dates.",
+        "Click Copy Letter to paste in an email/WhatsApp, or Print / PDF for hardcopy submission.",
+      ],
+      faqs: [
+        {
+          question: "Can I edit the letter for school or college?",
+          answer:
+            "Yes, change Recipient to The Principal or Class Teacher and customize the fields anytime.",
+        },
+        {
+          question: "Is any personal data stored?",
+          answer:
+            "No, everything runs locally in your browser.",
+        },
+      ],
+    },
+    gu: {
+      title: "કોલેજ રજા અરજી કે બોનાફાઇડ લેટર કેવી રીતે બનાવવો",
+      steps: [
+        "Medical Leave, Exam/Event Leave, કે Bonafide Request પસંદ કરો.",
+        "નામ, રોલ નંબર, કોલેજ અને તારીખ ભરો.",
+        "Copy Letter અથવા Print / PDF દબાવીને અરજી મેળવો.",
+      ],
+      faqs: [
+        {
+          question: "શું શાળા અને કોલેજ બંને માટે વાપરી શકાય?",
+          answer:
+            "હા, Recipient અને Class બદલીને બંને માટે વાપરી શકાય છે.",
+        },
+        {
+          question: "શું કોઈ ડેટા સર્વર પર જાય છે?",
+          answer:
+            "ના, બધું તમારા બ્રાઉઝરમાં જ બને છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "कॉलेज छुट्टी आवेदन या बोनाफाइड लेटर कैसे बनाएं",
+      steps: [
+        "Medical Leave, Exam/Event Leave, या Bonafide Request चुनें।",
+        "अपना नाम, रोल नंबर, कॉलेज का नाम और तारीख भरें।",
+        "Copy Letter या Print / PDF पर क्लिक करके पत्र प्राप्त करें।",
+      ],
+      faqs: [
+        {
+          question: "क्या इसे स्कूल और कॉलेज दोनों के लिए इस्तेमाल कर सकते हैं?",
+          answer:
+            "हाँ, प्राप्तकर्ता और कक्षा बदलकर दोनों के लिए उपयोग किया जा सकता है।",
+        },
+        {
+          question: "क्या मेरा डेटा कहीं सेव होता है?",
+          answer:
+            "नहीं, सब कुछ आपके ब्राउज़र में लोकली बनता है।",
+        },
+      ],
+    },
+  },
+  "scientific-calculator": {
+    en: {
+      title: "How to Use the Online Scientific Calculator",
+      steps: [
+        "Tap buttons or type your math expression directly (e.g. sin(30) + log(100) + 2^3).",
+        "Switch between DEG (Degrees) and RAD (Radians) for trigonometric functions.",
+        "Click = Calculate or press Enter, and tap any History item to reuse it.",
+      ],
+      faqs: [
+        {
+          question: "Is log base 10 or natural log?",
+          answer:
+            "log() calculates base-10 logarithm (log10), while ln() calculates natural logarithm (base e).",
+        },
+        {
+          question: "Does it support factorials and powers?",
+          answer:
+            "Yes, use ! for factorial (e.g. 5!) and ^ for exponents (e.g. 2^10).",
+        },
+      ],
+    },
+    gu: {
+      title: "ઓનલાઇન સાયન્ટિફિક કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "બટન દબાવો અથવા સીધું સમીકરણ લખો (જેમ કે sin(30) + log(100)).",
+        "DEG અને RAD મોડ જરૂર મુજબ બદલો.",
+        "= Calculate દબાવો અને જૂની ગણતરી ફરી વાપરવા History પર ક્લિક કરો.",
+      ],
+      faqs: [
+        {
+          question: "શું log() બેઝ-10 છે?",
+          answer:
+            "હા, log() બેઝ-10 અને ln() નેચરલ લોગ (બેઝ e) ગણે છે.",
+        },
+        {
+          question: "શું તેમાં ફેક્ટોરિયલ અને ઘાત (Power) ચાલે છે?",
+          answer:
+            "હા, ફેક્ટોરિયલ માટે ! અને ઘાત માટે ^ વાપરી શકાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "ऑनलाइन साइंटिफिक कैलकुलेटर का उपयोग कैसे करें",
+      steps: [
+        "बटन दबाएं या सीधे गणित का एक्सप्रेशन लिखें (जैसे sin(30) + log(100))।",
+        "जरूरत के अनुसार DEG और RAD मोड बदलें।",
+        "= Calculate दबाएं और पुरानी गणना दोबारा उपयोग करने के लिए History पर क्लिक करें।",
+      ],
+      faqs: [
+        {
+          question: "क्या log() बेस-10 है?",
+          answer:
+            "हाँ, log() बेस-10 और ln() नेचुरल लॉग (बेस e) निकालता है।",
+        },
+        {
+          question: "क्या इसमें फैक्टोरियल और घात (Power) चलते हैं?",
+          answer:
+            "हाँ, फैक्टोरियल के लिए ! और पावर के लिए ^ का उपयोग कर सकते हैं।",
+        },
+      ],
+    },
+  },
 };
