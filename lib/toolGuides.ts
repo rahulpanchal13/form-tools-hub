@@ -5890,4 +5890,231 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "running-pace-calculator": {
+    en: {
+      title: "How to Plan 400m Track Laps for Police & Army PET",
+      steps: [
+        "Select a preset (1600m, 5000m, 800m) or enter your custom distance in meters.",
+        "Enter your target qualification time in Minutes and Seconds.",
+        "View the exact time per 400m round, pace per km, and required speed in km/h.",
+      ],
+      faqs: [
+        {
+          question: "How many 400m rounds are in a 1600m race?",
+          answer: "A 1600m race equals 4 complete laps on a standard 400m track.",
+        },
+        {
+          question: "How many 400m rounds are in a 5km (5000m) race?",
+          answer: "5000 meters equals 12.5 laps on a 400m track.",
+        },
+      ],
+    },
+    gu: {
+      title: "પોલીસ અને આર્મી દોડ માટે 400m લેપ ટાઇમ કેવી રીતે ગણવો",
+      steps: [
+        "1600m, 5000m કે કસ્ટમ અંતર (મીટરમાં) પસંદ કરો.",
+        "તમારો ટાર્ગેટ સમય મિનિટ અને સેકન્ડમાં નાખો.",
+        "તરત જ દરેક 400m રાઉન્ડનો સમય અને km/h સ્પીડ જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "1600m દોડમાં 400m ના કેટલા રાઉન્ડ થાય?",
+          answer: "કુલ 4 પૂર્ણ રાઉન્ડ થાય.",
+        },
+        {
+          question: "5km (5000m) માં કેટલા રાઉન્ડ થાય?",
+          answer: "કુલ 12.5 રાઉન્ડ થાય.",
+        },
+      ],
+    },
+    hi: {
+      title: "पुलिस और आर्मी PET दौड़ के लिए 400m लैप टाइम कैसे प्लान करें",
+      steps: [
+        "1600m, 5000m या कस्टम दूरी (मीटर में) चुनें।",
+        "अपना लक्ष्य समय मिनट और सेकंड में दर्ज करें।",
+        "तुरंत प्रति 400m लैप का समय और km/h स्पीड देखें।",
+      ],
+      faqs: [
+        {
+          question: "1600m दौड़ में 400m के कितने चक्कर होते हैं?",
+          answer: "कुल 4 पूरे चक्कर होते हैं।",
+        },
+        {
+          question: "5km (5000m) में कितने चक्कर होते हैं?",
+          answer: "कुल 12.5 चक्कर होते हैं।",
+        },
+      ],
+    },
+  },
+  "formula-cheatsheet": {
+    en: {
+      title: "How to Use the Quick Exam Formula Cheat Sheet",
+      steps: [
+        "Filter by Maths, Physics, CS & SQL, or Shortcuts — or type in the search box.",
+        "Review key formulas and commands right before your exam or viva.",
+        "Click Print / Save as PDF to keep an offline copy.",
+      ],
+      faqs: [
+        {
+          question: "Can I print this cheat sheet without search bars?",
+          answer:
+            "Yes, the search bar and print button are hidden automatically when printing.",
+        },
+        {
+          question: "Does this work offline?",
+          answer: "Yes, all formulas load locally in your browser.",
+        },
+      ],
+    },
+    gu: {
+      title: "પરીક્ષા ફોર્મ્યુલા ચીટ શીટ કેવી રીતે વાપરવી",
+      steps: [
+        "Maths, Physics, CS & SQL, કે Shortcuts ફિલ્ટર કરો અથવા સર્ચ કરો.",
+        "પરીક્ષા કે વાઇવા પહેલા મહત્વના સૂત્રો ઝડપથી વાંચો.",
+        "Print / Save as PDF દબાવીને ઓફલાઇન કોપી સેવ કરો.",
+      ],
+      faqs: [
+        {
+          question: "શું પ્રિન્ટ કરતી વખતે સર્ચ બોક્સ આવશે?",
+          answer: "ના, પ્રિન્ટમાં સર્ચ બોક્સ અને બટનો આપમેળે છુપાઈ જાય છે.",
+        },
+        {
+          question: "શું તે ઓફલાઇન ચાલે છે?",
+          answer: "હા, બધા સૂત્રો તમારા બ્રાઉઝરમાં લોકલી લોડ થાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "परीक्षा फॉर्मूला चीट शीट का उपयोग कैसे करें",
+      steps: [
+        "Maths, Physics, CS & SQL, या Shortcuts फ़िल्टर करें या सर्च करें।",
+        "परीक्षा या वाइवा से पहले मुख्य फॉर्मूले तुरंत रिवाइज करें।",
+        "Print / Save as PDF पर क्लिक करके ऑफलाइन कॉपी सेव करें।",
+      ],
+      faqs: [
+        {
+          question: "क्या प्रिंट करते समय सर्च बार दिखेगा?",
+          answer: "नहीं, प्रिंट में सर्च बार और बटन अपने आप छिप जाते हैं।",
+        },
+        {
+          question: "क्या यह ऑफलाइन चलता है?",
+          answer: "हाँ, सभी फॉर्मूले आपके ब्राउज़र में लोकली लोड होते हैं।",
+        },
+      ],
+    },
+  },
+  "scientific-notation": {
+    en: {
+      title: "How to Convert Decimal to Scientific Notation",
+      steps: [
+        "Type any decimal (e.g. 0.000456) or E-notation (e.g. 6.022e23).",
+        "View Scientific Notation (a × 10ⁿ), E-Notation, and Power of 10 instantly.",
+        "Use it for Physics, Chemistry constants, and JEE/NEET numericals.",
+      ],
+      faqs: [
+        {
+          question: "What is E-notation?",
+          answer:
+            "E-notation writes × 10^n using the letter 'e', such as 4.56e-4 for 4.56 × 10⁻⁴.",
+        },
+        {
+          question: "Can I enter Avogadro's number like 6.022e23?",
+          answer: "Yes, both standard decimals and e-notation are accepted.",
+        },
+      ],
+    },
+    gu: {
+      title: "Decimal ને Scientific Notation માં કેવી રીતે બદલવું",
+      steps: [
+        "કોઈ પણ સંખ્યા (દા.ત. 0.000456 અથવા 6.022e23) નાખો.",
+        "તરત જ Scientific Notation (a × 10ⁿ) અને E-Notation જુઓ.",
+        "ફિઝિક્સ અને કેમિસ્ટ્રીના દાખલામાં સરળતાથી વાપરો.",
+      ],
+      faqs: [
+        {
+          question: "E-notation શું છે?",
+          answer: "× 10^n ને ટૂંકમાં 'e' વડે લખવાની રીત (દા.ત. 4.56e-4).",
+        },
+        {
+          question: "શું 6.022e23 જેવી મોટી સંખ્યા ચાલે?",
+          answer: "હા, બંને પ્રકારની સંખ્યા સપોર્ટ થાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "दशमलव को साइंटिफिक नोटेशन में कैसे बदलें",
+      steps: [
+        "कोई भी संख्या (जैसे 0.000456 या 6.022e23) दर्ज करें।",
+        "तुरंत Scientific Notation (a × 10ⁿ) और E-Notation देखें।",
+        "फिजिक्स, केमिस्ट्री और JEE/NEET प्रश्नों में उपयोग करें।",
+      ],
+      faqs: [
+        {
+          question: "E-notation क्या होता है?",
+          answer: "× 10^n को 'e' के रूप में लिखने का तरीका, जैसे 4.56e-4।",
+        },
+        {
+          question: "क्या 6.022e23 जैसी बड़ी संख्या डाल सकते हैं?",
+          answer: "हाँ, दोनों प्रकार की संख्याएं सपोर्टेड हैं।",
+        },
+      ],
+    },
+  },
+  "html-escape": {
+    en: {
+      title: "How to Escape & Unescape HTML Entities",
+      steps: [
+        "Paste your HTML snippet or escaped entities into the editor.",
+        "Click Escape HTML to convert <, >, &, quotes into safe entities, or Unescape HTML to reverse it.",
+        "Click Copy to paste directly into your HTML page or report.",
+      ],
+      faqs: [
+        {
+          question: "Why do developers escape HTML characters?",
+          answer:
+            "Escaping prevents browsers from executing pasted HTML tags as live code and prevents XSS issues.",
+        },
+        {
+          question: "Is any text sent to a server?",
+          answer: "No, all conversions run locally in your browser.",
+        },
+      ],
+    },
+    gu: {
+      title: "HTML એન્ટિટીઝ Escape અને Unescape કેવી રીતે કરવી",
+      steps: [
+        "તમારો HTML કોડ કે ટેક્સ્ટ પેસ્ટ કરો.",
+        "Escape HTML અથવા Unescape HTML દબાવો.",
+        "Copy દબાવીને તમારા વેબ પેજ કે રિપોર્ટમાં વાપરો.",
+      ],
+      faqs: [
+        {
+          question: "HTML કેરેક્ટર Escape કેમ કરવામાં આવે છે?",
+          answer: "બ્રાઉઝર ટેગને કોડ તરીકે ચલાવે નહીં અને XSS થી સુરક્ષિત રહે તે માટે.",
+        },
+        {
+          question: "શું ટેક્સ્ટ સર્વર પર જાય છે?",
+          answer: "ના, બધું જ તમારા બ્રાઉઝરમાં લોકલી થાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "HTML एंटिटीज़ Escape और Unescape कैसे करें",
+      steps: [
+        "अपना HTML कोड या टेक्स्ट एडिटर में पेस्ट करें।",
+        "Escape HTML या Unescape HTML पर क्लिक करें।",
+        "Copy दबाकर अपने वेब पेज या रिपोर्ट में पेस्ट करें।",
+      ],
+      faqs: [
+        {
+          question: "HTML कैरेक्टर Escape क्यों किए जाते हैं?",
+          answer: "ताकि ब्राउज़र पेस्ट किए गए टैग को लाइव कोड के रूप में न चलाए।",
+        },
+        {
+          question: "क्या कोई डेटा सर्वर पर जाता है?",
+          answer: "नहीं, सब कुछ आपके ब्राउज़र में लोकली होता है।",
+        },
+      ],
+    },
+  },
 };

@@ -969,4 +969,44 @@ export const TOOLS: ToolMeta[] = [
     badge: "Maths",
     category: "Calculators",
   },
+  {
+    id: "running-pace-calculator",
+    href: "/tools/running-pace-calculator",
+    title: "PET Running Pace & Laps",
+    gujaratiHint: "Police, SSC GD & Army 1600m/5km 400m round lap time gano",
+    description:
+      "Calculate 400m track lap splits, pace per km, and speed for Police & Army PET.",
+    badge: "Defence",
+    category: "Calculators",
+  },
+  {
+    id: "formula-cheatsheet",
+    href: "/tools/formula-cheatsheet",
+    title: "Exam Formula Cheat Sheet",
+    gujaratiHint: "Maths, Physics, SQL, Git & Office Shortcuts quick revision PDF",
+    description:
+      "Searchable & printable cheat sheet of Maths formulas, Physics constants, and SQL/Git commands.",
+    badge: "Revision",
+    category: "PDF & Docs",
+  },
+  {
+    id: "scientific-notation",
+    href: "/tools/scientific-notation",
+    title: "Scientific Notation Conv",
+    gujaratiHint: "Physics & Chem mate Decimal ↔ a×10ⁿ & E-Notation converter",
+    description:
+      "Convert decimals and large numbers to Scientific Notation (a × 10ⁿ) and E-Notation.",
+    badge: "Science",
+    category: "Calculators",
+  },
+  {
+    id: "html-escape",
+    href: "/tools/html-escape",
+    title: "HTML Escape / Unescape",
+    gujaratiHint: "Web Dev lab mate HTML < > & tags safely Escape/Unescape karo",
+    description:
+      "Escape or unescape HTML entities (<, >, &, quotes) locally in your browser.",
+    badge: "Web Lab",
+    category: "Calculators",
+  },
 ];

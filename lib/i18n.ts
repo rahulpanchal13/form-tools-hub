@@ -609,6 +609,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Check Prime, Armstrong, Palindrome, Square & Divisors",
         desc: "Check Prime, Perfect Square, Armstrong, Palindrome, Digit Sum, and Divisors.",
       },
+      "running-pace-calculator": {
+        title: "PET Running Pace & Laps",
+        hint: "400m track lap splits & speed for Police & Army PET",
+        desc: "Calculate 400m track lap splits, pace per km, and speed for Police & Army PET.",
+      },
+      "formula-cheatsheet": {
+        title: "Exam Formula Cheat Sheet",
+        hint: "Searchable Maths, Physics, SQL & Shortcut cheat sheet",
+        desc: "Searchable & printable cheat sheet of Maths formulas, Physics constants, and SQL/Git commands.",
+      },
+      "scientific-notation": {
+        title: "Scientific Notation Conv",
+        hint: "Convert decimals ↔ a × 10ⁿ & E-Notation instantly",
+        desc: "Convert decimals and large numbers to Scientific Notation (a × 10ⁿ) and E-Notation.",
+      },
+      "html-escape": {
+        title: "HTML Escape / Unescape",
+        hint: "Escape & unescape HTML < > & entities safely locally",
+        desc: "Escape or unescape HTML entities (<, >, &, quotes) locally in your browser.",
+      },
     },
   },
   gu: {
@@ -1167,6 +1187,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Prime, Armstrong, Palindrome અને Divisors 1-ક્લિકમાં",
         desc: "કોઈ પણ પૂર્ણાંક માટે Prime, Perfect Square, Armstrong અને અવયવો તપાસો.",
       },
+      "running-pace-calculator": {
+        title: "PET રનિંગ પેસ અને લેપ ગણતરી",
+        hint: "પોલીસ, SSC GD અને આર્મી 1600m/5km 400m રાઉન્ડ ટાઇમ",
+        desc: "ફિઝિકલ દોડ માટે 400m ટ્રેક લેપ ટાઇમ અને km/h સ્પીડ ગણો.",
+      },
+      "formula-cheatsheet": {
+        title: "પરીક્ષા ફોર્મ્યુલા ચીટ શીટ",
+        hint: "ગણિત, ફિઝિક્સ, SQL, Git અને શોર્ટકટ્સ ક્વિક રિવિઝન",
+        desc: "પરીક્ષા પહેલા ઝડપી રિવિઝન માટે સર્ચેબલ અને પ્રિન્ટેબલ ફોર્મ્યુલા શીટ.",
+      },
+      "scientific-notation": {
+        title: "સાયન્ટિફિક નોટેશન કન્વર્ટર",
+        hint: "ફિઝિક્સ અને કેમિસ્ટ્રી માટે Decimal ↔ a×10ⁿ કન્વર્ટર",
+        desc: "ખૂબ મોટી કે નાની સંખ્યાઓને Scientific Notation અને E-Notation માં બદલો.",
+      },
+      "html-escape": {
+        title: "HTML એસ્કેપ / અનએસ્કેપ",
+        hint: "વેબ લેબ માટે HTML < > & કોડ સુરક્ષિત રીતે Escape કરો",
+        desc: "તમારા બ્રાઉઝરમાં HTML એન્ટિટીઝ (<, >, &, quotes) Escape કે Unescape કરો.",
+      },
     },
   },
   hi: {
@@ -1724,6 +1764,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "प्राइम और नंबर प्रॉपर्टीज",
         hint: "Prime, Armstrong, Palindrome और Divisors 1-क्लिक में",
         desc: "किसी भी संख्या के लिए Prime, Perfect Square, Armstrong और भाजक जांचें।",
+      },
+      "running-pace-calculator": {
+        title: "PET रनिंग पेस और लैप कैलकुलेटर",
+        hint: "पुलिस, SSC GD व आर्मी 1600m/5km 400m राउंड टाइम गिनें",
+        desc: "फिजिकल दौड़ के लिए 400m ट्रैक लैप टाइम और km/h स्पीड निकालें।",
+      },
+      "formula-cheatsheet": {
+        title: "परीक्षा फॉर्मूला चीट शीट",
+        hint: "गणित, फिजिक्स, SQL, Git और शॉर्टकट्स क्विक रिवीजन",
+        desc: "परीक्षा से पहले तेज रिवीजन के लिए सर्चेबल और प्रिंटेबल फॉर्मूला शीट।",
+      },
+      "scientific-notation": {
+        title: "साइंटिफिक नोटेशन कन्वर्टर",
+        hint: "फिजिक्स और केमिस्ट्री के लिए Decimal ↔ a×10ⁿ कन्वर्टर",
+        desc: "बड़ी और छोटी संख्याओं को Scientific Notation और E-Notation में बदलें।",
+      },
+      "html-escape": {
+        title: "HTML एस्केप / अनएस्केप",
+        hint: "वेब लैब के लिए HTML < > & टैग्स सुरक्षित Escape करें",
+        desc: "अपने ब्राउज़र में HTML एंटिटीज़ (<, >, &, quotes) Escape या Unescape करें।",
       },
     },
   },
