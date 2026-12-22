@@ -165,6 +165,16 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Create clean 1-page Job/Sarkari Biodata PDF",
         desc: "Fill a simple form to generate and print/save a clean, professional 1-page Biodata or Resume PDF.",
       },
+      "signature-cleaner": {
+        title: "Signature Whitener & Cleaner",
+        hint: "Make paper signature background pure white (15KB)",
+        desc: "Remove grey shadow from phone-clicked signature photos, sharpen ink, and compress to 15KB or 20KB.",
+      },
+      "photo-sheet": {
+        title: "Passport Photo Sheet (4×6 / A4)",
+        hint: "Create printable 8 or 20 passport photos sheet",
+        desc: "Generate a 300 DPI printable 4×6 (8 photos) or A4 (20 photos) passport photo sheet with cut lines.",
+      },
     },
   },
   gu: {
@@ -281,6 +291,16 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "1 મિનિટમાં ક્લીન જોબ/સરકારી બાયોડેટા PDF",
         desc: "સરળ ફોર્મ ભરીને 1-પેજનો પ્રોફેશનલ બાયોડેટા અથવા રિઝ્યુમ PDF પ્રિન્ટ/સેવ કરો.",
       },
+      "signature-cleaner": {
+        title: "સહી વ્હાઇટનર અને ક્લીનર",
+        hint: "કાગળ પરની સહીનો ગ્રે શેડો હટાવી પ્યોર વ્હાઇટ BG કરો",
+        desc: "ફોનથી પાડેલા સહીના ફોટામાંથી ગ્રે શેડો દૂર કરી સફેદ બેકગ્રાઉન્ડ અને 15KB/20KB સાઇઝ બનાવો.",
+      },
+      "photo-sheet": {
+        title: "પાસપોર્ટ ફોટો શીટ (4×6 / A4)",
+        hint: "1 ફોટામાંથી 8 કે 20 પાસપોર્ટ ફોટાની પ્રિન્ટ શીટ",
+        desc: "કટ લાઇન સાથે 300 DPI પ્રિન્ટેબલ 4×6 (8 ફોટા) અથવા A4 (20 ફોટા) શીટ 1 ક્લિકમાં બનાવો.",
+      },
     },
   },
   hi: {
@@ -396,6 +416,16 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "इंस्टेंट बायोडाटा / रिज्यूमे PDF",
         hint: "1 मिनट में साफ जॉब/सरकारी बायोडाटा PDF",
         desc: "आसान फॉर्म भरकर 1-पेज का प्रोफेशनल बायोडाटा या रिज्यूमे PDF प्रिंट/सेव करें।",
+      },
+      "signature-cleaner": {
+        title: "हस्ताक्षर व्हाइटनर और क्लीनर",
+        hint: "कागज के साइन से ग्रे शैडो हटाकर शुद्ध सफेद BG बनाएं",
+        desc: "फोन से लिए गए हस्ताक्षर फोटो से ग्रे शैडो हटाएं, स्याही साफ करें और 15KB/20KB में सेव करें।",
+      },
+      "photo-sheet": {
+        title: "पासपोर्ट फोटो शीट (4×6 / A4)",
+        hint: "1 फोटो से 8 या 20 पासपोर्ट फोटो की प्रिंट शीट",
+        desc: "कट लाइन के साथ 300 DPI प्रिंटेबल 4×6 (8 फोटो) या A4 (20 फोटो) शीट 1 क्लिक में बनाएं।",
       },
     },
   },

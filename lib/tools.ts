@@ -89,4 +89,24 @@ export const TOOLS: ToolMeta[] = [
     badge: "New",
     category: "PDF & Docs",
   },
+  {
+    id: "signature-cleaner",
+    href: "/tools/signature-cleaner",
+    title: "Signature Whitener & Cleaner",
+    gujaratiHint: "Paper sign no gray shadow hatavi pure white BG karo",
+    description:
+      "Remove grey shadow from phone-clicked signature photos, make the background pure white, and compress to 15KB or 20KB.",
+    badge: "New",
+    category: "Image & Photo",
+  },
+  {
+    id: "photo-sheet",
+    href: "/tools/photo-sheet",
+    title: "Passport Photo Sheet (4×6 / A4)",
+    gujaratiHint: "1 photo mathi 8 ke 20 passport photo print sheet",
+    description:
+      "Create a 300 DPI printable 4×6 (8 photos) or A4 (20 photos) passport photo sheet with cut lines in 1 click.",
+    badge: "Studio Saver",
+    category: "Image & Photo",
+  },
 ];
