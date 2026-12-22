@@ -13,16 +13,17 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 
 const PEN_COLORS = [
-  { label: "Black", hex: "#0f172a" },
+  { label: "Black", hex: "#000000" },
   { label: "Blue", hex: "#1d4ed8" },
   { label: "Dark Blue", hex: "#1e3a8a" },
 ];
 
 export default function DigitalSignaturePage() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
+  const lastPointRef = useRef<{ x: number; y: number } | null>(null);
   const [drawing, setDrawing] = useState(false);
-  const [penColor, setPenColor] = useState("#0f172a");
-  const [penWidth, setPenWidth] = useState(3);
+  const [penColor, setPenColor] = useState("#000000");
+  const [penWidth, setPenWidth] = useState(4);
   const [targetKb, setTargetKb] = useState(15);
   const [hasDrawn, setHasDrawn] = useState(false);
   const [history, setHistory] = useState<string[]>([]);
@@ -68,29 +69,42 @@ export default function DigitalSignaturePage() {
     setHasDrawn(true);
     setDownloadUrl(null);
 
-    const { x, y } = getPoint(e);
+    const pt = getPoint(e);
+    lastPointRef.current = pt;
+    ctx.fillStyle = penColor;
     ctx.beginPath();
-    ctx.moveTo(x, y);
-    ctx.strokeStyle = penColor;
-    ctx.lineWidth = penWidth;
-    ctx.lineCap = "round";
-    ctx.lineJoin = "round";
+    ctx.arc(pt.x, pt.y, penWidth, 0, Math.PI * 2);
+    ctx.fill();
   }
 
   function handlePointerMove(e: React.PointerEvent<HTMLCanvasElement>) {
-    if (!drawing) return;
+    if (!drawing || !lastPointRef.current) return;
     const canvas = canvasRef.current;
     if (!canvas) return;
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
 
-    const { x, y } = getPoint(e);
-    ctx.lineTo(x, y);
+    const pt = getPoint(e);
+    const prev = lastPointRef.current;
+    const midX = (prev.x + pt.x) / 2;
+    const midY = (prev.y + pt.y) / 2;
+
+    ctx.beginPath();
+    ctx.moveTo(prev.x, prev.y);
+    ctx.quadraticCurveTo(prev.x, prev.y, midX, midY);
+    ctx.lineTo(pt.x, pt.y);
+    ctx.strokeStyle = penColor;
+    ctx.lineWidth = penWidth * 2;
+    ctx.lineCap = "round";
+    ctx.lineJoin = "round";
     ctx.stroke();
+
+    lastPointRef.current = pt;
   }
 
   function handlePointerUp() {
     setDrawing(false);
+    lastPointRef.current = null;
   }
 
   function handleUndo() {
@@ -225,12 +239,12 @@ export default function DigitalSignaturePage() {
             </div>
           </div>
 
-          {/* Drawing Canvas (always clean white pad for natural signing) */}
+          {/* Drawing Canvas (2x HiDPI 1400x520 for crisp bold strokes) */}
           <div className="overflow-hidden rounded-xl border-2 border-dashed border-border bg-white">
             <canvas
               ref={canvasRef}
-              width={700}
-              height={260}
+              width={1400}
+              height={520}
               onPointerDown={handlePointerDown}
               onPointerMove={handlePointerMove}
               onPointerUp={handlePointerUp}
