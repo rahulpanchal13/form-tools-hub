@@ -46,15 +46,21 @@ export function InstallAppButton() {
     };
   }, []);
 
-  if (isInstalled || !deferredPrompt) return null;
+  if (isInstalled) return null;
 
   async function handleInstall() {
-    if (!deferredPrompt) return;
-    await deferredPrompt.prompt();
-    const choice = await deferredPrompt.userChoice;
-    if (choice.outcome === "accepted") {
-      setDeferredPrompt(null);
+    if (deferredPrompt) {
+      await deferredPrompt.prompt();
+      const choice = await deferredPrompt.userChoice;
+      if (choice.outcome === "accepted") {
+        setDeferredPrompt(null);
+      }
+      return;
     }
+
+    alert(
+      "To install FormSeva Hub App:\n• On Chrome/Edge (PC): Click the Install icon in the right side of the address bar, or Menu (⋮) → Cast, save, and share → Install FormSeva Hub.\n• On Mobile: Tap Browser Menu (⋮) or Share → Add to Home screen."
+    );
   }
 
   return (
