@@ -4976,4 +4976,232 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "coordinate-geometry": {
+    en: {
+      title: "How to Use the Coordinate Geometry Calculator",
+      steps: [
+        "Enter coordinates for Point 1 (x₁, y₁) and Point 2 (x₂, y₂).",
+        "Instantly view Distance √((x₂−x₁)² + (y₂−y₁)²) and Midpoint.",
+        "Check Slope (m) and Straight Line Equation y = mx + c.",
+      ],
+      faqs: [
+        {
+          question: "What happens if x₁ equals x₂?",
+          answer:
+            "That represents a vertical line, so Slope is undefined and the equation is x = x₁.",
+        },
+        {
+          question: "Can I enter negative coordinates?",
+          answer: "Yes, negative integers and decimals are fully supported.",
+        },
+      ],
+    },
+    gu: {
+      title: "કોઓર્ડિનેટ જીઓમેટ્રી કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "બિંદુ 1 (x₁, y₁) અને બિંદુ 2 (x₂, y₂) ના યામ નાખો.",
+        "તરત જ Distance અને Midpoint જુઓ.",
+        "Slope (m) અને રેખાનું સમીકરણ y = mx + c મેળવો.",
+      ],
+      faqs: [
+        {
+          question: "જો x₁ અને x₂ સરખા હોય તો?",
+          answer: "તે ઊભી રેખા છે, તેથી Slope Undefined અને સમીકરણ x = x₁ બને.",
+        },
+        {
+          question: "શું નેગેટિવ નંબર ચાલે?",
+          answer: "હા, નેગેટિવ અને દશાંશ બંને ચાલે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "कोऑर्डिनेट ज्योमेट्री कैलकुलेटर का उपयोग कैसे करें",
+      steps: [
+        "बिंदु 1 (x₁, y₁) और बिंदु 2 (x₂, y₂) के निर्देशांक दर्ज करें।",
+        "तुरंत Distance और Midpoint देखें।",
+        "Slope (m) और सीधी रेखा का समीकरण y = mx + c प्राप्त करें।",
+      ],
+      faqs: [
+        {
+          question: "यदि x₁ और x₂ बराबर हों तो क्या होगा?",
+          answer: "यह एक ऊर्ध्वाधर रेखा है, इसलिए Slope Undefined और समीकरण x = x₁ होता है।",
+        },
+        {
+          question: "क्या नेगेटिव संख्या डाल सकते हैं?",
+          answer: "हाँ, नेगेटिव और दशमलव दोनों पूरी तरह सपोर्टेड हैं।",
+        },
+      ],
+    },
+  },
+  "sql-formatter": {
+    en: {
+      title: "How to Format SQL Queries Online",
+      steps: [
+        "Paste your SELECT, JOIN, INSERT, or UPDATE SQL query.",
+        "Click Format SQL to uppercase keywords and break clauses cleanly onto new lines.",
+        "Click Copy SQL to paste directly into your DBMS lab file or report.",
+      ],
+      faqs: [
+        {
+          question: "Are my SQL queries sent to any server?",
+          answer: "No, all formatting runs locally inside your browser.",
+        },
+        {
+          question: "Can I also compress SQL into a single line?",
+          answer: "Yes, click Minify to 1 Line anytime.",
+        },
+      ],
+    },
+    gu: {
+      title: "SQL ક્વેરી ઓનલાઈન ફોર્મેટ કેવી રીતે કરવી",
+      steps: [
+        "તમારી SELECT, JOIN, INSERT કે UPDATE ક્વેરી પેસ્ટ કરો.",
+        "Format SQL દબાવો એટલે બધા કીવર્ડ્સ કેપિટલ અને વ્યવસ્થિત ગોઠવાઈ જશે.",
+        "Copy SQL દબાવીને DBMS લેબ ફાઇલમાં પેસ્ટ કરો.",
+      ],
+      faqs: [
+        {
+          question: "શું મારી SQL ક્વેરી સર્વર પર જાય છે?",
+          answer: "ના, બધું જ તમારા બ્રાઉઝરમાં લોકલી થાય છે.",
+        },
+        {
+          question: "શું 1 લાઇનમાં મિનિફાય કરી શકાય?",
+          answer: "હા, Minify to 1 Line બટન વાપરી શકાય.",
+        },
+      ],
+    },
+    hi: {
+      title: "SQL क्वेरी ऑनलाइन फॉर्मेट कैसे करें",
+      steps: [
+        "अपनी SELECT, JOIN, INSERT या UPDATE क्वेरी पेस्ट करें।",
+        "Format SQL पर क्लिक करें ताकि कीवर्ड बड़े अक्षरों में और नई लाइन पर सेट हो जाएं।",
+        "Copy SQL दबाकर अपनी DBMS फाइल में पेस्ट करें।",
+      ],
+      faqs: [
+        {
+          question: "क्या मेरी SQL क्वेरी सर्वर पर जाती है?",
+          answer: "नहीं, सारी प्रोसेसिंग आपके ब्राउज़र में लोकली होती है।",
+        },
+        {
+          question: "क्या एक लाइन में मिनिफाई कर सकते हैं?",
+          answer: "हाँ, Minify to 1 Line बटन का उपयोग करें।",
+        },
+      ],
+    },
+  },
+  "team-randomizer": {
+    en: {
+      title: "How to Generate Random Project Teams & Viva Order",
+      steps: [
+        "Paste the list of student names (separated by new lines or commas).",
+        "Choose how many teams you want and click Generate Random Teams.",
+        "Or click Pick 1 Random Student for fair viva / presentation turns.",
+      ],
+      faqs: [
+        {
+          question: "Can I use this to shuffle viva or presentation order?",
+          answer:
+            "Yes, set Number of Teams to 1 and click Generate Random Teams to get a shuffled list order.",
+        },
+        {
+          question: "Are the names saved or sent anywhere?",
+          answer: "No, shuffling happens locally inside your browser.",
+        },
+      ],
+    },
+    gu: {
+      title: "રેન્ડમ પ્રોજેક્ટ ટીમ અને વાઇવા ક્રમ કેવી રીતે બનાવવો",
+      steps: [
+        "વિદ્યાર્થીઓના નામ અલ્પવિરામ કે નવી લાઇનમાં પેસ્ટ કરો.",
+        "ટીમની સંખ્યા પસંદ કરી Generate Random Teams દબાવો.",
+        "અથવા કોઈ એક નામ પસંદ કરવા Pick 1 Random Student દબાવો.",
+      ],
+      faqs: [
+        {
+          question: "શું વાઇવા ક્રમ શફલ કરવા વાપરી શકાય?",
+          answer: "હા, Number of Teams માં 1 રાખીને Generate દબાવવાથી આખી યાદી શફલ થઈ જશે.",
+        },
+        {
+          question: "શું નામ ક્યાંય સેવ થાય છે?",
+          answer: "ના, બધું જ તમારા બ્રાઉઝરમાં લોકલી થાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "रैंडम प्रोजेक्ट टीम और वाइवा क्रम कैसे बनाएं",
+      steps: [
+        "छात्रों के नाम कॉमा या नई लाइन में पेस्ट करें।",
+        "टीमों की संख्या चुनें और Generate Random Teams दबाएं।",
+        "या किसी एक छात्र को चुनने के लिए Pick 1 Random Student दबाएं।",
+      ],
+      faqs: [
+        {
+          question: "क्या वाइवा या प्रेजेंटेशन क्रम शफल कर सकते हैं?",
+          answer: "हाँ, टीम की संख्या 1 रखकर Generate दबाने से पूरी लिस्ट शफल हो जाएगी।",
+        },
+        {
+          question: "क्या नाम कहीं सेव होते हैं?",
+          answer: "नहीं, यह पूरी तरह आपके ब्राउज़र में लोकली चलता है।",
+        },
+      ],
+    },
+  },
+  "morse-code": {
+    en: {
+      title: "How to Translate & Play Morse Code",
+      steps: [
+        "Type any English text or numbers in the Plain Text box to encode into Morse Code.",
+        "Or paste Morse symbols (dots . , dashes - , and / between words) to decode back to text.",
+        "Click Play Morse Audio to hear the standard 650 Hz dot-dash signal.",
+      ],
+      faqs: [
+        {
+          question: "How are words separated in Morse Code?",
+          answer:
+            "Letters are separated by a single space, and words are separated by a forward slash (/).",
+        },
+        {
+          question: "Does audio playback require any external files?",
+          answer:
+            "No, it generates clean sine-wave tones using your browser's Web Audio API.",
+        },
+      ],
+    },
+    gu: {
+      title: "મોર્સ કોડ ટ્રાન્સલેટ અને ઓડિયો પ્લે કેવી રીતે કરવો",
+      steps: [
+        "Plain Text બોક્સમાં અંગ્રેજી ટેક્સ્ટ કે નંબર લખો.",
+        "અથવા મોર્સ કોડ (. - અને /) લખીને ટેક્સ્ટમાં ફેરવો.",
+        "ઓડિયો બીપ સાંભળવા Play Morse Audio દબાવો.",
+      ],
+      faqs: [
+        {
+          question: "શબ્દો કેવી રીતે અલગ થાય છે?",
+          answer: "અક્ષરો વચ્ચે સ્પેસ અને શબ્દો વચ્ચે / મુકાય છે.",
+        },
+        {
+          question: "શું ઓડિયો માટે ઇન્ટરનેટ જોઈએ?",
+          answer: "ના, Web Audio API વડે બ્રાઉઝરમાં જ બીપ વાગે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "मोर्स कोड कैसे ट्रांसलेट करें और ऑडियो सुनें",
+      steps: [
+        "Plain Text बॉक्स में अंग्रेजी टेक्स्ट या नंबर लिखें।",
+        "या मोर्स कोड (. - और /) पेस्ट करके वापस टेक्स्ट में बदलें।",
+        "ऑडियो सिग्नल सुनने के लिए Play Morse Audio दबाएं।",
+      ],
+      faqs: [
+        {
+          question: "मोर्स कोड में शब्द कैसे अलग किए जाते हैं?",
+          answer: "अक्षरों के बीच स्पेस और शब्दों के बीच / लगाया जाता है।",
+        },
+        {
+          question: "क्या ऑडियो के लिए बाहरी फाइल चाहिए?",
+          answer: "नहीं, यह ब्राउज़र के Web Audio API से सीधे टोन बजाता है।",
+        },
+      ],
+    },
+  },
 };

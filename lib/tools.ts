@@ -809,4 +809,44 @@ export const TOOLS: ToolMeta[] = [
     badge: "Abroad",
     category: "Calculators",
   },
+  {
+    id: "coordinate-geometry",
+    href: "/tools/coordinate-geometry",
+    title: "Coordinate Geometry Calc",
+    gujaratiHint: "2 points (x₁,y₁) (x₂,y₂) parthi Distance, Midpoint & Slope gano",
+    description:
+      "Calculate Distance, Midpoint, Slope (m), and Line Equation from two 2D points.",
+    badge: "Maths",
+    category: "Calculators",
+  },
+  {
+    id: "sql-formatter",
+    href: "/tools/sql-formatter",
+    title: "SQL Query Formatter",
+    gujaratiHint: "DBMS lab & viva mate SQL query beautify & uppercase karo",
+    description:
+      "Format messy SQL queries with clean uppercase keywords and clause indentation.",
+    badge: "DBMS",
+    category: "Calculators",
+  },
+  {
+    id: "team-randomizer",
+    href: "/tools/team-randomizer",
+    title: "Random Team & Viva Picker",
+    gujaratiHint: "Project groups banavo ke random student viva order select karo",
+    description:
+      "Split student names into random teams or pick a random student fairly in 1 click.",
+    badge: "Class",
+    category: "Calculators",
+  },
+  {
+    id: "morse-code",
+    href: "/tools/morse-code",
+    title: "Morse Code & Audio Beep",
+    gujaratiHint: "NCC & Electronics mate Text ↔ Morse Code + audio beep play",
+    description:
+      "Translate Text ↔ Morse Code and play dot-dash audio tones in your browser.",
+    badge: "Audio",
+    category: "Calculators",
+  },
 ];

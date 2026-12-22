@@ -529,6 +529,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Convert IST to UTC, US EST/PST, UK & Australia time",
         desc: "Convert India (IST) time to UTC, US EST/PST, UK GMT/BST, and Australia AEST.",
       },
+      "coordinate-geometry": {
+        title: "Coordinate Geometry Calc",
+        hint: "Distance, Midpoint, Slope & Line Equation from 2 points",
+        desc: "Calculate Distance, Midpoint, Slope (m), and Line Equation from two 2D points.",
+      },
+      "sql-formatter": {
+        title: "SQL Query Formatter",
+        hint: "Beautify SQL queries with uppercase keywords for DBMS",
+        desc: "Format messy SQL queries with clean uppercase keywords and clause indentation.",
+      },
+      "team-randomizer": {
+        title: "Random Team & Viva Picker",
+        hint: "Split class list into random project teams or pick 1 student",
+        desc: "Split student names into random teams or pick a random student fairly in 1 click.",
+      },
+      "morse-code": {
+        title: "Morse Code & Audio Beep",
+        hint: "Translate Text ↔ Morse Code & play dot-dash audio",
+        desc: "Translate Text ↔ Morse Code and play dot-dash audio tones in your browser.",
+      },
     },
   },
   gu: {
@@ -1007,6 +1027,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "IELTS, GRE અને વિદેશ યુનિવર્સિટી માટે IST ↔ EST/UTC/UK",
         desc: "ભારત (IST) સમયને USA, UK, UTC અને ઓસ્ટ્રેલિયાના સમયમાં તરત ફેરવો.",
       },
+      "coordinate-geometry": {
+        title: "કોઓર્ડિનેટ જીઓમેટ્રી કેલ્ક્યુલેટર",
+        hint: "2 બિંદુઓ પરથી Distance, Midpoint, Slope અને Line Equation",
+        desc: "(x₁, y₁) અને (x₂, y₂) પરથી અંતર, મધ્યબિંદુ, ઢાળ અને રેખાનું સમીકરણ ગણો.",
+      },
+      "sql-formatter": {
+        title: "SQL ક્વેરી ફોર્મેટર (DBMS)",
+        hint: "DBMS લેબ માટે SQL ક્વેરીને વ્યવસ્થિત ફોર્મેટ કરો",
+        desc: "અસ્તવ્યસ્ત SQL ક્વેરીને સ્વચ્છ કેપિટલ કીવર્ડ્સ અને ઇન્ડેન્ટેશનમાં ફોર્મેટ કરો.",
+      },
+      "team-randomizer": {
+        title: "રેન્ડમ ટીમ અને વાઇવા પિકર",
+        hint: "પ્રોજેક્ટ ગ્રુપ્સ બનાવો કે રેન્ડમ સ્ટુડન્ટ પસંદ કરો",
+        desc: "વિદ્યાર્થીઓના નામમાંથી રેન્ડમ ટીમ કે પ્રેઝન્ટેશન ક્રમ 1-ક્લિકમાં બનાવો.",
+      },
+      "morse-code": {
+        title: "મોર્સ કોડ અને ઓડિયો બીપ",
+        hint: "NCC અને ઇલેક્ટ્રોનિક્સ માટે Text ↔ Morse + ઓડિયો બીપ",
+        desc: "ટેક્સ્ટને મોર્સ કોડમાં ફેરવો અને બ્રાઉઝરમાં જ ઓડિયો સિગ્નલ સાંભળો.",
+      },
     },
   },
   hi: {
@@ -1484,6 +1524,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "विदेश टाइमजोन कन्वर्टर (IST)",
         hint: "IELTS, GRE और विदेशी यूनिवर्सिटी के लिए IST ↔ EST/UTC/UK",
         desc: "भारत (IST) समय को USA, UK, UTC और ऑस्ट्रेलिया के समय में तुरंत बदलें।",
+      },
+      "coordinate-geometry": {
+        title: "कोऑर्डिनेट ज्योमेट्री कैलकुलेटर",
+        hint: "2 बिंदुओं से Distance, Midpoint, Slope और Line Equation",
+        desc: "(x₁, y₁) और (x₂, y₂) से दूरी, मध्यबिंदु, ढाल और रेखा का समीकरण निकालें।",
+      },
+      "sql-formatter": {
+        title: "SQL क्वेरी फॉर्मेटर (DBMS)",
+        hint: "DBMS लैब के लिए SQL क्वेरी को साफ फॉर्मेट करें",
+        desc: "अव्यवस्थित SQL क्वेरी को साफ अपरकेस कीवर्ड और इंडेंटेशन में बदलें।",
+      },
+      "team-randomizer": {
+        title: "रैंडम टीम और वाइवा पिकर",
+        hint: "प्रोजेक्ट ग्रुप बनाएं या रैंडम छात्र चुनें",
+        desc: "छात्रों के नामों से रैंडम प्रोजेक्ट टीम या प्रेजेंटेशन क्रम 1-क्लिक में बनाएं।",
+      },
+      "morse-code": {
+        title: "मोर्स कोड और ऑडियो बीप",
+        hint: "NCC व इलेक्ट्रॉनिक्स के लिए Text ↔ Morse + ऑडियो बीप",
+        desc: "टेक्स्ट को मोर्स कोड में बदलें और ब्राउज़र में ही ऑडियो टोन सुनें।",
       },
     },
   },
