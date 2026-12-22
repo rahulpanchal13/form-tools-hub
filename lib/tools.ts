@@ -769,4 +769,44 @@ export const TOOLS: ToolMeta[] = [
     badge: "Hostel",
     category: "Calculators",
   },
+  {
+    id: "regex-tester",
+    href: "/tools/regex-tester",
+    title: "Regex Pattern Tester",
+    gujaratiHint: "CS & Placement coding mate Regex patterns live test karo",
+    description:
+      "Test Regular Expressions with live matches and Email/Mobile/Date presets.",
+    badge: "Coding",
+    category: "Calculators",
+  },
+  {
+    id: "markdown-notes",
+    href: "/tools/markdown-notes",
+    title: "Markdown to PDF & HTML",
+    gujaratiHint: "Markdown study notes ke README.md ne PDF & HTML ma badlo",
+    description:
+      "Write Markdown notes with live preview, copy HTML, or save cleanly as A4 PDF.",
+    badge: "Notes",
+    category: "PDF & Docs",
+  },
+  {
+    id: "complex-calculator",
+    href: "/tools/complex-calculator",
+    title: "Complex Number (a + bi)",
+    gujaratiHint: "12th & Engg Maths mate (a + bi) +, -, ×, ÷ & Polar form gano",
+    description:
+      "Solve complex number arithmetic, Magnitude |z|, and Angle θ in degrees.",
+    badge: "Maths",
+    category: "Calculators",
+  },
+  {
+    id: "timezone-converter",
+    href: "/tools/timezone-converter",
+    title: "Abroad Timezone Converter",
+    gujaratiHint: "IELTS, GRE & Foreign Univ deadline mate IST ↔ EST/UTC/UK",
+    description:
+      "Convert India (IST) time to UTC, US EST/PST, UK GMT/BST, and Australia AEST.",
+    badge: "Abroad",
+    category: "Calculators",
+  },
 ];

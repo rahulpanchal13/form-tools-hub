@@ -4748,4 +4748,232 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "regex-tester": {
+    en: {
+      title: "How to Test Regular Expressions Online",
+      steps: [
+        "Enter your Regex pattern or pick a quick preset (Email, Mobile, Date, Numbers).",
+        "Set flags like g (global), i (case-insensitive), or m (multiline).",
+        "Paste your sample text and view all matched substrings immediately.",
+      ],
+      faqs: [
+        {
+          question: "Which Regex engine does this use?",
+          answer:
+            "It uses the standard JavaScript RegExp engine built into your browser.",
+        },
+        {
+          question: "Is my test data sent anywhere?",
+          answer: "No, all matching happens locally in your browser.",
+        },
+      ],
+    },
+    gu: {
+      title: "ઓનલાઈન Regex પેટર્ન કેવી રીતે ટેસ્ટ કરવી",
+      steps: [
+        "તમારો Regex પેટર્ન લખો અથવા Email/Mobile/Date પ્રીસેટ પસંદ કરો.",
+        "g, i, m જેવા ફ્લેગ્સ સેટ કરો.",
+        "ટેક્સ્ટ પેસ્ટ કરીને બધા મેચ થયેલા પરિણામો તરત જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "આ કયું Regex એન્જિન વાપરે છે?",
+          answer: "તમારા બ્રાઉઝરનું સ્ટાન્ડર્ડ JavaScript RegExp એન્જિન.",
+        },
+        {
+          question: "શું મારો ડેટા સર્વર પર જાય છે?",
+          answer: "ના, બધું જ તમારા બ્રાઉઝરમાં લોકલી થાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "ऑनलाइन Regex पैटर्न कैसे टेस्ट करें",
+      steps: [
+        "अपना Regex पैटर्न लिखें या Email/Mobile/Date प्रीसेट चुनें।",
+        "g, i, m जैसे फ्लैग सेट करें।",
+        "सैंपल टेक्स्ट पेस्ट करके सभी मैच किए गए परिणाम तुरंत देखें।",
+      ],
+      faqs: [
+        {
+          question: "यह किस Regex इंजन का उपयोग करता है?",
+          answer: "यह आपके ब्राउज़र के मानक JavaScript RegExp इंजन पर चलता है।",
+        },
+        {
+          question: "क्या मेरा डेटा कहीं भेजा जाता है?",
+          answer: "नहीं, सारी मैचिंग आपके ब्राउज़र में लोकली होती है।",
+        },
+      ],
+    },
+  },
+  "markdown-notes": {
+    en: {
+      title: "How to Convert Markdown Notes to PDF or HTML",
+      steps: [
+        "Write or paste your Markdown notes (# Headings, **Bold**, *Italic*, - Lists, `Code`).",
+        "See the formatted document live on the right.",
+        "Click Print / Save as PDF for clean printable notes or Copy HTML.",
+      ],
+      faqs: [
+        {
+          question: "Is my Markdown text uploaded to any server?",
+          answer: "No, rendering happens 100% locally in your browser.",
+        },
+        {
+          question: "Can I use this for GitHub README.md previews?",
+          answer:
+            "Yes, paste your README.md content to preview headings, lists, and code snippets.",
+        },
+      ],
+    },
+    gu: {
+      title: "Markdown નોટ્સને PDF કે HTML માં કેવી રીતે બદલવી",
+      steps: [
+        "ડાબી બાજુ Markdown નોટ્સ લખો (# Headings, **Bold**, - Lists, `Code`).",
+        "જમણી બાજુ લાઇવ પ્રિવ્યુ જુઓ.",
+        "Print / Save as PDF અથવા Copy HTML દબાવો.",
+      ],
+      faqs: [
+        {
+          question: "શું મારી નોટ્સ સર્વર પર અપલોડ થાય છે?",
+          answer: "ના, 100% તમારા બ્રાઉઝરમાં જ રેન્ડર થાય છે.",
+        },
+        {
+          question: "શું GitHub README.md માટે વાપરી શકાય?",
+          answer: "હા, README.md નો લાઇવ પ્રિવ્યુ જોવા માટે ઉત્તમ છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "Markdown नोट्स को PDF या HTML में कैसे बदलें",
+      steps: [
+        "बाईं ओर Markdown नोट्स लिखें (# Headings, **Bold**, - Lists, `Code`)।",
+        "दाईं ओर लाइव प्रीव्यू देखें।",
+        "Print / Save as PDF या Copy HTML पर क्लिक करें।",
+      ],
+      faqs: [
+        {
+          question: "क्या मेरे नोट्स सर्वर पर अपलोड होते हैं?",
+          answer: "नहीं, यह 100% आपके ब्राउज़र में लोकली रेंडर होता है।",
+        },
+        {
+          question: "क्या इसे GitHub README.md प्रीव्यू के लिए उपयोग कर सकते हैं?",
+          answer: "हाँ, आप README.md का लाइव प्रीव्यू देख सकते हैं।",
+        },
+      ],
+    },
+  },
+  "complex-calculator": {
+    en: {
+      title: "How to Solve Complex Numbers (a + bi) & Polar Form",
+      steps: [
+        "Enter the real and imaginary parts of z₁ = a + bi and z₂ = c + di.",
+        "Instantly view z₁ + z₂, z₁ − z₂, z₁ × z₂, and z₁ ÷ z₂.",
+        "Check Magnitude |z₁| = √(a² + b²) and Angle θ₁ in degrees.",
+      ],
+      faqs: [
+        {
+          question: "How is Polar Form calculated?",
+          answer: "Magnitude r = √(a² + b²) and angle θ = atan2(b, a) in degrees.",
+        },
+        {
+          question: "What if z₂ is 0 + 0i during division?",
+          answer: "Division by zero is undefined and clearly marked.",
+        },
+      ],
+    },
+    gu: {
+      title: "કોમ્પ્લેક્સ નંબર (a + bi) અને Polar Form કેવી રીતે ગણવો",
+      steps: [
+        "z₁ = a + bi અને z₂ = c + di ના Real અને Imaginary ભાગ નાખો.",
+        "તરત જ સરવાળા, બાદબાકી, ગુણાકાર અને ભાગાકાર જુઓ.",
+        "નીચે Magnitude |z₁| અને Angle θ₁ જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "Polar Form કેવી રીતે ગણાય છે?",
+          answer: "Magnitude r = √(a² + b²) અને કોણ θ = atan2(b, a) ડિગ્રીમાં.",
+        },
+        {
+          question: "જો z₂ = 0 + 0i હોય તો?",
+          answer: "શૂન્ય વડે ભાગાકાર અશક્ય (Undefined) દર્શાવે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "कॉम्प्लेक्स नंबर (a + bi) और Polar Form कैसे हल करें",
+      steps: [
+        "z₁ = a + bi और z₂ = c + di के वास्तविक और काल्पनिक भाग दर्ज करें।",
+        "तुरंत जोड़, घटाव, गुणा और भाग देखें।",
+        "परिमाण |z₁| और कोण θ₁ डिग्री में जांचें।",
+      ],
+      faqs: [
+        {
+          question: "Polar Form कैसे निकलता है?",
+          answer: "परिमाण r = √(a² + b²) और कोण θ = atan2(b, a) डिग्री में।",
+        },
+        {
+          question: "यदि भाग देते समय z₂ = 0 + 0i हो तो?",
+          answer: "शून्य से भाग Undefined दिखाया जाता है।",
+        },
+      ],
+    },
+  },
+  "timezone-converter": {
+    en: {
+      title: "How to Convert IST to US, UK, UTC & Australia Time",
+      steps: [
+        "Select the Date and Time in India Standard Time (IST).",
+        "Instantly see the exact local time in UTC, US Eastern, US Pacific, UK London, and Sydney.",
+        "Daylight Saving Time (EDT/PDT/BST) is handled automatically by your browser.",
+      ],
+      faqs: [
+        {
+          question: "Does this handle US & UK Daylight Saving Time?",
+          answer:
+            "Yes, it uses Intl.DateTimeFormat with IANA timezones so summer/winter time shifts are automatically accurate.",
+        },
+        {
+          question: "Who is this tool useful for?",
+          answer:
+            "Students applying to foreign universities (USA, UK, Canada, Australia) or attending international webinars and GRE/TOEFL slots.",
+        },
+      ],
+    },
+    gu: {
+      title: "IST ને USA, UK, UTC અને ઓસ્ટ્રેલિયા સમયમાં કેવી રીતે બદલવું",
+      steps: [
+        "ભારતીય સમય (IST) મુજબ તારીખ અને સમય પસંદ કરો.",
+        "તરત જ UTC, US Eastern, US Pacific, UK London અને Sydney નો સમય જુઓ.",
+        "Daylight Saving Time આપમેળે ગણાય છે.",
+      ],
+      faqs: [
+        {
+          question: "શું આ Daylight Saving Time આપમેળે સંભાળે છે?",
+          answer: "હા, IANA ટાઇમઝોન મુજબ ઉનાળો/શિયાળો સમય આપમેળે સાચો બતાવે છે.",
+        },
+        {
+          question: "આ કોના માટે ઉપયોગી છે?",
+          answer: "વિદેશ અભ્યાસ (GRE, IELTS, TOEFL) અને એડમિશન ડેડલાઇન્સ માટે.",
+        },
+      ],
+    },
+    hi: {
+      title: "IST को USA, UK, UTC और ऑस्ट्रेलिया समय में कैसे बदलें",
+      steps: [
+        "भारतीय समय (IST) में तारीख और समय चुनें।",
+        "तुरंत UTC, US Eastern, US Pacific, UK London और Sydney का समय देखें।",
+        "Daylight Saving Time अपने आप समायोजित होता है।",
+      ],
+      faqs: [
+        {
+          question: "क्या यह Daylight Saving Time को अपने आप संभालता है?",
+          answer: "हाँ, यह IANA टाइमज़ोन से सटीक स्थानीय समय दिखाता है।",
+        },
+        {
+          question: "यह किसके लिए उपयोगी है?",
+          answer: "विदेशी यूनिवर्सिटी आवेदन, IELTS, GRE और TOEFL परीक्षा स्लॉट के लिए।",
+        },
+      ],
+    },
+  },
 };

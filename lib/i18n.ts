@@ -509,6 +509,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Split hostel & trip bills with Who Pays Whom settlements",
         desc: "Split hostel, trip, or project expenses equally and calculate exact settlements.",
       },
+      "regex-tester": {
+        title: "Regex Pattern Tester",
+        hint: "Test Regular Expressions live with Email & Phone presets",
+        desc: "Test Regular Expressions with live matches and Email/Mobile/Date presets.",
+      },
+      "markdown-notes": {
+        title: "Markdown to PDF & HTML",
+        hint: "Live Markdown notes previewer with Print/PDF & Copy HTML",
+        desc: "Write Markdown notes with live preview, copy HTML, or save cleanly as A4 PDF.",
+      },
+      "complex-calculator": {
+        title: "Complex Number (a + bi)",
+        hint: "Add, multiply, divide (a+bi) & compute Polar Form |z| ∠ θ",
+        desc: "Solve complex number arithmetic, Magnitude |z|, and Angle θ in degrees.",
+      },
+      "timezone-converter": {
+        title: "Abroad Timezone Converter",
+        hint: "Convert IST to UTC, US EST/PST, UK & Australia time",
+        desc: "Convert India (IST) time to UTC, US EST/PST, UK GMT/BST, and Australia AEST.",
+      },
     },
   },
   gu: {
@@ -967,6 +987,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "રૂમમેટ્સ કે ટ્રિપનો ખર્ચ વહેંચી Who Pays Whom ગણો",
         desc: "હોસ્ટેલ, ટ્રિપ કે પ્રોજેક્ટ ખર્ચ સરખે ભાગે વહેંચી હિસાબ સેટલ કરો.",
       },
+      "regex-tester": {
+        title: "રેજેક્સ પેટર્ન ટેસ્ટર (Regex)",
+        hint: "CS અને કોડિંગ માટે Regex પેટર્ન્સ લાઇવ ટેસ્ટ કરો",
+        desc: "Email, Mobile અને કસ્ટમ Regular Expressions લાઇવ મેચ સાથે ટેસ્ટ કરો.",
+      },
+      "markdown-notes": {
+        title: "માર્કડાઉન નોટ્સ થી PDF / HTML",
+        hint: "Markdown નોટ્સ અને README.md ને PDF કે HTML માં બદલો",
+        desc: "લાઇવ પ્રિવ્યુ સાથે Markdown નોટ્સ લખી PDF સેવ કરો કે HTML કોપી કરો.",
+      },
+      "complex-calculator": {
+        title: "કોમ્પ્લેક્સ નંબર (a + bi)",
+        hint: "12 સાયન્સ અને એન્જિનિયરિંગ ગણિત માટે (a + bi) અને Polar Form",
+        desc: "કોમ્પ્લેક્સ નંબરના સરવાળા, ગુણાકાર, ભાગાકાર અને |z| ∠ θ ગણો.",
+      },
+      "timezone-converter": {
+        title: "વિદેશ ટાઇમઝોન કન્વર્ટર (IST)",
+        hint: "IELTS, GRE અને વિદેશ યુનિવર્સિટી માટે IST ↔ EST/UTC/UK",
+        desc: "ભારત (IST) સમયને USA, UK, UTC અને ઓસ્ટ્રેલિયાના સમયમાં તરત ફેરવો.",
+      },
     },
   },
   hi: {
@@ -1424,6 +1464,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "हॉस्टल और ग्रुप खर्च स्प्लिटर",
         hint: "रूममेट्स या ट्रिप का खर्च बांटकर Who Pays Whom निकालें",
         desc: "हॉस्टल, ट्रिप या प्रोजेक्ट खर्च बराबर बांटकर सटीक हिसाब निकालें।",
+      },
+      "regex-tester": {
+        title: "रेजेक्स पैटर्न टेस्टर (Regex)",
+        hint: "CS और कोडिंग के लिए Regex पैटर्न लाइव टेस्ट करें",
+        desc: "Email, Mobile और कस्टम Regular Expressions को लाइव मैच के साथ टेस्ट करें।",
+      },
+      "markdown-notes": {
+        title: "मार्कडाउन नोट्स से PDF / HTML",
+        hint: "Markdown नोट्स और README.md को PDF या HTML में बदलें",
+        desc: "लाइव प्रीव्यू के साथ Markdown नोट्स लिखें और PDF या HTML प्राप्त करें।",
+      },
+      "complex-calculator": {
+        title: "कॉम्प्लेक्स नंबर (a + bi)",
+        hint: "12वीं विज्ञान और इंजीनियरिंग गणित के लिए (a + bi) व Polar Form",
+        desc: "कॉम्प्लेक्स नंबर का जोड़, गुणा, भाग, परिमाण |z| और कोण θ निकालें।",
+      },
+      "timezone-converter": {
+        title: "विदेश टाइमजोन कन्वर्टर (IST)",
+        hint: "IELTS, GRE और विदेशी यूनिवर्सिटी के लिए IST ↔ EST/UTC/UK",
+        desc: "भारत (IST) समय को USA, UK, UTC और ऑस्ट्रेलिया के समय में तुरंत बदलें।",
       },
     },
   },
