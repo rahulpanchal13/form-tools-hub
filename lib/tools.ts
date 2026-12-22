@@ -249,4 +249,24 @@ export const TOOLS: ToolMeta[] = [
     badge: "Free",
     category: "Calculators",
   },
+  {
+    id: "camera-photo",
+    href: "/tools/camera-photo",
+    title: "Live Camera Passport Photo",
+    gujaratiHint: "Phone/Webcam kholi sidho passport photo pado & 15KB/50KB karo",
+    description:
+      "Capture a live photo using your camera, crop it to OJAS/SSC/UPSC ratio, and download exact-KB JPG.",
+    badge: "Live Cam",
+    category: "Image & Photo",
+  },
+  {
+    id: "rent-receipt",
+    href: "/tools/rent-receipt",
+    title: "HRA Rent Receipt PDF",
+    gujaratiHint: "Tax HRA claim mate 1 minute ma printable Rent Receipt PDF",
+    description:
+      "Fill tenant, landlord, and monthly rent details to print or save a clean HRA Rent Receipt PDF.",
+    badge: "Tax/HRA",
+    category: "PDF & Docs",
+  },
 ];

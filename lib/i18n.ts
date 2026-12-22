@@ -249,6 +249,16 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Create static QR codes for Resume, Drive, or UPI",
         desc: "Generate high-resolution QR codes for website links, Drive documents, text, or UPI payments.",
       },
+      "camera-photo": {
+        title: "Live Camera Passport Photo",
+        hint: "Take live photo from camera, crop & resize to 15KB/50KB",
+        desc: "Capture a passport photo directly with your camera, crop it, and download exact-KB JPG.",
+      },
+      "rent-receipt": {
+        title: "HRA Rent Receipt PDF",
+        hint: "Generate printable HRA Rent Receipt PDF in 1 minute",
+        desc: "Fill tenant, landlord, and monthly rent details to print or save a clean HRA Rent Receipt PDF.",
+      },
     },
   },
   gu: {
@@ -447,6 +457,16 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "વેબસાઇટ, રિઝ્યુમ લિંક કે UPI પેમેન્ટ QR બનાવો",
         desc: "કોઈપણ લિંક, ટેક્સ્ટ કે UPI ID માટે હાઇ-રિઝોલ્યુશન QR કોડ ફ્રીમાં બનાવો.",
       },
+      "camera-photo": {
+        title: "લાઇવ કેમેરા પાસપોર્ટ ફોટો",
+        hint: "કેમેરાથી સીધો ફોટો પાડી ક્રોપ અને 15KB/50KB કરો",
+        desc: "ફોન કે વેબકેમથી પાસપોર્ટ ફોટો પાડો, ક્રોપ કરો અને OJAS/SSC માટે JPG ડાઉનલોડ કરો.",
+      },
+      "rent-receipt": {
+        title: "HRA રેન્ટ રિસીપ્ટ PDF",
+        hint: "ટેક્સ HRA ક્લેમ માટે 1 મિનિટમાં પ્રિન્ટેબલ ભાડાની રસીદ PDF",
+        desc: "ભાડૂઆત, મકાનમાલિક અને માસિક ભાડાની વિગત ભરીને ક્લીન Rent Receipt PDF સેવ કરો.",
+      },
     },
   },
   hi: {
@@ -644,6 +664,16 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "QR कोड जनरेटर (Link / UPI)",
         hint: "वेबसाइट, रिज्यूमे लिंक या UPI पेमेंट QR बनाएं",
         desc: "वेबसाइट लिंक, ड्राइव डॉक्यूमेंट, टेक्स्ट या UPI पेमेंट के लिए हाई-रेज़ोल्यूशन QR कोड बनाएं।",
+      },
+      "camera-photo": {
+        title: "लाइव कैमरा पासपोर्ट फोटो",
+        hint: "कैमरे से फोटो खींचकर क्रॉप और 15KB/50KB करें",
+        desc: "फोन या वेबकैम से पासपोर्ट फोटो लें, क्रॉप करें और OJAS/SSC के लिए JPG डाउनलोड करें।",
+      },
+      "rent-receipt": {
+        title: "HRA रेंट रसीद PDF",
+        hint: "टैक्स HRA क्लेम के लिए 1 मिनट में प्रिंटेबल रेंट रसीद PDF",
+        desc: "किरायेदार, मकान मालिक और मासिक किराए का विवरण भरकर साफ Rent Receipt PDF सेव करें।",
       },
     },
   },

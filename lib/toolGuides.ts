@@ -1555,4 +1555,125 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "camera-photo": {
+    en: {
+      title: "How to Take a Passport Photo Using Your Camera",
+      steps: [
+        "Select your exam preset (OJAS 15KB, SSC 20–50KB, UPSC, or Passport).",
+        "Stand in front of a plain light-colored wall and click 'Start Camera'.",
+        "Align your face inside the oval guide and click 'Capture Photo'.",
+        "Adjust the crop frame, click 'Resize & Compress', and download your JPG.",
+      ],
+      faqs: [
+        {
+          question: "Is my live camera video recorded or uploaded anywhere?",
+          answer:
+            "No. Camera access stays strictly inside your own browser tab and stops immediately after capture.",
+        },
+        {
+          question: "Can I switch between front and back camera on mobile?",
+          answer: "Yes, tap the Switch Camera button next to Capture Photo.",
+        },
+      ],
+    },
+    gu: {
+      title: "કેમેરાથી પાસપોર્ટ ફોટો કેવી રીતે પાડવો અને રિસાઇઝ કરવો",
+      steps: [
+        "તમારી પરીક્ષાનો પ્રીસેટ (OJAS 15KB, SSC 20–50KB, UPSC, Passport) પસંદ કરો.",
+        "સાદી સફેદ કે આછા રંગની દિવાલ સામે ઊભા રહી 'Start Camera' દબાવો.",
+        "ગોળ ફ્રેમમાં ચહેરો ગોઠવીને 'Capture Photo' દબાવો.",
+        "ક્રોપ સેટ કરી 'Resize & Compress' દબાવી JPG ડાઉનલોડ કરો.",
+      ],
+      faqs: [
+        {
+          question: "શું મારો લાઇવ કેમેરા વિડિયો ક્યાંય અપલોડ કે રેકોર્ડ થાય છે?",
+          answer:
+            "ના. કેમેરા ફક્ત તમારા બ્રાઉઝરમાં જ ચાલે છે અને ફોટો પડતા જ બંધ થઈ જાય છે.",
+        },
+        {
+          question: "શું મોબાઇલમાં ફ્રન્ટ અને બેક કેમેરા બદલી શકાય?",
+          answer: "હા, Switch Camera બટન વડે બદલી શકો છો.",
+        },
+      ],
+    },
+    hi: {
+      title: "कैमरे से पासपोर्ट फोटो कैसे लें और रिसाइज करें",
+      steps: [
+        "अपना परीक्षा प्रीसेट (OJAS 15KB, SSC 20–50KB, UPSC, Passport) चुनें।",
+        "सादी हल्की दीवार के सामने खड़े होकर 'Start Camera' पर क्लिक करें।",
+        "गोलाकार गाइड में चेहरा सेट करके 'Capture Photo' दबाएं।",
+        "क्रॉप एडजस्ट करें, 'Resize & Compress' दबाएं और JPG डाउनलोड करें।",
+      ],
+      faqs: [
+        {
+          question: "क्या मेरा लाइव कैमरा वीडियो कहीं रिकॉर्ड या अपलोड होता है?",
+          answer:
+            "नहीं। कैमरा केवल आपके ब्राउज़र में चलता है और फोटो लेने के तुरंत बाद बंद हो जाता है।",
+        },
+        {
+          question: "क्या मोबाइल पर फ्रंट और बैक कैमरा बदला जा सकता है?",
+          answer: "हाँ, Switch Camera बटन से आप कैमरा बदल सकते हैं।",
+        },
+      ],
+    },
+  },
+  "rent-receipt": {
+    en: {
+      title: "How to Generate an HRA Rent Receipt PDF",
+      steps: [
+        "Enter Receipt No., Date, Tenant Name, Monthly Rent, and Landlord Name.",
+        "Add Landlord PAN if annual rent exceeds ₹1,00,000 (required for HRA claim).",
+        "Click 'Print / Save as PDF' and select 'Save as PDF'.",
+      ],
+      faqs: [
+        {
+          question: "When is Landlord PAN mandatory on a rent receipt?",
+          answer:
+            "Under Indian Income Tax rules, Landlord PAN is required if total annual rent exceeds ₹1,00,000 (more than ₹8,333/month).",
+        },
+        {
+          question: "Is my rent or PAN data saved anywhere?",
+          answer: "No. Everything stays strictly inside your browser tab.",
+        },
+      ],
+    },
+    gu: {
+      title: "HRA રેન્ટ રિસીપ્ટ PDF કેવી રીતે બનાવવી",
+      steps: [
+        "રસીદ નંબર, તારીખ, ભાડૂઆતનું નામ, માસિક ભાડું અને મકાનમાલિકનું નામ નાખો.",
+        "જો વાર્ષિક ભાડું ₹1,00,000 થી વધુ હોય તો મકાનમાલિકનો PAN નંબર નાખો.",
+        "'Print / Save as PDF' પર ક્લિક કરીને 'Save as PDF' પસંદ કરો.",
+      ],
+      faqs: [
+        {
+          question: "ભાડાની રસીદ પર મકાનમાલિકનો PAN ક્યારે જરૂરી હોય છે?",
+          answer:
+            "ઇન્કમ ટેક્સ નિયમ મુજબ જો વાર્ષિક ભાડું ₹1,00,000 (મહિને ₹8,333 થી વધુ) હોય તો PAN જરૂરી છે.",
+        },
+        {
+          question: "શું મારી વિગતો ક્યાંય સેવ થાય છે?",
+          answer: "ના. બધો ડેટા ફક્ત તમારા બ્રાઉઝરમાં જ રહે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "HRA रेंट रसीद PDF कैसे बनाएं",
+      steps: [
+        "रसीद नंबर, तारीख, किरायेदार का नाम, मासिक किराया और मकान मालिक का नाम दर्ज करें।",
+        "यदि वार्षिक किराया ₹1,00,000 से अधिक है तो मकान मालिक का PAN जोड़ें।",
+        "'Print / Save as PDF' पर क्लिक करें और 'Save as PDF' चुनें।",
+      ],
+      faqs: [
+        {
+          question: "रेंट रसीद पर मकान मालिक का PAN कब अनिवार्य होता है?",
+          answer:
+            "आयकर नियमों के अनुसार यदि वार्षिक किराया ₹1,00,000 (₹8,333/माह से अधिक) है, तो PAN आवश्यक है।",
+        },
+        {
+          question: "क्या मेरा किराया या PAN डेटा कहीं सेव होता है?",
+          answer: "नहीं। सब कुछ केवल आपके ब्राउज़र टैब में रहता है।",
+        },
+      ],
+    },
+  },
 };
