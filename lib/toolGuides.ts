@@ -6289,4 +6289,178 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "scholarship-eligibility": {
+    en: {
+      title: "How to Check Scholarship Eligibility & Prepare Documents",
+      steps: [
+        "Enter your Annual Family Income (as per Income Certificate) and Last Exam Percentage.",
+        "Select your Category and Course Level.",
+        "Review eligible schemes and prepare your Income, Caste, Marksheet, and Fee Receipt PDFs.",
+      ],
+      faqs: [
+        {
+          question: "What documents are usually needed for MYSY & Digital Gujarat?",
+          answer:
+            "Income Certificate, Caste/EWS Certificate, Aadhaar Card, Bank Passbook, Marksheet, Bonafide, and Fee Receipt.",
+        },
+        {
+          question: "Is this an official government portal?",
+          answer:
+            "No, this is an informational eligibility helper; always apply on the official mysy.guj.nic.in, digitalgujarat.gov.in, or scholarships.gov.in portals.",
+        },
+      ],
+    },
+    gu: {
+      title: "સ્કોલરશિપ લાયકાત કેવી રીતે તપાસવી",
+      steps: [
+        "તમારી વાર્ષિક કુટુંબની આવક અને છેલ્લી પરીક્ષાના ટકા નાખો.",
+        "તમારી કેટેગરી અને કોર્સ પસંદ કરો.",
+        "યોગ્ય સ્કીમ મુજબ જરૂરી ડોક્યુમેન્ટ્સ તૈયાર કરો.",
+      ],
+      faqs: [
+        {
+          question: "કયા ડોક્યુમેન્ટ્સની જરૂર પડે છે?",
+          answer: "આવકનો દાખલો, જાતિનો દાખલો, આધાર કાર્ડ, બેંક પાસબુક, માર્કશીટ અને ફી રિસિપ્ટ.",
+        },
+        {
+          question: "અરજી ક્યાં કરવી?",
+          answer: "સત્તાવાર mysy.guj.nic.in, digitalgujarat.gov.in અથવા scholarships.gov.in પર.",
+        },
+      ],
+    },
+    hi: {
+      title: "स्कॉलरशिप पात्रता कैसे जांचें",
+      steps: [
+        "अपनी वार्षिक पारिवारिक आय और पिछली परीक्षा का प्रतिशत दर्ज करें।",
+        "अपनी श्रेणी और कोर्स चुनें।",
+        "पात्र योजनाओं के अनुसार जरूरी दस्तावेज तैयार रखें।",
+      ],
+      faqs: [
+        {
+          question: "आमतौर पर कौन से दस्तावेज लगते हैं?",
+          answer: "आय प्रमाण पत्र, जाति प्रमाण पत्र, आधार कार्ड, बैंक पासबुक, मार्कशीट और फीस रसीद।",
+        },
+        {
+          question: "आवेदन कहाँ करें?",
+          answer: "आधिकारिक पोर्टल mysy.guj.nic.in, digitalgujarat.gov.in या scholarships.gov.in पर।",
+        },
+      ],
+    },
+  },
+  "qr-scanner": {
+    en: {
+      title: "How to Scan a QR Code from a Screenshot or Image",
+      steps: [
+        "Upload or select any JPG, PNG, or WebP image containing a QR code.",
+        "Your browser decodes the QR code locally without uploading the image.",
+        "Click Copy Text or Open Link immediately.",
+      ],
+      faqs: [
+        {
+          question: "Which browsers support native QR image scanning?",
+          answer:
+            "Google Chrome, Microsoft Edge, and Android Chrome support the built-in BarcodeDetector API.",
+        },
+        {
+          question: "Can I also create a QR code for my resume or Drive folder?",
+          answer:
+            "Yes, use our QR Code Generator tool to create high-resolution QR codes.",
+        },
+      ],
+    },
+    gu: {
+      title: "ફોટા કે સ્ક્રીનશોટમાંથી QR કોડ કેવી રીતે સ્કેન કરવો",
+      steps: [
+        "QR કોડ ધરાવતો કોઈ પણ JPG, PNG, કે WebP ફોટો અપલોડ કરો.",
+        "બ્રાઉઝર લોકલી QR કોડ વાંચી લેશે.",
+        "Copy Text અથવા Open Link દબાવો.",
+      ],
+      faqs: [
+        {
+          question: "કયા બ્રાઉઝરમાં ચાલે છે?",
+          answer: "Google Chrome, Edge અને Android Chrome માં સરસ ચાલે છે.",
+        },
+        {
+          question: "શું QR કોડ બનાવી પણ શકાય?",
+          answer: "હા, અમારા QR Code Generator ટૂલથી બનાવી શકાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "स्क्रीनशॉट या इमेज से QR कोड कैसे स्कैन करें",
+      steps: [
+        "QR कोड वाली कोई भी JPG, PNG या WebP इमेज अपलोड करें।",
+        "आपका ब्राउज़र लोकली QR कोड को डिकोड कर लेगा।",
+        "Copy Text या Open Link पर क्लिक करें।",
+      ],
+      faqs: [
+        {
+          question: "यह किन ब्राउज़रों में चलता है?",
+          answer: "Google Chrome, Edge और Android Chrome में यह बिल्ट-इन चलता है।",
+        },
+        {
+          question: "क्या नया QR कोड भी बना सकते हैं?",
+          answer: "हाँ, हमारे QR Code Generator टूल से बना सकते हैं।",
+        },
+      ],
+    },
+  },
+  "percentage-change": {
+    en: {
+      title: "How to Calculate Percentage Increase or Decrease",
+      steps: [
+        "Enter your Previous Score / Value and New Score / Value.",
+        "View the exact Percentage Increase (+) or Decrease (−) immediately.",
+        "Check the Net Difference between both scores.",
+      ],
+      faqs: [
+        {
+          question: "What is the formula for percentage change?",
+          answer:
+            "Percentage Change = ((New Value − Old Value) / |Old Value|) × 100.",
+        },
+        {
+          question: "Can I use this for aptitude and profit/loss questions?",
+          answer:
+            "Yes, it works for mock test comparison, Maths aptitude, and financial growth.",
+        },
+      ],
+    },
+    gu: {
+      title: "ટકાવારી વધારો કે ઘટાડો (% Change) કેવી રીતે ગણવો",
+      steps: [
+        "જૂનો સ્કોર (Previous) અને નવો સ્કોર (New) નાખો.",
+        "તરત જ % વધારો (+) કે ઘટાડો (−) જુઓ.",
+        "બંને સ્કોર વચ્ચેનો કુલ તફાવત જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "% Change નો ફોર્મ્યુલા શું છે?",
+          answer: "((New Value − Old Value) / |Old Value|) × 100.",
+        },
+        {
+          question: "શું એપ્ટિટ્યુડ માટે વાપરી શકાય?",
+          answer: "હા, મોક ટેસ્ટ અને ગણિતના દાખલા બંને માટે ઉપયોગી છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "प्रतिशत वृद्धि या कमी (% Change) कैसे निकालें",
+      steps: [
+        "अपना पुराना स्कोर (Previous) और नया स्कोर (New) दर्ज करें।",
+        "तुरंत % वृद्धि (+) या कमी (−) देखें।",
+        "दोनों के बीच का कुल अंतर जांचें।",
+      ],
+      faqs: [
+        {
+          question: "% Change का सूत्र क्या है?",
+          answer: "((New Value − Old Value) / |Old Value|) × 100।",
+        },
+        {
+          question: "क्या इसे एप्टीट्यूड के लिए उपयोग कर सकते हैं?",
+          answer: "हाँ, मॉक टेस्ट तुलना और गणित के सवालों दोनों के लिए उपयोगी है।",
+        },
+      ],
+    },
+  },
 };

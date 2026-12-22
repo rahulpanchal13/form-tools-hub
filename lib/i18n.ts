@@ -644,6 +644,21 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Sin, Cos, Tan, Cosec, Sec, Cot & standard angles table",
         desc: "Calculate all 6 trig ratios in Degrees/Radians plus a quick standard angles table.",
       },
+      "scholarship-eligibility": {
+        title: "Scholarship Eligibility Check",
+        hint: "Check MYSY, Digital Gujarat & NSP scholarship criteria",
+        desc: "Check MYSY, Digital Gujarat, and NSP scholarship eligibility by income, category, and %.",
+      },
+      "qr-scanner": {
+        title: "QR Code Image Scanner",
+        hint: "Scan & decode QR codes from uploaded images locally",
+        desc: "Scan and decode QR codes from uploaded images or screenshots locally in your browser.",
+      },
+      "percentage-change": {
+        title: "Marks Improvement (% Change)",
+        hint: "Compare old vs new scores for % increase or decrease",
+        desc: "Calculate exact percentage increase or decrease between two test scores or values.",
+      },
     },
   },
   gu: {
@@ -1237,6 +1252,21 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Sin, Cos, Tan, Cosec, Sec, Cot અને 0°–180° ટેબલ",
         desc: "કોઈ પણ ખૂણા માટે 6 ત્રિકોણમિતિ મૂલ્યો અને સ્ટાન્ડર્ડ એંગલ ટેબલ જુઓ.",
       },
+      "scholarship-eligibility": {
+        title: "સ્કોલરશિપ લાયકાત ચેકર",
+        hint: "MYSY, Digital Gujarat અને NSP સ્કોલરશિપ લાયકાત તપાસો",
+        desc: "આવક, કેટેગરી અને ટકાવારી પરથી મુખ્ય સ્કોલરશિપની પાત્રતા તપાસો.",
+      },
+      "qr-scanner": {
+        title: "QR કોડ ઇમેજ સ્કેનર",
+        hint: "માર્કશીટ કે સ્ક્રીનશોટમાંથી QR કોડ 1-ક્લિકમાં સ્કેન કરો",
+        desc: "અપલોડ કરેલા ફોટામાંથી QR કોડની લિંક કે ટેક્સ્ટ બ્રાઉઝરમાં જ વાંચો.",
+      },
+      "percentage-change": {
+        title: "માર્ક્સ સુધારો (% ફેરફાર)",
+        hint: "જૂના અને નવા સ્કોર વચ્ચે કેટલા % વધારો-ઘટાડો થયો તે ગણો",
+        desc: "બે પરીક્ષા સ્કોર કે કિંમત વચ્ચેનો ચોક્કસ % વધારો કે ઘટાડો ગણો.",
+      },
     },
   },
   hi: {
@@ -1829,6 +1859,21 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "त्रिकोणमिति (Trigonometry) टेबल",
         hint: "Sin, Cos, Tan, Cosec, Sec, Cot व मानक कोण तालिका",
         desc: "किसी भी कोण के लिए 6 त्रिकोणमिति अनुपात और मानक कोण टेबल देखें।",
+      },
+      "scholarship-eligibility": {
+        title: "स्कॉलरशिप पात्रता चेकर",
+        hint: "MYSY, Digital Gujarat और NSP स्कॉलरशिप पात्रता जांचें",
+        desc: "पारिवारिक आय, श्रेणी और प्रतिशत से प्रमुख छात्रवृत्ति की पात्रता जांचें।",
+      },
+      "qr-scanner": {
+        title: "QR कोड इमेज स्कैनर",
+        hint: "मार्कशीट या स्क्रीनशॉट से QR कोड 1-क्लिक में स्कैन करें",
+        desc: "अपलोड की गई इमेज से QR कोड का लिंक या टेक्स्ट ब्राउज़र में लोकली पढ़ें।",
+      },
+      "percentage-change": {
+        title: "अंक सुधार (% बदलाव) कैलकुलेटर",
+        hint: "पुराने बनाम नए स्कोर में कितने % बढ़त/गिरावट हुई, गिनें",
+        desc: "दो परीक्षा स्कोर या मानों के बीच सटीक % वृद्धि या कमी निकालें।",
       },
     },
   },

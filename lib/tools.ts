@@ -1039,4 +1039,34 @@ export const TOOLS: ToolMeta[] = [
     badge: "Maths",
     category: "Calculators",
   },
+  {
+    id: "scholarship-eligibility",
+    href: "/tools/scholarship-eligibility",
+    title: "Scholarship Eligibility Check",
+    gujaratiHint: "MYSY, Digital Gujarat & NSP scholarship eligibility check karo",
+    description:
+      "Check MYSY, Digital Gujarat, and NSP scholarship eligibility by income, category, and %.",
+    badge: "Scholarship",
+    category: "Calculators",
+  },
+  {
+    id: "qr-scanner",
+    href: "/tools/qr-scanner",
+    title: "QR Code Image Scanner",
+    gujaratiHint: "Marksheet ke admit card na QR photo mathi link/text scan karo",
+    description:
+      "Scan and decode QR codes from uploaded images or screenshots locally in your browser.",
+    badge: "QR",
+    category: "Image & Photo",
+  },
+  {
+    id: "percentage-change",
+    href: "/tools/percentage-change",
+    title: "Marks Improvement (% Change)",
+    gujaratiHint: "Old vs New mock test score ma ketla % vadharo/ghatado thayo te gano",
+    description:
+      "Calculate exact percentage increase or decrease between two test scores or values.",
+    badge: "Maths",
+    category: "Calculators",
+  },
 ];

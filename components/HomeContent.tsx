@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
-import { ArrowRight, CheckCircle2, Lock, Search, Star, X, Zap } from "lucide-react";
+import { ArrowRight, CheckCircle2, History, Lock, Search, Star, X, Zap } from "lucide-react";
 import { TOOLS, ToolMeta } from "@/lib/tools";
 import { EXAM_PRESETS } from "@/lib/presets";
 import { AdSlot } from "@/components/AdSlot";
@@ -34,6 +34,7 @@ export function HomeContent() {
   const [query, setQuery] = useState("");
   const [selectedCategory, setSelectedCategory] = useState<"All" | ToolMeta["category"]>("All");
   const [favorites, setFavorites] = useState<string[]>([]);
+  const [recentIds, setRecentIds] = useState<string[]>([]);
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
   const loadMoreRef = useRef<HTMLDivElement | null>(null);
 
@@ -44,10 +45,27 @@ export function HomeContent() {
         const parsed = JSON.parse(saved) as string[];
         if (Array.isArray(parsed)) setFavorites(parsed);
       }
+      const savedRecent = localStorage.getItem("formseva_recent_tools");
+      if (savedRecent) {
+        const parsedRecent = JSON.parse(savedRecent) as string[];
+        if (Array.isArray(parsedRecent)) setRecentIds(parsedRecent);
+      }
     } catch {
       // ignore
     }
   }, []);
+
+  function trackRecent(id: string) {
+    setRecentIds((prev) => {
+      const next = [id, ...prev.filter((item) => item !== id)].slice(0, 5);
+      try {
+        localStorage.setItem("formseva_recent_tools", JSON.stringify(next));
+      } catch {
+        // ignore
+      }
+      return next;
+    });
+  }
 
   function toggleFavorite(id: string, e: React.MouseEvent) {
     e.preventDefault();
@@ -66,6 +84,14 @@ export function HomeContent() {
   const pinnedTools = useMemo(
     () => TOOLS.filter((tool) => favorites.includes(tool.id)),
     [favorites]
+  );
+
+  const recentTools = useMemo(
+    () =>
+      recentIds
+        .map((id) => TOOLS.find((tool) => tool.id === id))
+        .filter((tool): tool is ToolMeta => Boolean(tool)),
+    [recentIds]
   );
 
   const filteredTools = useMemo(() => {
@@ -158,6 +184,28 @@ export function HomeContent() {
       </Card>
 
       <AdSlot variant="banner" />
+
+      {/* Recently Used Tools */}
+      {recentTools.length > 0 && (
+        <section>
+          <div className="mb-2.5 flex items-center gap-2">
+            <History className="h-4 w-4 text-primary" />
+            <h2 className="text-sm font-bold text-foreground">Recently Used</h2>
+          </div>
+          <div className="flex flex-wrap gap-2">
+            {recentTools.map((tool) => {
+              const tr = t.tools[tool.id];
+              return (
+                <Link key={tool.id} href={tool.href}>
+                  <Button type="button" size="sm" variant="secondary">
+                    {tr?.title ?? tool.title}
+                  </Button>
+                </Link>
+              );
+            })}
+          </div>
+        </section>
+      )}
 
       {/* Pinned Favorite Tools */}
       {pinnedTools.length > 0 && (
@@ -272,7 +320,12 @@ export function HomeContent() {
                 const tr = t.tools[tool.id];
                 const isFav = favorites.includes(tool.id);
                 return (
-                  <Link key={tool.id} href={tool.href} className="group block h-full">
+                  <Link
+                    key={tool.id}
+                    href={tool.href}
+                    onClick={() => trackRecent(tool.id)}
+                    className="group block h-full"
+                  >
                     <Card className="flex h-full flex-col justify-between transition hover:border-foreground/40 hover:shadow-md">
                       <CardHeader className="pb-3">
                         <div className="flex items-center justify-between gap-2">
