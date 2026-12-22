@@ -279,4 +279,14 @@ export const TOOLS: ToolMeta[] = [
     badge: "Students",
     category: "Calculators",
   },
+  {
+    id: "sgpa-calculator",
+    href: "/tools/sgpa-calculator",
+    title: "Semester SGPA to CGPA Calc",
+    gujaratiHint: "Sem 1–8 SPI/SGPA mathi GTU CPI, CGPA & % gano",
+    description:
+      "Calculate credit-weighted Overall CGPA/CPI and university percentage from Sem 1 to Sem 8 SGPAs.",
+    badge: "College",
+    category: "Calculators",
+  },
 ];

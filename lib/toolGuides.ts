@@ -1738,4 +1738,66 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "sgpa-calculator": {
+    en: {
+      title: "How to Calculate Overall CGPA from Semester SGPAs",
+      steps: [
+        "Enter your SGPA / SPI and Credits for each completed semester (click Add Semester for Sem 5–8).",
+        "Select your university's percentage conversion rule (GTU, Direct ×10, or UGC ×9.5).",
+        "Instantly view your credit-weighted Overall CGPA / CPI and Final Percentage.",
+      ],
+      faqs: [
+        {
+          question: "What if all my semesters have equal credits?",
+          answer:
+            "Leave the Credits column at the same number (e.g. 20) for every semester and it will calculate the exact average CGPA.",
+        },
+        {
+          question: "How does GTU convert CPI/CGPA to percentage?",
+          answer:
+            "GTU uses the standard formula: Percentage = (CPI / CGPA - 0.5) × 10.",
+        },
+      ],
+    },
+    gu: {
+      title: "સેમેસ્ટર SGPA માંથી કુલ CGPA અને ટકા કેવી રીતે ગણવા",
+      steps: [
+        "દરેક સેમેસ્ટરના SGPA / SPI અને Credits નાખો (Sem 5–8 માટે Add Semester દબાવો).",
+        "તમારી યુનિવર્સિટીનો ફોર્મ્યુલા પસંદ કરો (GTU, Direct ×10, કે UGC ×9.5).",
+        "તરત જ કુલ CGPA / CPI અને ફાઇનલ ટકાવારી જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "જો બધા સેમેસ્ટરમાં સરખા ક્રેડિટ હોય તો શું કરવું?",
+          answer:
+            "દરેક સેમેસ્ટરમાં Credits ખાનામાં સરખો નંબર (દા.ત. 20) રાખો — તે ચોક્કસ સરેરાશ CGPA ગણી આપશે.",
+        },
+        {
+          question: "GTU માં CPI/CGPA થી ટકાવારી કેવી રીતે ગણાય છે?",
+          answer:
+            "GTU નો ફોર્મ્યુલા છે: Percentage = (CPI / CGPA - 0.5) × 10.",
+        },
+      ],
+    },
+    hi: {
+      title: "सेमेस्टर SGPA से कुल CGPA और प्रतिशत कैसे निकालें",
+      steps: [
+        "प्रत्येक सेमेस्टर के SGPA / SPI और Credits दर्ज करें (Sem 5–8 के लिए Add Semester दबाएं)।",
+        "अपने विश्वविद्यालय का नियम चुनें (GTU, Direct ×10, या UGC ×9.5)।",
+        "तुरंत कुल CGPA / CPI और अंतिम प्रतिशत देखें।",
+      ],
+      faqs: [
+        {
+          question: "यदि सभी सेमेस्टर में समान क्रेडिट हों तो क्या करें?",
+          answer:
+            "हर सेमेस्टर में Credits कॉलम में समान संख्या (जैसे 20) रखें — यह सटीक औसत CGPA निकाल देगा।",
+        },
+        {
+          question: "GTU में CPI/CGPA से प्रतिशत कैसे बदला जाता है?",
+          answer:
+            "GTU का मानक सूत्र है: Percentage = (CPI / CGPA - 0.5) × 10।",
+        },
+      ],
+    },
+  },
 };

@@ -264,6 +264,11 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Track exam days left & 25/50-min Pomodoro focus timer",
         desc: "Keep track of upcoming exam dates and boost study focus with a Pomodoro timer.",
       },
+      "sgpa-calculator": {
+        title: "Semester SGPA to CGPA Calc",
+        hint: "Calculate GTU CPI, CGPA & % from Sem 1–8 SGPAs",
+        desc: "Calculate credit-weighted Overall CGPA/CPI and university percentage from Sem 1 to Sem 8 SGPAs.",
+      },
     },
   },
   gu: {
@@ -477,6 +482,11 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "પરીક્ષામાં કેટલા દિવસ બાકી અને 25/50-મિનિટ ફોકસ ટાઇમર",
         desc: "આવનારી પરીક્ષાની તારીખો ટ્રેક કરો અને Pomodoro સ્ટડી ટાઇમરથી ધ્યાન કેન્દ્રિત કરો.",
       },
+      "sgpa-calculator": {
+        title: "સેમેસ્ટર SGPA થી CGPA કેલ્ક્યુલેટર",
+        hint: "Sem 1–8 SPI/SGPA માંથી GTU CPI, CGPA અને % ગણો",
+        desc: "સેમેસ્ટર 1 થી 8 ના SGPA અને ક્રેડિટ પરથી કુલ CGPA/CPI અને યુનિવર્સિટી ટકાવારી ગણો.",
+      },
     },
   },
   hi: {
@@ -689,6 +699,11 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "परीक्षा काउंटडाउन और स्टडी टाइमर",
         hint: "परीक्षा में कितने दिन बाकी और 25/50-मिनट फोकस टाइमर",
         desc: "आगामी परीक्षा की तारीखें ट्रैक करें और Pomodoro स्टडी टाइमर से पढ़ाई पर फोकस करें।",
+      },
+      "sgpa-calculator": {
+        title: "सेमेस्टर SGPA से CGPA कैलकुलेटर",
+        hint: "Sem 1–8 SPI/SGPA से GTU CPI, CGPA और % गिनें",
+        desc: "सेमेस्टर 1 से 8 के SGPA और क्रेडिट से कुल CGPA/CPI और विश्वविद्यालय प्रतिशत निकालें।",
       },
     },
   },
