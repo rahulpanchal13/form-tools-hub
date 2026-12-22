@@ -3040,4 +3040,252 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "resume-builder": {
+    en: {
+      title: "How to Build an ATS-Friendly Fresher Resume PDF",
+      steps: [
+        "Fill in your contact details, Education, Technical Skills, and Projects on the left.",
+        "Preview your single-column ATS-friendly resume live on the right.",
+        "Click Print / Save as PDF to export a clean, text-selectable PDF for campus placements.",
+      ],
+      faqs: [
+        {
+          question: "Why is a single-column resume better for ATS?",
+          answer:
+            "Applicant Tracking Systems (ATS) parse single-column text resumes accurately without scrambling skills or dates.",
+        },
+        {
+          question: "Is my resume data saved on any server?",
+          answer:
+            "No, everything runs locally in your browser.",
+        },
+      ],
+    },
+    gu: {
+      title: "ATS-ફ્રેન્ડલી ફ્રેશર રિઝ્યુમ PDF કેવી રીતે બનાવવું",
+      steps: [
+        "ડાબી બાજુ તમારું નામ, શિક્ષણ, ટેક્નિકલ સ્કિલ્સ અને પ્રોજેક્ટ્સ ભરો.",
+        "જમણી બાજુ સિંગલ-કોલમ ATS રિઝ્યુમનું લાઇવ પ્રિવ્યુ જુઓ.",
+        "Print / Save as PDF દબાવીને સ્વચ્છ PDF સેવ કરો.",
+      ],
+      faqs: [
+        {
+          question: "ATS માટે સિંગલ-કોલમ રિઝ્યુમ કેમ સારું ગણાય?",
+          answer:
+            "કંપનીઓના ATS સોફ્ટવેર સિંગલ-કોલમ ટેક્સ્ટ રિઝ્યુમને ભૂલ વગર વાંચી શકે છે.",
+        },
+        {
+          question: "શું મારી વિગતો સર્વર પર સેવ થાય છે?",
+          answer:
+            "ના, બધું જ તમારા બ્રાઉઝરમાં લોકલી બને છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "ATS-फ्रेंडली फ्रेशर रिज्यूमे PDF कैसे बनाएं",
+      steps: [
+        "बाईं ओर अपना नाम, शिक्षा, टेक्निकल स्किल्स और प्रोजेक्ट्स भरें।",
+        "दाईं ओर सिंगल-कॉलम ATS रिज्यूमे का लाइव प्रीव्यू देखें।",
+        "Print / Save as PDF दबाकर साफ PDF डाउनलोड करें।",
+      ],
+      faqs: [
+        {
+          question: "ATS के लिए सिंगल-कॉलम रिज्यूमे क्यों बेहतर होता है?",
+          answer:
+            "कंपनियों के ATS सॉफ्टवेयर सिंगल-कॉलम टेक्स्ट को बिना किसी गड़बड़ी के पढ़ लेते हैं।",
+        },
+        {
+          question: "क्या मेरा डेटा किसी सर्वर पर सेव होता है?",
+          answer:
+            "नहीं, सब कुछ आपके ब्राउज़र में लोकली बनता है।",
+        },
+      ],
+    },
+  },
+  "subject-sgpa-calculator": {
+    en: {
+      title: "How to Calculate Semester SGPA / SPI from Subjects",
+      steps: [
+        "Enter your Subject names and Credits for the current semester.",
+        "Select the letter grade (AA/AB/BB or O/A+/A) for each subject.",
+        "View your exact credit-weighted SGPA / SPI immediately.",
+      ],
+      faqs: [
+        {
+          question: "What is the formula for SGPA / SPI?",
+          answer:
+            "SGPA = Sum of (Subject Credits × Grade Points) divided by Total Semester Credits.",
+        },
+        {
+          question: "Can I use this for both GTU and UGC 10-point grading?",
+          answer:
+            "Yes, both GTU (AA=10, AB=9, BB=8...) and UGC (O=10, A+=9, A=8...) use the exact same 10-point scale.",
+        },
+      ],
+    },
+    gu: {
+      title: "વિષયોના ગ્રેડ પરથી સેમેસ્ટર SGPA / SPI કેવી રીતે ગણવો",
+      steps: [
+        "ચાલુ સેમેસ્ટરના દરેક વિષયનું નામ અને ક્રેડિટ નાખો.",
+        "દરેક વિષયનો ગ્રેડ (AA/AB/BB અથવા O/A+/A) પસંદ કરો.",
+        "તરત જ તમારો ચોક્કસ SGPA / SPI જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "SGPA / SPI ગણવાનો ફોર્મ્યુલા શું છે?",
+          answer:
+            "દરેક વિષયના (Credits × Grade Points) નો સરવાળો ભાગ્યા કુલ ક્રેડિટ્સ.",
+        },
+        {
+          question: "શું આ GTU અને UGC બંને માટે ચાલે?",
+          answer:
+            "હા, બંનેમાં 10-પોઇન્ટ ગ્રેડિંગ સ્કેલ સરખો જ છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "विषयों के ग्रेड से सेमेस्टर SGPA / SPI कैसे निकालें",
+      steps: [
+        "अपने वर्तमान सेमेस्टर के विषयों के नाम और क्रेडिट दर्ज करें।",
+        "हर विषय का ग्रेड (AA/AB/BB या O/A+/A) चुनें।",
+        "तुरंत अपना सटीक सेमेस्टर SGPA / SPI देखें।",
+      ],
+      faqs: [
+        {
+          question: "SGPA / SPI का सूत्र क्या है?",
+          answer:
+            "सभी विषयों के (क्रेडिट × ग्रेड पॉइंट) का योग / कुल क्रेडिट।",
+        },
+        {
+          question: "क्या यह GTU और UGC दोनों के लिए काम करता है?",
+          answer:
+            "हाँ, दोनों में 10-पॉइंट ग्रेडिंग स्केल समान है।",
+        },
+      ],
+    },
+  },
+  "study-planner": {
+    en: {
+      title: "How to Track Exam Syllabus & Revision Progress",
+      steps: [
+        "Add each Subject and Chapter or Unit from your exam syllabus.",
+        "Tap the status button to mark chapters as Revised or Mastered.",
+        "Monitor your overall readiness progress bar — all data stays saved in your browser.",
+      ],
+      faqs: [
+        {
+          question: "Will my syllabus list disappear if I close the browser?",
+          answer:
+            "No, your chapters and revision status are stored locally in your browser's localStorage.",
+        },
+        {
+          question: "Can I use this for GPSC, UPSC, Board, or College exams?",
+          answer:
+            "Yes, you can add any subject and chapter names for any competitive or university exam.",
+        },
+      ],
+    },
+    gu: {
+      title: "પરીક્ષા સિલેબસ અને રિવિઝન પ્રગતિ કેવી રીતે ટ્રેક કરવી",
+      steps: [
+        "તમારી પરીક્ષાના દરેક વિષય અને ચેપ્ટરનું નામ ઉમેરો.",
+        "Pending, Revised, કે Mastered બદલવા સ્ટેટસ બટન પર ક્લિક કરો.",
+        "ઉપર પ્રોગ્રેસ બારમાં તમારી તૈયારીની ટકાવારી જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "શું બ્રાઉઝર બંધ કરવાથી લિસ્ટ જતું રહેશે?",
+          answer:
+            "ના, તમારો ડેટા બ્રાઉઝરના localStorage માં સેવ રહે છે.",
+        },
+        {
+          question: "શું GPSC, UPSC કે બોર્ડ માટે વાપરી શકાય?",
+          answer:
+            "હા, કોઈ પણ પરીક્ષાના વિષયો અને પ્રકરણો ઉમેરી શકાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "परीक्षा सिलेबस और रिवीजन प्रगति कैसे ट्रैक करें",
+      steps: [
+        "अपनी परीक्षा के हर विषय और अध्याय का नाम जोड़ें।",
+        "Pending, Revised या Mastered बदलने के लिए स्टेटस बटन दबाएं।",
+        "प्रोग्रेस बार में अपनी कुल तैयारी का प्रतिशत देखें।",
+      ],
+      faqs: [
+        {
+          question: "क्या ब्राउज़र बंद करने पर मेरी लिस्ट हट जाएगी?",
+          answer:
+            "नहीं, आपका सारा डेटा ब्राउज़र के localStorage में सुरक्षित रहता है।",
+        },
+        {
+          question: "क्या इसे GPSC, UPSC या बोर्ड परीक्षा के लिए उपयोग कर सकते हैं?",
+          answer:
+            "हाँ, किसी भी परीक्षा के विषय और चैप्टर इसमें जोड़े जा सकते हैं।",
+        },
+      ],
+    },
+  },
+  "mock-stopwatch": {
+    en: {
+      title: "How to Use the Mock Test Lap Stopwatch",
+      steps: [
+        "Click Start when you begin solving your practice questions or mock test section.",
+        "Tap Lap (Next Q) after finishing each question to record exact seconds spent.",
+        "Review your Average Time per Question to improve your exam speed.",
+      ],
+      faqs: [
+        {
+          question: "How is this different from the Study Timer?",
+          answer:
+            "Study Timer is a 25/50-minute Pomodoro countdown, while Mock Stopwatch counts up with per-question Lap splits and average speed.",
+        },
+        {
+          question: "Does it work offline?",
+          answer:
+            "Yes, it runs 100% in your browser with zero internet required once loaded.",
+        },
+      ],
+    },
+    gu: {
+      title: "મોક ટેસ્ટ લેપ સ્ટોપવોચ કેવી રીતે વાપરવી",
+      steps: [
+        "પ્રશ્નો સોલ્વ કરવાનું શરૂ કરતી વખતે Start દબાવો.",
+        "દરેક પ્રશ્ન પૂરો થાય એટલે Lap (Next Q) દબાવો.",
+        "દરેક પ્રશ્નની સેકન્ડ અને એવરેજ સ્પીડ તપાસો.",
+      ],
+      faqs: [
+        {
+          question: "આ સ્ટડી ટાઇમરથી કેવી રીતે અલગ છે?",
+          answer:
+            "સ્ટડી ટાઇમર 25/50 મિનિટનું કાઉન્ટડાઉન છે, જ્યારે મોક સ્ટોપવોચ દરેક પ્રશ્નનો અલગ લેપ ટાઇમ માપે છે.",
+        },
+        {
+          question: "શું તે ઓફલાઇન ચાલે છે?",
+          answer:
+            "હા, એકવાર લોડ થયા પછી ઇન્ટરનેટ વગર પણ ચાલે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "मॉक टेस्ट लैप स्टॉपवॉच का उपयोग कैसे करें",
+      steps: [
+        "प्रश्नों को हल करना शुरू करते समय Start दबाएं।",
+        "हर प्रश्न पूरा होने पर Lap (Next Q) पर क्लिक करें।",
+        "प्रत्येक प्रश्न का समय और औसत स्पीड देखें।",
+      ],
+      faqs: [
+        {
+          question: "यह स्टडी टाइमर से कैसे अलग है?",
+          answer:
+            "स्टडी टाइमर 25/50 मिनट का काउंटडाउन है, जबकि मॉक स्टॉपवॉच हर प्रश्न का अलग लैप टाइम और औसत गति मापती है।",
+        },
+        {
+          question: "क्या यह ऑफलाइन काम करता है?",
+          answer:
+            "हाँ, यह पूरी तरह आपके ब्राउज़र में बिना इंटरनेट के भी चलता है।",
+        },
+      ],
+    },
+  },
 };

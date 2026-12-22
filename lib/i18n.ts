@@ -369,6 +369,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Solve ax²+bx+c=0 roots & (x, y) simultaneous equations",
         desc: "Solve quadratic equations and 2-variable linear equations with discriminant and exact roots.",
       },
+      "resume-builder": {
+        title: "Student Resume / CV Builder",
+        hint: "1-page ATS-friendly fresher resume PDF for placements",
+        desc: "Build a clean, single-column ATS-friendly fresher resume PDF for placements and internships.",
+      },
+      "subject-sgpa-calculator": {
+        title: "Subject-Wise SGPA / SPI",
+        hint: "Calculate semester SGPA from subject credits & grades",
+        desc: "Calculate your exact semester SGPA/SPI from subject credits and letter grades.",
+      },
+      "study-planner": {
+        title: "Syllabus & Revision Tracker",
+        hint: "Track Pending, Revised & Mastered exam chapters",
+        desc: "Track exam syllabus chapters and revision progress locally in your browser with zero login.",
+      },
+      "mock-stopwatch": {
+        title: "Mock Test Lap Stopwatch",
+        hint: "Track seconds per question & average solving speed",
+        desc: "Measure per-question solving speed and average time with a clean Lap Stopwatch.",
+      },
     },
   },
   gu: {
@@ -687,6 +707,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "ax² + bx + c = 0 ના મૂળ અને (x, y) સમીકરણ ઉકેલો",
         desc: "દ્વિઘાત સમીકરણ અને 2-ચલ સુરેખ સમીકરણો તરત જ ઉકેલો.",
       },
+      "resume-builder": {
+        title: "સ્ટુડન્ટ રિઝ્યુમ / CV PDF મેકર",
+        hint: "કેમ્પસ પ્લેસમેન્ટ અને ઇન્ટર્નશિપ માટે 1-પેજ ATS રિઝ્યુમ PDF",
+        desc: "કોલેજ પ્લેસમેન્ટ અને ઇન્ટર્નશિપ માટે સ્વચ્છ, ATS-ફ્રેન્ડલી ફ્રેશર રિઝ્યુમ PDF બનાવો.",
+      },
+      "subject-sgpa-calculator": {
+        title: "વિષય મુજબ SGPA / SPI કેલ્ક્યુલેટર",
+        hint: "દરેક વિષયના ક્રેડિટ અને ગ્રેડ (AA/AB/BB) પરથી SGPA ગણો",
+        desc: "એક સેમેસ્ટરના બધા વિષયોના ક્રેડિટ અને ગ્રેડ પરથી ચોક્કસ SGPA/SPI ગણો.",
+      },
+      "study-planner": {
+        title: "સિલેબસ અને રિવિઝન ટ્રેકર",
+        hint: "પરીક્ષાના ચેપ્ટર્સ Pending / Revised / Mastered ટ્રેક કરો",
+        desc: "પરીક્ષાના સિલેબસના પ્રકરણો અને રિવિઝનની પ્રગતિ બ્રાઉઝરમાં સેવ રાખો.",
+      },
+      "mock-stopwatch": {
+        title: "મોક ટેસ્ટ લેપ સ્ટોપવોચ",
+        hint: "દરેક પ્રશ્નમાં કેટલી સેકન્ડ લાગી અને એવરેજ સ્પીડ તપાસો",
+        desc: "ગણિત, રિઝનિંગ કે કોડિંગ પ્રશ્નો સોલ્વ કરવાની ઝડપ લેપ સ્ટોપવોચથી માપો.",
+      },
     },
   },
   hi: {
@@ -1004,6 +1044,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "क्वाड्रेटिक और लीनियर इक्वेशन सॉल्वर",
         hint: "ax² + bx + c = 0 के मूल और (x, y) समीकरण हल करें",
         desc: "द्विघात समीकरण और 2-चर रैखिक समीकरण तुरंत हल करें।",
+      },
+      "resume-builder": {
+        title: "स्टूडेंट रिज्यूमे / CV PDF मेकर",
+        hint: "कैंपस प्लेसमेंट और इंटर्नशिप के लिए 1-पेज ATS रिज्यूमे PDF",
+        desc: "कॉलेज प्लेसमेंट और इंटर्नशिप के लिए साफ, ATS-फ्रेंडली फ्रेशर रिज्यूमे PDF बनाएं।",
+      },
+      "subject-sgpa-calculator": {
+        title: "विषय-वार SGPA / SPI कैलकुलेटर",
+        hint: "हर विषय के क्रेडिट और ग्रेड (AA/AB/BB) से SGPA गिनें",
+        desc: "एक सेमेस्टर के सभी विषयों के क्रेडिट और ग्रेड से सटीक SGPA/SPI निकालें।",
+      },
+      "study-planner": {
+        title: "सिलेबस और रिवीजन ट्रैकर",
+        hint: "परीक्षा के चैप्टर Pending / Revised / Mastered ट्रैक करें",
+        desc: "परीक्षा सिलेबस के अध्याय और रिवीजन प्रगति ब्राउज़र में सुरक्षित ट्रैक करें।",
+      },
+      "mock-stopwatch": {
+        title: "मॉक टेस्ट लैप स्टॉपवॉच",
+        hint: "हर प्रश्न में लगे सेकंड और औसत स्पीड मापें",
+        desc: "गणित, रीजनिंग या कोडिंग प्रश्नों को हल करने की रफ्तार लैप स्टॉपवॉच से मापें।",
       },
     },
   },

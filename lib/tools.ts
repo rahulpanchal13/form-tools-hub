@@ -489,4 +489,44 @@ export const TOOLS: ToolMeta[] = [
     badge: "Maths",
     category: "Calculators",
   },
+  {
+    id: "resume-builder",
+    href: "/tools/resume-builder",
+    title: "Student Resume / CV Builder",
+    gujaratiHint: "Campus placement & internship mate 1-page ATS Resume PDF banavo",
+    description:
+      "Build a clean, single-column ATS-friendly fresher resume PDF for placements and internships.",
+    badge: "Placement",
+    category: "PDF & Docs",
+  },
+  {
+    id: "subject-sgpa-calculator",
+    href: "/tools/subject-sgpa-calculator",
+    title: "Subject-Wise SGPA / SPI",
+    gujaratiHint: "Subject credits & grade (AA/AB/BB) parthi semester SGPA gano",
+    description:
+      "Calculate your exact semester SGPA/SPI from subject credits and letter grades.",
+    badge: "College",
+    category: "Calculators",
+  },
+  {
+    id: "study-planner",
+    href: "/tools/study-planner",
+    title: "Syllabus & Revision Tracker",
+    gujaratiHint: "Exam chapters Pending / Revised / Mastered track karo",
+    description:
+      "Track exam syllabus chapters and revision progress locally in your browser with zero login.",
+    badge: "Exam Prep",
+    category: "Calculators",
+  },
+  {
+    id: "mock-stopwatch",
+    href: "/tools/mock-stopwatch",
+    title: "Mock Test Lap Stopwatch",
+    gujaratiHint: "Darek question ke section ma ketli seconds lagi te check karo",
+    description:
+      "Measure per-question solving speed and average time with a clean Lap Stopwatch.",
+    badge: "Speed",
+    category: "Calculators",
+  },
 ];
