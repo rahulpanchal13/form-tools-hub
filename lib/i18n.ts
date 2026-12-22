@@ -429,6 +429,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Sin, Cos, Tan, Log, Ln, √, xʸ with DEG/RAD & History",
         desc: "Online Scientific Calculator with trig, log, powers, factorials, DEG/RAD, and history.",
       },
+      "aptitude-calculator": {
+        title: "Aptitude Helper (SI/CI/P&L)",
+        hint: "Profit/Loss %, SI vs CI & Speed-Distance-Time solver",
+        desc: "Solve Profit & Loss %, Simple vs Compound Interest, and Speed-Distance-Time problems.",
+      },
+      "lcm-hcf-calculator": {
+        title: "LCM, HCF & Prime Factors",
+        hint: "Instant LCM, HCF/GCD & Prime Factorization for 2+ numbers",
+        desc: "Find LCM, HCF (GCD), and Prime Factorization of multiple integers instantly.",
+      },
+      "matrix-calculator": {
+        title: "2×2 & 3×3 Matrix Solver",
+        hint: "Calculate Determinant |A|, Transpose Aᵀ & Inverse A⁻¹",
+        desc: "Compute Determinant, Transpose, and Inverse of 2×2 and 3×3 matrices instantly.",
+      },
+      "resistor-ohms-calculator": {
+        title: "Resistor & Ohm's Law Calc",
+        hint: "4-Band Resistor Color Code & V=I×R Power calculator",
+        desc: "Decode 4-band resistor color codes and solve Ohm's Law (V, I, R, P) for labs.",
+      },
     },
   },
   gu: {
@@ -807,6 +827,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Sin, Cos, Tan, Log, Ln, √, xʸ અને History સાથે",
         desc: "DEG/RAD મોડ અને હિસ્ટ્રી સાથે ઓનલાઇન સાયન્ટિફિક કેલ્ક્યુલેટર.",
       },
+      "aptitude-calculator": {
+        title: "એપ્ટિટ્યુડ હેલ્પર (P&L / SI-CI)",
+        hint: "નફો-ખોટ %, સાદું/ચક્રવૃદ્ધિ વ્યાજ અને ઝડપ-અંતર-સમય સોલ્વર",
+        desc: "પ્લેસમેન્ટ અને SSC/GPSC પરીક્ષા માટે નફો-ખોટ, SI/CI અને સ્પીડના દાખલા તરત ગણો.",
+      },
+      "lcm-hcf-calculator": {
+        title: "LCM, HCF અને અવિભાજ્ય અવયવો",
+        hint: "2 કે વધુ સંખ્યાના LCM, HCF/GCD અને Prime Factors ગણો",
+        desc: "ગણિત અને સ્પર્ધાત્મક પરીક્ષા માટે LCM, HCF અને અવિભાજ્ય અવયવો 1-ક્લિકમાં મેળવો.",
+      },
+      "matrix-calculator": {
+        title: "2×2 અને 3×3 મેટ્રિક્સ સોલ્વર",
+        hint: "Matrix નો Determinant |A|, Transpose અને Inverse ગણો",
+        desc: "ધો. 12 સાયન્સ અને એન્જિનિયરિંગ ગણિત માટે 2×2 અને 3×3 મેટ્રિક્સ તરત ઉકેલો.",
+      },
+      "resistor-ohms-calculator": {
+        title: "રેઝિસ્ટર અને ઓહ્મનો નિયમ",
+        hint: "4-બેન્ડ રેઝિસ્ટર કલર કોડ અને V=I×R પાવર કેલ્ક્યુલેટર",
+        desc: "ફિઝિક્સ અને EC/EE લેબ માટે 4-બેન્ડ રેઝિસ્ટર અને Ohm's Law તરત ગણો.",
+      },
     },
   },
   hi: {
@@ -1184,6 +1224,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "साइंटिफिक कैलकुलेटर",
         hint: "Sin, Cos, Tan, Log, Ln, √, xʸ और History के साथ",
         desc: "DEG/RAD मोड और कैलकुलेशन हिस्ट्री के साथ ऑनलाइन साइंटिफिक कैलकुलेटर।",
+      },
+      "aptitude-calculator": {
+        title: "एप्टीट्यूड हेल्पर (P&L / SI-CI)",
+        hint: "लाभ-हानि %, साधारण/चक्रवृद्धि ब्याज और चाल-दूरी-समय सॉल्वर",
+        desc: "प्लेसमेंट और SSC/बैंक परीक्षा के लिए लाभ-हानि, ब्याज और चाल-दूरी तुरंत हल करें।",
+      },
+      "lcm-hcf-calculator": {
+        title: "LCM, HCF और अभाज्य गुणनखंड",
+        hint: "2+ संख्याओं का LCM, HCF/GCD और Prime Factors गिनें",
+        desc: "गणित और प्रतियोगी परीक्षाओं के लिए LCM, HCF और गुणनखंड 1-क्लिक में निकालें।",
+      },
+      "matrix-calculator": {
+        title: "2×2 और 3×3 मैट्रिक्स सॉल्वर",
+        hint: "Matrix का Determinant |A|, Transpose और Inverse निकालें",
+        desc: "12वीं विज्ञान और इंजीनियरिंग गणित के लिए 2×2 और 3×3 मैट्रिक्स तुरंत हल करें।",
+      },
+      "resistor-ohms-calculator": {
+        title: "रेजिस्टर और ओम का नियम",
+        hint: "4-बैंड रेजिस्टर कलर कोड और V=I×R पावर कैलकुलेटर",
+        desc: "फिजिक्स और इंजीनियरिंग लैब के लिए रेजिस्टर कलर कोड और ओम का नियम हल करें।",
       },
     },
   },

@@ -609,4 +609,44 @@ export const TOOLS: ToolMeta[] = [
     badge: "Science",
     category: "Calculators",
   },
+  {
+    id: "aptitude-calculator",
+    href: "/tools/aptitude-calculator",
+    title: "Aptitude Helper (SI/CI/P&L)",
+    gujaratiHint: "Placement & SSC mate Profit/Loss, SI/CI & Speed-Time solve karo",
+    description:
+      "Solve Profit & Loss %, Simple vs Compound Interest, and Speed-Distance-Time problems.",
+    badge: "Aptitude",
+    category: "Calculators",
+  },
+  {
+    id: "lcm-hcf-calculator",
+    href: "/tools/lcm-hcf-calculator",
+    title: "LCM, HCF & Prime Factors",
+    gujaratiHint: "2+ numbers na LCM, HCF/GCD & Prime Factors 1-click ma gano",
+    description:
+      "Find LCM, HCF (GCD), and Prime Factorization of multiple integers instantly.",
+    badge: "Maths",
+    category: "Calculators",
+  },
+  {
+    id: "matrix-calculator",
+    href: "/tools/matrix-calculator",
+    title: "2×2 & 3×3 Matrix Solver",
+    gujaratiHint: "Matrix no Determinant |A|, Transpose Aᵀ & Inverse A⁻¹ gano",
+    description:
+      "Compute Determinant, Transpose, and Inverse of 2×2 and 3×3 matrices instantly.",
+    badge: "Maths",
+    category: "Calculators",
+  },
+  {
+    id: "resistor-ohms-calculator",
+    href: "/tools/resistor-ohms-calculator",
+    title: "Resistor & Ohm's Law Calc",
+    gujaratiHint: "4-Band Resistor Color Code & V=IR Power Physics lab helper",
+    description:
+      "Decode 4-band resistor color codes and solve Ohm's Law (V, I, R, P) for labs.",
+    badge: "Physics",
+    category: "Calculators",
+  },
 ];

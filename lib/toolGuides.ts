@@ -3784,4 +3784,252 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "aptitude-calculator": {
+    en: {
+      title: "How to Use the Aptitude Helper Calculator",
+      steps: [
+        "Select Profit & Loss %, Simple vs Compound Interest, or Speed/Distance/Time.",
+        "Enter the values from your practice question.",
+        "Verify your answer immediately including CI − SI difference and km/h to m/s conversion.",
+      ],
+      faqs: [
+        {
+          question: "How do I convert km/h to m/s in aptitude exams?",
+          answer:
+            "Multiply speed in km/h by 5/18 to get m/s (and multiply m/s by 18/5 to get km/h).",
+        },
+        {
+          question: "Does Compound Interest use annual compounding?",
+          answer:
+            "Yes, CI = P × (1 + R/100)^T − P for standard annual compounding.",
+        },
+      ],
+    },
+    gu: {
+      title: "એપ્ટિટ્યુડ હેલ્પર કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "Profit & Loss %, Simple vs Compound Interest, કે Speed/Distance/Time પસંદ કરો.",
+        "તમારા દાખલાની કિંમતો નાખો.",
+        "તરત જ નફો/ખોટ %, વ્યાજ તફાવત અને m/s માં ઝડપ જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "km/h ને m/s માં કેવી રીતે ફેરવવું?",
+          answer:
+            "km/h ને 5/18 વડે ગુણવાથી m/s મળે છે.",
+        },
+        {
+          question: "શું ચક્રવૃદ્ધિ વ્યાજ વાર્ષિક ગણાય છે?",
+          answer:
+            "હા, સામાન્ય વાર્ષિક કમ્પાઉન્ડિંગ મુજબ ગણતરી થાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "एप्टीट्यूड हेल्पर कैलकुलेटर का उपयोग कैसे करें",
+      steps: [
+        "Profit & Loss %, Simple vs Compound Interest, या Speed/Distance/Time चुनें।",
+        "अपने अभ्यास प्रश्न के मान दर्ज करें।",
+        "तुरंत प्रतिशत, CI − SI अंतर और m/s में चाल देखें।",
+      ],
+      faqs: [
+        {
+          question: "km/h को m/s में कैसे बदलते हैं?",
+          answer:
+            "km/h को 5/18 से गुणा करने पर m/s मिलता है।",
+        },
+        {
+          question: "क्या चक्रवृद्धि ब्याज वार्षिक गणना पर है?",
+          answer:
+            "हाँ, यह मानक वार्षिक कंपाउंडिंग का उपयोग करता है।",
+        },
+      ],
+    },
+  },
+  "lcm-hcf-calculator": {
+    en: {
+      title: "How to Find LCM, HCF & Prime Factors",
+      steps: [
+        "Enter 2 or more whole numbers separated by commas or spaces (e.g. 12, 18, 24).",
+        "Instantly view their LCM and HCF / GCD.",
+        "Check each number's Prime Factorization right below.",
+      ],
+      faqs: [
+        {
+          question: "What is the relationship between LCM and HCF of 2 numbers?",
+          answer:
+            "For any two positive integers a and b: a × b = LCM(a, b) × HCF(a, b).",
+        },
+        {
+          question: "How many numbers can I enter at once?",
+          answer:
+            "You can enter up to 10 positive integers at once.",
+        },
+      ],
+    },
+    gu: {
+      title: "LCM, HCF અને અવિભાજ્ય અવયવો કેવી રીતે ગણવા",
+      steps: [
+        "અલ્પવિરામ કે સ્પેસથી અલગ કરેલી 2 કે વધુ સંખ્યા નાખો (દા.ત. 12, 18, 24).",
+        "તરત જ LCM અને HCF / GCD જુઓ.",
+        "નીચે દરેક સંખ્યાના Prime Factors તપાસો.",
+      ],
+      faqs: [
+        {
+          question: "બે સંખ્યાના LCM અને HCF વચ્ચે શું સંબંધ છે?",
+          answer:
+            "a × b = LCM(a, b) × HCF(a, b).",
+        },
+        {
+          question: "એકસાથે કેટલી સંખ્યાઓ નાખી શકાય?",
+          answer:
+            "એકસાથે 10 સુધી સંખ્યાઓ નાખી શકાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "LCM, HCF और अभाज्य गुणनखंड कैसे निकालें",
+      steps: [
+        "कॉमा या स्पेस से अलग करके 2 या अधिक संख्याएं दर्ज करें (जैसे 12, 18, 24)।",
+        "तुरंत उनका LCM और HCF / GCD देखें।",
+        "नीचे प्रत्येक संख्या के अभाज्य गुणनखंड जांचें।",
+      ],
+      faqs: [
+        {
+          question: "2 संख्याओं के LCM और HCF में क्या संबंध होता है?",
+          answer:
+            "a × b = LCM(a, b) × HCF(a, b)।",
+        },
+        {
+          question: "एक साथ कितनी संख्याएं डाल सकते हैं?",
+          answer:
+            "एक बार में 10 तक धनात्मक पूर्णांक डाल सकते हैं।",
+        },
+      ],
+    },
+  },
+  "matrix-calculator": {
+    en: {
+      title: "How to Calculate Determinant, Transpose & Inverse of a Matrix",
+      steps: [
+        "Select 2×2 or 3×3 matrix size.",
+        "Enter the numeric entries of Matrix A.",
+        "Instantly view Determinant |A|, Transpose (Aᵀ), and Inverse (A⁻¹).",
+      ],
+      faqs: [
+        {
+          question: "When does a matrix not have an inverse?",
+          answer:
+            "When the Determinant |A| equals 0, the matrix is singular and has no inverse.",
+        },
+        {
+          question: "Can I enter negative or decimal values?",
+          answer:
+            "Yes, both negative numbers and decimals are supported.",
+        },
+      ],
+    },
+    gu: {
+      title: "મેટ્રિક્સનો Determinant, Transpose અને Inverse કેવી રીતે ગણવો",
+      steps: [
+        "2×2 અથવા 3×3 મેટ્રિક્સ સાઇઝ પસંદ કરો.",
+        "મેટ્રિક્સ A ના આંકડા નાખો.",
+        "તરત જ Determinant |A|, Transpose (Aᵀ), અને Inverse (A⁻¹) જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "મેટ્રિક્સનો Inverse ક્યારે ન મળે?",
+          answer:
+            "જ્યારે Determinant |A| = 0 હોય ત્યારે તે સિંગ્યુલર મેટ્રિક્સ હોય છે અને Inverse શક્ય નથી.",
+        },
+        {
+          question: "શું નેગેટિવ કે દશાંશ આંકડા ચાલે?",
+          answer:
+            "હા, નેગેટિવ અને દશાંશ બંને આંકડા સપોર્ટ થાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "मैट्रिक्स का Determinant, Transpose और Inverse कैसे निकालें",
+      steps: [
+        "2×2 या 3×3 मैट्रिक्स आकार चुनें।",
+        "मैट्रिक्स A के संख्यात्मक मान भरें।",
+        "तुरंत Determinant |A|, Transpose (Aᵀ) और Inverse (A⁻¹) देखें।",
+      ],
+      faqs: [
+        {
+          question: "किसी मैट्रिक्स का Inverse कब नहीं होता?",
+          answer:
+            "जब Determinant |A| = 0 होता है, तब मैट्रिक्स सिंगुलर होता है और Inverse संभव नहीं होता।",
+        },
+        {
+          question: "क्या नेगेटिव या दशमलव संख्या डाल सकते हैं?",
+          answer:
+            "हाँ, दोनों पूरी तरह सपोर्टेड हैं।",
+        },
+      ],
+    },
+  },
+  "resistor-ohms-calculator": {
+    en: {
+      title: "How to Decode a 4-Band Resistor & Use Ohm's Law",
+      steps: [
+        "Select Band 1, Band 2, Multiplier, and Tolerance colors matching your resistor.",
+        "Read the decoded Resistance in Ω, kΩ, or MΩ instantly.",
+        "Enter Voltage (V) and Resistance (Ω) on the right to compute Current (I) and Power (W).",
+      ],
+      faqs: [
+        {
+          question: "How is a 4-band resistor value calculated?",
+          answer:
+            "Combine Band 1 and Band 2 as a 2-digit number, then multiply by Band 3 (multiplier).",
+        },
+        {
+          question: "What is Ohm's Law?",
+          answer:
+            "V = I × R (Voltage = Current × Resistance), and Power P = V × I.",
+        },
+      ],
+    },
+    gu: {
+      title: "4-બેન્ડ રેઝિસ્ટર કલર કોડ અને ઓહ્મનો નિયમ કેવી રીતે વાપરવો",
+      steps: [
+        "તમારા રેઝિસ્ટર મુજબ Band 1, Band 2, Multiplier અને Tolerance કલર પસંદ કરો.",
+        "તરત જ Ω, kΩ કે MΩ માં વેલ્યુ જુઓ.",
+        "જમણી બાજુ Voltage (V) અને Resistance (Ω) નાખી Current (I) અને Power (W) ગણો.",
+      ],
+      faqs: [
+        {
+          question: "4-બેન્ડ રેઝિસ્ટરની ગણતરી કેવી રીતે થાય છે?",
+          answer:
+            "પહેલા 2 બેન્ડના અંકને જોડીને Band 3 (Multiplier) વડે ગુણવામાં આવે છે.",
+        },
+        {
+          question: "ઓહ્મનો નિયમ શું છે?",
+          answer:
+            "V = I × R અને Power P = V × I.",
+        },
+      ],
+    },
+    hi: {
+      title: "4-बैंड रेजिस्टर कलर कोड और ओम का नियम कैसे उपयोग करें",
+      steps: [
+        "अपने रेजिस्टर के अनुसार Band 1, Band 2, Multiplier और Tolerance रंग चुनें।",
+        "तुरंत Ω, kΩ या MΩ में मान पढ़ें।",
+        "दाईं ओर Voltage (V) और Resistance (Ω) डालकर Current (I) और Power (W) निकालें।",
+      ],
+      faqs: [
+        {
+          question: "4-बैंड रेजिस्टर की गणना कैसे होती है?",
+          answer:
+            "पहले दो बैंड के अंकों को मिलाकर तीसरे बैंड (Multiplier) से गुणा किया जाता है।",
+        },
+        {
+          question: "ओम का नियम क्या है?",
+          answer:
+            "V = I × R और पावर P = V × I।",
+        },
+      ],
+    },
+  },
 };
