@@ -349,6 +349,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Convert Length, Mass, Temp, KB/MB/GB, Area & Speed",
         desc: "Instant unit converter for Length, Mass, Temperature, Data Storage, Area, and Speed.",
       },
+      "base-converter": {
+        title: "Binary / Decimal / Hex Calc",
+        hint: "Convert Binary, Octal, Decimal & Hexadecimal live",
+        desc: "Convert numbers live between Binary (Base 2), Octal (Base 8), Decimal (Base 10), and Hex (Base 16).",
+      },
+      "number-to-words": {
+        title: "Number to Words (Rupees)",
+        hint: "Convert fee challan & cheque amounts to English words",
+        desc: "Convert any number into Indian Rupees (Lakhs/Crores) or International English words in 1 click.",
+      },
+      "text-formatter": {
+        title: "PDF Text Cleaner & Case",
+        hint: "Fix PDF line breaks & convert Title/UPPER/lower case",
+        desc: "Fix broken PDF line breaks, remove extra spaces, and convert text to Title, Sentence, or Upper/Lower case.",
+      },
+      "equation-solver": {
+        title: "Quadratic & Linear Solver",
+        hint: "Solve ax²+bx+c=0 roots & (x, y) simultaneous equations",
+        desc: "Solve quadratic equations and 2-variable linear equations with discriminant and exact roots.",
+      },
     },
   },
   gu: {
@@ -647,6 +667,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Length, Mass, Temp, KB/MB/GB, Area અને Speed કન્વર્ટ કરો",
         desc: "વિજ્ઞાન અને એન્જિનિયરિંગના વિદ્યાર્થીઓ માટે ઝડપી યુનિટ કન્વર્ટર.",
       },
+      "base-converter": {
+        title: "બાઇનરી / ડેસિમલ / હેક્સ કન્વર્ટર",
+        hint: "BCA, MCA, CE/IT માટે Binary, Octal, Decimal અને Hex કન્વર્ટર",
+        desc: "બાઇનરી (Base 2), ઓક્ટલ (Base 8), ડેસિમલ (Base 10) અને હેક્ઝાડેસિમલ (Base 16) વચ્ચે તરત કન્વર્ટ કરો.",
+      },
+      "number-to-words": {
+        title: "નંબર થી શબ્દો (રૂપિયા કન્વર્ટર)",
+        hint: "ફી ચલણ, DD કે ચેક માટે રકમને અંગ્રેજી શબ્દોમાં લખો",
+        desc: "કોઈ પણ રકમને ભારતીય (લાખ/કરોડ) અને ઇન્ટરનેશનલ અંગ્રેજી શબ્દોમાં 1 ક્લિકમાં બદલો.",
+      },
+      "text-formatter": {
+        title: "PDF ટેક્સ્ટ ક્લીનર અને કેસ ફોર્મેટર",
+        hint: "PDF માંથી કોપી કરેલો ટેક્સ્ટ ક્લીન કરો અને Title/UPPERCASE બદલો",
+        desc: "PDF ના તૂટેલા લાઇન બ્રેક્સ સુધારો, વધારાની સ્પેસ હટાવો અને ટેક્સ્ટ કેસ બદલો.",
+      },
+      "equation-solver": {
+        title: "ક્વાડ્રેટિક અને લીનિયર ઇક્વેશન સોલ્વર",
+        hint: "ax² + bx + c = 0 ના મૂળ અને (x, y) સમીકરણ ઉકેલો",
+        desc: "દ્વિઘાત સમીકરણ અને 2-ચલ સુરેખ સમીકરણો તરત જ ઉકેલો.",
+      },
     },
   },
   hi: {
@@ -944,6 +984,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "साइंस यूनिट कन्वर्टर",
         hint: "Length, Mass, Temp, KB/MB/GB, Area और Speed बदलें",
         desc: "विज्ञान और इंजीनियरिंग छात्रों के लिए तेज और फ्री यूनिट कन्वर्टर।",
+      },
+      "base-converter": {
+        title: "बाइनरी / डेसिमल / हेक्स कन्वर्टर",
+        hint: "BCA, MCA, CE/IT के लिए Binary, Octal, Decimal और Hex कन्वर्टर",
+        desc: "बाइनरी (Base 2), ऑक्टल (Base 8), डेसिमल (Base 10) और हेक्साडेसिमल (Base 16) के बीच तुरंत बदलें।",
+      },
+      "number-to-words": {
+        title: "नंबर से शब्द (रुपये कन्वर्टर)",
+        hint: "फीस चालान, DD या चेक के लिए रकम को अंग्रेजी शब्दों में लिखें",
+        desc: "किसी भी संख्या को भारतीय (लाख/करोड़) और अंतर्राष्ट्रीय अंग्रेजी शब्दों में बदलें।",
+      },
+      "text-formatter": {
+        title: "PDF टेक्स्ट क्लीनर और केस फॉर्मेटर",
+        hint: "PDF से कॉपी किया टेक्स्ट साफ करें और Title/UPPERCASE बदलें",
+        desc: "PDF के टूटे लाइन ब्रेक ठीक करें, अतिरिक्त स्पेस हटाएं और टेक्स्ट केस बदलें।",
+      },
+      "equation-solver": {
+        title: "क्वाड्रेटिक और लीनियर इक्वेशन सॉल्वर",
+        hint: "ax² + bx + c = 0 के मूल और (x, y) समीकरण हल करें",
+        desc: "द्विघात समीकरण और 2-चर रैखिक समीकरण तुरंत हल करें।",
       },
     },
   },

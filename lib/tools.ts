@@ -449,4 +449,44 @@ export const TOOLS: ToolMeta[] = [
     badge: "Science",
     category: "Calculators",
   },
+  {
+    id: "base-converter",
+    href: "/tools/base-converter",
+    title: "Binary / Decimal / Hex Calc",
+    gujaratiHint: "BCA, MCA, CE/IT mate Binary, Octal, Decimal & Hex converter",
+    description:
+      "Convert numbers live between Binary (Base 2), Octal (Base 8), Decimal (Base 10), and Hex (Base 16).",
+    badge: "CS / IT",
+    category: "Calculators",
+  },
+  {
+    id: "number-to-words",
+    href: "/tools/number-to-words",
+    title: "Number to Words (Rupees)",
+    gujaratiHint: "Fee challan, DD ke cheque mate rakam ne English shabdo ma lakho",
+    description:
+      "Convert any number into Indian Rupees (Lakhs/Crores) or International English words in 1 click.",
+    badge: "Challan",
+    category: "Calculators",
+  },
+  {
+    id: "text-formatter",
+    href: "/tools/text-formatter",
+    title: "PDF Text Cleaner & Case",
+    gujaratiHint: "PDF mathi copy karelo text clean karo & Title/UPPERCASE badlo",
+    description:
+      "Fix broken PDF line breaks, remove extra spaces, and convert text to Title, Sentence, or Upper/Lower case.",
+    badge: "Notes",
+    category: "PDF & Docs",
+  },
+  {
+    id: "equation-solver",
+    href: "/tools/equation-solver",
+    title: "Quadratic & Linear Solver",
+    gujaratiHint: "ax² + bx + c = 0 roots ane (x, y) linear equations solve karo",
+    description:
+      "Solve quadratic equations and 2-variable linear equations with discriminant and exact roots.",
+    badge: "Maths",
+    category: "Calculators",
+  },
 ];

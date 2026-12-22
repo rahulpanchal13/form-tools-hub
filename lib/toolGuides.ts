@@ -2792,4 +2792,252 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "base-converter": {
+    en: {
+      title: "How to Convert Binary, Decimal, Octal, and Hexadecimal",
+      steps: [
+        "Type your number into any box (Decimal, Binary, Octal, or Hexadecimal).",
+        "All other three bases update live as you type.",
+        "Click the Copy button next to any base to copy the converted value.",
+      ],
+      faqs: [
+        {
+          question: "Which digits are valid in Hexadecimal (Base 16)?",
+          answer:
+            "Hexadecimal uses digits 0–9 and letters A–F (representing 10 to 15).",
+        },
+        {
+          question: "Can I type directly in Binary to get Hex?",
+          answer:
+            "Yes, type 0s and 1s into the Binary field and Decimal, Octal, and Hexadecimal will update automatically.",
+        },
+      ],
+    },
+    gu: {
+      title: "બાઇનરી, ડેસિમલ, ઓક્ટલ અને હેક્ઝાડેસિમલ કેવી રીતે કન્વર્ટ કરવું",
+      steps: [
+        "કોઈ પણ બોક્સમાં (Decimal, Binary, Octal, કે Hex) નંબર લખો.",
+        "બાકીના ત્રણેય બેઝ તરત જ અપડેટ થઈ જશે.",
+        "Copy બટન દબાવીને જવાબ કોપી કરો.",
+      ],
+      faqs: [
+        {
+          question: "Hexadecimal (Base 16) માં કયા અક્ષરો ચાલે?",
+          answer:
+            "0–9 અંકો અને A–F અક્ષરો (10 થી 15 માટે) વપરાય છે.",
+        },
+        {
+          question: "શું સીધું Binary માંથી Hex મળી શકે?",
+          answer:
+            "હા, Binary બોક્સમાં 0 અને 1 લખતા જ Hex, Octal અને Decimal મળી જશે.",
+        },
+      ],
+    },
+    hi: {
+      title: "बाइनरी, डेसिमल, ऑक्टल और हेक्साडेसिमल कैसे बदलें",
+      steps: [
+        "किसी भी बॉक्स (Decimal, Binary, Octal, या Hex) में संख्या दर्ज करें।",
+        "बाकी तीनों बेस टाइप करते ही अपने आप अपडेट हो जाएंगे।",
+        "किसी भी परिणाम को कॉपी करने के लिए Copy बटन दबाएं।",
+      ],
+      faqs: [
+        {
+          question: "Hexadecimal (Base 16) में कौन से अंक मान्य हैं?",
+          answer:
+            "इसमें 0–9 अंक और A–F अक्षर (10 से 15 के लिए) उपयोग होते हैं।",
+        },
+        {
+          question: "क्या सीधे Binary से Hex मिल सकता है?",
+          answer:
+            "हाँ, Binary बॉक्स में 0 और 1 टाइप करते ही Hex, Octal और Decimal तुरंत दिख जाएंगे।",
+        },
+      ],
+    },
+  },
+  "number-to-words": {
+    en: {
+      title: "How to Convert Numbers to Words for Fee Challan or Cheque",
+      steps: [
+        "Enter the numeric amount (e.g. 45680 or 125000).",
+        "View both Indian (Lakhs/Crores) and International (Million/Billion) formats instantly.",
+        "Click Copy next to the Rupees format to paste or write cleanly on your form.",
+      ],
+      faqs: [
+        {
+          question: "Which format is used on Indian bank cheques and college challans?",
+          answer:
+            "Indian bank slips and college fee challans use the Indian Rupees format with Lakhs and Crores.",
+        },
+        {
+          question: "What is the maximum number supported?",
+          answer:
+            "It converts up to 99,99,99,999 in Indian format and up to 999 Billion in International format.",
+        },
+      ],
+    },
+    gu: {
+      title: "ફી ચલણ કે ચેક માટે નંબરને શબ્દોમાં કેવી રીતે બદલવા",
+      steps: [
+        "તમારી રકમ આંકડામાં નાખો (જેમ કે 45680).",
+        "તરત જ ભારતીય (લાખ/કરોડ) અને ઇન્ટરનેશનલ ફોર્મેટમાં શબ્દો જુઓ.",
+        "Copy બટન દબાવીને ચેક કે ચલણ ફોર્મમાં લખો.",
+      ],
+      faqs: [
+        {
+          question: "ભારતીય બેંક ચેક અને કોલેજ ચલણમાં કયું ફોર્મેટ ચાલે છે?",
+          answer:
+            "લાખ અને કરોડવાળું Indian Rupees ફોર્મેટ વપરાય છે.",
+        },
+        {
+          question: "વધુમાં વધુ કેટલી રકમ કન્વર્ટ થાય?",
+          answer:
+            "ભારતીય ફોર્મેટમાં 99,99,99,999 સુધી કન્વર્ટ કરી શકાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "फीस चालान या चेक के लिए संख्या को शब्दों में कैसे बदलें",
+      steps: [
+        "अपनी राशि अंकों में दर्ज करें (जैसे 45680)।",
+        "भारतीय (लाख/करोड़) और अंतर्राष्ट्रीय दोनों प्रारूप तुरंत देखें।",
+        "Copy बटन दबाकर आसानी से अपने फॉर्म या चेक पर लिखें।",
+      ],
+      faqs: [
+        {
+          question: "भारतीय बैंक चेक और कॉलेज चालान में कौन सा फॉर्मेट चलता है?",
+          answer:
+            "इनमें लाख और करोड़ वाला Indian Rupees फॉर्मेट उपयोग होता है।",
+        },
+        {
+          question: "अधिकतम कितनी संख्या बदली जा सकती है?",
+          answer:
+            "भारतीय फॉर्मेट में 99,99,99,999 तक की संख्या बदली जा सकती है।",
+        },
+      ],
+    },
+  },
+  "text-formatter": {
+    en: {
+      title: "How to Clean Copied PDF Text & Format Case",
+      steps: [
+        "Paste text copied from a PDF, website, or notes into the editor.",
+        "Click Clean PDF Line Breaks to join broken lines into smooth paragraphs.",
+        "Apply Title Case, Sentence case, UPPERCASE, or lowercase, then click Copy Text.",
+      ],
+      faqs: [
+        {
+          question: "Why does text copied from PDF have broken lines?",
+          answer:
+            "PDF files store lines at fixed coordinates, so copying adds a newline at the end of every visual line. Clean PDF Line Breaks fixes this in 1 click.",
+        },
+        {
+          question: "Is my assignment text uploaded anywhere?",
+          answer:
+            "No, all formatting runs locally inside your browser.",
+        },
+      ],
+    },
+    gu: {
+      title: "PDF માંથી કોપી કરેલો ટેક્સ્ટ ક્લીન અને ફોર્મેટ કેવી રીતે કરવો",
+      steps: [
+        "PDF કે વેબસાઇટ પરથી કોપી કરેલો ટેક્સ્ટ પેસ્ટ કરો.",
+        "તૂટેલી લાઇનો જોડવા Clean PDF Line Breaks દબાવો.",
+        "Title Case કે Sentence case લગાવી Copy Text દબાવો.",
+      ],
+      faqs: [
+        {
+          question: "PDF માંથી કોપી કરવાથી લાઇનો કેમ તૂટી જાય છે?",
+          answer:
+            "PDF માં દરેક લાઇન અલગ હોય છે, જે Clean PDF Line Breaks વડે 1 ક્લિકમાં સીધી થઈ જાય છે.",
+        },
+        {
+          question: "શું મારો ટેક્સ્ટ સર્વર પર જાય છે?",
+          answer:
+            "ના, બધું ફોર્મેટિંગ તમારા બ્રાઉઝરમાં લોકલી થાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "PDF से कॉपी किए गए टेक्स्ट को साफ और फॉर्मेट कैसे करें",
+      steps: [
+        "PDF या वेबसाइट से कॉपी किया गया टेक्स्ट बॉक्स में पेस्ट करें।",
+        "टूटी हुई लाइनों को जोड़ने के लिए Clean PDF Line Breaks दबाएं।",
+        "Title Case या Sentence case चुनकर Copy Text पर क्लिक करें।",
+      ],
+      faqs: [
+        {
+          question: "PDF से कॉपी करने पर लाइनें क्यों टूट जाती हैं?",
+          answer:
+            "PDF हर लाइन को अलग कोऑर्डिनेट पर रखता है, जिसे Clean PDF Line Breaks 1 क्लिक में ठीक कर देता है।",
+        },
+        {
+          question: "क्या मेरा टेक्स्ट कहीं अपलोड होता है?",
+          answer:
+            "नहीं, सारी प्रोसेसिंग आपके ब्राउज़र में लोकली होती है।",
+        },
+      ],
+    },
+  },
+  "equation-solver": {
+    en: {
+      title: "How to Solve Quadratic & Linear Equations Online",
+      steps: [
+        "Choose Quadratic (ax² + bx + c = 0) or Linear System (x, y).",
+        "Enter the coefficients a, b, c (or a₁, b₁, c₁ and a₂, b₂, c₂).",
+        "View the Discriminant, nature of roots, and exact solution immediately.",
+      ],
+      faqs: [
+        {
+          question: "Does it solve complex (imaginary) roots too?",
+          answer:
+            "Yes, when Discriminant D < 0, it displays both complex roots in a + bi and a - bi form.",
+        },
+        {
+          question: "How are 2-variable linear equations solved?",
+          answer:
+            "It uses Cramer's Rule determinants (Δ, Δx, Δy) to find exact x and y values.",
+        },
+      ],
+    },
+    gu: {
+      title: "ક્વાડ્રેટિક અને લીનિયર સમીકરણ ઓનલાઇન કેવી રીતે ઉકેલવા",
+      steps: [
+        "Quadratic (ax² + bx + c = 0) અથવા Linear System (x, y) પસંદ કરો.",
+        "a, b, c ની કિંમતો નાખો.",
+        "તરત જ Discriminant (D) અને બંને મૂળ (Roots) જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "શું તે કોમ્પ્લેક્સ (કાલ્પનિક) મૂળ પણ શોધે છે?",
+          answer:
+            "હા, જ્યારે D < 0 હોય ત્યારે a + bi અને a - bi સ્વરૂપમાં જવાબ આપે છે.",
+        },
+        {
+          question: "2-ચલ સમીકરણો કેવી રીતે ઉકેલાય છે?",
+          answer:
+            "Cramer's Rule વડે ચોક્કસ x અને y ની કિંમત ગણાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "क्वाड्रेटिक और लीनियर समीकरण ऑनलाइन कैसे हल करें",
+      steps: [
+        "Quadratic (ax² + bx + c = 0) या Linear System (x, y) चुनें।",
+        "गुणांक a, b, c के मान दर्ज करें।",
+        "तुरंत Discriminant (D) और सटीक मूल (Roots) देखें।",
+      ],
+      faqs: [
+        {
+          question: "क्या यह काल्पनिक (Complex) मूल भी निकालता है?",
+          answer:
+            "हाँ, जब D < 0 होता है तो यह a + bi और a - bi के रूप में दोनों मूल दिखाता है।",
+        },
+        {
+          question: "2-चर रैखिक समीकरण कैसे हल होते हैं?",
+          answer:
+            "यह Cramer's Rule की मदद से सटीक x और y का मान निकालता है।",
+        },
+      ],
+    },
+  },
 };
