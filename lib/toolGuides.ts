@@ -1676,4 +1676,66 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "study-timer": {
+    en: {
+      title: "How to Use the Exam Countdown & Pomodoro Study Timer",
+      steps: [
+        "Add your upcoming exam name and date on the right to see exact Days Left.",
+        "Pick 25m Focus or 50m Deep Study on the left and click Start Study.",
+        "Take a 5m Break after each completed session — your progress saves automatically.",
+      ],
+      faqs: [
+        {
+          question: "Are my exam countdowns saved if I close the browser?",
+          answer:
+            "Yes, your exam dates and completed study sessions are saved locally in your browser's localStorage.",
+        },
+        {
+          question: "What is the Pomodoro study technique?",
+          answer:
+            "Studying in focused 25-minute or 50-minute blocks followed by a short 5-minute break improves retention and prevents burnout.",
+        },
+      ],
+    },
+    gu: {
+      title: "પરીક્ષા કાઉન્ટડાઉન અને સ્ટડી ટાઇમર કેવી રીતે વાપરવું",
+      steps: [
+        "જમણી બાજુ તમારી આવનારી પરીક્ષાનું નામ અને તારીખ ઉમેરો — કેટલા દિવસ બાકી છે તે તરત દેખાશે.",
+        "ડાબી બાજુ 25m Focus કે 50m Deep Study પસંદ કરી Start Study દબાવો.",
+        "દરેક સેશન પછી 5m Break લો — તમારો સ્ટડી રેકોર્ડ આપમેળે સેવ રહે છે.",
+      ],
+      faqs: [
+        {
+          question: "શું બ્રાઉઝર બંધ કરવાથી મારી પરીક્ષાની તારીખો જતી રહેશે?",
+          answer:
+            "ના, તમારી તારીખો અને સેશન્સ બ્રાઉઝરમાં લોકલી સેવ રહે છે.",
+        },
+        {
+          question: "Pomodoro સ્ટડી ટેકનિક શું છે?",
+          answer:
+            "25 કે 50 મિનિટ પૂરા ધ્યાનથી વાંચન અને ત્યારબાદ 5 મિનિટનો બ્રેક લેવાથી યાદશક્તિ અને એકાગ્રતા વધે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "परीक्षा काउंटडाउन और स्टडी टाइमर का उपयोग कैसे करें",
+      steps: [
+        "दाईं ओर अपनी आगामी परीक्षा का नाम और तारीख जोड़ें — बचे हुए दिन तुरंत दिखेंगे।",
+        "बाईं ओर 25m Focus या 50m Deep Study चुनकर Start Study पर क्लिक करें।",
+        "हर सेशन के बाद 5m Break लें — आपकी प्रगति अपने आप सेव रहती है।",
+      ],
+      faqs: [
+        {
+          question: "क्या ब्राउज़र बंद करने पर परीक्षा की तारीखें हट जाएंगी?",
+          answer:
+            "नहीं, आपकी तारीखें और पूरे किए गए सेशन ब्राउज़र के localStorage में सेव रहते हैं।",
+        },
+        {
+          question: "Pomodoro स्टडी तकनीक क्या है?",
+          answer:
+            "25 या 50 मिनट पूरे फोकस से पढ़ाई करने के बाद 5 मिनट का ब्रेक लेने से एकाग्रता और याददाश्त बढ़ती है।",
+        },
+      ],
+    },
+  },
 };

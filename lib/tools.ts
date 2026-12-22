@@ -269,4 +269,14 @@ export const TOOLS: ToolMeta[] = [
     badge: "Tax/HRA",
     category: "PDF & Docs",
   },
+  {
+    id: "study-timer",
+    href: "/tools/study-timer",
+    title: "Exam Countdown & Study Timer",
+    gujaratiHint: "Exam ma ketla divas baki & 25-min Pomodoro Focus Timer",
+    description:
+      "Track days left until your exam and stay focused with a 25/50-minute Pomodoro study timer.",
+    badge: "Students",
+    category: "Calculators",
+  },
 ];

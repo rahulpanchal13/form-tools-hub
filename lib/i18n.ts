@@ -259,6 +259,11 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Generate printable HRA Rent Receipt PDF in 1 minute",
         desc: "Fill tenant, landlord, and monthly rent details to print or save a clean HRA Rent Receipt PDF.",
       },
+      "study-timer": {
+        title: "Exam Countdown & Study Timer",
+        hint: "Track exam days left & 25/50-min Pomodoro focus timer",
+        desc: "Keep track of upcoming exam dates and boost study focus with a Pomodoro timer.",
+      },
     },
   },
   gu: {
@@ -467,6 +472,11 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "ટેક્સ HRA ક્લેમ માટે 1 મિનિટમાં પ્રિન્ટેબલ ભાડાની રસીદ PDF",
         desc: "ભાડૂઆત, મકાનમાલિક અને માસિક ભાડાની વિગત ભરીને ક્લીન Rent Receipt PDF સેવ કરો.",
       },
+      "study-timer": {
+        title: "પરીક્ષા કાઉન્ટડાઉન અને સ્ટડી ટાઇમર",
+        hint: "પરીક્ષામાં કેટલા દિવસ બાકી અને 25/50-મિનિટ ફોકસ ટાઇમર",
+        desc: "આવનારી પરીક્ષાની તારીખો ટ્રેક કરો અને Pomodoro સ્ટડી ટાઇમરથી ધ્યાન કેન્દ્રિત કરો.",
+      },
     },
   },
   hi: {
@@ -674,6 +684,11 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "HRA रेंट रसीद PDF",
         hint: "टैक्स HRA क्लेम के लिए 1 मिनट में प्रिंटेबल रेंट रसीद PDF",
         desc: "किरायेदार, मकान मालिक और मासिक किराए का विवरण भरकर साफ Rent Receipt PDF सेव करें।",
+      },
+      "study-timer": {
+        title: "परीक्षा काउंटडाउन और स्टडी टाइमर",
+        hint: "परीक्षा में कितने दिन बाकी और 25/50-मिनट फोकस टाइमर",
+        desc: "आगामी परीक्षा की तारीखें ट्रैक करें और Pomodoro स्टडी टाइमर से पढ़ाई पर फोकस करें।",
       },
     },
   },
