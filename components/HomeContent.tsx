@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, Lock, Search, Star, X, Zap } from "lucide-react";
 import { TOOLS, ToolMeta } from "@/lib/tools";
@@ -27,11 +27,15 @@ const CATEGORIES: ("All" | ToolMeta["category"])[] = [
   "Calculators",
 ];
 
+const PAGE_SIZE = 12;
+
 export function HomeContent() {
   const { t } = useLanguage();
   const [query, setQuery] = useState("");
   const [selectedCategory, setSelectedCategory] = useState<"All" | ToolMeta["category"]>("All");
   const [favorites, setFavorites] = useState<string[]>([]);
+  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+  const loadMoreRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
     try {
@@ -86,6 +90,36 @@ export function HomeContent() {
       return haystack.includes(q);
     });
   }, [query, selectedCategory, t.tools]);
+
+  useEffect(() => {
+    setVisibleCount(PAGE_SIZE);
+  }, [query, selectedCategory]);
+
+  const visibleTools = useMemo(
+    () => filteredTools.slice(0, visibleCount),
+    [filteredTools, visibleCount]
+  );
+
+  const hasMore = visibleCount < filteredTools.length;
+
+  useEffect(() => {
+    if (!hasMore) return;
+    const el = loadMoreRef.current;
+    if (!el || typeof IntersectionObserver === "undefined") return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries[0]?.isIntersecting) {
+          setVisibleCount((prev) =>
+            Math.min(filteredTools.length, prev + PAGE_SIZE)
+          );
+        }
+      },
+      { rootMargin: "200px" }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [hasMore, filteredTools.length]);
 
   return (
     <>
@@ -232,53 +266,78 @@ export function HomeContent() {
             </Button>
           </Card>
         ) : (
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {filteredTools.map((tool) => {
-              const tr = t.tools[tool.id];
-              const isFav = favorites.includes(tool.id);
-              return (
-                <Link key={tool.id} href={tool.href} className="group block h-full">
-                  <Card className="flex h-full flex-col justify-between transition hover:border-foreground/40 hover:shadow-md">
-                    <CardHeader className="pb-3">
-                      <div className="flex items-center justify-between gap-2">
-                        <span className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
-                          {tool.category}
-                        </span>
-                        <button
-                          type="button"
-                          onClick={(e) => toggleFavorite(tool.id, e)}
-                          aria-label={isFav ? "Unpin tool" : "Pin tool"}
-                          title={isFav ? "Unpin from top" : "Pin to top"}
-                          className="rounded p-1 text-muted-foreground transition hover:bg-muted hover:text-amber-500"
-                        >
-                          <Star
-                            className={`h-4 w-4 ${
-                              isFav ? "fill-amber-400 text-amber-500" : ""
-                            }`}
-                          />
-                        </button>
-                      </div>
-                      <CardTitle className="mt-1 text-[15px] font-semibold group-hover:underline">
-                        {tr?.title ?? tool.title}
-                      </CardTitle>
-                      <p className="text-xs font-medium text-emerald-600 dark:text-emerald-400">
-                        {tr?.hint ?? tool.gujaratiHint}
-                      </p>
-                      <CardDescription className="pt-1 text-[13px] leading-relaxed">
-                        {tr?.desc ?? tool.description}
-                      </CardDescription>
-                    </CardHeader>
-                    <CardContent className="pt-0">
-                      <div className="flex items-center gap-1 text-xs font-semibold text-foreground">
-                        <span>{t.openTool}</span>
-                        <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-1" />
-                      </div>
-                    </CardContent>
-                  </Card>
-                </Link>
-              );
-            })}
-          </div>
+          <>
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {visibleTools.map((tool) => {
+                const tr = t.tools[tool.id];
+                const isFav = favorites.includes(tool.id);
+                return (
+                  <Link key={tool.id} href={tool.href} className="group block h-full">
+                    <Card className="flex h-full flex-col justify-between transition hover:border-foreground/40 hover:shadow-md">
+                      <CardHeader className="pb-3">
+                        <div className="flex items-center justify-between gap-2">
+                          <span className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
+                            {tool.category}
+                          </span>
+                          <button
+                            type="button"
+                            onClick={(e) => toggleFavorite(tool.id, e)}
+                            aria-label={isFav ? "Unpin tool" : "Pin tool"}
+                            title={isFav ? "Unpin from top" : "Pin to top"}
+                            className="rounded p-1 text-muted-foreground transition hover:bg-muted hover:text-amber-500"
+                          >
+                            <Star
+                              className={`h-4 w-4 ${
+                                isFav ? "fill-amber-400 text-amber-500" : ""
+                              }`}
+                            />
+                          </button>
+                        </div>
+                        <CardTitle className="mt-1 text-[15px] font-semibold group-hover:underline">
+                          {tr?.title ?? tool.title}
+                        </CardTitle>
+                        <p className="text-xs font-medium text-emerald-600 dark:text-emerald-400">
+                          {tr?.hint ?? tool.gujaratiHint}
+                        </p>
+                        <CardDescription className="pt-1 text-[13px] leading-relaxed">
+                          {tr?.desc ?? tool.description}
+                        </CardDescription>
+                      </CardHeader>
+                      <CardContent className="pt-0">
+                        <div className="flex items-center gap-1 text-xs font-semibold text-foreground">
+                          <span>{t.openTool}</span>
+                          <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-1" />
+                        </div>
+                      </CardContent>
+                    </Card>
+                  </Link>
+                );
+              })}
+            </div>
+
+            <div
+              ref={loadMoreRef}
+              className="mt-6 flex flex-col items-center justify-center gap-2 text-center"
+            >
+              <p className="text-xs text-muted-foreground">
+                Showing {visibleTools.length} of {filteredTools.length} tools
+              </p>
+              {hasMore && (
+                <Button
+                  type="button"
+                  size="sm"
+                  variant="outline"
+                  onClick={() =>
+                    setVisibleCount((prev) =>
+                      Math.min(filteredTools.length, prev + PAGE_SIZE)
+                    )
+                  }
+                >
+                  Load More Tools ({filteredTools.length - visibleTools.length} more)
+                </Button>
+              )}
+            </div>
+          </>
         )}
       </section>
 
