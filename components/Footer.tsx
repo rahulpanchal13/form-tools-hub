@@ -49,9 +49,27 @@ export function Footer() {
         </div>
       </div>
 
-      <div className="border-t border-border px-4 py-4 text-center text-xs text-muted-foreground">
-        © 2026 FormSeva Hub. All processing happens locally in your browser.
-        Not affiliated with any government body.
+      <div className="border-t border-border px-4 py-4">
+        <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-2 text-xs text-muted-foreground sm:flex-row">
+          <span>
+            © 2026 FormSeva Hub. All processing happens locally in your browser. Not
+            affiliated with any government body.
+          </span>
+          <div className="flex flex-wrap items-center gap-4">
+            <Link href="/about" className="hover:text-foreground">
+              About
+            </Link>
+            <Link href="/privacy" className="hover:text-foreground">
+              Privacy Policy
+            </Link>
+            <Link href="/terms" className="hover:text-foreground">
+              Terms
+            </Link>
+            <Link href="/contact" className="hover:text-foreground">
+              Contact
+            </Link>
+          </div>
+        </div>
       </div>
     </footer>
   );
