@@ -1168,4 +1168,69 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "word-counter": {
+    en: {
+      title: "How to Check Form Character Limits & Convert Text Case",
+      steps: [
+        "Paste or type your text (address, essay, or bio) into the text box above.",
+        "Check Words, Characters, and Lines updating live.",
+        "Use UPPERCASE, lowercase, Title Case, or Clean Spaces to format text for government portals.",
+        "Set your Form Character Limit (e.g. 200 chars) to make sure it fits before pasting.",
+      ],
+      faqs: [
+        {
+          question: "Does this count characters with spaces?",
+          answer:
+            "Yes, 'Characters' shows total characters including spaces (used by most govt portals), while 'No Spaces' excludes spaces.",
+        },
+        {
+          question: "Does it work with Gujarati and Hindi text?",
+          answer:
+            "Yes! You can paste English, Gujarati, or Hindi text to count words and characters.",
+        },
+      ],
+    },
+    gu: {
+      title: "ફોર્મની અક્ષર લિમિટ અને શબ્દો કેવી રીતે ગણવા",
+      steps: [
+        "તમારું ટેક્સ્ટ (સરનામું, નિબંધ, કે બાયો) ઉપરના બોક્સમાં પેસ્ટ કરો.",
+        "Words, Characters અને Lines લાઇવ જુઓ.",
+        "UPPERCASE, lowercase, Title Case કે Clean Spaces વડે ટેક્સ્ટ ફોર્મેટ કરો.",
+        "ફોર્મમાં આપેલી Character Limit (દા.ત. 200 અક્ષર) નાખીને તપાસો.",
+      ],
+      faqs: [
+        {
+          question: "શું આમાં સ્પેસ સાથેના અક્ષરો ગણાય છે?",
+          answer:
+            "હા, 'Characters' માં સ્પેસ સાથેના કુલ અક્ષરો અને 'No Spaces' માં સ્પેસ વગરના અક્ષરો દેખાય છે.",
+        },
+        {
+          question: "શું આ ગુજરાતી અને હિન્દી ટેક્સ્ટ માટે કામ કરે છે?",
+          answer:
+            "હા! તમે અંગ્રેજી, ગુજરાતી કે હિન્દી કોઈપણ ટેક્સ્ટ પેસ્ટ કરીને ગણતરી કરી શકો છો.",
+        },
+      ],
+    },
+    hi: {
+      title: "फॉर्म की अक्षर सीमा और शब्द कैसे गिनें",
+      steps: [
+        "अपना टेक्स्ट (पता, निबंध या बायो) ऊपर दिए गए बॉक्स में पेस्ट करें।",
+        "Words, Characters और Lines को लाइव देखें।",
+        "UPPERCASE, lowercase, Title Case या Clean Spaces से टेक्स्ट फॉर्मेट करें।",
+        "फॉर्म की Character Limit (जैसे 200 अक्षर) डालकर जांचें।",
+      ],
+      faqs: [
+        {
+          question: "क्या इसमें स्पेस के साथ अक्षर गिने जाते हैं?",
+          answer:
+            "हाँ, 'Characters' में स्पेस सहित कुल अक्षर और 'No Spaces' में बिना स्पेस के अक्षर दिखते हैं।",
+        },
+        {
+          question: "क्या यह गुजराती और हिंदी टेक्स्ट के लिए काम करता है?",
+          answer:
+            "हाँ! आप अंग्रेजी, गुजराती या हिंदी किसी भी टेक्स्ट के शब्द और अक्षर गिन सकते हैं।",
+        },
+      ],
+    },
+  },
 };

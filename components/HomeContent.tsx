@@ -1,14 +1,16 @@
 "use client";
 
+import { useMemo, useState } from "react";
 import Link from "next/link";
-import { ArrowRight, CheckCircle2, Lock, Zap } from "lucide-react";
-import { TOOLS } from "@/lib/tools";
+import { ArrowRight, CheckCircle2, Lock, Search, X, Zap } from "lucide-react";
+import { TOOLS, ToolMeta } from "@/lib/tools";
 import { EXAM_PRESETS } from "@/lib/presets";
 import { AdSlot } from "@/components/AdSlot";
 import { SeoContentSection } from "@/components/SeoContentSection";
 import { useLanguage } from "@/components/LanguageProvider";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Input } from "@/components/ui/input";
 import {
   Table,
   TableBody,
@@ -18,8 +20,40 @@ import {
   TableRow,
 } from "@/components/ui/table";
 
+const CATEGORIES: ("All" | ToolMeta["category"])[] = [
+  "All",
+  "Image & Photo",
+  "PDF & Docs",
+  "Calculators",
+];
+
 export function HomeContent() {
   const { t } = useLanguage();
+  const [query, setQuery] = useState("");
+  const [selectedCategory, setSelectedCategory] = useState<"All" | ToolMeta["category"]>("All");
+
+  const filteredTools = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return TOOLS.filter((tool) => {
+      if (selectedCategory !== "All" && tool.category !== selectedCategory) {
+        return false;
+      }
+      if (!q) return true;
+      const tr = t.tools[tool.id];
+      const haystack = [
+        tool.title,
+        tool.description,
+        tool.gujaratiHint,
+        tool.category,
+        tr?.title ?? "",
+        tr?.hint ?? "",
+        tr?.desc ?? "",
+      ]
+        .join(" ")
+        .toLowerCase();
+      return haystack.includes(q);
+    });
+  }, [query, selectedCategory, t.tools]);
 
   return (
     <>
@@ -61,46 +95,111 @@ export function HomeContent() {
 
       {/* Tools Grid */}
       <section>
-        <div className="mb-4">
-          <h2 className="text-lg font-bold text-foreground sm:text-xl">
-            {t.allToolsTitle}
-          </h2>
-          <p className="mt-0.5 text-[13px] text-muted-foreground sm:text-sm">
-            {t.allToolsSub}
-          </p>
+        <div className="mb-4 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <h2 className="text-lg font-bold text-foreground sm:text-xl">
+              {t.allToolsTitle}
+            </h2>
+            <p className="mt-0.5 text-[13px] text-muted-foreground sm:text-sm">
+              {t.allToolsSub}
+            </p>
+          </div>
+
+          {/* Search Input */}
+          <div className="relative w-full sm:w-64">
+            <Search className="pointer-events-none absolute left-3 top-2.5 h-4 w-4 text-muted-foreground" />
+            <Input
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="Search tools (PDF, OJAS, Age...)"
+              className="pl-9 pr-8"
+              aria-label="Search tools"
+            />
+            {query && (
+              <button
+                type="button"
+                onClick={() => setQuery("")}
+                className="absolute right-2.5 top-2.5 text-muted-foreground hover:text-foreground"
+                aria-label="Clear search"
+              >
+                <X className="h-4 w-4" />
+              </button>
+            )}
+          </div>
         </div>
 
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {TOOLS.map((tool) => {
-            const tr = t.tools[tool.id];
+        {/* Category Filter Tabs */}
+        <div className="mb-5 flex flex-wrap gap-2">
+          {CATEGORIES.map((cat) => {
+            const count =
+              cat === "All"
+                ? TOOLS.length
+                : TOOLS.filter((item) => item.category === cat).length;
             return (
-              <Link key={tool.id} href={tool.href} className="group block h-full">
-                <Card className="flex h-full flex-col justify-between transition hover:border-foreground/40 hover:shadow-md">
-                  <CardHeader className="pb-3">
-                    <span className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
-                      {tool.category}
-                    </span>
-                    <CardTitle className="mt-1 text-[15px] font-semibold group-hover:underline">
-                      {tr?.title ?? tool.title}
-                    </CardTitle>
-                    <p className="text-xs font-medium text-emerald-600 dark:text-emerald-400">
-                      {tr?.hint ?? tool.gujaratiHint}
-                    </p>
-                    <CardDescription className="pt-1 text-[13px] leading-relaxed">
-                      {tr?.desc ?? tool.description}
-                    </CardDescription>
-                  </CardHeader>
-                  <CardContent className="pt-0">
-                    <div className="flex items-center gap-1 text-xs font-semibold text-foreground">
-                      <span>{t.openTool}</span>
-                      <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-1" />
-                    </div>
-                  </CardContent>
-                </Card>
-              </Link>
+              <Button
+                key={cat}
+                type="button"
+                size="sm"
+                variant={selectedCategory === cat ? "default" : "outline"}
+                onClick={() => setSelectedCategory(cat)}
+              >
+                {cat} ({count})
+              </Button>
             );
           })}
         </div>
+
+        {filteredTools.length === 0 ? (
+          <Card className="p-8 text-center">
+            <p className="text-sm text-muted-foreground">
+              No tools matched &ldquo;{query}&rdquo;.
+            </p>
+            <Button
+              type="button"
+              size="sm"
+              variant="outline"
+              className="mt-3"
+              onClick={() => {
+                setQuery("");
+                setSelectedCategory("All");
+              }}
+            >
+              Show All Tools
+            </Button>
+          </Card>
+        ) : (
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {filteredTools.map((tool) => {
+              const tr = t.tools[tool.id];
+              return (
+                <Link key={tool.id} href={tool.href} className="group block h-full">
+                  <Card className="flex h-full flex-col justify-between transition hover:border-foreground/40 hover:shadow-md">
+                    <CardHeader className="pb-3">
+                      <span className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
+                        {tool.category}
+                      </span>
+                      <CardTitle className="mt-1 text-[15px] font-semibold group-hover:underline">
+                        {tr?.title ?? tool.title}
+                      </CardTitle>
+                      <p className="text-xs font-medium text-emerald-600 dark:text-emerald-400">
+                        {tr?.hint ?? tool.gujaratiHint}
+                      </p>
+                      <CardDescription className="pt-1 text-[13px] leading-relaxed">
+                        {tr?.desc ?? tool.description}
+                      </CardDescription>
+                    </CardHeader>
+                    <CardContent className="pt-0">
+                      <div className="flex items-center gap-1 text-xs font-semibold text-foreground">
+                        <span>{t.openTool}</span>
+                        <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-1" />
+                      </div>
+                    </CardContent>
+                  </Card>
+                </Link>
+              );
+            })}
+          </div>
+        )}
       </section>
 
       {/* Practical Highlights */}

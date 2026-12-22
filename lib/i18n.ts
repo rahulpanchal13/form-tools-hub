@@ -215,6 +215,11 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Calculate 7th Pay in-hand salary (DA, HRA, TA, NPS)",
         desc: "Estimate monthly Gross and In-Hand salary for GPSC, SSC, UPSC, Clerk, PSI, and Police posts.",
       },
+      "word-counter": {
+        title: "Word, Character & Case Counter",
+        hint: "Check form character limit & convert text case",
+        desc: "Count words, characters, and lines live, check form limits, and convert UPPERCASE / lowercase.",
+      },
     },
   },
   gu: {
@@ -381,6 +386,11 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "7મા પગાર પંચ (DA, HRA, NPS) મુજબ પગાર ગણો",
         desc: "GPSC, SSC, UPSC, ક્લાર્ક અને PSI માટે માસિક ગ્રોસ અને ઇન-હેન્ડ પગાર ગણો.",
       },
+      "word-counter": {
+        title: "શબ્દ, અક્ષર અને કેસ કાઉન્ટર",
+        hint: "ફોર્મની અક્ષર લિમિટ તપાસો અને UPPER/lowercase કરો",
+        desc: "શબ્દો, અક્ષરો અને લાઇન ગણો તથા ટેક્સ્ટને UPPERCASE, lowercase કે Title Case માં ફેરવો.",
+      },
     },
   },
   hi: {
@@ -546,6 +556,11 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "सरकारी नौकरी वेतन कैलकुलेटर",
         hint: "7वें वेतन आयोग (DA, HRA, NPS) के अनुसार सैलरी गिनें",
         desc: "GPSC, SSC, UPSC, क्लर्क और PSI पदों के लिए मासिक ग्रॉस व इन-हैंड सैलरी जानें।",
+      },
+      "word-counter": {
+        title: "वर्ड, कैरेक्टर और केस काउंटर",
+        hint: "फॉर्म की अक्षर सीमा जांचें और UPPER/lowercase बदलें",
+        desc: "शब्द, अक्षर और लाइनें गिनें तथा टेक्स्ट को UPPERCASE, lowercase या Title Case में बदलें।",
       },
     },
   },

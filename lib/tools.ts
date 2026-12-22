@@ -189,4 +189,14 @@ export const TOOLS: ToolMeta[] = [
     badge: "7th Pay",
     category: "Calculators",
   },
+  {
+    id: "word-counter",
+    href: "/tools/word-counter",
+    title: "Word, Character & Case Counter",
+    gujaratiHint: "Form character limit check & UPPER/lowercase convert",
+    description:
+      "Count words, characters, and lines live, check form limits, and convert text to UPPERCASE, lowercase, or Title Case.",
+    badge: "Utility",
+    category: "Calculators",
+  },
 ];
