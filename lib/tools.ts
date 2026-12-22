@@ -649,4 +649,44 @@ export const TOOLS: ToolMeta[] = [
     badge: "Physics",
     category: "Calculators",
   },
+  {
+    id: "permutation-combination",
+    href: "/tools/permutation-combination",
+    title: "Permutation & Combination",
+    gujaratiHint: "JEE, CAT & Aptitude mate nPr, nCr & Factorial (n!) gano",
+    description:
+      "Calculate exact Permutation (nPr), Combination (nCr), and Factorial (n!) up to n=100.",
+    badge: "Maths",
+    category: "Calculators",
+  },
+  {
+    id: "geometry-calculator",
+    href: "/tools/geometry-calculator",
+    title: "2D & 3D Geometry Calc",
+    gujaratiHint: "Circle, Triangle, Cylinder, Cone & Sphere Area/Volume gano",
+    description:
+      "Calculate Area, Perimeter, Surface Area, and Volume for 2D and 3D geometric shapes.",
+    badge: "Maths",
+    category: "Calculators",
+  },
+  {
+    id: "password-generator",
+    href: "/tools/password-generator",
+    title: "Exam Portal Password Gen",
+    gujaratiHint: "OJAS, SSC, UPSC & NTA portal mate strong password 1-click ma",
+    description:
+      "Generate strong exam-portal compliant passwords locally using browser crypto randomness.",
+    badge: "Security",
+    category: "Calculators",
+  },
+  {
+    id: "roman-numerals",
+    href: "/tools/roman-numerals",
+    title: "Roman Numerals Converter",
+    gujaratiHint: "1–3999 sankhya ane Roman Numerals (2026 ↔ MMXXVI) badlo",
+    description:
+      "Convert whole numbers (1–3999) to Roman Numerals and back to numbers live.",
+    badge: "Maths",
+    category: "Calculators",
+  },
 ];

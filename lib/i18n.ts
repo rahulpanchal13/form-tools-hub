@@ -449,6 +449,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "4-Band Resistor Color Code & V=I×R Power calculator",
         desc: "Decode 4-band resistor color codes and solve Ohm's Law (V, I, R, P) for labs.",
       },
+      "permutation-combination": {
+        title: "Permutation & Combination",
+        hint: "Calculate nPr, nCr & Factorial (n!) up to n=100",
+        desc: "Calculate exact Permutation (nPr), Combination (nCr), and Factorial (n!) up to n=100.",
+      },
+      "geometry-calculator": {
+        title: "2D & 3D Geometry Calc",
+        hint: "Area, Perimeter & Volume for Circle, Cylinder, Cone & Sphere",
+        desc: "Calculate Area, Perimeter, Surface Area, and Volume for 2D and 3D geometric shapes.",
+      },
+      "password-generator": {
+        title: "Exam Portal Password Gen",
+        hint: "Strong passwords for OJAS, SSC, UPSC & NTA portals",
+        desc: "Generate strong exam-portal compliant passwords locally using browser crypto randomness.",
+      },
+      "roman-numerals": {
+        title: "Roman Numerals Converter",
+        hint: "Convert 1–3999 numbers ↔ Roman Numerals live",
+        desc: "Convert whole numbers (1–3999) to Roman Numerals and back to numbers live.",
+      },
     },
   },
   gu: {
@@ -847,6 +867,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "4-બેન્ડ રેઝિસ્ટર કલર કોડ અને V=I×R પાવર કેલ્ક્યુલેટર",
         desc: "ફિઝિક્સ અને EC/EE લેબ માટે 4-બેન્ડ રેઝિસ્ટર અને Ohm's Law તરત ગણો.",
       },
+      "permutation-combination": {
+        title: "પર્મ્યુટેશન અને કોમ્બિનેશન",
+        hint: "JEE, CAT અને ગણિત માટે nPr, nCr અને Factorial (n!) ગણો",
+        desc: "n=100 સુધી nPr, nCr અને Factorial (n!) તરત જ ગણો.",
+      },
+      "geometry-calculator": {
+        title: "2D અને 3D ભૂમિતિ કેલ્ક્યુલેટર",
+        hint: "વર્તુળ, ત્રિકોણ, નળાકાર, શંકુ અને ગોળાનું ક્ષેત્રફળ/ઘનફળ",
+        desc: "2D અને 3D આકારોનું ક્ષેત્રફળ, પરિમિતિ, પૃષ્ઠફળ અને ઘનફળ 1-ક્લિકમાં ગણો.",
+      },
+      "password-generator": {
+        title: "પરીક્ષા પોર્ટલ પાસવર્ડ જનરેટર",
+        hint: "OJAS, SSC, UPSC અને NTA માટે મજબૂત પાસવર્ડ બનાવો",
+        desc: "પરીક્ષા પોર્ટલના નિયમો મુજબ મજબૂત પાસવર્ડ બ્રાઉઝરમાં લોકલી બનાવો.",
+      },
+      "roman-numerals": {
+        title: "રોમન અંક કન્વર્ટર",
+        hint: "1 થી 3999 સંખ્યા અને રોમન અંકો (2026 ↔ MMXXVI) બદલો",
+        desc: "કોઈ પણ પૂર્ણ સંખ્યા (1–3999) ને રોમન અંકોમાં અને પાછા સંખ્યામાં ફેરવો.",
+      },
     },
   },
   hi: {
@@ -1244,6 +1284,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "रेजिस्टर और ओम का नियम",
         hint: "4-बैंड रेजिस्टर कलर कोड और V=I×R पावर कैलकुलेटर",
         desc: "फिजिक्स और इंजीनियरिंग लैब के लिए रेजिस्टर कलर कोड और ओम का नियम हल करें।",
+      },
+      "permutation-combination": {
+        title: "परम्यूटेशन और कॉम्बिनेशन",
+        hint: "JEE, CAT और गणित के लिए nPr, nCr और Factorial (n!) गिनें",
+        desc: "n=100 तक सटीक nPr, nCr और Factorial (n!) तुरंत निकालें।",
+      },
+      "geometry-calculator": {
+        title: "2D और 3D ज्यामिति कैलकुलेटर",
+        hint: "वृत्त, त्रिभुज, बेलन, शंकु और गोले का क्षेत्रफल व आयतन",
+        desc: "2D और 3D आकृतियों का क्षेत्रफल, परिमाप, पृष्ठीय क्षेत्रफल और आयतन गिनें।",
+      },
+      "password-generator": {
+        title: "परीक्षा पोर्टल पासवर्ड जनरेटर",
+        hint: "OJAS, SSC, UPSC और NTA के लिए मजबूत पासवर्ड बनाएं",
+        desc: "परीक्षा पोर्टल के नियमों के अनुसार मजबूत पासवर्ड ब्राउज़र में लोकली बनाएं।",
+      },
+      "roman-numerals": {
+        title: "रोमन अंक कन्वर्टर",
+        hint: "1 से 3999 संख्या और रोमन अंक (2026 ↔ MMXXVI) बदलें",
+        desc: "किसी भी पूर्ण संख्या (1–3999) को रोमन अंकों में और वापस संख्या में बदलें।",
       },
     },
   },

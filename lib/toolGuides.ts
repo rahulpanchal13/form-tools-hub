@@ -4032,4 +4032,246 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "permutation-combination": {
+    en: {
+      title: "How to Calculate nPr, nCr & Factorial",
+      steps: [
+        "Enter total number of items (n) and items chosen (r).",
+        "Instantly view Combination (nCr), Permutation (nPr), and Factorial (n!).",
+        "Supports large values up to n = 100 using exact BigInt arithmetic.",
+      ],
+      faqs: [
+        {
+          question: "When should I use nPr vs nCr?",
+          answer:
+            "Use Permutation (nPr) when order matters (like passwords or rankings), and Combination (nCr) when order does not matter (like choosing a team).",
+        },
+        {
+          question: "What are the formulas for nPr and nCr?",
+          answer: "nPr = n! / (n - r)! and nCr = n! / (r! × (n - r)!).",
+        },
+      ],
+    },
+    gu: {
+      title: "nPr, nCr અને Factorial કેવી રીતે ગણવા",
+      steps: [
+        "કુલ વસ્તુઓ (n) અને પસંદ કરેલી વસ્તુઓ (r) નાખો.",
+        "તરત જ Combination (nCr), Permutation (nPr), અને Factorial (n!) જુઓ.",
+        "n = 100 સુધી સચોટ ગણતરી આપે છે.",
+      ],
+      faqs: [
+        {
+          question: "nPr અને nCr ક્યારે વાપરવું?",
+          answer:
+            "ક્રમ મહત્વનો હોય ત્યારે nPr અને માત્ર પસંદગી કરવાની હોય ત્યારે nCr વપરાય છે.",
+        },
+        {
+          question: "nPr અને nCr ના સૂત્રો શું છે?",
+          answer: "nPr = n! / (n - r)! અને nCr = n! / (r! × (n - r)!).",
+        },
+      ],
+    },
+    hi: {
+      title: "nPr, nCr और Factorial कैसे निकालें",
+      steps: [
+        "कुल वस्तुओं (n) और चुनी गई वस्तुओं (r) का मान दर्ज करें।",
+        "तुरंत Combination (nCr), Permutation (nPr) और Factorial (n!) देखें।",
+        "n = 100 तक सटीक गणना करता है।",
+      ],
+      faqs: [
+        {
+          question: "nPr और nCr कब उपयोग करें?",
+          answer:
+            "जब क्रम महत्वपूर्ण हो तब nPr और जब केवल चयन करना हो तब nCr उपयोग होता है।",
+        },
+        {
+          question: "nPr और nCr के सूत्र क्या हैं?",
+          answer: "nPr = n! / (n - r)! और nCr = n! / (r! × (n - r)!)।",
+        },
+      ],
+    },
+  },
+  "geometry-calculator": {
+    en: {
+      title: "How to Use the Geometry Area & Volume Calculator",
+      steps: [
+        "Pick a 2D or 3D shape (Circle, Rectangle, Triangle, Cylinder, Cone, or Sphere).",
+        "Enter the radius, length, width, or height.",
+        "View exact Area, Perimeter, Surface Area, and Volume formulas & answers.",
+      ],
+      faqs: [
+        {
+          question: "What value of π is used?",
+          answer:
+            "It uses high-precision JavaScript Math.PI (3.141592653589793) for accurate mensuration results.",
+        },
+        {
+          question: "Does Cone calculate slant height automatically?",
+          answer:
+            "Yes, it computes Slant Height l = √(r² + h²) and Total Surface Area automatically.",
+        },
+      ],
+    },
+    gu: {
+      title: "ભૂમિતિ ક્ષેત્રફળ અને ઘનફળ કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "આકાર પસંદ કરો (Circle, Rectangle, Triangle, Cylinder, Cone, Sphere).",
+        "ત્રિજ્યા, લંબાઈ, પહોળાઈ કે ઊંચાઈ નાખો.",
+        "તરત જ ક્ષેત્રફળ, પરિમિતિ, પૃષ્ઠફળ અને ઘનફળ જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "π ની કઈ કિંમત વપરાય છે?",
+          answer:
+            "ચોક્કસ ગણતરી માટે Math.PI (3.14159265...) વપરાય છે.",
+        },
+        {
+          question: "શું Cone માં ત્રાંસી ઊંચાઈ આપમેળે ગણાય છે?",
+          answer:
+            "હા, l = √(r² + h²) આપમેળે ગણાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "ज्यामिति क्षेत्रफल और आयतन कैलकुलेटर का उपयोग कैसे करें",
+      steps: [
+        "आकृति चुनें (Circle, Rectangle, Triangle, Cylinder, Cone, Sphere)।",
+        "त्रिज्या, लंबाई, चौड़ाई या ऊंचाई दर्ज करें।",
+        "तुरंत क्षेत्रफल, परिमाप, पृष्ठीय क्षेत्रफल और आयतन देखें।",
+      ],
+      faqs: [
+        {
+          question: "π का कौन सा मान उपयोग होता है?",
+          answer:
+            "सटीक परिणाम के लिए Math.PI (3.14159265...) का उपयोग होता है।",
+        },
+        {
+          question: "क्या शंकु (Cone) में तिर्यक ऊंचाई अपने आप निकलती है?",
+          answer:
+            "हाँ, l = √(r² + h²) अपने आप गणना होती है।",
+        },
+      ],
+    },
+  },
+  "password-generator": {
+    en: {
+      title: "How to Generate a Strong Password for Exam Portals",
+      steps: [
+        "Adjust Password Length (8–16 characters is ideal for OJAS, SSC, UPSC, and NTA).",
+        "Keep Uppercase, Lowercase, Numbers, and Symbols enabled for portal compliance.",
+        "Click New to regenerate or Copy to paste into your registration form.",
+      ],
+      faqs: [
+        {
+          question: "Are generated passwords sent or logged anywhere?",
+          answer:
+            "No, passwords are generated 100% locally in your browser using window.crypto.getRandomValues().",
+        },
+        {
+          question: "Why are similar characters like 0/O and 1/l avoided?",
+          answer:
+            "Excluding ambiguous characters prevents typos when you write down or type your exam portal password.",
+        },
+      ],
+    },
+    gu: {
+      title: "પરીક્ષા પોર્ટલ માટે મજબૂત પાસવર્ડ કેવી રીતે બનાવવો",
+      steps: [
+        "પાસવર્ડની લંબાઈ પસંદ કરો (8–16 અક્ષરો શ્રેષ્ઠ છે).",
+        "Uppercase, Lowercase, Numbers અને Symbols ચાલુ રાખો.",
+        "New દબાવી નવો પાસવર્ડ બનાવો અથવા Copy દબાવી ફોર્મમાં પેસ્ટ કરો.",
+      ],
+      faqs: [
+        {
+          question: "શું આ પાસવર્ડ સર્વર પર સેવ થાય છે?",
+          answer:
+            "ના, 100% તમારા બ્રાઉઝરમાં લોકલી બને છે.",
+        },
+        {
+          question: "0/O અને 1/l કેમ નથી રાખ્યા?",
+          answer:
+            "લખવામાં કે ટાઇપ કરવામાં ભૂલ ન થાય તે માટે મૂંઝવણભર્યા અક્ષરો ટાળ્યા છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "परीक्षा पोर्टल के लिए मजबूत पासवर्ड कैसे बनाएं",
+      steps: [
+        "पासवर्ड की लंबाई चुनें (8–16 अक्षर सबसे उपयुक्त हैं)।",
+        "Uppercase, Lowercase, Numbers और Symbols ऑन रखें।",
+        "New से नया पासवर्ड बनाएं या Copy दबाकर फॉर्म में पेस्ट करें।",
+      ],
+      faqs: [
+        {
+          question: "क्या जनरेट किया गया पासवर्ड कहीं सेव होता है?",
+          answer:
+            "नहीं, यह 100% आपके ब्राउज़र में लोकली बनता है।",
+        },
+        {
+          question: "0/O और 1/l जैसे अक्षर क्यों हटाए गए हैं?",
+          answer:
+            "फॉर्म भरते समय टाइपिंग की गलती से बचने के लिए ऐसे अक्षर नहीं रखे गए हैं।",
+        },
+      ],
+    },
+  },
+  "roman-numerals": {
+    en: {
+      title: "How to Convert Numbers to Roman Numerals",
+      steps: [
+        "Enter any whole number between 1 and 3999 in the Number box.",
+        "Or type a Roman Numeral (like MCMXLVII or MMXXVI) to decode it back to a number.",
+        "Use quick preset buttons to check common years and values.",
+      ],
+      faqs: [
+        {
+          question: "What are the 7 basic Roman numeral symbols?",
+          answer: "I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, and M = 1000.",
+        },
+        {
+          question: "Why is the standard range 1 to 3999?",
+          answer:
+            "Standard Roman numerals represent up to 3999 (MMMCMXCIX) without needing overline bars.",
+        },
+      ],
+    },
+    gu: {
+      title: "સંખ્યાને રોમન અંકોમાં કેવી રીતે ફેરવવી",
+      steps: [
+        "Number બોક્સમાં 1 થી 3999 વચ્ચેની કોઈ પણ સંખ્યા લખો.",
+        "અથવા રોમન અંક (જેમ કે MMXXVI) લખીને સામાન્ય સંખ્યા મેળવો.",
+        "ઝડપી તપાસ માટે પ્રીસેટ બટનો વાપરો.",
+      ],
+      faqs: [
+        {
+          question: "રોમન અંકોના 7 મુખ્ય ચિહ્નો કયા છે?",
+          answer: "I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1000.",
+        },
+        {
+          question: "રેન્જ 1 થી 3999 કેમ છે?",
+          answer:
+            "સામાન્ય રોમન અંકોમાં 3999 (MMMCMXCIX) સુધી સરળતાથી લખી શકાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "संख्याओं को रोमन अंकों में कैसे बदलें",
+      steps: [
+        "Number बॉक्स में 1 से 3999 के बीच कोई भी पूर्ण संख्या लिखें।",
+        "या रोमन अंक (जैसे MMXXVI) टाइप करके वापस संख्या देखें।",
+        "जल्दी जांचने के लिए प्रीसेट बटन उपयोग करें।",
+      ],
+      faqs: [
+        {
+          question: "रोमन अंकों के 7 मुख्य प्रतीक कौन से हैं?",
+          answer: "I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1000।",
+        },
+        {
+          question: "रेंज 1 से 3999 तक क्यों है?",
+          answer:
+            "मानक रोमन अंकों में 3999 (MMMCMXCIX) तक बिना ओवरलाइन के लिखा जाता है।",
+        },
+      ],
+    },
+  },
 };
