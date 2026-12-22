@@ -289,6 +289,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Add Self-Attested stamp + date & privacy watermark",
         desc: "Add a Self-Attested + Date stamp and privacy watermark onto your PDF, Aadhar, or marksheet locally.",
       },
+      "internal-marks-calculator": {
+        title: "Passing & External Marks Calc",
+        hint: "Find min External marks needed to pass or get A/B grades",
+        desc: "Calculate minimum External exam marks needed to pass or achieve AA/AB/BB grades from your Internal score.",
+      },
+      "notes-scanner-pdf": {
+        title: "Notes Scanner to Clean PDF",
+        hint: "Convert notebook/board photos to crisp B&W A4 PDF",
+        desc: "Convert photos of handwritten notes or whiteboards into crisp B&W or Magic Color A4 PDFs locally.",
+      },
+      "timetable-maker": {
+        title: "Weekly Timetable PDF Maker",
+        hint: "Create & print Mon-Sat college or exam study timetable",
+        desc: "Create a clean, editable Monday-to-Saturday class or exam study timetable and save as printable PDF.",
+      },
+      "citation-generator": {
+        title: "APA / MLA / IEEE Citation",
+        hint: "1-click APA, MLA & IEEE references for project reports",
+        desc: "Generate accurate APA, MLA, and IEEE citations for websites, books, and research papers in 1 click.",
+      },
     },
   },
   gu: {
@@ -527,6 +547,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "માર્કશીટ/આધાર પર Self-Attested સ્ટેમ્પ અને વોટરમાર્ક",
         desc: "એડમિશન કે સ્કોલરશિપ ફોર્મ માટે PDF કે ફોટા પર Self-Attested + Date સ્ટેમ્પ અને વોટરમાર્ક લગાવો.",
       },
+      "internal-marks-calculator": {
+        title: "પાસિંગ અને એક્સટર્નલ માર્ક્સ કેલ્ક્યુલેટર",
+        hint: "ઇન્ટરનલ માર્ક્સ પરથી એક્સટર્નલ પરીક્ષામાં પાસ થવા કેટલા માર્ક્સ જોઈએ",
+        desc: "તમારા ઇન્ટરનલ / મિડ-સેમ માર્ક્સ પરથી ફાઇનલ પરીક્ષામાં પાસ થવા કે A/B ગ્રેડ માટે જરૂરી માર્ક્સ ગણો.",
+      },
+      "notes-scanner-pdf": {
+        title: "નોટ્સ સ્કેનર (ક્લીન B&W PDF)",
+        hint: "નોટબુક કે બોર્ડના ફોટાને શાર્પ Black & White A4 PDF બનાવો",
+        desc: "હાથે લખેલી નોટ્સ કે વ્હાઇટબોર્ડના ફોટાને B&W અથવા Magic Color A4 PDF માં બદલો — વોટરમાર્ક વગર.",
+      },
+      "timetable-maker": {
+        title: "વીકલી ટાઇમટેબલ PDF મેકર",
+        hint: "સોમ-શનિ કોલેજ લેક્ચર કે પરીક્ષા સ્ટડી ટાઇમટેબલ PDF બનાવો",
+        desc: "સોમવાર થી શનિવારનું કોલેજ કે પરીક્ષાનું ટાઇમટેબલ બનાવી 1 ક્લિકમાં પ્રિન્ટેબલ A4 PDF સેવ કરો.",
+      },
+      "citation-generator": {
+        title: "APA / MLA / IEEE સાઇટેશન મેકર",
+        hint: "પ્રોજેક્ટ રિપોર્ટ માટે 1-ક્લિક APA, MLA, IEEE રેફરન્સ",
+        desc: "કોલેજ પ્રોજેક્ટ રિપોર્ટ કે રિસર્ચ પેપર માટે વેબસાઇટ, બુક અને જર્નલના APA, MLA, IEEE રેફરન્સ બનાવો.",
+      },
     },
   },
   hi: {
@@ -764,6 +804,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "सेल्फ-अटेस्टेड और वॉटरमार्क",
         hint: "मार्कशीट/आधार पर Self-Attested स्टैम्प और वॉटरमार्क",
         desc: "एडमिशन या स्कॉलरशिप फॉर्म के लिए PDF या फोटो पर Self-Attested + Date स्टैम्प और वॉटरमार्क लगाएं।",
+      },
+      "internal-marks-calculator": {
+        title: "पासिंग और एक्सटर्नल मार्क्स कैलकुलेटर",
+        hint: "इंटरनल मार्क्स से एक्सटर्नल परीक्षा में पास होने के लिए कितने अंक चाहिए",
+        desc: "अपने इंटरनल / मिड-सेम अंकों के आधार पर फाइनल परीक्षा में पास होने या A/B ग्रेड के लिए जरूरी अंक गिनें।",
+      },
+      "notes-scanner-pdf": {
+        title: "नोट्स स्कैनर (क्लीन B&W PDF)",
+        hint: "नोटबुक या बोर्ड की फोटो को शार्प Black & White A4 PDF बनाएं",
+        desc: "हाथ से लिखे नोट्स या व्हाइटबोर्ड की फोटो को B&W या Magic Color A4 PDF में बदलें — बिना वॉटरमार्क।",
+      },
+      "timetable-maker": {
+        title: "वीकली टाइमटेबल PDF मेकर",
+        hint: "सोम-शनि कॉलेज लेक्चर या परीक्षा स्टडी टाइमटेबल PDF बनाएं",
+        desc: "सोमवार से शनिवार का कॉलेज या पढ़ाई का टाइमटेबल बनाकर 1 क्लिक में प्रिंटेबल A4 PDF सेव करें।",
+      },
+      "citation-generator": {
+        title: "APA / MLA / IEEE साइटेशन मेकर",
+        hint: "प्रोजेक्ट रिपोर्ट के लिए 1-क्लिक APA, MLA, IEEE रेफरेंस",
+        desc: "कॉलेज प्रोजेक्ट रिपोर्ट या रिसर्च पेपर के लिए वेबसाइट, किताब और जर्नल के APA, MLA, IEEE रेफरेंस बनाएं।",
       },
     },
   },

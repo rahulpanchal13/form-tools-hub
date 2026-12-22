@@ -329,4 +329,44 @@ export const TOOLS: ToolMeta[] = [
     badge: "Privacy",
     category: "PDF & Docs",
   },
+  {
+    id: "internal-marks-calculator",
+    href: "/tools/internal-marks-calculator",
+    title: "Passing & External Marks Calc",
+    gujaratiHint: "Internal marks parthi External exam ma pass thava ketla marks joie",
+    description:
+      "Calculate minimum External exam marks needed to pass or achieve AA/AB/BB grades from your Internal score.",
+    badge: "College",
+    category: "Calculators",
+  },
+  {
+    id: "notes-scanner-pdf",
+    href: "/tools/notes-scanner-pdf",
+    title: "Notes Scanner to Clean PDF",
+    gujaratiHint: "Notebook ke board na photo ne sharp Black & White A4 PDF banavo",
+    description:
+      "Convert photos of handwritten notes or whiteboards into crisp B&W or Magic Color A4 PDFs locally.",
+    badge: "Students",
+    category: "PDF & Docs",
+  },
+  {
+    id: "timetable-maker",
+    href: "/tools/timetable-maker",
+    title: "Weekly Timetable PDF Maker",
+    gujaratiHint: "Mon-Sat college lectures ke exam study timetable PDF banavo",
+    description:
+      "Create a clean, editable Monday-to-Saturday class or exam study timetable and save as printable PDF.",
+    badge: "Students",
+    category: "PDF & Docs",
+  },
+  {
+    id: "citation-generator",
+    href: "/tools/citation-generator",
+    title: "APA / MLA / IEEE Citation",
+    gujaratiHint: "Project report & seminar mate 1-click APA, MLA, IEEE reference",
+    description:
+      "Generate accurate APA, MLA, and IEEE citations for websites, books, and research papers in 1 click.",
+    badge: "Projects",
+    category: "Calculators",
+  },
 ];

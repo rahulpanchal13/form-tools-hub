@@ -2048,4 +2048,252 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "internal-marks-calculator": {
+    en: {
+      title: "How to Calculate Minimum External Exam Marks to Pass",
+      steps: [
+        "Choose your university pattern preset (e.g. GTU 30 + 70) or enter custom Internal & External max marks.",
+        "Enter the Internal / Mid-Sem marks you already scored.",
+        "View the exact minimum External marks required to pass and the score needed for AA, AB, BB, and BC grades.",
+      ],
+      faqs: [
+        {
+          question: "Does this check both overall passing % and external minimum %?",
+          answer:
+            "Yes, it enforces both rules simultaneously so you never fall short on either overall marks or external theory marks.",
+        },
+        {
+          question: "What is GTU's passing rule for 30+70 subjects?",
+          answer:
+            "In GTU 70-mark external + 30-mark internal subjects, students generally need at least 23/70 (33%) in external and 40/100 overall.",
+        },
+      ],
+    },
+    gu: {
+      title: "પાસ થવા એક્સટર્નલ પરીક્ષામાં કેટલા માર્ક્સ જોઈએ તે કેવી રીતે ગણવું",
+      steps: [
+        "તમારી યુનિવર્સિટીની પેટર્ન (જેમ કે GTU 30 + 70) પસંદ કરો.",
+        "તમે મેળવેલા ઇન્ટરનલ / મિડ-સેમ માર્ક્સ નાખો.",
+        "તરત જ જાણો કે પાસ થવા અને AA/AB/BB ગ્રેડ માટે એક્સટર્નલમાં કેટલા માર્ક્સ લાવવા પડશે.",
+      ],
+      faqs: [
+        {
+          question: "શું આ ઓવરઓલ અને એક્સટર્નલ બંને પાસિંગ નિયમો ગણે છે?",
+          answer:
+            "હા, બંને નિયમો સાથે ચેક કરીને ચોક્કસ જરૂરી માર્ક્સ બતાવે છે.",
+        },
+        {
+          question: "GTU 30+70 પેટર્નમાં પાસ થવા કેટલા માર્ક્સ જોઈએ?",
+          answer:
+            "સામાન્ય રીતે 70 માંથી ઓછામાં ઓછા 23 (33%) અને કુલ 100 માંથી 40 માર્ક્સ જોઈએ.",
+        },
+      ],
+    },
+    hi: {
+      title: "पास होने के लिए एक्सटर्नल परीक्षा में कितने अंक चाहिए, कैसे गिनें",
+      steps: [
+        "अपना विश्वविद्यालय पैटर्न (जैसे GTU 30 + 70) चुनें।",
+        "अपने प्राप्त इंटरनल / मिड-सेम अंक दर्ज करें।",
+        "तुरंत देखें कि पास होने और AA/AB/BB ग्रेड के लिए एक्सटर्नल में कम से कम कितने अंक चाहिए।",
+      ],
+      faqs: [
+        {
+          question: "क्या यह ओवरऑल और एक्सटर्नल दोनों पासिंग नियम चेक करता है?",
+          answer:
+            "हाँ, यह दोनों नियमों को एक साथ लागू करके सटीक आवश्यक अंक दिखाता है।",
+        },
+        {
+          question: "GTU 30+70 पैटर्न में पास होने का नियम क्या है?",
+          answer:
+            "आमतौर पर 70 में से कम से कम 23 (33%) और कुल 100 में से 40 अंक जरूरी होते हैं।",
+        },
+      ],
+    },
+  },
+  "notes-scanner-pdf": {
+    en: {
+      title: "How to Scan Handwritten Notes into a Clean Black & White PDF",
+      steps: [
+        "Upload multiple photos of your notebook pages, textbook, or classroom whiteboard.",
+        "Pick B&W Document for sharp black ink on white paper, or Magic Color for highlighted notes.",
+        "Reorder pages if needed, click Create Clean A4 PDF, and download immediately.",
+      ],
+      faqs: [
+        {
+          question: "Are my notes uploaded to any server?",
+          answer:
+            "No, all contrast enhancement and PDF creation runs locally in your browser.",
+        },
+        {
+          question: "Why use B&W Document mode instead of normal JPG to PDF?",
+          answer:
+            "B&W Document removes grey shadows from phone camera photos so your notes look clean and save printer ink.",
+        },
+      ],
+    },
+    gu: {
+      title: "નોટબુક કે બોર્ડના ફોટાને ક્લીન B&W PDF કેવી રીતે બનાવવી",
+      steps: [
+        "તમારી નોટબુક કે વ્હાઇટબોર્ડના ફોટા અપલોડ કરો.",
+        "B&W Document કે Magic Color ફિલ્ટર પસંદ કરો.",
+        "પેજ ગોઠવી Create Clean A4 PDF દબાવી ડાઉનલોડ કરો.",
+      ],
+      faqs: [
+        {
+          question: "શું મારી નોટ્સના ફોટા સર્વર પર અપલોડ થાય છે?",
+          answer:
+            "ના, બધું પ્રોસેસિંગ તમારા બ્રાઉઝરમાં લોકલી થાય છે.",
+        },
+        {
+          question: "B&W Document મોડનો શું ફાયદો છે?",
+          answer:
+            "તે ફોટાની કાળી છાયા દૂર કરી કાગળ સફેદ અને અક્ષરો ઘાટા બનાવે છે, જેથી પ્રિન્ટ સારી આવે.",
+        },
+      ],
+    },
+    hi: {
+      title: "हैंडरिटन नोट्स को क्लीन ब्लैक एंड व्हाइट PDF में कैसे बदलें",
+      steps: [
+        "अपनी नोटबुक या व्हाइटबोर्ड की फोटो अपलोड करें।",
+        "साफ प्रिंट के लिए B&W Document या Magic Color फिल्टर चुनें।",
+        "पेज क्रम सेट करके Create Clean A4 PDF पर क्लिक करें और डाउनलोड करें।",
+      ],
+      faqs: [
+        {
+          question: "क्या मेरे नोट्स किसी सर्वर पर भेजे जाते हैं?",
+          answer:
+            "नहीं, सारी प्रोसेसिंग आपके ब्राउज़र में लोकली होती है।",
+        },
+        {
+          question: "B&W Document मोड का क्या फायदा है?",
+          answer:
+            "यह फोटो की परछाई हटाकर पेज को सफेद और लिखावट को गहरा बनाता है, जिससे प्रिंट साफ आता है।",
+        },
+      ],
+    },
+  },
+  "timetable-maker": {
+    en: {
+      title: "How to Make a Printable College or Study Timetable",
+      steps: [
+        "Enter your timetable heading and batch or exam name.",
+        "Click any cell in the Monday–Saturday grid to type your subject, lab, or study block.",
+        "Click Add Time Slot for extra periods, then hit Print / Save as PDF.",
+      ],
+      faqs: [
+        {
+          question: "Can I use this for UPSC / GPSC / NEET daily study plans?",
+          answer:
+            "Yes, replace the subjects with your daily revision slots, mock tests, and breaks, then save as PDF.",
+        },
+        {
+          question: "Will the delete buttons show in the printed PDF?",
+          answer:
+            "No, all editing buttons are automatically hidden when printing or saving as PDF.",
+        },
+      ],
+    },
+    gu: {
+      title: "પ્રિન્ટેબલ કોલેજ કે સ્ટડી ટાઇમટેબલ કેવી રીતે બનાવવું",
+      steps: [
+        "તમારા ટાઇમટેબલનું શીર્ષક અને બેચ/પરીક્ષાનું નામ લખો.",
+        "સોમવાર થી શનિવારના બોક્સમાં વિષય કે સ્ટડી સ્લોટ લખો.",
+        "Print / Save as PDF દબાવીને A4 PDF સેવ કરો.",
+      ],
+      faqs: [
+        {
+          question: "શું આ UPSC / GPSC સ્ટડી પ્લાન માટે વાપરી શકાય?",
+          answer:
+            "હા, તમે વિષયોની જગ્યાએ તમારો દૈનિક અભ્યાસ અને મોક ટેસ્ટનો સમય લખીને PDF બનાવી શકો છો.",
+        },
+        {
+          question: "શું PDF માં ડિલીટ બટન દેખાશે?",
+          answer:
+            "ના, પ્રિન્ટ કરતી વખતે બધા એડિટિંગ બટન આપમેળે છુપાઈ જાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "प्रिंटेबल कॉलेज या स्टडी टाइमटेबल कैसे बनाएं",
+      steps: [
+        "अपने टाइमटेबल का शीर्षक और बैच या परीक्षा का नाम लिखें।",
+        "सोमवार से शनिवार की ग्रिड में अपने विषय या पढ़ाई का समय भरें।",
+        "Print / Save as PDF पर क्लिक करके साफ A4 PDF सेव करें।",
+      ],
+      faqs: [
+        {
+          question: "क्या इसे UPSC / GPSC / NEET स्टडी प्लान के लिए इस्तेमाल कर सकते हैं?",
+          answer:
+            "हाँ, विषयों की जगह अपने रोजाना रिवीजन और मॉक टेस्ट के स्लॉट भरकर PDF सेव कर सकते हैं।",
+        },
+        {
+          question: "क्या प्रिंट में डिलीट बटन दिखाई देंगे?",
+          answer:
+            "नहीं, प्रिंट या PDF सेव करते समय सभी एडिटिंग बटन अपने आप छिप जाते हैं।",
+        },
+      ],
+    },
+  },
+  "citation-generator": {
+    en: {
+      title: "How to Generate APA, MLA, and IEEE Citations",
+      steps: [
+        "Select your source type: Website, Book, or Research Paper / Journal.",
+        "Enter Author name, Publication Year, Title, Publisher/Journal, and URL or DOI.",
+        "Click Copy APA, Copy MLA, or Copy IEEE to paste directly into your project report.",
+      ],
+      faqs: [
+        {
+          question: "Which citation style is best for Engineering / GTU projects?",
+          answer:
+            "IEEE style is the standard for Engineering, Computer Science, and GTU B.E./M.E. project reports.",
+        },
+        {
+          question: "Which style is used for Arts, Commerce, and Humanities?",
+          answer:
+            "APA and MLA are most commonly used for Arts, Commerce, Management, and Social Science assignments.",
+        },
+      ],
+    },
+    gu: {
+      title: "APA, MLA અને IEEE સાઇટેશન કેવી રીતે બનાવવા",
+      steps: [
+        "સોર્સનો પ્રકાર પસંદ કરો: Website, Book, કે Research Paper.",
+        "લેખકનું નામ, વર્ષ, શીર્ષક, પ્રકાશક અને URL/DOI ભરો.",
+        "Copy બટન દબાવીને સીધું તમારા પ્રોજેક્ટ રિપોર્ટમાં પેસ્ટ કરો.",
+      ],
+      faqs: [
+        {
+          question: "એન્જિનિયરિંગ / GTU પ્રોજેક્ટ માટે કઈ સ્ટાઇલ વપરાય છે?",
+          answer:
+            "એન્જિનિયરિંગ અને GTU પ્રોજેક્ટ રિપોર્ટમાં મોટે ભાગે IEEE સ્ટાઇલ વપરાય છે.",
+        },
+        {
+          question: "આર્ટ્સ અને કોમર્સ માટે કઈ સ્ટાઇલ વપરાય છે?",
+          answer:
+            "આર્ટ્સ, કોમર્સ અને મેનેજમેન્ટમાં APA અથવા MLA સ્ટાઇલ વપરાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "APA, MLA और IEEE साइटेशन कैसे बनाएं",
+      steps: [
+        "अपना सोर्स चुनें: Website, Book, या Research Paper।",
+        "लेखक का नाम, वर्ष, शीर्षक, प्रकाशक और URL/DOI भरें।",
+        "Copy बटन दबाकर सीधे अपनी प्रोजेक्ट रिपोर्ट में पेस्ट करें।",
+      ],
+      faqs: [
+        {
+          question: "इंजीनियरिंग / GTU प्रोजेक्ट के लिए कौन सी स्टाइल सही है?",
+          answer:
+            "इंजीनियरिंग और कंप्यूटर साइंस प्रोजेक्ट रिपोर्ट में मुख्य रूप से IEEE स्टाइल उपयोग होती है।",
+        },
+        {
+          question: "आर्ट्स और कॉमर्स असाइनमेंट में कौन सी स्टाइल चलती है?",
+          answer:
+            "आर्ट्स, कॉमर्स और मैनेजमेंट में APA और MLA स्टाइल सबसे ज्यादा चलती है।",
+        },
+      ],
+    },
+  },
 };
