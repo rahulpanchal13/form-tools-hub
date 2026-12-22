@@ -1038,4 +1038,134 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "pdf-unlocker": {
+    en: {
+      title: "How to Remove Password from e-Aadhaar or Digilocker PDF",
+      steps: [
+        "Upload your password-protected e-Aadhaar or marksheet PDF.",
+        "Enter the current PDF password (for e-Aadhaar: first 4 capital letters of name + birth year).",
+        "Click 'Unlock & Remove Password' — everything decrypts locally inside your browser.",
+        "Download the unlocked PDF ready for exam portal upload.",
+      ],
+      faqs: [
+        {
+          question: "Is it safe to enter my e-Aadhaar password here?",
+          answer:
+            "Yes, 100% safe. Your PDF and password are never sent to any server; decryption runs strictly inside your browser.",
+        },
+        {
+          question: "Why do exam portals reject e-Aadhaar PDFs?",
+          answer:
+            "Portals cannot read password-protected PDFs automatically, so unlocking it first prevents upload errors.",
+        },
+      ],
+    },
+    gu: {
+      title: "e-આધાર કે ડિજીલોકર PDF માંથી પાસવર્ડ કેવી રીતે હટાવવો",
+      steps: [
+        "તમારી પાસવર્ડ વાળી e-આધાર કે માર્કશીટ PDF અપલોડ કરો.",
+        "હાલનો PDF પાસવર્ડ નાખો (e-આધાર માટે: નામના પહેલા 4 કેપિટલ અક્ષર + જન્મ વર્ષ).",
+        "'Unlock & Remove Password' દબાવો — બધું તમારા બ્રાઉઝરમાં જ અનલોક થશે.",
+        "ફોર્મ અપલોડ માટે તૈયાર અનલોક્ડ PDF ડાઉનલોડ કરો.",
+      ],
+      faqs: [
+        {
+          question: "શું અહીં e-આધારનો પાસવર્ડ નાખવો સુરક્ષિત છે?",
+          answer:
+            "હા, 100% સુરક્ષિત. તમારી PDF કે પાસવર્ડ કોઈ સર્વર પર મોકલવામાં આવતા નથી.",
+        },
+        {
+          question: "સરકારી પોર્ટલ e-આધાર PDF કેમ રિજેક્ટ કરે છે?",
+          answer:
+            "પોર્ટલ પાસવર્ડ વાળી PDF વાંચી શકતા નથી, તેથી પહેલા પાસવર્ડ હટાવવો જરૂરી હોય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "e-आधार या डिजिलॉकर PDF से पासवर्ड कैसे हटाएं",
+      steps: [
+        "अपनी पासवर्ड वाली e-आधार या मार्कशीट PDF अपलोड करें।",
+        "वर्तमान PDF पासवर्ड डालें (e-आधार के लिए: नाम के पहले 4 बड़े अक्षर + जन्म वर्ष)।",
+        "'Unlock & Remove Password' पर क्लिक करें — सब कुछ आपके ब्राउज़र में ही अनलॉक होगा।",
+        "पोर्टल अपलोड के लिए तैयार अनलॉक्ड PDF डाउनलोड करें।",
+      ],
+      faqs: [
+        {
+          question: "क्या यहां e-आधार पासवर्ड डालना सुरक्षित है?",
+          answer:
+            "हाँ, 100% सुरक्षित। आपकी PDF और पासवर्ड कभी किसी सर्वर पर नहीं भेजे जाते।",
+        },
+        {
+          question: "परीक्षा पोर्टल e-आधार PDF क्यों अस्वीकार कर देते हैं?",
+          answer:
+            "पोर्टल पासवर्ड-संरक्षित PDF को पढ़ नहीं पाते, इसलिए पहले पासवर्ड हटाना जरूरी होता है।",
+        },
+      ],
+    },
+  },
+  "salary-calculator": {
+    en: {
+      title: "How to Calculate 7th Pay Govt Job In-Hand Salary",
+      steps: [
+        "Select a 7th Pay Matrix Level preset (Level 2 to Level 10) or enter your Basic Pay.",
+        "Adjust DA% (Dearness Allowance), HRA% (9% X/Z, 18% Y, 27% Metro), and TA/Medical.",
+        "Toggle NPS (10% of Basic + DA) and Professional Tax.",
+        "Instantly view Gross Salary, Deductions, and Monthly In-Hand Salary.",
+      ],
+      faqs: [
+        {
+          question: "What is HRA percentage in Gujarat / Central Govt cities?",
+          answer:
+            "Generally 27% in X-class metro cities, 18% in Y-class cities, and 9% in Z-class towns.",
+        },
+        {
+          question: "How is NPS employee contribution calculated?",
+          answer:
+            "Employee NPS contribution is 10% of (Basic Pay + Dearness Allowance).",
+        },
+      ],
+    },
+    gu: {
+      title: "7મા પગાર પંચ મુજબ સરકારી નોકરીનો ઇન-હેન્ડ પગાર કેવી રીતે ગણવો",
+      steps: [
+        "7th Pay Matrix Level પ્રીસેટ (Level 2 થી Level 10) પસંદ કરો અથવા Basic Pay નાખો.",
+        "DA% (મોંઘવારી ભથ્થું), HRA% (9%, 18%, 27%) અને TA/Medical સેટ કરો.",
+        "NPS (Basic + DA ના 10%) અને Professional Tax પસંદ કરો.",
+        "તરત જ Gross Salary, કપાત અને માસિક In-Hand પગાર જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "શહેરો મુજબ HRA કેટલા ટકા મળે છે?",
+          answer:
+            "સામાન્ય રીતે મેટ્રો શહેરોમાં 27%, Y-ક્લાસ શહેરોમાં 18% અને અન્ય શહેરો/ગામોમાં 9% HRA મળે છે.",
+        },
+        {
+          question: "NPS કપાત કેવી રીતે ગણાય છે?",
+          answer:
+            "કર્મચારીનો NPS ફાળો (Basic Pay + DA) ના 10% લેખે કપાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "7वें वेतन आयोग के अनुसार सरकारी नौकरी की इन-हैंड सैलरी कैसे गिनें",
+      steps: [
+        "7th Pay Matrix Level प्रीसेट (Level 2 से Level 10) चुनें या Basic Pay दर्ज करें।",
+        "DA%, HRA% (9%, 18%, 27%) और TA/Medical समायोजित करें।",
+        "NPS (Basic + DA का 10%) और Professional Tax चुनें।",
+        "तुरंत Gross Salary, कटौती और मासिक In-Hand सैलरी देखें।",
+      ],
+      faqs: [
+        {
+          question: "शहरों के अनुसार HRA कितना मिलता है?",
+          answer:
+            "सामान्यतः X-क्लास मेट्रो शहरों में 27%, Y-क्लास शहरों में 18% और Z-क्लास कस्बों में 9% HRA मिलता है।",
+        },
+        {
+          question: "NPS कटौती कैसे गिनी जाती है?",
+          answer:
+            "कर्मचारी का NPS योगदान (Basic Pay + DA) का 10% होता है।",
+        },
+      ],
+    },
+  },
 };

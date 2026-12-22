@@ -169,4 +169,24 @@ export const TOOLS: ToolMeta[] = [
     badge: "Studio",
     category: "Image & Photo",
   },
+  {
+    id: "pdf-unlocker",
+    href: "/tools/pdf-unlocker",
+    title: "e-Aadhaar & PDF Password Remover",
+    gujaratiHint: "e-Aadhaar ke locked PDF no password remove karo",
+    description:
+      "Remove password protection from e-Aadhaar, Digilocker marksheets, and PDFs locally in your browser.",
+    badge: "Popular",
+    category: "PDF & Docs",
+  },
+  {
+    id: "salary-calculator",
+    href: "/tools/salary-calculator",
+    title: "Govt Job Salary Calculator",
+    gujaratiHint: "7th Pay (DA, HRA, NPS) sathe in-hand salary gano",
+    description:
+      "Estimate monthly Gross & In-Hand salary for GPSC, SSC, UPSC, Clerk, PSI, and Constable posts.",
+    badge: "7th Pay",
+    category: "Calculators",
+  },
 ];

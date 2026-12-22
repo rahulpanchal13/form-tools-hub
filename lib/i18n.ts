@@ -205,6 +205,16 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Change passport photo background to White or Light Blue",
         desc: "Replace plain backgrounds around your portrait photo with Pure White or Studio Light Blue.",
       },
+      "pdf-unlocker": {
+        title: "e-Aadhaar & PDF Password Remover",
+        hint: "Unlock password-protected e-Aadhaar & Digilocker PDFs",
+        desc: "Remove password protection from e-Aadhaar and marksheet PDFs locally in your browser.",
+      },
+      "salary-calculator": {
+        title: "Govt Job Salary Calculator",
+        hint: "Calculate 7th Pay in-hand salary (DA, HRA, TA, NPS)",
+        desc: "Estimate monthly Gross and In-Hand salary for GPSC, SSC, UPSC, Clerk, PSI, and Police posts.",
+      },
     },
   },
   gu: {
@@ -361,6 +371,16 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "પાસપોર્ટ ફોટાનું બેકગ્રાઉન્ડ સફેદ કે લાઇટ બ્લુ કરો",
         desc: "પરીક્ષા અને પાસપોર્ટ ફોર્મ માટે તમારા ફોટા પાછળ Pure White અથવા Studio Light Blue બેકગ્રાઉન્ડ સેટ કરો.",
       },
+      "pdf-unlocker": {
+        title: "e-આધાર અને PDF પાસવર્ડ રિમૂવર",
+        hint: "e-આધાર કે લોક્ડ PDF માંથી પાસવર્ડ હટાવો",
+        desc: "e-આધાર અને ડિજીલોકર માર્કશીટ PDF માંથી પાસવર્ડ તમારા જ બ્રાઉઝરમાં ફ્રીમાં દૂર કરો.",
+      },
+      "salary-calculator": {
+        title: "સરકારી નોકરી પગાર કેલ્ક્યુલેટર",
+        hint: "7મા પગાર પંચ (DA, HRA, NPS) મુજબ પગાર ગણો",
+        desc: "GPSC, SSC, UPSC, ક્લાર્ક અને PSI માટે માસિક ગ્રોસ અને ઇન-હેન્ડ પગાર ગણો.",
+      },
     },
   },
   hi: {
@@ -516,6 +536,16 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "फोटो बैकग्राउंड चेंजर",
         hint: "पासपोर्ट फोटो का बैकग्राउंड सफेद या लाइट ब्लू करें",
         desc: "परीक्षा और पासपोर्ट फॉर्म के लिए अपने फोटो के पीछे शुद्ध सफेद या लाइट ब्लू बैकग्राउंड लगाएं।",
+      },
+      "pdf-unlocker": {
+        title: "e-आधार और PDF पासवर्ड रिमूवर",
+        hint: "e-आधार या लॉक्ड PDF से पासवर्ड हटाएं",
+        desc: "e-आधार और डिजिलॉकर मार्कशीट PDF से पासवर्ड अपने ही ब्राउज़र में सुरक्षित रूप से हटाएं।",
+      },
+      "salary-calculator": {
+        title: "सरकारी नौकरी वेतन कैलकुलेटर",
+        hint: "7वें वेतन आयोग (DA, HRA, NPS) के अनुसार सैलरी गिनें",
+        desc: "GPSC, SSC, UPSC, क्लर्क और PSI पदों के लिए मासिक ग्रॉस व इन-हैंड सैलरी जानें।",
       },
     },
   },
