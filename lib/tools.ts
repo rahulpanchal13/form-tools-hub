@@ -1109,4 +1109,44 @@ export const TOOLS: ToolMeta[] = [
     badge: "Security",
     category: "Calculators",
   },
+  {
+    id: "periodic-lookup",
+    href: "/tools/periodic-lookup",
+    title: "Periodic Table Lookup (1–36)",
+    gujaratiHint: "JEE & NEET Chemistry mate 1–36 Elements Atomic No & Mass search",
+    description:
+      "Search Hydrogen (1) to Krypton (36) for Atomic Number, Symbol, Mass & Category.",
+    badge: "Chemistry",
+    category: "Calculators",
+  },
+  {
+    id: "electricity-bill-calculator",
+    href: "/tools/electricity-bill-calculator",
+    title: "Hostel Light Bill Splitter",
+    gujaratiHint: "Sub-meter units parthi PG/Hostel bijli bill & roommate split gano",
+    description:
+      "Calculate room electricity bill from kWh meter readings and split by roommates.",
+    badge: "Hostel",
+    category: "Calculators",
+  },
+  {
+    id: "college-fee-planner",
+    href: "/tools/college-fee-planner",
+    title: "College Fee Inflation Planner",
+    gujaratiHint: "2–5 varsh pachi B.Tech/MBBS/MBA fees & monthly saving target gano",
+    description:
+      "Estimate future college degree cost with education inflation and monthly savings.",
+    badge: "Finance",
+    category: "Calculators",
+  },
+  {
+    id: "download-time-calculator",
+    href: "/tools/download-time-calculator",
+    title: "Download Time Calculator",
+    gujaratiHint: "MB/GB lecture video ke PDF download thava ketlo time lagse te gano",
+    description:
+      "Estimate download duration and MB/s speed from file size (MB/GB) and Mbps.",
+    badge: "Utility",
+    category: "Calculators",
+  },
 ];

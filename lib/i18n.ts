@@ -679,6 +679,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Check exam portal password rules 100% offline",
         desc: "Verify password strength against OJAS, SSC, UPSC & NTA security rules offline.",
       },
+      "periodic-lookup": {
+        title: "Periodic Table Lookup (1–36)",
+        hint: "Search Atomic No, Symbol & Mass for Elements 1–36",
+        desc: "Search Hydrogen (1) to Krypton (36) for Atomic Number, Symbol, Mass & Category.",
+      },
+      "electricity-bill-calculator": {
+        title: "Hostel Light Bill Splitter",
+        hint: "Calculate kWh meter bill & split equally by roommates",
+        desc: "Calculate room electricity bill from kWh meter readings and split by roommates.",
+      },
+      "college-fee-planner": {
+        title: "College Fee Inflation Planner",
+        hint: "Estimate future degree cost & required monthly saving",
+        desc: "Estimate future college degree cost with education inflation and monthly savings.",
+      },
+      "download-time-calculator": {
+        title: "Download Time Calculator",
+        hint: "Find time to download MB/GB files at your Mbps speed",
+        desc: "Estimate download duration and MB/s speed from file size (MB/GB) and Mbps.",
+      },
     },
   },
   gu: {
@@ -1307,6 +1327,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "પરીક્ષા પોર્ટલ માટે પાસવર્ડ મજબૂત છે કે નહીં તે ઓફલાઇન તપાસો",
         desc: "OJAS, SSC, UPSC અને NTA નિયમો મુજબ પાસવર્ડ સુરક્ષા ઓફલાઇન તપાસો.",
       },
+      "periodic-lookup": {
+        title: "પિરિયોડિક ટેબલ લુકઅપ (1–36)",
+        hint: "JEE અને NEET માટે 1–36 તત્વોના અણુ ક્રમાંક અને ભાર શોધો",
+        desc: "હાઇડ્રોજન (1) થી ક્રિપ્ટોન (36) સુધીના તત્વોની વિગતો 1-ક્લિકમાં જુઓ.",
+      },
+      "electricity-bill-calculator": {
+        title: "હોસ્ટેલ વીજળી બિલ સ્પ્લિટર",
+        hint: "મીટર રીડિંગ પરથી PG/હોસ્ટેલનું લાઇટ બિલ અને ભાગ ગણો",
+        desc: "સબ-મીટર યુનિટ્સ પરથી કુલ વીજળી બિલ અને રૂમમેટ દીઠ હિસ્સો ગણો.",
+      },
+      "college-fee-planner": {
+        title: "કોલેજ ફી ઇન્ફ્લેશન પ્લાનર",
+        hint: "ભવિષ્યની ડિગ્રી ફી અને માસિક બચતનો અંદાજ ગણો",
+        desc: "શિક્ષણ મોંઘવારી મુજબ ભવિષ્યની કોલેજ ફી અને જરૂરી માસિક બચત ગણો.",
+      },
+      "download-time-calculator": {
+        title: "ડાઉનલોડ ટાઇમ કેલ્ક્યુલેટર",
+        hint: "MB/GB ફાઇલ Mbps સ્પીડ પર કેટલા સમયમાં ડાઉનલોડ થશે",
+        desc: "ફાઇલ સાઇઝ અને ઇન્ટરનેટ સ્પીડ પરથી ચોક્કસ ડાઉનલોડ સમય ગણો.",
+      },
     },
   },
   hi: {
@@ -1934,6 +1974,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "पासवर्ड स्ट्रेंथ चेकर",
         hint: "परीक्षा पोर्टल पासवर्ड कितना मजबूत है, ऑफलाइन जांचें",
         desc: "OJAS, SSC, UPSC और NTA नियमों के अनुसार पासवर्ड सुरक्षा ऑफलाइन जांचें।",
+      },
+      "periodic-lookup": {
+        title: "पीरियोडिक टेबल लुकअप (1–36)",
+        hint: "JEE व NEET के लिए 1–36 तत्वों का परमाणु क्रमांक और भार खोजें",
+        desc: "हाइड्रोजन (1) से क्रिप्टोन (36) तक के तत्वों की जानकारी तुरंत देखें।",
+      },
+      "electricity-bill-calculator": {
+        title: "हॉस्टल बिजली बिल स्प्लिटर",
+        hint: "मीटर रीडिंग से PG/हॉस्टल का लाइट बिल और प्रति व्यक्ति हिस्सा गिनें",
+        desc: "सब-मीटर यूनिट से कुल बिजली बिल और रूममेट्स का हिस्सा निकालें।",
+      },
+      "college-fee-planner": {
+        title: "कॉलेज फीस इन्फ्लेशन प्लानर",
+        hint: "भविष्य की डिग्री फीस और मासिक बचत का अनुमान गिनें",
+        desc: "शिक्षा महंगाई के साथ भविष्य की कॉलेज फीस और जरूरी मासिक बचत जानें।",
+      },
+      "download-time-calculator": {
+        title: "डाउनलोड टाइम कैलकुलेटर",
+        hint: "MB/GB फाइल Mbps स्पीड पर कितने समय में डाउनलोड होगी",
+        desc: "फाइल साइज और इंटरनेट स्पीड से सटीक डाउनलोड समय और MB/s गिनें।",
       },
     },
   },

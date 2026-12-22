@@ -6692,4 +6692,234 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "periodic-lookup": {
+    en: {
+      title: "How to Use the Periodic Table Lookup",
+      steps: [
+        "Type an Element Name (e.g. Copper), Symbol (Cu), Atomic Number (29), or Group (Halogen).",
+        "Instantly read Atomic Mass (u) for Molarity and Stoichiometry numericals.",
+        "Works 100% offline once loaded.",
+      ],
+      faqs: [
+        {
+          question: "Which elements are included?",
+          answer:
+            "Elements 1 (Hydrogen) through 36 (Krypton), which cover 95% of Class 11–12, JEE, and NEET Chemistry problems.",
+        },
+        {
+          question: "Are standard IUPAC atomic masses used?",
+          answer: "Yes, standard IUPAC relative atomic masses are shown.",
+        },
+      ],
+    },
+    gu: {
+      title: "પિરિયોડિક ટેબલ લુકઅપ કેવી રીતે વાપરવું",
+      steps: [
+        "તત્વનું નામ, સંજ્ઞા (Fe, Cu) કે અણુ ક્રમાંક (1–36) લખો.",
+        "તરત જ અણુભાર (Atomic Mass) અને કેટેગરી જુઓ.",
+        "એકવાર લોડ થયા પછી ઓફલાઇન પણ ચાલે છે.",
+      ],
+      faqs: [
+        {
+          question: "કયા તત્વો સામેલ છે?",
+          answer: "હાઇડ્રોજન (1) થી ક્રિપ્ટોન (36) સુધીના બધા તત્વો.",
+        },
+        {
+          question: "શું IUPAC પ્રમાણિત અણુભાર છે?",
+          answer: "હા, પ્રમાણિત IUPAC અણુભાર દર્શાવેલ છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "पीरियोडिक टेबल लुकअप का उपयोग कैसे करें",
+      steps: [
+        "तत्व का नाम, प्रतीक (Fe, Cu) या परमाणु क्रमांक (1–36) लिखें।",
+        "तुरंत परमाणु भार (Atomic Mass) और श्रेणी देखें।",
+        "यह ऑफलाइन भी काम करता है।",
+      ],
+      faqs: [
+        {
+          question: "कौन से तत्व शामिल हैं?",
+          answer: "हाइड्रोजन (1) से क्रिप्टोन (36) तक के सभी तत्व।",
+        },
+        {
+          question: "क्या मानक IUPAC परमाणु भार दिए गए हैं?",
+          answer: "हाँ, मानक IUPAC परमाणु भार दिखाए गए हैं।",
+        },
+      ],
+    },
+  },
+  "electricity-bill-calculator": {
+    en: {
+      title: "How to Split Hostel / PG Electricity Bills",
+      steps: [
+        "Enter last month's Previous Reading and this month's Current Reading from your room sub-meter.",
+        "Enter your per-unit electricity rate (₹) and any fixed meter charge.",
+        "Enter the number of roommates to get the exact per-person share.",
+      ],
+      faqs: [
+        {
+          question: "What is 1 unit of electricity?",
+          answer: "1 unit equals 1 kilowatt-hour (kWh) of energy consumption.",
+        },
+        {
+          question: "Can I also split other hostel bills?",
+          answer:
+            "Yes, use our Hostel & Group Expense Splitter for mess, Wi-Fi, and groceries.",
+        },
+      ],
+    },
+    gu: {
+      title: "હોસ્ટેલ કે PG નું વીજળી બિલ કેવી રીતે વહેંચવું",
+      steps: [
+        "રૂમના સબ-મીટરનું Previous અને Current રીડિંગ નાખો.",
+        "પ્રતિ યુનિટ દર (₹) અને ફિક્સ ચાર્જ નાખો.",
+        "રૂમમેટ્સની સંખ્યા નાખો એટલે વ્યક્તિ દીઠ બિલ મળશે.",
+      ],
+      faqs: [
+        {
+          question: "1 યુનિટ એટલે કેટલી વીજળી?",
+          answer: "1 યુનિટ એટલે 1 કિલોવોટ-અવર (kWh).",
+        },
+        {
+          question: "અન્ય ખર્ચ વહેંચવા હોય તો?",
+          answer: "અમારો Group Expense Splitter વાપરી શકાય.",
+        },
+      ],
+    },
+    hi: {
+      title: "हॉस्टल या PG का बिजली बिल कैसे बांटें",
+      steps: [
+        "अपने सब-मीटर की पिछली (Previous) और वर्तमान (Current) रीडिंग दर्ज करें।",
+        "प्रति यूनिट दर (₹) और फिक्स चार्ज डालें।",
+        "रूममेट्स की संख्या डालते ही प्रति व्यक्ति हिस्सा निकल आएगा।",
+      ],
+      faqs: [
+        {
+          question: "1 यूनिट बिजली क्या होती है?",
+          answer: "1 यूनिट बराबर 1 किलोवाट-घंटा (kWh) होता है।",
+        },
+        {
+          question: "क्या अन्य हॉस्टल खर्च भी बांट सकते हैं?",
+          answer: "हाँ, हमारे Group Expense Splitter का उपयोग करें।",
+        },
+      ],
+    },
+  },
+  "college-fee-planner": {
+    en: {
+      title: "How to Plan Future College Fees with Education Inflation",
+      steps: [
+        "Enter the current cost of the degree (e.g. ₹5,00,000) and years remaining.",
+        "Set education inflation (typically 8%–10% per year) and expected investment return.",
+        "See the future fee amount and the monthly saving needed to achieve it.",
+      ],
+      faqs: [
+        {
+          question: "Why is education inflation higher than normal inflation?",
+          answer:
+            "Tuition, hostel, and coaching fees in India typically rise 8% to 10% annually.",
+        },
+        {
+          question: "Can I also compare with an Education Loan?",
+          answer:
+            "Yes, check our Education Loan EMI Calculator to compare loan repayments.",
+        },
+      ],
+    },
+    gu: {
+      title: "શિક્ષણ મોંઘવારી સાથે ભવિષ્યની કોલેજ ફી કેવી રીતે પ્લાન કરવી",
+      steps: [
+        "હાલની ડિગ્રી ફી અને એડમિશનમાં બાકી વર્ષ નાખો.",
+        "ફી ઇન્ફ્લેશન (8%–10%) અને અંદાજિત વળતર (%) પસંદ કરો.",
+        "ભવિષ્યની કુલ ફી અને જરૂરી માસિક બચત જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "શિક્ષણ મોંઘવારી દર સામાન્ય રીતે કેટલો હોય છે?",
+          answer: "ભારતમાં વાર્ષિક 8% થી 10% જેટલો હોય છે.",
+        },
+        {
+          question: "શું એજ્યુકેશન લોન EMI પણ જોઈ શકાય?",
+          answer: "હા, અમારો Education Loan EMI Calculator વાપરો.",
+        },
+      ],
+    },
+    hi: {
+      title: "शिक्षा महंगाई के साथ भविष्य की कॉलेज फीस कैसे प्लान करें",
+      steps: [
+        "वर्तमान डिग्री फीस और एडमिशन में बचे वर्ष दर्ज करें।",
+        "फीस महंगाई (8%–10%) और अनुमानित रिटर्न (%) सेट करें।",
+        "भविष्य की कुल फीस और जरूरी मासिक बचत देखें।",
+      ],
+      faqs: [
+        {
+          question: "शिक्षा महंगाई दर आमतौर पर कितनी होती है?",
+          answer: "भारत में यह सालाना 8% से 10% के आसपास रहती है।",
+        },
+        {
+          question: "क्या एजुकेशन लोन EMI भी देख सकते हैं?",
+          answer: "हाँ, हमारा Education Loan EMI Calculator उपयोग करें।",
+        },
+      ],
+    },
+  },
+  "download-time-calculator": {
+    en: {
+      title: "How to Calculate File Download Time",
+      steps: [
+        "Enter the File Size and choose MB or GB.",
+        "Enter your internet connection speed in Mbps.",
+        "Instantly see Estimated Download Time and real MB/s transfer speed.",
+      ],
+      faqs: [
+        {
+          question: "Why is MB/s smaller than Mbps?",
+          answer:
+            "1 Byte = 8 bits, so a 40 Mbps internet plan downloads at a maximum of 5 MB/s.",
+        },
+        {
+          question: "Does this convert KB, MB, and GB too?",
+          answer:
+            "For exact binary storage conversions, try our Science & Data Unit Converter.",
+        },
+      ],
+    },
+    gu: {
+      title: "ફાઇલ ડાઉનલોડ થવાનો સમય કેવી રીતે ગણવો",
+      steps: [
+        "ફાઇલની સાઇઝ નાખો અને MB કે GB પસંદ કરો.",
+        "તમારી ઇન્ટરનેટ સ્પીડ (Mbps) નાખો.",
+        "તરત જ અંદાજિત સમય અને MB/s સ્પીડ જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "MB/s અને Mbps માં શું તફાવત છે?",
+          answer: "1 Byte = 8 bits, એટલે 40 Mbps સ્પીડમાં મહત્તમ 5 MB/s મળે.",
+        },
+        {
+          question: "KB, MB, GB કન્વર્ટ કરવું હોય તો?",
+          answer: "Science Unit Converter ટૂલ વાપરો.",
+        },
+      ],
+    },
+    hi: {
+      title: "फाइल डाउनलोड होने का समय कैसे निकालें",
+      steps: [
+        "फाइल का साइज दर्ज करें और MB या GB चुनें।",
+        "अपनी इंटरनेट स्पीड (Mbps) डालें।",
+        "तुरंत अनुमानित डाउनलोड समय और MB/s स्पीड देखें।",
+      ],
+      faqs: [
+        {
+          question: "MB/s, Mbps से कम क्यों होता है?",
+          answer: "1 Byte = 8 bits होते हैं, इसलिए 40 Mbps स्पीड में अधिकतम 5 MB/s मिलता है।",
+        },
+        {
+          question: "KB, MB और GB बदलने के लिए?",
+          answer: "हमारा Science Unit Converter टूल उपयोग करें।",
+        },
+      ],
+    },
+  },
 };
