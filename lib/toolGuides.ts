@@ -3288,4 +3288,252 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "best-of-five": {
+    en: {
+      title: "How to Calculate Best of 5 & PCM/PCB Percentage",
+      steps: [
+        "Enter all your 10th or 12th Board subjects, scored marks, and max marks.",
+        "Mark Physics, Chemistry, and Maths/Biology as Core to get your PCM/PCB percentage.",
+        "Instantly view your Best of 5 %, Overall %, and Core % together.",
+      ],
+      faqs: [
+        {
+          question: "How does Best of 5 work?",
+          answer:
+            "It automatically picks your top 5 highest-scoring subjects out of 6 or 7 subjects and calculates their combined percentage.",
+        },
+        {
+          question: "Can I use this for CBSE, GSEB, and ICSE?",
+          answer:
+            "Yes, it works for all Indian school boards regardless of whether you have 5, 6, or 7 subjects.",
+        },
+      ],
+    },
+    gu: {
+      title: "બેસ્ટ ઓફ 5 અને PCM/PCB ટકાવારી કેવી રીતે ગણવી",
+      steps: [
+        "તમારા ધો. 10 કે 12 ના બધા વિષયો અને માર્ક્સ નાખો.",
+        "Physics, Chemistry, Maths/Biology ને Core તરીકે પસંદ કરો.",
+        "તરત જ Best of 5 %, Overall %, અને PCM/PCB % જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "Best of 5 કેવી રીતે ગણાય છે?",
+          answer:
+            "6 કે 7 વિષયોમાંથી સૌથી વધુ માર્ક્સ ધરાવતા ટોચના 5 વિષયોની ટકાવારી આપમેળે ગણે છે.",
+        },
+        {
+          question: "શું આ CBSE, GSEB અને ICSE માટે ચાલે?",
+          answer:
+            "હા, બધા જ બોર્ડ માટે ઉપયોગી છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "बेस्ट ऑफ 5 और PCM/PCB प्रतिशत कैसे निकालें",
+      steps: [
+        "10वीं या 12वीं बोर्ड के सभी विषय और अंक दर्ज करें।",
+        "Physics, Chemistry और Maths/Biology को Core चुनें।",
+        "तुरंत Best of 5 %, Overall % और Core % एक साथ देखें।",
+      ],
+      faqs: [
+        {
+          question: "Best of 5 कैसे काम करता है?",
+          answer:
+            "यह 6 या 7 विषयों में से सबसे अधिक अंक वाले टॉप 5 विषयों का प्रतिशत अपने आप निकालता है।",
+        },
+        {
+          question: "क्या यह CBSE, GSEB और ICSE के लिए काम करता है?",
+          answer:
+            "हाँ, यह सभी भारतीय स्कूल बोर्ड के लिए काम करता है।",
+        },
+      ],
+    },
+  },
+  "application-tracker": {
+    en: {
+      title: "How to Track Exam, Scholarship & Internship Applications",
+      steps: [
+        "Enter the Exam, Scholarship, or Company name along with your Application ID and Deadline.",
+        "Tap the status button to update between Pending, Applied, Admit Card, and Selected.",
+        "All entries stay saved locally in your browser with zero login.",
+      ],
+      faqs: [
+        {
+          question: "Are my Application IDs stored on a server?",
+          answer:
+            "No, everything is saved privately inside your own browser's localStorage.",
+        },
+        {
+          question: "Can I use this for Digital Gujarat / NSP scholarships?",
+          answer:
+            "Yes, it is designed for tracking all government exams, scholarships, and campus placements.",
+        },
+      ],
+    },
+    gu: {
+      title: "પરીક્ષા, સ્કોલરશિપ અને ઇન્ટર્નશિપ ફોર્મ કેવી રીતે ટ્રેક કરવા",
+      steps: [
+        "પરીક્ષા/સ્કોલરશિપનું નામ, Application ID અને છેલ્લી તારીખ લખી Save દબાવો.",
+        "Pending, Applied, Admit Card, કે Selected બદલવા સ્ટેટસ બટન દબાવો.",
+        "બધી વિગતો તમારા જ બ્રાઉઝરમાં સુરક્ષિત સેવ રહે છે.",
+      ],
+      faqs: [
+        {
+          question: "શું મારો Application ID કોઈ સર્વર પર જાય છે?",
+          answer:
+            "ના, બધો ડેટા તમારા બ્રાઉઝરના localStorage માં સેવ રહે છે.",
+        },
+        {
+          question: "શું Digital Gujarat કે NSP સ્કોલરશિપ માટે વાપરી શકાય?",
+          answer:
+            "હા, બધી સરકારી પરીક્ષાઓ, સ્કોલરશિપ અને પ્લેસમેન્ટ માટે ઉત્તમ છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "परीक्षा, स्कॉलरशिप और इंटर्नशिप आवेदन कैसे ट्रैक करें",
+      steps: [
+        "परीक्षा/स्कॉलरशिप का नाम, Application ID और अंतिम तिथि दर्ज कर Save करें।",
+        "Pending, Applied, Admit Card या Selected अपडेट करने के लिए स्टेटस बटन दबाएं।",
+        "सारी जानकारी आपके ब्राउज़र में लोकली सेव रहती है।",
+      ],
+      faqs: [
+        {
+          question: "क्या मेरी Application ID किसी सर्वर पर जाती है?",
+          answer:
+            "नहीं, सब कुछ आपके ब्राउज़र के localStorage में सुरक्षित रहता है।",
+        },
+        {
+          question: "क्या इसे सरकारी परीक्षा और स्कॉलरशिप के लिए उपयोग कर सकते हैं?",
+          answer:
+            "हाँ, यह सभी परीक्षाओं, स्कॉलरशिप और इंटर्नशिप ट्रैक करने के लिए बनाया गया है।",
+        },
+      ],
+    },
+  },
+  "date-difference": {
+    en: {
+      title: "How to Calculate Days Between Two Dates",
+      steps: [
+        "Pick the Start Date (e.g. today or your first exam date).",
+        "Pick the End Date (e.g. target exam date or internship end date).",
+        "Instantly see Total Days, Hours, Weeks, and Years/Months/Days.",
+      ],
+      faqs: [
+        {
+          question: "Does it handle leap years automatically?",
+          answer:
+            "Yes, it uses exact calendar dates so leap years and 30/31-day months are calculated accurately.",
+        },
+        {
+          question: "What if I want to check my exact age for a sarkari exam?",
+          answer:
+            "Use our dedicated Exam Age Calculator for exact cut-off age verification.",
+        },
+      ],
+    },
+    gu: {
+      title: "બે તારીખ વચ્ચેના દિવસો કેવી રીતે ગણવા",
+      steps: [
+        "Start Date (શરૂઆતની તારીખ) પસંદ કરો.",
+        "End Date (અંતિમ તારીખ) પસંદ કરો.",
+        "તરત જ કુલ દિવસો, અઠવાડિયા, મહિના અને વર્ષ જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "શું આ લિપ વર્ષ (Leap Year) આપમેળે ગણે છે?",
+          answer:
+            "હા, કેલેન્ડર મુજબ લિપ વર્ષ અને 30/31 દિવસ બિલકુલ ચોક્કસ ગણાય છે.",
+        },
+        {
+          question: "સરકારી પરીક્ષા માટે ઉંમર ગણવી હોય તો?",
+          answer:
+            "તેના માટે અમારું Exam Age Calculator ટૂલ વાપરો.",
+        },
+      ],
+    },
+    hi: {
+      title: "दो तारीखों के बीच के दिन कैसे गिनें",
+      steps: [
+        "Start Date (प्रारंभ तिथि) चुनें।",
+        "End Date (अंतिम तिथि) चुनें।",
+        "तुरंत कुल दिन, घंटे, सप्ताह और वर्ष/महीने/दिन देखें।",
+      ],
+      faqs: [
+        {
+          question: "क्या यह लीप ईयर (Leap Year) अपने आप गिनता है?",
+          answer:
+            "हाँ, यह कैलेंडर के अनुसार लीप ईयर और 30/31 दिन सटीक गिनता है।",
+        },
+        {
+          question: "सरकारी परीक्षा के लिए उम्र निकालनी हो तो?",
+          answer:
+            "इसके लिए हमारा Exam Age Calculator टूल उपयोग करें।",
+        },
+      ],
+    },
+  },
+  "sip-calculator": {
+    en: {
+      title: "How to Use the Student SIP & Savings Calculator",
+      steps: [
+        "Enter how much you can save every month (₹500, ₹1,000, ₹2,000, or custom).",
+        "Set expected annual return % and number of years.",
+        "Instantly compare your Total Invested amount vs Estimated Compounded Value.",
+      ],
+      faqs: [
+        {
+          question: "Why start a small SIP during college?",
+          answer:
+            "Starting early gives your money more years to compound, even with small amounts like ₹500 or ₹1,000 per month.",
+        },
+        {
+          question: "Is this an exact financial guarantee?",
+          answer:
+            "No, it is an educational projection tool using standard monthly compounding.",
+        },
+      ],
+    },
+    gu: {
+      title: "સ્ટુડન્ટ SIP અને બચત કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "તમે મહિને કેટલા રૂપિયા બચાવી શકો છો તે નાખો (₹500, ₹1000, ₹2000).",
+        "અંદાજિત વાર્ષિક વળતર (%) અને વર્ષ પસંદ કરો.",
+        "કુલ રોકાણ સામે કુલ અંદાજિત રકમ જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "કોલેજ સમયથી નાની SIP શરૂ કરવાનો શું ફાયદો?",
+          answer:
+            "વહેલી શરૂઆત કરવાથી કમ્પાઉન્ડિંગનો વધુ સમય મળે છે.",
+        },
+        {
+          question: "શું આ ચોક્કસ ગેરંટી રકમ છે?",
+          answer:
+            "ના, આ માત્ર અંદાજિત કમ્પાઉન્ડિંગ ગણતરી દર્શાવે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "स्टूडेंट SIP और बचत कैलकुलेटर का उपयोग कैसे करें",
+      steps: [
+        "अपनी मासिक बचत राशि दर्ज करें (₹500, ₹1000, ₹2000)।",
+        "अनुमानित वार्षिक रिटर्न (%) और वर्ष डालें।",
+        "कुल निवेश और अनुमानित कंपाउंडिंग वैल्यू की तुलना करें।",
+      ],
+      faqs: [
+        {
+          question: "कॉलेज के समय से छोटी SIP शुरू करने का क्या फायदा है?",
+          answer:
+            "जल्दी शुरुआत करने से आपके पैसे को कंपाउंड होने के लिए अधिक समय मिलता है।",
+        },
+        {
+          question: "क्या यह कोई पक्की गारंटी है?",
+          answer:
+            "नहीं, यह मानक मासिक कंपाउंडिंग पर आधारित एक शैक्षिक कैलकुलेटर है।",
+        },
+      ],
+    },
+  },
 };

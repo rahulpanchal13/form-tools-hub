@@ -389,6 +389,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Track seconds per question & average solving speed",
         desc: "Measure per-question solving speed and average time with a clean Lap Stopwatch.",
       },
+      "best-of-five": {
+        title: "Best of 5 & PCM/PCB Calc",
+        hint: "Calculate 10th/12th Best of 5 %, Overall % & PCM/PCB %",
+        desc: "Calculate Overall %, Best of 5 Subjects %, and Core PCM/PCB % from 10th or 12th Board marks.",
+      },
+      "application-tracker": {
+        title: "Form & Scholarship Tracker",
+        hint: "Save Exam, Scholarship & Internship Application IDs",
+        desc: "Track your Exam Forms, Scholarship IDs, and Internship deadlines locally in your browser.",
+      },
+      "date-difference": {
+        title: "Days Between Two Dates",
+        hint: "Count exact days, weeks & months between two dates",
+        desc: "Find exact Days, Weeks, Months, and Years between any two dates for exam prep or internships.",
+      },
+      "sip-calculator": {
+        title: "Student SIP & Savings Calc",
+        hint: "See how monthly pocket-money savings grow over time",
+        desc: "Calculate how monthly student savings grow over time with compound returns.",
+      },
     },
   },
   gu: {
@@ -727,6 +747,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "દરેક પ્રશ્નમાં કેટલી સેકન્ડ લાગી અને એવરેજ સ્પીડ તપાસો",
         desc: "ગણિત, રિઝનિંગ કે કોડિંગ પ્રશ્નો સોલ્વ કરવાની ઝડપ લેપ સ્ટોપવોચથી માપો.",
       },
+      "best-of-five": {
+        title: "બેસ્ટ ઓફ 5 અને PCM/PCB કેલ્ક્યુલેટર",
+        hint: "ધો. 10 / 12 બોર્ડના Best of 5 અને PCM/PCB % તરત ગણો",
+        desc: "ધોરણ 10 કે 12 બોર્ડના માર્ક્સ પરથી Overall %, Best of 5 %, અને Core PCM/PCB % ગણો.",
+      },
+      "application-tracker": {
+        title: "ફોર્મ અને સ્કોલરશિપ ટ્રેકર",
+        hint: "પરીક્ષા, સ્કોલરશિપ અને ઇન્ટર્નશિપ Application ID સેવ રાખો",
+        desc: "તમારા પરીક્ષા ફોર્મ, સ્કોલરશિપ ID અને છેલ્લી તારીખ બ્રાઉઝરમાં લોકલી સેવ રાખો.",
+      },
+      "date-difference": {
+        title: "બે તારીખ વચ્ચેના દિવસોનું કેલ્ક્યુલેટર",
+        hint: "2 પરીક્ષા વચ્ચે કેટલા દિવસનો ગેપ છે તે ગણો",
+        desc: "કોઈ પણ બે તારીખ વચ્ચેના ચોક્કસ દિવસો, અઠવાડિયા, મહિના અને વર્ષ ગણો.",
+      },
+      "sip-calculator": {
+        title: "સ્ટુડન્ટ SIP અને બચત કેલ્ક્યુલેટર",
+        hint: "પોકેટ મનીમાંથી મહિને ₹500–₹2000 બચતનું વળતર ગણો",
+        desc: "મહિનાની નાની બચત કે સ્ટાઇપેન્ડ કમ્પાઉન્ડિંગથી કેટલી વધશે તે ગણો.",
+      },
     },
   },
   hi: {
@@ -1064,6 +1104,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "मॉक टेस्ट लैप स्टॉपवॉच",
         hint: "हर प्रश्न में लगे सेकंड और औसत स्पीड मापें",
         desc: "गणित, रीजनिंग या कोडिंग प्रश्नों को हल करने की रफ्तार लैप स्टॉपवॉच से मापें।",
+      },
+      "best-of-five": {
+        title: "बेस्ट ऑफ 5 और PCM/PCB कैलकुलेटर",
+        hint: "10वीं / 12वीं बोर्ड के Best of 5 और PCM/PCB % गिनें",
+        desc: "10वीं या 12वीं बोर्ड के अंकों से Overall %, Best of 5 %, और Core PCM/PCB % निकालें।",
+      },
+      "application-tracker": {
+        title: "फॉर्म और स्कॉलरशिप ट्रैकर",
+        hint: "परीक्षा, स्कॉलरशिप और इंटर्नशिप Application ID सेव रखें",
+        desc: "अपने परीक्षा फॉर्म, स्कॉलरशिप ID और अंतिम तिथि ब्राउज़र में लोकली सेव रखें।",
+      },
+      "date-difference": {
+        title: "दो तारीखों के बीच के दिन कैलकुलेटर",
+        hint: "2 परीक्षाओं के बीच कितने दिन का गैप है, तुरंत गिनें",
+        desc: "किन्हीं दो तारीखों के बीच के सटीक दिन, सप्ताह, महीने और वर्ष निकालें।",
+      },
+      "sip-calculator": {
+        title: "स्टूडेंट SIP और बचत कैलकुलेटर",
+        hint: "पॉकेट मनी से मासिक ₹500–₹2000 बचत की ग्रोथ गिनें",
+        desc: "मासिक छात्र बचत या स्टाइपेंड कंपाउंडिंग के साथ कितना बढ़ेगा, यह देखें।",
       },
     },
   },

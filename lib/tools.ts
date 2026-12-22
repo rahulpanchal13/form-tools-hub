@@ -529,4 +529,44 @@ export const TOOLS: ToolMeta[] = [
     badge: "Speed",
     category: "Calculators",
   },
+  {
+    id: "best-of-five",
+    href: "/tools/best-of-five",
+    title: "Best of 5 & PCM/PCB Calc",
+    gujaratiHint: "10th / 12th Board na Best of 5 & PCM/PCB % instant gano",
+    description:
+      "Calculate Overall %, Best of 5 Subjects %, and Core PCM/PCB % from 10th or 12th Board marks.",
+    badge: "Board",
+    category: "Calculators",
+  },
+  {
+    id: "application-tracker",
+    href: "/tools/application-tracker",
+    title: "Form & Scholarship Tracker",
+    gujaratiHint: "Exam, Scholarship & Internship Application ID & Date save rakho",
+    description:
+      "Track your Exam Forms, Scholarship IDs, and Internship deadlines locally in your browser.",
+    badge: "Tracker",
+    category: "PDF & Docs",
+  },
+  {
+    id: "date-difference",
+    href: "/tools/date-difference",
+    title: "Days Between Two Dates",
+    gujaratiHint: "2 exam dates vacche ketla divas no gap che te gano",
+    description:
+      "Find exact Days, Weeks, Months, and Years between any two dates for exam prep or internships.",
+    badge: "Dates",
+    category: "Calculators",
+  },
+  {
+    id: "sip-calculator",
+    href: "/tools/sip-calculator",
+    title: "Student SIP & Savings Calc",
+    gujaratiHint: "Pocket money ya stipend mathi monthly ₹500–₹2000 saving gano",
+    description:
+      "Calculate how monthly student savings grow over time with compound returns.",
+    badge: "Savings",
+    category: "Calculators",
+  },
 ];
