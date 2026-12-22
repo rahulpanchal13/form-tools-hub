@@ -209,4 +209,14 @@ export const TOOLS: ToolMeta[] = [
     badge: "Essential",
     category: "Image & Photo",
   },
+  {
+    id: "digital-signature",
+    href: "/tools/digital-signature",
+    title: "Digital Signature Maker",
+    gujaratiHint: "Screen par sign draw kari PNG ke 15KB JPG download karo",
+    description:
+      "Draw your digital signature using finger or mouse and download as Transparent PNG or 15KB/20KB White-BG JPG.",
+    badge: "New",
+    category: "Image & Photo",
+  },
 ];

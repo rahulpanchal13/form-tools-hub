@@ -229,6 +229,11 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Convert PNG / WebP images to JPG in 1 click",
         desc: "Convert PNG, WebP, or JPG images into exact JPG, PNG, or WebP format locally in your browser.",
       },
+      "digital-signature": {
+        title: "Digital Signature Maker",
+        hint: "Draw signature on screen & save PNG or 15KB JPG",
+        desc: "Draw your digital signature with finger or mouse and download as Transparent PNG or White-BG JPG.",
+      },
     },
   },
   gu: {
@@ -407,6 +412,11 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "PNG / WebP ફોટાને 1 ક્લિકમાં JPG માં બદલો",
         desc: "કોઈપણ PNG, WebP કે JPG ફોટાને તમારા જ બ્રાઉઝરમાં JPG, PNG કે WebP માં કન્વર્ટ કરો.",
       },
+      "digital-signature": {
+        title: "ડિજિટલ સિગ્નેચર મેકર (Draw Sign)",
+        hint: "સ્ક્રીન પર સહી દોરીને PNG કે 15KB JPG ડાઉનલોડ કરો",
+        desc: "આંગળી કે માઉસથી ડિજિટલ સહી બનાવો અને ટ્રાન્સપરન્ટ PNG અથવા સફેદ BG JPG માં સેવ કરો.",
+      },
     },
   },
   hi: {
@@ -584,6 +594,11 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "इमेज फॉर्मेट कन्वर्टर (JPG / PNG / WebP)",
         hint: "PNG / WebP फोटो को 1 क्लिक में JPG में बदलें",
         desc: "किसी भी PNG, WebP या JPG इमेज को अपने ही ब्राउज़र में JPG, PNG या WebP में बदलें।",
+      },
+      "digital-signature": {
+        title: "डिजिटल सिग्नेचर मेकर (Draw Sign)",
+        hint: "स्क्रीन पर हस्ताक्षर बनाकर PNG या 15KB JPG डाउनलोड करें",
+        desc: "उंगली या माउस से डिजिटल हस्ताक्षर बनाएं और Transparent PNG या सफेद BG JPG में सेव करें।",
       },
     },
   },

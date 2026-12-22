@@ -1295,4 +1295,69 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "digital-signature": {
+    en: {
+      title: "How to Create a Digital Signature Online",
+      steps: [
+        "Draw your signature inside the white pad using your finger (mobile) or mouse.",
+        "Pick Black or Blue ink and adjust pen thickness if needed.",
+        "Click 'Create JPG' for OJAS/SSC/UPSC forms (compressed under 15KB/20KB), or 'Transparent PNG' for signing documents.",
+        "Click Download to save your signature immediately.",
+      ],
+      faqs: [
+        {
+          question: "Is my digital signature stored anywhere?",
+          answer:
+            "No. Your signature is drawn locally on your device's HTML5 Canvas and never leaves your browser.",
+        },
+        {
+          question: "Which format should I download for exam forms?",
+          answer:
+            "For OJAS, GPSC, SSC, and UPSC forms, download the White-Background JPG (15KB or 20KB). For PDFs, use Transparent PNG.",
+        },
+      ],
+    },
+    gu: {
+      title: "ઓનલાઇન ડિજિટલ સહી (Digital Signature) કેવી રીતે બનાવવી",
+      steps: [
+        "સફેદ પેડ પર તમારી આંગળી (મોબાઇલ) કે માઉસથી સહી દોરો.",
+        "કાળી કે બ્લુ પેન અને પેનની જાડાઈ પસંદ કરો.",
+        "OJAS/SSC ફોર્મ માટે 'Create JPG' (15KB/20KB) અથવા ડોક્યુમેન્ટ માટે 'Transparent PNG' પર ક્લિક કરો.",
+        "તૈયાર સહી તરત જ ડાઉનલોડ કરો.",
+      ],
+      faqs: [
+        {
+          question: "શું મારી ડિજિટલ સહી ક્યાંય સેવ થાય છે?",
+          answer:
+            "ના. તમારી સહી તમારા ડિવાઇસના બ્રાઉઝરમાં જ બને છે અને ક્યાંય અપલોડ થતી નથી.",
+        },
+        {
+          question: "પરીક્ષાના ફોર્મ માટે કયું ફોર્મેટ ડાઉનલોડ કરવું?",
+          answer:
+            "OJAS, GPSC, SSC અને UPSC માટે White-Background JPG (15KB કે 20KB) વાપરો. PDF પર લગાવવા માટે Transparent PNG વાપરો.",
+        },
+      ],
+    },
+    hi: {
+      title: "ऑनलाइन डिजिटल हस्ताक्षर (Digital Signature) कैसे बनाएं",
+      steps: [
+        "सफेद पैड पर अपनी उंगली (मोबाइल) या माउस से हस्ताक्षर बनाएं।",
+        "काली या नीली स्याही और पेन की मोटाई चुनें।",
+        "OJAS/SSC फॉर्म के लिए 'Create JPG' (15KB/20KB) या दस्तावेजों के लिए 'Transparent PNG' पर क्लिक करें।",
+        "तैयार हस्ताक्षर तुरंत डाउनलोड करें।",
+      ],
+      faqs: [
+        {
+          question: "क्या मेरा डिजिटल हस्ताक्षर कहीं सेव होता है?",
+          answer:
+            "नहीं। आपका हस्ताक्षर आपके डिवाइस के ब्राउज़र में ही बनता है और कहीं अपलोड नहीं होता।",
+        },
+        {
+          question: "परीक्षा फॉर्म के लिए कौन सा फॉर्मेट डाउनलोड करें?",
+          answer:
+            "OJAS, GPSC, SSC और UPSC के लिए White-Background JPG (15KB या 20KB) चुनें। PDF के लिए Transparent PNG उपयोग करें।",
+        },
+      ],
+    },
+  },
 };
