@@ -219,4 +219,14 @@ export const TOOLS: ToolMeta[] = [
     badge: "New",
     category: "Image & Photo",
   },
+  {
+    id: "pdf-signer",
+    href: "/tools/pdf-signer",
+    title: "PDF Signer (Sign PDF)",
+    gujaratiHint: "Print kadhya vagar PDF par digital signature lagavo",
+    description:
+      "Place your digital signature onto any page of a PDF document locally in your browser without printing.",
+    badge: "Pro",
+    category: "PDF & Docs",
+  },
 ];

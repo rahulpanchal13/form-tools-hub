@@ -1360,4 +1360,69 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "pdf-signer": {
+    en: {
+      title: "How to Sign a PDF Document Online Without Printing",
+      steps: [
+        "Upload your PDF document and your signature image (PNG or JPG).",
+        "Select the page number and click anywhere on the PDF preview to place your signature.",
+        "Adjust the Signature Width slider if needed.",
+        "Click 'Sign & Create PDF' and download your signed PDF immediately.",
+      ],
+      faqs: [
+        {
+          question: "Where can I create a transparent signature image first?",
+          answer:
+            "Use our Digital Signature Maker tool to draw your signature and download it as a Transparent PNG.",
+        },
+        {
+          question: "Are my PDF and signature uploaded to any server?",
+          answer:
+            "No. Signing happens 100% inside your own browser using pdf-lib.",
+        },
+      ],
+    },
+    gu: {
+      title: "પ્રિન્ટ કાઢ્યા વગર ઓનલાઇન PDF પર સહી કેવી રીતે કરવી",
+      steps: [
+        "તમારી PDF ફાઇલ અને સહીનો ફોટો (PNG કે JPG) અપલોડ કરો.",
+        "પેજ નંબર પસંદ કરો અને PDF પ્રિવ્યુ પર જ્યાં સહી મૂકવી હોય ત્યાં ક્લિક કરો.",
+        "જરૂર મુજબ Signature Width સ્લાઇડર સેટ કરો.",
+        "'Sign & Create PDF' દબાવીને તરત જ Signed PDF ડાઉનલોડ કરો.",
+      ],
+      faqs: [
+        {
+          question: "ટ્રાન્સપરન્ટ સહીની ઇમેજ પહેલા ક્યાંથી બનાવવી?",
+          answer:
+            "અમારા Digital Signature Maker ટૂલથી સહી દોરીને Transparent PNG ડાઉનલોડ કરી શકો છો.",
+        },
+        {
+          question: "શું મારી PDF અને સહી સર્વર પર અપલોડ થાય છે?",
+          answer:
+            "ના. PDF સાઇન કરવાનું કામ 100% તમારા બ્રાઉઝરમાં જ થાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "बिना प्रिंट निकाले ऑनलाइन PDF पर हस्ताक्षर कैसे करें",
+      steps: [
+        "अपना PDF दस्तावेज़ और हस्ताक्षर इमेज (PNG या JPG) अपलोड करें।",
+        "पेज नंबर चुनें और PDF प्रीव्यू पर जहां साइन लगाना है वहां क्लिक करें।",
+        "जरूरत के अनुसार Signature Width स्लाइडर सेट करें।",
+        "'Sign & Create PDF' पर क्लिक करें और तुरंत Signed PDF डाउनलोड करें।",
+      ],
+      faqs: [
+        {
+          question: "पहले पारदर्शी हस्ताक्षर इमेज कहां से बनाएं?",
+          answer:
+            "हमारे Digital Signature Maker टूल से हस्ताक्षर बनाकर Transparent PNG डाउनलोड करें।",
+        },
+        {
+          question: "क्या मेरी PDF और हस्ताक्षर सर्वर पर अपलोड होते हैं?",
+          answer:
+            "नहीं। PDF साइन करने का पूरा काम आपके ही ब्राउज़र में होता है।",
+        },
+      ],
+    },
+  },
 };

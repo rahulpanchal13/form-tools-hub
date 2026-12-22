@@ -234,6 +234,11 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Draw signature on screen & save PNG or 15KB JPG",
         desc: "Draw your digital signature with finger or mouse and download as Transparent PNG or White-BG JPG.",
       },
+      "pdf-signer": {
+        title: "PDF Signer (Sign PDF)",
+        hint: "Place digital signature on any PDF page without printing",
+        desc: "Add your signature image onto any PDF page locally in your browser and download the signed PDF.",
+      },
     },
   },
   gu: {
@@ -417,6 +422,11 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "સ્ક્રીન પર સહી દોરીને PNG કે 15KB JPG ડાઉનલોડ કરો",
         desc: "આંગળી કે માઉસથી ડિજિટલ સહી બનાવો અને ટ્રાન્સપરન્ટ PNG અથવા સફેદ BG JPG માં સેવ કરો.",
       },
+      "pdf-signer": {
+        title: "PDF સાઇનર (PDF પર સહી કરો)",
+        hint: "પ્રિન્ટ કાઢ્યા વગર કોઈપણ PDF પર સહી લગાવો",
+        desc: "તમારા બ્રાઉઝરમાં જ કોઈપણ PDF પેજ પર ડિજિટલ સહી લગાવીને Signed PDF ડાઉનલોડ કરો.",
+      },
     },
   },
   hi: {
@@ -599,6 +609,11 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "डिजिटल सिग्नेचर मेकर (Draw Sign)",
         hint: "स्क्रीन पर हस्ताक्षर बनाकर PNG या 15KB JPG डाउनलोड करें",
         desc: "उंगली या माउस से डिजिटल हस्ताक्षर बनाएं और Transparent PNG या सफेद BG JPG में सेव करें।",
+      },
+      "pdf-signer": {
+        title: "PDF साइनर (PDF पर हस्ताक्षर करें)",
+        hint: "बिना प्रिंट निकाले किसी भी PDF पर हस्ताक्षर लगाएं",
+        desc: "अपने ब्राउज़र में किसी भी PDF पेज पर डिजिटल हस्ताक्षर लगाकर Signed PDF डाउनलोड करें।",
       },
     },
   },
