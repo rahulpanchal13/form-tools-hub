@@ -469,6 +469,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Convert 1–3999 numbers ↔ Roman Numerals live",
         desc: "Convert whole numbers (1–3999) to Roman Numerals and back to numbers live.",
       },
+      "truth-table": {
+        title: "Boolean Truth Table Gen",
+        hint: "Generate AND, OR, XOR & NOT truth tables for 2–3 vars",
+        desc: "Generate 2-variable and 3-variable Boolean truth tables instantly in your browser.",
+      },
+      "ascii-converter": {
+        title: "Text ↔ ASCII & Binary",
+        hint: "Convert plain text to ASCII Decimal, Hex & 8-bit Binary",
+        desc: "Encode any text string into ASCII Decimal, Hex, and 8-bit Binary bytes locally.",
+      },
+      "chemistry-calculator": {
+        title: "Chemistry Molarity & pH",
+        hint: "Solve Molarity, Dilution (M₁V₁=M₂V₂) & pH / pOH",
+        desc: "Calculate Molarity, Solution Dilution (M1V1 = M2V2), and pH/pOH for Science labs.",
+      },
+      "readability-checker": {
+        title: "Essay Readability Checker",
+        hint: "Check Flesch readability score & repeated words",
+        desc: "Check Flesch Reading Ease score, average sentence length, and repeated words locally.",
+      },
     },
   },
   gu: {
@@ -887,6 +907,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "1 થી 3999 સંખ્યા અને રોમન અંકો (2026 ↔ MMXXVI) બદલો",
         desc: "કોઈ પણ પૂર્ણ સંખ્યા (1–3999) ને રોમન અંકોમાં અને પાછા સંખ્યામાં ફેરવો.",
       },
+      "truth-table": {
+        title: "બુલિયન ટ્રુથ ટેબલ જનરેટર",
+        hint: "CS/IT માટે AND, OR, XOR, NOT ટ્રુથ ટેબલ બનાવો",
+        desc: "2-વેરિએબલ અને 3-વેરિએબલ બુલિયન એક્સપ્રેશન માટે ટ્રુથ ટેબલ તરત બનાવો.",
+      },
+      "ascii-converter": {
+        title: "ટેક્સ્ટ ↔ ASCII અને બાઇનરી",
+        hint: "ટેક્સ્ટને ASCII Decimal, Hex અને 8-bit Binary માં બદલો",
+        desc: "CS અને નેટવર્કિંગ લેબ માટે ટેક્સ્ટને ASCII અને બાઇનરીમાં કન્વર્ટ કરો.",
+      },
+      "chemistry-calculator": {
+        title: "કેમિસ્ટ્રી મોલેરિટી અને pH",
+        hint: "લેબ માટે Molarity, Dilution (M₁V₁=M₂V₂) અને pH ગણો",
+        desc: "11–12 સાયન્સ અને B.Sc કેમિસ્ટ્રી લેબ માટે Molarity, Dilution અને pH ગણો.",
+      },
+      "readability-checker": {
+        title: "એસે રીડેબિલિટી ચેકર",
+        hint: "નિબંધ અને SOP માં Readability અને Repeated Words તપાસો",
+        desc: "તમારા નિબંધ કે અસાઇનમેન્ટનો Flesch Readability સ્કોર અને વારંવાર આવતા શબ્દો જુઓ.",
+      },
     },
   },
   hi: {
@@ -1304,6 +1344,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "रोमन अंक कन्वर्टर",
         hint: "1 से 3999 संख्या और रोमन अंक (2026 ↔ MMXXVI) बदलें",
         desc: "किसी भी पूर्ण संख्या (1–3999) को रोमन अंकों में और वापस संख्या में बदलें।",
+      },
+      "truth-table": {
+        title: "बूलियन ट्रुथ टेबल जनरेटर",
+        hint: "CS/IT के लिए AND, OR, XOR, NOT ट्रुथ टेबल बनाएं",
+        desc: "2-चर और 3-चर बूलियन एक्सप्रेशन के लिए ट्रुथ टेबल तुरंत जनरेट करें।",
+      },
+      "ascii-converter": {
+        title: "टेक्स्ट ↔ ASCII और बाइनरी",
+        hint: "टेक्स्ट को ASCII Decimal, Hex और 8-bit Binary में बदलें",
+        desc: "CS और नेटवर्किंग लैब के लिए किसी भी टेक्स्ट को ASCII और बाइनरी में बदलें।",
+      },
+      "chemistry-calculator": {
+        title: "केमिस्ट्री मोलैरिटी और pH",
+        hint: "लैब के लिए Molarity, Dilution (M₁V₁=M₂V₂) और pH गिनें",
+        desc: "11–12 विज्ञान और B.Sc केमिस्ट्री लैब के लिए मोलैरिटी, डाइल्यूशन और pH निकालें।",
+      },
+      "readability-checker": {
+        title: "निबंध रीडेबिलिटी चेकर",
+        hint: "निबंध और SOP में Readability स्कोर व Repeated Words जांचें",
+        desc: "अपने निबंध या असाइनमेंट का Flesch Readability स्कोर और दोहराए गए शब्द देखें।",
       },
     },
   },

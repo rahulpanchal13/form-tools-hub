@@ -689,4 +689,44 @@ export const TOOLS: ToolMeta[] = [
     badge: "Maths",
     category: "Calculators",
   },
+  {
+    id: "truth-table",
+    href: "/tools/truth-table",
+    title: "Boolean Truth Table Gen",
+    gujaratiHint: "CS/IT & Digital Logic mate AND, OR, XOR, NOT truth table",
+    description:
+      "Generate 2-variable and 3-variable Boolean truth tables instantly in your browser.",
+    badge: "CS / IT",
+    category: "Calculators",
+  },
+  {
+    id: "ascii-converter",
+    href: "/tools/ascii-converter",
+    title: "Text ↔ ASCII & Binary",
+    gujaratiHint: "Text ne ASCII Decimal, Hex & 8-bit Binary ma convert karo",
+    description:
+      "Encode any text string into ASCII Decimal, Hex, and 8-bit Binary bytes locally.",
+    badge: "CS / IT",
+    category: "Calculators",
+  },
+  {
+    id: "chemistry-calculator",
+    href: "/tools/chemistry-calculator",
+    title: "Chemistry Molarity & pH",
+    gujaratiHint: "Chemistry lab mate Molarity, Dilution (M₁V₁=M₂V₂) & pH gano",
+    description:
+      "Calculate Molarity, Solution Dilution (M1V1 = M2V2), and pH/pOH for Science labs.",
+    badge: "Chemistry",
+    category: "Calculators",
+  },
+  {
+    id: "readability-checker",
+    href: "/tools/readability-checker",
+    title: "Essay Readability Checker",
+    gujaratiHint: "Essay & SOP ma Readability Score & Repeated Words check karo",
+    description:
+      "Check Flesch Reading Ease score, average sentence length, and repeated words locally.",
+    badge: "Writing",
+    category: "PDF & Docs",
+  },
 ];

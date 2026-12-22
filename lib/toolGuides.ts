@@ -4274,4 +4274,245 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "truth-table": {
+    en: {
+      title: "How to Generate a Boolean Truth Table",
+      steps: [
+        "Enter a Boolean expression using variables A, B, C and operators AND, OR, XOR, NOT (or &, |, ^, !).",
+        "Use parentheses ( ) for grouping sub-expressions.",
+        "View the complete 0/1 Truth Table immediately.",
+      ],
+      faqs: [
+        {
+          question: "Which operator symbols are supported?",
+          answer:
+            "You can type words (AND, OR, XOR, NOT) or symbols (&, |, ^, !, +, *).",
+        },
+        {
+          question: "How many variables are supported?",
+          answer:
+            "It supports up to 3 variables (A, B, C) with all 8 combinations.",
+        },
+      ],
+    },
+    gu: {
+      title: "બુલિયન ટ્રુથ ટેબલ કેવી રીતે બનાવવું",
+      steps: [
+        "A, B, C અને AND, OR, XOR, NOT વાપરીને બુલિયન એક્સપ્રેશન લખો.",
+        "જરૂર મુજબ કૌંસ ( ) નો ઉપયોગ કરો.",
+        "તરત જ સંપૂર્ણ 0/1 ટ્રુથ ટેબલ જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "કયા ઓપરેટર ચિહ્નો ચાલે છે?",
+          answer:
+            "AND, OR, XOR, NOT શબ્દો અથવા &, |, ^, !, +, * ચિહ્નો વાપરી શકાય.",
+        },
+        {
+          question: "કેટલા વેરિએબલ સપોર્ટ થાય છે?",
+          answer:
+            "3 વેરિએબલ (A, B, C) સુધી બધા 8 કોમ્બિનેશન બતાવે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "बूलियन ट्रुथ टेबल कैसे जनरेट करें",
+      steps: [
+        "A, B, C और AND, OR, XOR, NOT का उपयोग करके बूलियन एक्सप्रेशन लिखें।",
+        "ग्रुपिंग के लिए कोष्ठक ( ) लगाएं।",
+        "तुरंत पूरा 0/1 ट्रुथ टेबल देखें।",
+      ],
+      faqs: [
+        {
+          question: "कौन से ऑपरेटर सिंबल सपोर्टेड हैं?",
+          answer:
+            "आप AND, OR, XOR, NOT शब्द या &, |, ^, !, +, * सिंबल लिख सकते हैं।",
+        },
+        {
+          question: "कितने वेरिएबल सपोर्टेड हैं?",
+          answer:
+            "यह 3 वेरिएबल (A, B, C) तक सभी 8 कॉम्बिनेशन दिखाता है।",
+        },
+      ],
+    },
+  },
+  "ascii-converter": {
+    en: {
+      title: "How to Convert Text to ASCII and Binary",
+      steps: [
+        "Type or paste your text into the Plain Text box.",
+        "Instantly view 8-bit Binary, ASCII Decimal, and Hexadecimal representations.",
+        "Click Copy next to any format to use in your assignment or lab report.",
+      ],
+      faqs: [
+        {
+          question: "What is the ASCII code for uppercase 'A' and lowercase 'a'?",
+          answer:
+            "Uppercase 'A' is 65 (01000001 in binary) and lowercase 'a' is 97 (01100001 in binary).",
+        },
+        {
+          question: "Are spaces and punctuation included?",
+          answer:
+            "Yes, every character including space (ASCII 32) is encoded.",
+        },
+      ],
+    },
+    gu: {
+      title: "ટેક્સ્ટને ASCII અને બાઇનરીમાં કેવી રીતે ફેરવવો",
+      steps: [
+        "Plain Text બોક્સમાં તમારો ટેક્સ્ટ લખો કે પેસ્ટ કરો.",
+        "તરત જ 8-bit Binary, ASCII Decimal, અને Hexadecimal જુઓ.",
+        "Copy બટન દબાવીને તમારા રિપોર્ટમાં વાપરો.",
+      ],
+      faqs: [
+        {
+          question: "'A' અને 'a' નો ASCII કોડ શું છે?",
+          answer:
+            "કેપિટલ 'A' નો 65 અને સ્મોલ 'a' નો 97 છે.",
+        },
+        {
+          question: "શું સ્પેસ પણ ગણાય છે?",
+          answer:
+            "હા, સ્પેસ (ASCII 32) સહિત દરેક અક્ષર કન્વર્ટ થાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "टेक्स्ट को ASCII और बाइनरी में कैसे बदलें",
+      steps: [
+        "Plain Text बॉक्स में अपना टेक्स्ट टाइप या पेस्ट करें।",
+        "तुरंत 8-bit Binary, ASCII Decimal और Hexadecimal देखें।",
+        "Copy बटन दबाकर अपने असाइनमेंट में पेस्ट करें।",
+      ],
+      faqs: [
+        {
+          question: "'A' और 'a' का ASCII कोड क्या है?",
+          answer:
+            "कैपिटल 'A' का 65 और स्मॉल 'a' का 97 होता है।",
+        },
+        {
+          question: "क्या स्पेस और चिह्न भी शामिल हैं?",
+          answer:
+            "हाँ, स्पेस (ASCII 32) सहित हर कैरेक्टर एनकोड होता है।",
+        },
+      ],
+    },
+  },
+  "chemistry-calculator": {
+    en: {
+      title: "How to Use the Chemistry Lab Calculator",
+      steps: [
+        "Choose Molarity (M), Dilution (M₁V₁ = M₂V₂), or pH & pOH.",
+        "Enter solute mass, molar mass, and volume in mL.",
+        "Get exact moles, molarity, stock volume needed, or [H⁺] concentration instantly.",
+      ],
+      faqs: [
+        {
+          question: "What is the dilution formula M₁V₁ = M₂V₂?",
+          answer:
+            "It calculates the exact volume V₁ of stock solution (M₁) required to prepare V₂ volume of a diluted solution (M₂).",
+        },
+        {
+          question: "How is [H⁺] calculated from pH?",
+          answer: "[H⁺] = 10^(-pH) in mol/L (M).",
+        },
+      ],
+    },
+    gu: {
+      title: "કેમિસ્ટ્રી લેબ કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "Molarity (M), Dilution (M₁V₁ = M₂V₂), કે pH & pOH પસંદ કરો.",
+        "દ્રાવ્યનું વજન, મોલર માસ અને કદ (mL) નાખો.",
+        "તરત જ Molarity, જરૂરી સ્ટોક વોલ્યુમ અને [H⁺] જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "M₁V₁ = M₂V₂ શું છે?",
+          answer:
+            "સ્ટોક સોલ્યુશનમાંથી પાતળું દ્રાવણ બનાવવા માટે જરૂરી વોલ્યુમ V₁ શોધવાનું સૂત્ર છે.",
+        },
+        {
+          question: "pH પરથી [H⁺] કેવી રીતે ગણાય?",
+          answer: "[H⁺] = 10^(-pH) mol/L.",
+        },
+      ],
+    },
+    hi: {
+      title: "केमिस्ट्री लैब कैलकुलेटर का उपयोग कैसे करें",
+      steps: [
+        "Molarity (M), Dilution (M₁V₁ = M₂V₂), या pH & pOH चुनें।",
+        "विलयन का द्रव्यमान, मोलर मास और आयतन (mL) दर्ज करें।",
+        "तुरंत मोलैरिटी, आवश्यक वॉल्यूम और [H⁺] सांद्रता देखें।",
+      ],
+      faqs: [
+        {
+          question: "डाइल्यूशन सूत्र M₁V₁ = M₂V₂ क्या है?",
+          answer:
+            "यह स्टॉक विलयन से तनु विलयन बनाने के लिए आवश्यक आयतन V₁ निकालता है।",
+        },
+        {
+          question: "pH से [H⁺] कैसे निकलता है?",
+          answer: "[H⁺] = 10^(-pH) mol/L।",
+        },
+      ],
+    },
+  },
+  "readability-checker": {
+    en: {
+      title: "How to Improve Essay Readability & Avoid Repetition",
+      steps: [
+        "Paste your essay, Statement of Purpose (SOP), or assignment text.",
+        "Check your Flesch Reading Ease score (50–75 is ideal for clear college essays).",
+        "Review the Most Repeated Words list to replace overused words.",
+      ],
+      faqs: [
+        {
+          question: "What is a good Flesch Reading Ease score?",
+          answer:
+            "A score between 60 and 75 means your writing is clear, engaging, and easy to read.",
+        },
+        {
+          question: "Is my essay stored anywhere?",
+          answer:
+            "No, all analysis runs locally inside your browser.",
+        },
+      ],
+    },
+    gu: {
+      title: "નિબંધની રીડેબિલિટી અને રિપીટેડ શબ્દો કેવી રીતે તપાસવા",
+      steps: [
+        "તમારો નિબંધ, SOP કે અસાઇનમેન્ટ ટેક્સ્ટ પેસ્ટ કરો.",
+        "Flesch Readability સ્કોર જુઓ (50–75 સ્પષ્ટ લખાણ માટે ઉત્તમ છે).",
+        "વારંવાર વપરાયેલા શબ્દોની યાદી જોઈને લખાણ સુધારો.",
+      ],
+      faqs: [
+        {
+          question: "સારો Flesch Readability સ્કોર કેટલો ગણાય?",
+          answer: "60 થી 75 વચ્ચેનો સ્કોર વાંચવામાં સરળ અને સ્પષ્ટ ગણાય છે.",
+        },
+        {
+          question: "શું મારો નિબંધ ક્યાંય સેવ થાય છે?",
+          answer: "ના, બધું ચેકિંગ તમારા બ્રાઉઝરમાં જ થાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "निबंध की रीडेबिलिटी और दोहराए गए शब्द कैसे जांचें",
+      steps: [
+        "अपना निबंध, SOP या असाइनमेंट टेक्स्ट पेस्ट करें।",
+        "Flesch Readability स्कोर देखें (50–75 स्पष्ट लेखन के लिए अच्छा माना जाता है)।",
+        "सबसे अधिक दोहराए गए शब्दों की सूची देखकर सुधार करें।",
+      ],
+      faqs: [
+        {
+          question: "अच्छा Flesch Readability स्कोर कितना होता है?",
+          answer: "60 से 75 के बीच का स्कोर स्पष्ट और पढ़ने में आसान माना जाता है।",
+        },
+        {
+          question: "क्या मेरा निबंध कहीं अपलोड होता है?",
+          answer: "नहीं, सारा विश्लेषण आपके ब्राउज़र में लोकली होता है।",
+        },
+      ],
+    },
+  },
 };
