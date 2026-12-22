@@ -199,4 +199,14 @@ export const TOOLS: ToolMeta[] = [
     badge: "Utility",
     category: "Calculators",
   },
+  {
+    id: "image-converter",
+    href: "/tools/image-converter",
+    title: "Image Format Converter",
+    gujaratiHint: "PNG / WebP photo ne 1 click ma JPG ma convert karo",
+    description:
+      "Convert PNG, WebP, or JPG images into exact JPG, PNG, or WebP format locally in your browser.",
+    badge: "Essential",
+    category: "Image & Photo",
+  },
 ];

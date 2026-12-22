@@ -1233,4 +1233,66 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "image-converter": {
+    en: {
+      title: "How to Convert PNG or WebP Images to JPG Online",
+      steps: [
+        "Upload your PNG, WebP, or JPG image.",
+        "Select your target format: JPG (recommended for exam portals), PNG, or WebP.",
+        "Click Convert and download your converted image immediately.",
+      ],
+      faqs: [
+        {
+          question: "Why do exam portals reject PNG or WebP photos?",
+          answer:
+            "Most Indian exam portals (OJAS, SSC, UPSC, GPSC) strictly accept .jpg / .jpeg files. Converting WebP/PNG to JPG fixes upload errors.",
+        },
+        {
+          question: "What happens to transparent backgrounds when converting PNG to JPG?",
+          answer:
+            "Transparent areas are automatically filled with a clean white background so your image looks crisp.",
+        },
+      ],
+    },
+    gu: {
+      title: "PNG કે WebP ફોટાને JPG માં કેવી રીતે કન્વર્ટ કરવો",
+      steps: [
+        "તમારો PNG, WebP કે JPG ફોટો અપલોડ કરો.",
+        "જરૂરી ફોર્મેટ પસંદ કરો: JPG (સરકારી પોર્ટલ માટે બેસ્ટ), PNG, કે WebP.",
+        "'Convert' પર ક્લિક કરીને તરત જ નવી ફાઇલ ડાઉનલોડ કરો.",
+      ],
+      faqs: [
+        {
+          question: "પરીક્ષા પોર્ટલ PNG કે WebP ફોટા કેમ રિજેક્ટ કરે છે?",
+          answer:
+            "OJAS, SSC, UPSC અને GPSC જેવા મોટાભાગના પોર્ટલ ફક્ત .jpg / .jpeg ફાઇલ જ સ્વીકારે છે.",
+        },
+        {
+          question: "PNG માંથી JPG કરતી વખતે ટ્રાન્સપરન્ટ બેકગ્રાઉન્ડનું શું થાય છે?",
+          answer:
+            "ટ્રાન્સપરન્ટ ભાગ આપમેળે ચોખ્ખા સફેદ બેકગ્રાઉન્ડમાં ફેરવાઈ જાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "PNG या WebP फोटो को JPG में कैसे बदलें",
+      steps: [
+        "अपनी PNG, WebP या JPG इमेज अपलोड करें।",
+        "लक्ष्य फॉर्मेट चुनें: JPG (परीक्षा पोर्टल के लिए बेस्ट), PNG, या WebP।",
+        "'Convert' पर क्लिक करें और तुरंत बदली हुई इमेज डाउनलोड करें।",
+      ],
+      faqs: [
+        {
+          question: "परीक्षा पोर्टल PNG या WebP फोटो क्यों रिजेक्ट करते हैं?",
+          answer:
+            "OJAS, SSC, UPSC और GPSC जैसे अधिकांश पोर्टल केवल .jpg / .jpeg फाइल ही स्वीकार करते हैं।",
+        },
+        {
+          question: "PNG से JPG बदलते समय पारदर्शी बैकग्राउंड का क्या होता है?",
+          answer:
+            "पारदर्शी हिस्सा अपने आप साफ सफेद बैकग्राउंड में बदल जाता है।",
+        },
+      ],
+    },
+  },
 };

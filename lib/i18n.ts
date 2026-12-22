@@ -220,6 +220,11 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Check form character limit & convert text case",
         desc: "Count words, characters, and lines live, check form limits, and convert UPPERCASE / lowercase.",
       },
+      "image-converter": {
+        title: "Image Format Converter",
+        hint: "Convert PNG / WebP images to JPG in 1 click",
+        desc: "Convert PNG, WebP, or JPG images into exact JPG, PNG, or WebP format locally in your browser.",
+      },
     },
   },
   gu: {
@@ -391,6 +396,11 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "ફોર્મની અક્ષર લિમિટ તપાસો અને UPPER/lowercase કરો",
         desc: "શબ્દો, અક્ષરો અને લાઇન ગણો તથા ટેક્સ્ટને UPPERCASE, lowercase કે Title Case માં ફેરવો.",
       },
+      "image-converter": {
+        title: "ઇમેજ ફોર્મેટ કન્વર્ટર (JPG / PNG / WebP)",
+        hint: "PNG / WebP ફોટાને 1 ક્લિકમાં JPG માં બદલો",
+        desc: "કોઈપણ PNG, WebP કે JPG ફોટાને તમારા જ બ્રાઉઝરમાં JPG, PNG કે WebP માં કન્વર્ટ કરો.",
+      },
     },
   },
   hi: {
@@ -561,6 +571,11 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "वर्ड, कैरेक्टर और केस काउंटर",
         hint: "फॉर्म की अक्षर सीमा जांचें और UPPER/lowercase बदलें",
         desc: "शब्द, अक्षर और लाइनें गिनें तथा टेक्स्ट को UPPERCASE, lowercase या Title Case में बदलें।",
+      },
+      "image-converter": {
+        title: "इमेज फॉर्मेट कन्वर्टर (JPG / PNG / WebP)",
+        hint: "PNG / WebP फोटो को 1 क्लिक में JPG में बदलें",
+        desc: "किसी भी PNG, WebP या JPG इमेज को अपने ही ब्राउज़र में JPG, PNG या WebP में बदलें।",
       },
     },
   },
