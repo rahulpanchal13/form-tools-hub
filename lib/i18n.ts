@@ -42,6 +42,11 @@ export interface Translations {
   processBtn: string;
   processingBtn: string;
   downloadJpg: string;
+  faqHeading: string;
+  relatedHeading: string;
+  homeGuideTitle: string;
+  homeGuideSteps: string[];
+  homeFaqs: { question: string; answer: string }[];
   tools: Record<string, { title: string; hint: string; desc: string }>;
 }
 
@@ -88,6 +93,37 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
     processBtn: "Resize & Compress Now",
     processingBtn: "Processing...",
     downloadJpg: "Download JPG",
+    faqHeading: "Frequently Asked Questions (FAQ)",
+    relatedHeading: "Related Form Tools",
+    homeGuideTitle: "How to Prepare Documents for Sarkari & Competitive Exam Forms",
+    homeGuideSteps: [
+      "Choose the required tool above (Photo & Signature Resizer, Exact KB Compressor, Date on Photo, or PDF Merger).",
+      "Select your exam preset (e.g. OJAS 15KB, SSC 20-50KB, UPSC, NEET, or PAN) or enter custom dimensions.",
+      "Upload your photo, signature, or PDF directly from your phone or PC — nothing is uploaded to any server.",
+      "Click Process / Compress and download the ready-to-upload JPG or PDF file instantly.",
+    ],
+    homeFaqs: [
+      {
+        question: "How do I resize a photo under 15 KB for Gujarat OJAS & GPSC?",
+        answer:
+          "Open our OJAS / GPSC Photo Resizer, upload your passport photo, and click Resize & Compress Now. It automatically sets 120×150 px and compresses the JPG under 15 KB.",
+      },
+      {
+        question: "Are my Aadhar card, marksheets, and photos safe on FormSeva Hub?",
+        answer:
+          "Yes, 100% safe. All image resizing, KB compression, and PDF merging happens locally inside your own browser using HTML5 Canvas and pdf-lib. Your files never leave your device.",
+      },
+      {
+        question: "How do I add Name and Date of Photo (DOP) for SSC forms?",
+        answer:
+          "Use our Name & Date on Photo (DOP) Maker, upload your photo, type your name and photo date, and download the JPG with a clean white bottom strip.",
+      },
+      {
+        question: "Can I merge multiple marksheet PDFs into one PDF for free?",
+        answer:
+          "Yes, open the PDF Merger tool, select 2 or more PDF files, arrange their order using the up/down arrows, and click Merge PDFs Now.",
+      },
+    ],
     tools: {
       "photo-resizer": {
         title: "Exam Photo & Signature Resizer",
@@ -173,6 +209,37 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
     processBtn: "રિસાઇઝ અને કોમ્પ્રેસ કરો",
     processingBtn: "પ્રોસેસ થઈ રહ્યું છે...",
     downloadJpg: "JPG ડાઉનલોડ કરો",
+    faqHeading: "વારંવાર પૂછાતા પ્રશ્નો (FAQ)",
+    relatedHeading: "સંબંધિત ફોર્મ ટૂલ્સ",
+    homeGuideTitle: "સરકારી અને સ્પર્ધાત્મક પરીક્ષાના ફોર્મ માટે ડોક્યુમેન્ટ કેવી રીતે તૈયાર કરવા",
+    homeGuideSteps: [
+      "ઉપરથી જરૂરી ટૂલ પસંદ કરો (ફોટો અને સહી રિસાઇઝર, KB કોમ્પ્રેસર, ફોટો પર તારીખ, કે PDF મર્જર).",
+      "તમારી પરીક્ષાનો પ્રીસેટ પસંદ કરો (દા.ત. OJAS 15KB, SSC 20-50KB, UPSC, NEET, કે PAN) અથવા કસ્ટમ સાઇઝ નાખો.",
+      "તમારા ફોન કે PC માંથી ફોટો, સહી કે PDF અપલોડ કરો — કોઈ પણ ફાઇલ સર્વર પર અપલોડ થતી નથી.",
+      "પ્રોસેસ / કોમ્પ્રેસ બટન દબાવીને તરત જ તૈયાર JPG કે PDF ફાઇલ ડાઉનલોડ કરો.",
+    ],
+    homeFaqs: [
+      {
+        question: "ગુજરાત OJAS અને GPSC માટે ફોટો 15 KB થી ઓછો કેવી રીતે કરવો?",
+        answer:
+          "અમારું OJAS / GPSC Photo Resizer ખોલો, તમારો પાસપોર્ટ ફોટો અપલોડ કરો અને ક્રોપ સેટ કરીને Resize & Compress Now પર ક્લિક કરો. તે આપમેળે 120×150 px અને 15 KB થી ઓછી JPG સાઇઝ બનાવી દેશે.",
+      },
+      {
+        question: "શું મારું આધાર કાર્ડ, માર્કશીટ અને ફોટો FormSeva Hub પર સુરક્ષિત છે?",
+        answer:
+          "હા, 100% સુરક્ષિત. ફોટો રિસાઇઝ, KB કોમ્પ્રેસ અને PDF મર્જ બધું તમારા જ બ્રાઉઝરમાં થાય છે. તમારી ફાઇલો તમારા ડિવાઇસની બહાર જતી નથી.",
+      },
+      {
+        question: "SSC ફોર્મ માટે ફોટો પર નામ અને તારીખ (DOP) કેવી રીતે લખવી?",
+        answer:
+          "અમારું Name & Date on Photo (DOP) ટૂલ ખોલો, ફોટો અપલોડ કરો, તમારું નામ અને તારીખ નાખો અને સફેદ પટ્ટી સાથે JPG ડાઉનલોડ કરો.",
+      },
+      {
+        question: "શું હું એકથી વધુ માર્કશીટ PDF ને ફ્રીમાં 1 PDF માં જોડી શકું?",
+        answer:
+          "હા, PDF Merger ટૂલ ખોલો, 2 કે વધુ PDF ફાઇલો પસંદ કરો, ઉપર-નીચે ક્રમ ગોઠવો અને Merge PDFs Now પર ક્લિક કરો.",
+      },
+    ],
     tools: {
       "photo-resizer": {
         title: "પરીક્ષા ફોટો અને સહી રિસાઇઝર",
@@ -258,6 +325,37 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
     processBtn: "रिसाइज और कंप्रेस करें",
     processingBtn: "प्रोसेस हो रहा है...",
     downloadJpg: "JPG डाउनलोड करें",
+    faqHeading: "अक्सर पूछे जाने वाले प्रश्न (FAQ)",
+    relatedHeading: "संबंधित फॉर्म टूल्स",
+    homeGuideTitle: "सरकारी और प्रतियोगी परीक्षा फॉर्म के लिए दस्तावेज़ कैसे तैयार करें",
+    homeGuideSteps: [
+      "ऊपर से आवश्यक टूल चुनें (फोटो व साइन रिसाइजर, KB कंप्रेसर, फोटो पर तारीख, या PDF मर्जर)।",
+      "अपनी परीक्षा का प्रीसेट चुनें (जैसे OJAS 15KB, SSC 20-50KB, UPSC, NEET, या PAN) या कस्टम साइज दर्ज करें।",
+      "अपने फोन या PC से फोटो, हस्ताक्षर या PDF अपलोड करें — कोई भी फाइल सर्वर पर अपलोड नहीं होती।",
+      "प्रोसेस / कंप्रेस पर क्लिक करें और तुरंत तैयार JPG या PDF फाइल डाउनलोड करें।",
+    ],
+    homeFaqs: [
+      {
+        question: "गुजरात OJAS और GPSC के लिए फोटो 15 KB से कम कैसे करें?",
+        answer:
+          "हमारा OJAS / GPSC Photo Resizer खोलें, अपना पासपोर्ट फोटो अपलोड करें और Resize & Compress Now पर क्लिक करें। यह अपने आप 120×150 px और 15 KB से कम JPG बना देगा।",
+      },
+      {
+        question: "क्या मेरा आधार कार्ड, मार्कशीट और फोटो FormSeva Hub पर सुरक्षित हैं?",
+        answer:
+          "हाँ, 100% सुरक्षित। फोटो रिसाइज, KB कंप्रेस और PDF मर्ज सब कुछ आपके ही ब्राउज़र में होता है। आपकी फाइलें कभी आपके डिवाइस से बाहर नहीं जातीं।",
+      },
+      {
+        question: "SSC फॉर्म के लिए फोटो पर नाम और तारीख (DOP) कैसे जोड़ें?",
+        answer:
+          "हमारा Name & Date on Photo (DOP) टूल खोलें, फोटो अपलोड करें, अपना नाम और तारीख लिखें और नीचे सफेद पट्टी के साथ JPG डाउनलोड करें।",
+      },
+      {
+        question: "क्या मैं कई मार्कशीट PDF को फ्री में एक PDF में जोड़ सकता हूँ?",
+        answer:
+          "हाँ, PDF Merger टूल खोलें, 2 या अधिक PDF चुनें, ऊपर/नीचे क्रम सेट करें और Merge PDFs Now पर क्लिक करें।",
+      },
+    ],
     tools: {
       "photo-resizer": {
         title: "परीक्षा फोटो और हस्ताक्षर रिसाइजर",

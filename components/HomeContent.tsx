@@ -180,42 +180,16 @@ export function HomeContent() {
       </Card>
 
       <SeoContentSection
-        title="How to Prepare Documents for Sarkari & Competitive Exam Forms"
-        steps={[
-          "Choose the required tool above (Photo & Signature Resizer, Exact KB Compressor, Date on Photo, or PDF Merger).",
-          "Select your exam preset (e.g. OJAS 15KB, SSC 20-50KB, UPSC, NEET, or PAN) or enter custom dimensions.",
-          "Upload your photo, signature, or PDF directly from your phone or PC — nothing is uploaded to any server.",
-          "Click Process / Compress and download the ready-to-upload JPG or PDF file instantly.",
-        ]}
-        faqs={[
-          {
-            question: "How do I resize a photo under 15 KB for Gujarat OJAS & GPSC?",
-            answer:
-              "Open our OJAS / GPSC Photo Resizer, upload your passport photo, and click Resize & Compress Now. It automatically sets 120×150 px and compresses the JPG under 15 KB.",
-          },
-          {
-            question: "Are my Aadhar card, marksheets, and photos safe on FormSeva Hub?",
-            answer:
-              "Yes, 100% safe. All image resizing, KB compression, and PDF merging happens locally inside your own browser using HTML5 Canvas and pdf-lib. Your files never leave your device.",
-          },
-          {
-            question: "How do I add Name and Date of Photo (DOP) for SSC forms?",
-            answer:
-              "Use our Name & Date on Photo (DOP) Maker, upload your photo, type your name and photo date, and download the JPG with a clean white bottom strip.",
-          },
-          {
-            question: "Can I merge multiple marksheet PDFs into one PDF for free?",
-            answer:
-              "Yes, open the PDF Merger tool, select 2 or more PDF files, arrange their order using the up/down arrows, and click Merge PDFs Now.",
-          },
-        ]}
+        title={t.homeGuideTitle}
+        steps={t.homeGuideSteps}
+        faqs={t.homeFaqs}
         relatedLinks={[
-          { href: "/tools/photo-resizer", label: "Photo & Sign Resizer" },
+          { href: "/tools/photo-resizer", label: t.tools["photo-resizer"]?.title ?? "Photo & Sign Resizer" },
           { href: "/presets/ojas-photo-resizer", label: "OJAS 15KB Photo" },
           { href: "/presets/ssc-photo-resizer", label: "SSC 20-50KB Photo" },
-          { href: "/tools/date-on-photo", label: "Date on Photo (DOP)" },
-          { href: "/tools/pdf-merger", label: "PDF Merger" },
-          { href: "/tools/age-calculator", label: "Exam Age Calculator" },
+          { href: "/tools/date-on-photo", label: t.tools["date-on-photo"]?.title ?? "Date on Photo (DOP)" },
+          { href: "/tools/pdf-merger", label: t.tools["pdf-merger"]?.title ?? "PDF Merger" },
+          { href: "/tools/age-calculator", label: t.tools["age-calculator"]?.title ?? "Exam Age Calculator" },
         ]}
       />
     </>

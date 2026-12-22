@@ -1,3 +1,5 @@
+"use client";
+
 import Link from "next/link";
 import {
   Accordion,
@@ -7,6 +9,7 @@ import {
 } from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { useLanguage } from "@/components/LanguageProvider";
 
 export interface FaqItem {
   question: string;
@@ -26,6 +29,7 @@ export function SeoContentSection({
   faqs,
   relatedLinks = [],
 }: SeoContentSectionProps) {
+  const { t } = useLanguage();
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -57,7 +61,7 @@ export function SeoContentSection({
 
         <div className="border-t border-border pt-5">
           <h2 className="mb-3 text-lg font-bold text-foreground">
-            Frequently Asked Questions (FAQ)
+            {t.faqHeading}
           </h2>
           <Accordion type="single" collapsible className="space-y-2">
             {faqs.map((faq, i) => (
@@ -72,7 +76,7 @@ export function SeoContentSection({
         {relatedLinks.length > 0 && (
           <div className="border-t border-border pt-4">
             <h3 className="mb-2 text-xs font-bold uppercase tracking-wider text-muted-foreground">
-              Related Form Tools
+              {t.relatedHeading}
             </h3>
             <div className="flex flex-wrap gap-2">
               {relatedLinks.map((link) => (
