@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { Share2 } from "lucide-react";
 import {
   Accordion,
   AccordionContent,
@@ -87,12 +88,29 @@ export function SeoContentSection({
             <h3 className="mb-2 text-xs font-bold uppercase tracking-wider text-muted-foreground">
               {t.relatedHeading}
             </h3>
-            <div className="flex flex-wrap gap-2">
-              {relatedLinks.map((link) => (
-                <Button key={link.href} variant="outline" size="sm" asChild>
-                  <Link href={link.href}>{link.label}</Link>
-                </Button>
-              ))}
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <div className="flex flex-wrap gap-2">
+                {relatedLinks.map((link) => (
+                  <Button key={link.href} variant="outline" size="sm" asChild>
+                    <Link href={link.href}>{link.label}</Link>
+                  </Button>
+                ))}
+              </div>
+              <Button
+                type="button"
+                variant="success"
+                size="sm"
+                onClick={() => {
+                  const url = typeof window !== "undefined" ? window.location.href : "";
+                  const msg = encodeURIComponent(
+                    `Check out this free Exam & Sarkari Form tool on FormSeva Hub: ${url}`
+                  );
+                  window.open(`https://wa.me/?text=${msg}`, "_blank", "noopener,noreferrer");
+                }}
+              >
+                <Share2 className="h-3.5 w-3.5" />
+                {t.shareWhatsApp}
+              </Button>
             </div>
           </div>
         )}

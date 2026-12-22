@@ -44,6 +44,8 @@ export interface Translations {
   downloadJpg: string;
   faqHeading: string;
   relatedHeading: string;
+  shareWhatsApp: string;
+  pinnedToolsTitle: string;
   homeGuideTitle: string;
   homeGuideSteps: string[];
   homeFaqs: { question: string; answer: string }[];
@@ -95,6 +97,8 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
     downloadJpg: "Download JPG",
     faqHeading: "Frequently Asked Questions (FAQ)",
     relatedHeading: "Related Form Tools",
+    shareWhatsApp: "Share Tool on WhatsApp",
+    pinnedToolsTitle: "Pinned Tools",
     homeGuideTitle: "How to Prepare Documents for Sarkari & Competitive Exam Forms",
     homeGuideSteps: [
       "Choose the required tool above (Photo & Signature Resizer, Exact KB Compressor, Date on Photo, or PDF Merger).",
@@ -271,6 +275,8 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
     downloadJpg: "JPG ડાઉનલોડ કરો",
     faqHeading: "વારંવાર પૂછાતા પ્રશ્નો (FAQ)",
     relatedHeading: "સંબંધિત ફોર્મ ટૂલ્સ",
+    shareWhatsApp: "WhatsApp પર શેર કરો",
+    pinnedToolsTitle: "પિન કરેલા ટૂલ્સ (Favorites)",
     homeGuideTitle: "સરકારી અને સ્પર્ધાત્મક પરીક્ષાના ફોર્મ માટે ડોક્યુમેન્ટ કેવી રીતે તૈયાર કરવા",
     homeGuideSteps: [
       "ઉપરથી જરૂરી ટૂલ પસંદ કરો (ફોટો અને સહી રિસાઇઝર, KB કોમ્પ્રેસર, ફોટો પર તારીખ, કે PDF મર્જર).",
@@ -447,6 +453,8 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
     downloadJpg: "JPG डाउनलोड करें",
     faqHeading: "अक्सर पूछे जाने वाले प्रश्न (FAQ)",
     relatedHeading: "संबंधित फॉर्म टूल्स",
+    shareWhatsApp: "WhatsApp पर शेयर करें",
+    pinnedToolsTitle: "पिन किए गए टूल्स (Favorites)",
     homeGuideTitle: "सरकारी और प्रतियोगी परीक्षा फॉर्म के लिए दस्तावेज़ कैसे तैयार करें",
     homeGuideSteps: [
       "ऊपर से आवश्यक टूल चुनें (फोटो व साइन रिसाइजर, KB कंप्रेसर, फोटो पर तारीख, या PDF मर्जर)।",

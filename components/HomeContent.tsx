@@ -1,8 +1,8 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { ArrowRight, CheckCircle2, Lock, Search, X, Zap } from "lucide-react";
+import { ArrowRight, CheckCircle2, Lock, Search, Star, X, Zap } from "lucide-react";
 import { TOOLS, ToolMeta } from "@/lib/tools";
 import { EXAM_PRESETS } from "@/lib/presets";
 import { AdSlot } from "@/components/AdSlot";
@@ -31,6 +31,38 @@ export function HomeContent() {
   const { t } = useLanguage();
   const [query, setQuery] = useState("");
   const [selectedCategory, setSelectedCategory] = useState<"All" | ToolMeta["category"]>("All");
+  const [favorites, setFavorites] = useState<string[]>([]);
+
+  useEffect(() => {
+    try {
+      const saved = localStorage.getItem("formseva_fav_tools");
+      if (saved) {
+        const parsed = JSON.parse(saved) as string[];
+        if (Array.isArray(parsed)) setFavorites(parsed);
+      }
+    } catch {
+      // ignore
+    }
+  }, []);
+
+  function toggleFavorite(id: string, e: React.MouseEvent) {
+    e.preventDefault();
+    e.stopPropagation();
+    setFavorites((prev) => {
+      const next = prev.includes(id) ? prev.filter((item) => item !== id) : [...prev, id];
+      try {
+        localStorage.setItem("formseva_fav_tools", JSON.stringify(next));
+      } catch {
+        // ignore
+      }
+      return next;
+    });
+  }
+
+  const pinnedTools = useMemo(
+    () => TOOLS.filter((tool) => favorites.includes(tool.id)),
+    [favorites]
+  );
 
   const filteredTools = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -92,6 +124,38 @@ export function HomeContent() {
       </Card>
 
       <AdSlot variant="banner" />
+
+      {/* Pinned Favorite Tools */}
+      {pinnedTools.length > 0 && (
+        <section>
+          <h2 className="mb-3 flex items-center gap-1.5 text-sm font-bold uppercase tracking-wider text-muted-foreground">
+            <Star className="h-4 w-4 fill-amber-400 text-amber-500" />
+            {t.pinnedToolsTitle}
+          </h2>
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {pinnedTools.map((tool) => {
+              const tr = t.tools[tool.id];
+              return (
+                <Link key={tool.id} href={tool.href} className="group block">
+                  <Card className="flex items-center justify-between gap-2 p-3.5 transition hover:border-foreground/40">
+                    <span className="truncate text-sm font-semibold text-foreground group-hover:underline">
+                      {tr?.title ?? tool.title}
+                    </span>
+                    <button
+                      type="button"
+                      onClick={(e) => toggleFavorite(tool.id, e)}
+                      aria-label="Unpin tool"
+                      className="shrink-0 text-amber-500 hover:opacity-75"
+                    >
+                      <Star className="h-4 w-4 fill-amber-400" />
+                    </button>
+                  </Card>
+                </Link>
+              );
+            })}
+          </div>
+        </section>
+      )}
 
       {/* Tools Grid */}
       <section>
@@ -171,13 +235,29 @@ export function HomeContent() {
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {filteredTools.map((tool) => {
               const tr = t.tools[tool.id];
+              const isFav = favorites.includes(tool.id);
               return (
                 <Link key={tool.id} href={tool.href} className="group block h-full">
                   <Card className="flex h-full flex-col justify-between transition hover:border-foreground/40 hover:shadow-md">
                     <CardHeader className="pb-3">
-                      <span className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
-                        {tool.category}
-                      </span>
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
+                          {tool.category}
+                        </span>
+                        <button
+                          type="button"
+                          onClick={(e) => toggleFavorite(tool.id, e)}
+                          aria-label={isFav ? "Unpin tool" : "Pin tool"}
+                          title={isFav ? "Unpin from top" : "Pin to top"}
+                          className="rounded p-1 text-muted-foreground transition hover:bg-muted hover:text-amber-500"
+                        >
+                          <Star
+                            className={`h-4 w-4 ${
+                              isFav ? "fill-amber-400 text-amber-500" : ""
+                            }`}
+                          />
+                        </button>
+                      </div>
                       <CardTitle className="mt-1 text-[15px] font-semibold group-hover:underline">
                         {tr?.title ?? tool.title}
                       </CardTitle>
