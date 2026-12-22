@@ -6,6 +6,7 @@ import { FileCheck2, Languages, Menu, Moon, Sun, X } from "lucide-react";
 import { useState } from "react";
 import { useLanguage } from "@/components/LanguageProvider";
 import { useTheme } from "@/components/ThemeProvider";
+import { InstallAppButton } from "@/components/InstallAppButton";
 import { Lang } from "@/lib/i18n";
 import { Button } from "@/components/ui/button";
 import {
@@ -81,6 +82,7 @@ export function Navbar() {
         </nav>
 
         <div className="flex items-center gap-2">
+          <InstallAppButton />
           {/* shadcn DropdownMenu Language Selector */}
           <DropdownMenu>
             <DropdownMenuTrigger asChild>

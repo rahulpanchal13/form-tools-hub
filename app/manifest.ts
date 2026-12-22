@@ -7,16 +7,17 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "FormSeva Hub — Exam & Sarkari Form Tools",
     short_name: "FormSeva",
     description:
-      "Resize exam photos & signatures (OJAS, SSC, UPSC, NEET), compress KB, merge PDFs, and calculate exam age.",
+      "22+ free client-side tools for OJAS, GPSC, SSC, UPSC, NEET, PAN & Passport forms.",
     start_url: "/",
     display: "standalone",
-    background_color: "#f8fafc",
-    theme_color: "#4f46e5",
+    background_color: "#ffffff",
+    theme_color: "#1d4ed8",
     icons: [
       {
         src: "/icon.svg",
         sizes: "any",
         type: "image/svg+xml",
+        purpose: "any",
       },
     ],
   };
