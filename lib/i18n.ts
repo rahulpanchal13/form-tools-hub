@@ -489,6 +489,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Check Flesch readability score & repeated words",
         desc: "Check Flesch Reading Ease score, average sentence length, and repeated words locally.",
       },
+      "physical-eligibility": {
+        title: "Police / Army PST & BMI",
+        hint: "Check Height, Weight, Chest & BMI for Police, SSC GD & Army",
+        desc: "Check BMI, Height, Weight, and Chest against Police, SSC GD, and Army physical norms.",
+      },
+      "subnet-calculator": {
+        title: "IPv4 Subnet & CIDR Calc",
+        hint: "Find Network IP, Broadcast IP, Mask & Usable Host Range",
+        desc: "Compute IPv4 Network Address, Broadcast IP, Subnet Mask, and Usable Hosts from CIDR.",
+      },
+      "json-formatter": {
+        title: "JSON Formatter & Validator",
+        hint: "Beautify, minify & check JSON syntax locally",
+        desc: "Format, minify, and validate JSON syntax locally in your browser with zero server.",
+      },
+      "expense-splitter": {
+        title: "Hostel & Group Split Calc",
+        hint: "Split hostel & trip bills with Who Pays Whom settlements",
+        desc: "Split hostel, trip, or project expenses equally and calculate exact settlements.",
+      },
     },
   },
   gu: {
@@ -927,6 +947,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "નિબંધ અને SOP માં Readability અને Repeated Words તપાસો",
         desc: "તમારા નિબંધ કે અસાઇનમેન્ટનો Flesch Readability સ્કોર અને વારંવાર આવતા શબ્દો જુઓ.",
       },
+      "physical-eligibility": {
+        title: "પોલીસ / આર્મી PST અને BMI",
+        hint: "ગુજરાત પોલીસ, PSI, SSC GD માટે ઊંચાઈ, વજન, છાતી અને BMI",
+        desc: "પોલીસ, SSC GD અને આર્મી ભરતી માટે BMI, ઊંચાઈ, વજન અને છાતીની લાયકાત તપાસો.",
+      },
+      "subnet-calculator": {
+        title: "IPv4 સબનેટ અને CIDR કેલ્ક્યુલેટર",
+        hint: "IP + /CIDR પરથી Network, Broadcast, Mask અને Hosts ગણો",
+        desc: "CS/IT અને નેટવર્કિંગ લેબ માટે IPv4 સબનેટિંગ તરત ગણો.",
+      },
+      "json-formatter": {
+        title: "JSON ફોર્મેટર અને વેલિડેટર",
+        hint: "કોડિંગ પ્રોજેક્ટ માટે JSON Beautify, Minify અને Syntax ચેક કરો",
+        desc: "તમારા બ્રાઉઝરમાં 100% પ્રાઇવેટ JSON ફોર્મેટિંગ અને સિન્ટેક્સ ચેકર.",
+      },
+      "expense-splitter": {
+        title: "હોસ્ટેલ અને ગ્રુપ ખર્ચ સ્પ્લિટર",
+        hint: "રૂમમેટ્સ કે ટ્રિપનો ખર્ચ વહેંચી Who Pays Whom ગણો",
+        desc: "હોસ્ટેલ, ટ્રિપ કે પ્રોજેક્ટ ખર્ચ સરખે ભાગે વહેંચી હિસાબ સેટલ કરો.",
+      },
     },
   },
   hi: {
@@ -1364,6 +1404,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "निबंध रीडेबिलिटी चेकर",
         hint: "निबंध और SOP में Readability स्कोर व Repeated Words जांचें",
         desc: "अपने निबंध या असाइनमेंट का Flesch Readability स्कोर और दोहराए गए शब्द देखें।",
+      },
+      "physical-eligibility": {
+        title: "पुलिस / आर्मी PST और BMI",
+        hint: "पुलिस, PSI, SSC GD व अग्निवीर के लिए लंबाई, वजन, सीना और BMI",
+        desc: "पुलिस, SSC GD और आर्मी भर्ती के लिए BMI, ऊंचाई, वजन और सीने की पात्रता जांचें।",
+      },
+      "subnet-calculator": {
+        title: "IPv4 सबनेट और CIDR कैलकुलेटर",
+        hint: "IP + /CIDR से Network, Broadcast, Mask और Hosts गिनें",
+        desc: "CS/IT और नेटवर्किंग लैब के लिए IPv4 सबनेटिंग तुरंत हल करें।",
+      },
+      "json-formatter": {
+        title: "JSON फॉर्मेटर और वैलिडेटर",
+        hint: "कोडिंग प्रोजेक्ट के लिए JSON Beautify, Minify और Syntax जांचें",
+        desc: "अपने ब्राउज़र में लोकली JSON फॉर्मेट, मिनिफाई और वैलिडेट करें।",
+      },
+      "expense-splitter": {
+        title: "हॉस्टल और ग्रुप खर्च स्प्लिटर",
+        hint: "रूममेट्स या ट्रिप का खर्च बांटकर Who Pays Whom निकालें",
+        desc: "हॉस्टल, ट्रिप या प्रोजेक्ट खर्च बराबर बांटकर सटीक हिसाब निकालें।",
       },
     },
   },

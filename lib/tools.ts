@@ -729,4 +729,44 @@ export const TOOLS: ToolMeta[] = [
     badge: "Writing",
     category: "PDF & Docs",
   },
+  {
+    id: "physical-eligibility",
+    href: "/tools/physical-eligibility",
+    title: "Police / Army PST & BMI",
+    gujaratiHint: "Gujarat Police, PSI, SSC GD & Agniveer Height/Weight/Chest & BMI",
+    description:
+      "Check BMI, Height, Weight, and Chest against Police, SSC GD, and Army physical norms.",
+    badge: "Defence",
+    category: "Calculators",
+  },
+  {
+    id: "subnet-calculator",
+    href: "/tools/subnet-calculator",
+    title: "IPv4 Subnet & CIDR Calc",
+    gujaratiHint: "IP + /CIDR parthi Network, Broadcast, Mask & Host Range gano",
+    description:
+      "Compute IPv4 Network Address, Broadcast IP, Subnet Mask, and Usable Hosts from CIDR.",
+    badge: "CS / IT",
+    category: "Calculators",
+  },
+  {
+    id: "json-formatter",
+    href: "/tools/json-formatter",
+    title: "JSON Formatter & Validator",
+    gujaratiHint: "Coding project mate JSON Beautify, Minify & Syntax check karo",
+    description:
+      "Format, minify, and validate JSON syntax locally in your browser with zero server.",
+    badge: "Coding",
+    category: "Calculators",
+  },
+  {
+    id: "expense-splitter",
+    href: "/tools/expense-splitter",
+    title: "Hostel & Group Split Calc",
+    gujaratiHint: "Roommates ke trip kharch divide kari Who Pays Whom gano",
+    description:
+      "Split hostel, trip, or project expenses equally and calculate exact settlements.",
+    badge: "Hostel",
+    category: "Calculators",
+  },
 ];

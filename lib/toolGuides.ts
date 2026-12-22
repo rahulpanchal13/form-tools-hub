@@ -4515,4 +4515,237 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "physical-eligibility": {
+    en: {
+      title: "How to Check Police, SSC GD & Army Physical Eligibility",
+      steps: [
+        "Select your target force (Gujarat Police / PSI, SSC GD, or Army Agniveer) and Gender.",
+        "Enter your Height (cm), Weight (kg), and Chest (cm).",
+        "View your BMI category and instant General PST eligibility check.",
+      ],
+      faqs: [
+        {
+          question: "Are there relaxations for reserved categories or hill areas?",
+          answer:
+            "Yes, SC/ST and notified regions often receive height/chest relaxations as per official recruitment notifications.",
+        },
+        {
+          question: "What is a healthy BMI for physical medical tests?",
+          answer:
+            "A BMI between 18.5 and 24.9 kg/m² is generally considered ideal for defence and police medical exams.",
+        },
+      ],
+    },
+    gu: {
+      title: "પોલીસ, SSC GD અને આર્મી ફિઝિકલ લાયકાત કેવી રીતે તપાસવી",
+      steps: [
+        "તમારી ભરતી (Gujarat Police / PSI, SSC GD, કે Agniveer) અને Gender પસંદ કરો.",
+        "તમારી ઊંચાઈ (cm), વજન (kg) અને છાતી (cm) નાખો.",
+        "તરત જ BMI અને જનરલ PST લાયકાત જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "શું અનામત કેટેગરી માટે છૂટછાટ મળે છે?",
+          answer:
+            "હા, સત્તાવાર ભરતી નિયમો મુજબ અમુક કેટેગરીને ઊંચાઈ/છાતીમાં છૂટછાટ મળે છે.",
+        },
+        {
+          question: "મેડિકલ ટેસ્ટ માટે યોગ્ય BMI કેટલો ગણાય?",
+          answer: "18.5 થી 24.9 kg/m² વચ્ચેનો BMI નોર્મલ ગણાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "पुलिस, SSC GD और आर्मी फिजिकल पात्रता कैसे जांचें",
+      steps: [
+        "अपनी परीक्षा (Gujarat Police / PSI, SSC GD, या Agniveer) और Gender चुनें।",
+        "अपनी ऊंचाई (cm), वजन (kg) और सीना (cm) दर्ज करें।",
+        "तुरंत BMI श्रेणी और सामान्य PST पात्रता देखें।",
+      ],
+      faqs: [
+        {
+          question: "क्या आरक्षित वर्ग को ऊंचाई या सीने में छूट मिलती है?",
+          answer:
+            "हाँ, आधिकारिक भर्ती नियमों के अनुसार कुछ श्रेणियों को छूट मिलती है।",
+        },
+        {
+          question: "मेडिकल टेस्ट के लिए सही BMI कितना होना चाहिए?",
+          answer: "18.5 से 24.9 kg/m² के बीच का BMI सामान्य माना जाता है।",
+        },
+      ],
+    },
+  },
+  "subnet-calculator": {
+    en: {
+      title: "How to Calculate IPv4 Subnets & Host Ranges",
+      steps: [
+        "Enter an IPv4 address (e.g. 192.168.1.10 or 10.0.0.1).",
+        "Enter the CIDR prefix length (e.g. 24 for /24 or 26 for /26).",
+        "View Network ID, Broadcast IP, Subnet Mask, and Usable Host Range instantly.",
+      ],
+      faqs: [
+        {
+          question: "Why are 2 addresses subtracted from total IPs for usable hosts?",
+          answer:
+            "The first IP is reserved for the Network Address and the last IP is reserved for the Broadcast Address.",
+        },
+        {
+          question: "What is the subnet mask for /24?",
+          answer: "A /24 prefix corresponds to 255.255.255.0 with 254 usable hosts.",
+        },
+      ],
+    },
+    gu: {
+      title: "IPv4 સબનેટ અને હોસ્ટ રેન્જ કેવી રીતે ગણવી",
+      steps: [
+        "IPv4 એડ્રેસ નાખો (દા.ત. 192.168.1.10).",
+        "CIDR પ્રિફિક્સ નાખો (દા.ત. 24).",
+        "તરત જ Network Address, Broadcast IP, Subnet Mask અને Usable Hosts જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "કુલ IP માંથી 2 એડ્રેસ કેમ બાદ થાય છે?",
+          answer: "પહેલું IP નેટવર્ક માટે અને છેલ્લું IP બ્રોડકાસ્ટ માટે અનામત હોય છે.",
+        },
+        {
+          question: "/24 નો સબનેટ માસ્ક શું છે?",
+          answer: "255.255.255.0 અને તેમાં 254 Usable Hosts મળે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "IPv4 सबनेट और होस्ट रेंज कैसे निकालें",
+      steps: [
+        "IPv4 पता दर्ज करें (जैसे 192.168.1.10)।",
+        "CIDR प्रीफिक्स दर्ज करें (जैसे /24 के लिए 24)।",
+        "तुरंत Network ID, Broadcast IP, Subnet Mask और Usable Host Range देखें।",
+      ],
+      faqs: [
+        {
+          question: "कुल IP में से 2 पते क्यों घटाए जाते हैं?",
+          answer: "पहला IP नेटवर्क के लिए और अंतिम IP ब्रॉडकास्ट के लिए आरक्षित होता है।",
+        },
+        {
+          question: "/24 का सबनेट मास्क क्या होता है?",
+          answer: "255.255.255.0 और इसमें 254 Usable Hosts होते हैं।",
+        },
+      ],
+    },
+  },
+  "json-formatter": {
+    en: {
+      title: "How to Format & Validate JSON Online",
+      steps: [
+        "Paste your JSON object or array into the editor.",
+        "Click Beautify (2 Spaces) to indent cleanly or Minify for compact output.",
+        "If there is a missing comma or quote, the exact syntax error appears immediately.",
+      ],
+      faqs: [
+        {
+          question: "Is my JSON data sent to any server?",
+          answer:
+            "No, JSON.parse and JSON.stringify run 100% locally in your browser.",
+        },
+        {
+          question: "Can I validate API responses for college projects?",
+          answer:
+            "Yes, paste any REST API JSON response to format and inspect it cleanly.",
+        },
+      ],
+    },
+    gu: {
+      title: "JSON ઓનલાઈન ફોર્મેટ અને વેલિડેટ કેવી રીતે કરવું",
+      steps: [
+        "એડિટરમાં તમારો JSON ડેટા પેસ્ટ કરો.",
+        "Beautify (2 Spaces) કે Minify દબાવો.",
+        "જો કોઈ સિન્ટેક્સ ભૂલ હશે તો તરત જ દેખાશે.",
+      ],
+      faqs: [
+        {
+          question: "શું મારો JSON ડેટા સર્વર પર જાય છે?",
+          answer: "ના, બધું જ તમારા બ્રાઉઝરમાં લોકલી થાય છે.",
+        },
+        {
+          question: "શું કોલેજ પ્રોજેક્ટના API ડેટા માટે વાપરી શકાય?",
+          answer: "હા, કોઈ પણ API JSON રિસ્પોન્સ તરત ફોર્મેટ કરી શકાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "JSON ऑनलाइन फॉर्मेट और वैलिडेट कैसे करें",
+      steps: [
+        "एडिटर में अपना JSON डेटा पेस्ट करें।",
+        "Beautify (2 Spaces) या Minify पर क्लिक करें।",
+        "यदि कोई सिंटैक्स गलती होगी तो तुरंत दिख जाएगी।",
+      ],
+      faqs: [
+        {
+          question: "क्या मेरा JSON डेटा सर्वर पर जाता है?",
+          answer: "नहीं, सब कुछ आपके ब्राउज़र में लोकली प्रोसेस होता है।",
+        },
+        {
+          question: "क्या कॉलेज प्रोजेक्ट के API डेटा के लिए उपयोग कर सकते हैं?",
+          answer: "हाँ, किसी भी API JSON को साफ फॉर्मेट कर सकते हैं।",
+        },
+      ],
+    },
+  },
+  "expense-splitter": {
+    en: {
+      title: "How to Split Hostel & Group Expenses",
+      steps: [
+        "Add all roommates or project teammates and enter how much each person paid.",
+        "Check the Equal Share per person calculated automatically.",
+        "Follow the Who Pays Whom list to settle balances in the fewest transfers.",
+      ],
+      faqs: [
+        {
+          question: "Does it minimize the number of transactions?",
+          answer:
+            "Yes, it matches the highest debtor with the highest creditor to minimize transfers.",
+        },
+        {
+          question: "Do I need to install an app or sign in?",
+          answer:
+            "No, it works instantly in your browser with zero sign-up.",
+        },
+      ],
+    },
+    gu: {
+      title: "હોસ્ટેલ અને ગ્રુપ ખર્ચ કેવી રીતે વહેંચવો",
+      steps: [
+        "દરેક રૂમમેટ કે મિત્રનું નામ અને તેમણે ચૂકવેલી રકમ નાખો.",
+        "વ્યક્તિ દીઠ સરખો ભાગ (Equal Share) આપમેળે ગણાશે.",
+        "Who Pays Whom લિસ્ટ જોઈને તરત હિસાબ પૂરો કરો.",
+      ],
+      faqs: [
+        {
+          question: "શું આ ઓછામાં ઓછા ટ્રાન્ઝેક્શનમાં હિસાબ બતાવે છે?",
+          answer: "હા, તે સૌથી સરળ સેટલમેન્ટ બતાવે છે.",
+        },
+        {
+          question: "શું કોઈ એપ ડાઉનલોડ કે લોગિન કરવાની જરૂર છે?",
+          answer: "ના, બિલકુલ ફ્રી અને સીધું બ્રાઉઝરમાં ચાલે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "हॉस्टल और ग्रुप खर्च कैसे बांटें",
+      steps: [
+        "सभी रूममेट्स या दोस्तों के नाम और उनके द्वारा खर्च की गई राशि दर्ज करें।",
+        "प्रति व्यक्ति बराबर हिस्सा अपने आप निकल आएगा।",
+        "Who Pays Whom लिस्ट देखकर तुरंत हिसाब सेटल करें।",
+      ],
+      faqs: [
+        {
+          question: "क्या यह कम से कम ट्रांजेक्शन में हिसाब दिखाता है?",
+          answer: "हाँ, यह सबसे आसान सेटलमेंट बताता है।",
+        },
+        {
+          question: "क्या इसके लिए लॉगिन या ऐप की जरूरत है?",
+          answer: "नहीं, यह बिना लॉगिन के सीधे ब्राउज़र में चलता है।",
+        },
+      ],
+    },
+  },
 };
