@@ -849,4 +849,193 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "pdf-splitter": {
+    en: {
+      title: "How to Split or Remove Pages from a PDF Online",
+      steps: [
+        "Upload your PDF document (up to 30 MB).",
+        "Click page numbers to keep/remove them, or type a page range like '1-3, 5'.",
+        "Click 'Extract Selected Page(s)' to generate a clean new PDF.",
+        "Download the extracted PDF instantly with zero watermarks.",
+      ],
+      faqs: [
+        {
+          question: "Can I delete just 1 unwanted page from a PDF?",
+          answer:
+            "Yes! Upload your PDF, click the unwanted page number to deselect it, and click Extract.",
+        },
+        {
+          question: "Are my PDFs uploaded to any server?",
+          answer:
+            "No. Splitting runs 100% inside your own browser using pdf-lib.",
+        },
+      ],
+    },
+    gu: {
+      title: "PDF માંથી જરૂરી પેજ અલગ કાઢવા કે નકામા પેજ હટાવવા",
+      steps: [
+        "તમારી PDF ફાઇલ (30 MB સુધી) અપલોડ કરો.",
+        "જે પેજ રાખવા હોય તેના પર ક્લિક કરો અથવા '1-3, 5' જેવી રેન્જ લખો.",
+        "'Extract Selected Page(s)' પર ક્લિક કરીને નવી PDF બનાવો.",
+        "વોટરમાર્ક વગર તરત જ નવી PDF ડાઉનલોડ કરો.",
+      ],
+      faqs: [
+        {
+          question: "શું હું PDF માંથી ફક્ત 1 નકામું પેજ ડિલીટ કરી શકું?",
+          answer:
+            "હા! PDF અપલોડ કરો, જે પેજ હટાવવું હોય તેના પર ક્લિક કરીને અનસિલેક્ટ કરો અને Extract દબાવો.",
+        },
+        {
+          question: "શું મારી PDF સર્વર પર અપલોડ થાય છે?",
+          answer:
+            "ના. બધું જ પ્રોસેસિંગ તમારા બ્રાઉઝરમાં થાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "PDF से पेज अलग कैसे करें या अनचाहे पेज कैसे हटाएं",
+      steps: [
+        "अपनी PDF फाइल (30 MB तक) अपलोड करें।",
+        "रखने वाले पेज नंबर पर क्लिक करें या '1-3, 5' जैसी रेंज लिखें।",
+        "'Extract Selected Page(s)' पर क्लिक करके नई PDF बनाएं।",
+        "बिना किसी वॉटरमार्क के तुरंत PDF डाउनलोड करें।",
+      ],
+      faqs: [
+        {
+          question: "क्या मैं PDF से सिर्फ 1 अनचाहा पेज हटा सकता हूँ?",
+          answer:
+            "हाँ! PDF अपलोड करें, अनचाहे पेज नंबर को क्लिक करके हटा दें और Extract पर क्लिक करें।",
+        },
+        {
+          question: "क्या मेरी PDF किसी सर्वर पर अपलोड होती है?",
+          answer:
+            "नहीं। सब कुछ 100% आपके ब्राउज़र में ही होता है।",
+        },
+      ],
+    },
+  },
+  "exam-score": {
+    en: {
+      title: "How to Calculate Exam Score with Negative Marking",
+      steps: [
+        "Select an exam preset (GPSC, SSC, UPSC, NEET, Police/Clerk) or enter custom marking rules.",
+        "Enter Total Questions, Right Answers, and Wrong Answers from your answer key.",
+        "Instantly see Positive Marks, Negative Deduction, Net Score, and Accuracy %.",
+      ],
+      faqs: [
+        {
+          question: "How is 1/3rd negative marking calculated?",
+          answer:
+            "For a 1-mark question, 1/3rd negative marking deducts 0.33 marks per wrong answer. For a 2-mark question (like UPSC), it deducts 0.66 marks.",
+        },
+        {
+          question: "Do unattempted questions reduce my score?",
+          answer: "No. Unattempted questions carry 0 negative marking.",
+        },
+      ],
+    },
+    gu: {
+      title: "નેગેટિવ માર્કિંગ સાથે પરીક્ષાનો સ્કોર કેવી રીતે ગણવો",
+      steps: [
+        "પરીક્ષાનો પ્રીસેટ પસંદ કરો (GPSC, SSC, UPSC, NEET, Police/Clerk) અથવા કસ્ટમ માર્કિંગ નાખો.",
+        "તમારી આન્સર કી મુજબ Total Questions, Right અને Wrong જવાબો નાખો.",
+        "તરત જ Positive Marks, Negative Deduction, Net Score અને Accuracy % જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "1/3 નેગેટિવ માર્કિંગ કેવી રીતે ગણાય છે?",
+          answer:
+            "1 માર્કના પ્રશ્નમાં ખોટા જવાબ દીઠ 0.33 માર્ક કપાય છે. 2 માર્કના પ્રશ્નમાં 0.66 માર્ક કપાય છે.",
+        },
+        {
+          question: "છોડી દીધેલા (Unattempted) પ્રશ્નોના માર્ક કપાય છે?",
+          answer: "ના. છોડી દીધેલા પ્રશ્નોમાં કોઈ નેગેટિવ માર્કિંગ હોતું નથી.",
+        },
+      ],
+    },
+    hi: {
+      title: "नेगेटिव मार्किंग के साथ परीक्षा स्कोर कैसे गिनें",
+      steps: [
+        "परीक्षा प्रीसेट चुनें (GPSC, SSC, UPSC, NEET, Police/Clerk) या कस्टम नियम डालें।",
+        "अपनी आंसर की के अनुसार Total Questions, Right और Wrong उत्तर दर्ज करें।",
+        "तुरंत Positive Marks, Negative Deduction, Net Score और Accuracy % देखें।",
+      ],
+      faqs: [
+        {
+          question: "1/3 नेगेटिव मार्किंग कैसे गिनी जाती है?",
+          answer:
+            "1 अंक के प्रश्न में गलत उत्तर पर 0.33 अंक कटते हैं। 2 अंक के प्रश्न में 0.66 अंक कटते हैं।",
+        },
+        {
+          question: "क्या छोड़े गए प्रश्नों से अंक कटते हैं?",
+          answer: "नहीं। छोड़े गए प्रश्नों पर कोई नेगेटिव मार्किंग नहीं होती।",
+        },
+      ],
+    },
+  },
+  "photo-bg-changer": {
+    en: {
+      title: "How to Change Passport Photo Background to White or Blue",
+      steps: [
+        "Upload a front-facing photo taken against a plain wall or even background.",
+        "Choose Pure White or Studio Light Blue background.",
+        "Adjust the Background Sensitivity slider if needed and click Apply New Background.",
+        "Download the clean JPG ready for exam forms or Passport Photo Sheet.",
+      ],
+      faqs: [
+        {
+          question: "Which background color is required for OJAS, SSC, and UPSC?",
+          answer:
+            "Most Indian exam portals (OJAS, SSC, UPSC, NEET, Passport) prefer a plain white or very light background.",
+        },
+        {
+          question: "Does it upload my photo to any server?",
+          answer:
+            "No. Edge flood-fill background replacement runs 100% inside your own browser.",
+        },
+      ],
+    },
+    gu: {
+      title: "પાસપોર્ટ ફોટાનું બેકગ્રાઉન્ડ સફેદ કે બ્લુ કેવી રીતે કરવું",
+      steps: [
+        "સાદી દિવાલ કે એકસરખા બેકગ્રાઉન્ડ સામે પાડેલો ફોટો અપલોડ કરો.",
+        "Pure White અથવા Studio Light Blue બેકગ્રાઉન્ડ પસંદ કરો.",
+        "જરૂર મુજબ Sensitivity સ્લાઇડર સેટ કરી 'Apply New Background' પર ક્લિક કરો.",
+        "તૈયાર સ્ટુડિયો JPG ડાઉનલોડ કરો.",
+      ],
+      faqs: [
+        {
+          question: "OJAS, SSC અને UPSC માટે કયો બેકગ્રાઉન્ડ કલર જોઈએ?",
+          answer:
+            "મોટાભાગની ભારતીય પરીક્ષાઓ અને પાસપોર્ટ ફોર્મમાં સફેદ (White) અથવા આછું બેકગ્રાઉન્ડ જરૂરી હોય છે.",
+        },
+        {
+          question: "શું મારો ફોટો સર્વર પર અપલોડ થાય છે?",
+          answer:
+            "ના. બેકગ્રાઉન્ડ બદલવાનું કામ 100% તમારા બ્રાઉઝરમાં જ થાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "पासपोर्ट फोटो का बैकग्राउंड सफेद या हल्का नीला कैसे करें",
+      steps: [
+        "सादी दीवार या एक जैसे बैकग्राउंड के सामने ली गई फोटो अपलोड करें।",
+        "Pure White या Studio Light Blue बैकग्राउंड चुनें।",
+        "जरूरत के अनुसार Sensitivity स्लाइडर सेट करें और 'Apply New Background' पर क्लिक करें।",
+        "साफ स्टूडियो JPG डाउनलोड करें।",
+      ],
+      faqs: [
+        {
+          question: "OJAS, SSC और UPSC के लिए कौन सा बैकग्राउंड रंग चाहिए होता है?",
+          answer:
+            "अधिकांश भारतीय परीक्षा पोर्टल और पासपोर्ट फॉर्म में सादा सफेद (White) या हल्का बैकग्राउंड पसंद किया जाता है।",
+        },
+        {
+          question: "क्या मेरी फोटो किसी सर्वर पर अपलोड होती है?",
+          answer:
+            "नहीं। बैकग्राउंड बदलने का पूरा काम आपके ही ब्राउज़र में होता है।",
+        },
+      ],
+    },
+  },
 };

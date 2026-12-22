@@ -139,4 +139,34 @@ export const TOOLS: ToolMeta[] = [
     badge: "Helpful",
     category: "PDF & Docs",
   },
+  {
+    id: "pdf-splitter",
+    href: "/tools/pdf-splitter",
+    title: "PDF Page Splitter & Remover",
+    gujaratiHint: "PDF mathi jaruri pages j rakho ke extra page remove karo",
+    description:
+      "Extract specific pages or delete unwanted pages from any PDF file right in your browser with zero watermarks.",
+    badge: "Fast",
+    category: "PDF & Docs",
+  },
+  {
+    id: "exam-score",
+    href: "/tools/exam-score",
+    title: "Negative Marking & Score Calc",
+    gujaratiHint: "Answer key mathi -0.25 / -0.33 sathe net score gano",
+    description:
+      "Calculate your exact net exam score, negative marking deduction, percentage, and accuracy for GPSC, SSC, UPSC & NEET.",
+    badge: "Student Tool",
+    category: "Calculators",
+  },
+  {
+    id: "photo-bg-changer",
+    href: "/tools/photo-bg-changer",
+    title: "Photo Background Changer",
+    gujaratiHint: "Passport photo pachhal Pure White ke Light Blue BG karo",
+    description:
+      "Replace plain backgrounds around your portrait photo with Pure White or Studio Light Blue for exam & passport forms.",
+    badge: "Studio",
+    category: "Image & Photo",
+  },
 ];

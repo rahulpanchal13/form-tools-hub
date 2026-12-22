@@ -190,6 +190,21 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Interactive DV checklist with auto-save & print",
         desc: "Check off 10th, 12th, LC, Caste, NCL, EWS, and Aadhar documents before exam verification.",
       },
+      "pdf-splitter": {
+        title: "PDF Page Splitter & Remover",
+        hint: "Extract specific pages or delete extra pages from PDF",
+        desc: "Select only the pages you need or remove unwanted pages from any PDF locally in your browser.",
+      },
+      "exam-score": {
+        title: "Negative Marking & Score Calc",
+        hint: "Calculate net score with -0.25 / -0.33 negative marking",
+        desc: "Check your net exam score, negative marking deduction, percentage, and accuracy from your answer key.",
+      },
+      "photo-bg-changer": {
+        title: "Photo Background Changer",
+        hint: "Change passport photo background to White or Light Blue",
+        desc: "Replace plain backgrounds around your portrait photo with Pure White or Studio Light Blue.",
+      },
     },
   },
   gu: {
@@ -331,6 +346,21 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "પરીક્ષા DV માટે બધા ડોક્યુમેન્ટની સેવેબલ યાદી",
         desc: "10th, 12th, LC, જાતિ, નોન-ક્રિમી લેયર, EWS અને આધારની પ્રિન્ટેબલ ચેકલિસ્ટ.",
       },
+      "pdf-splitter": {
+        title: "PDF પેજ સ્પ્લિટર અને રિમૂવર",
+        hint: "PDF માંથી જરૂરી પેજ અલગ કાઢો કે વધારાનું પેજ હટાવો",
+        desc: "કોઈપણ PDF માંથી ફક્ત જરૂરી પેજ પસંદ કરો અથવા નકામા પેજ હટાવી નવી PDF ડાઉનલોડ કરો.",
+      },
+      "exam-score": {
+        title: "નેગેટિવ માર્કિંગ અને સ્કોર કેલ્ક્યુલેટર",
+        hint: "આન્સર કી પરથી -0.25 / -0.33 સાથે ચોક્કસ સ્કોર ગણો",
+        desc: "GPSC, SSC, UPSC અને NEET માટે નેગેટિવ માર્કિંગ બાદ નેટ સ્કોર, ટકા અને ચોકસાઈ તપાસો.",
+      },
+      "photo-bg-changer": {
+        title: "ફોટો બેકગ્રાઉન્ડ ચેન્જર",
+        hint: "પાસપોર્ટ ફોટાનું બેકગ્રાઉન્ડ સફેદ કે લાઇટ બ્લુ કરો",
+        desc: "પરીક્ષા અને પાસપોર્ટ ફોર્મ માટે તમારા ફોટા પાછળ Pure White અથવા Studio Light Blue બેકગ્રાઉન્ડ સેટ કરો.",
+      },
     },
   },
   hi: {
@@ -471,6 +501,21 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "डॉक्यूमेंट वेरिफिकेशन (DV) चेकलिस्ट",
         hint: "परीक्षा DV के लिए सभी दस्तावेजों की सेवेबल लिस्ट",
         desc: "10वीं, 12वीं, LC, जाति, NCL, EWS और आधार दस्तावेजों की प्रिंटेबल चेकलिस्ट।",
+      },
+      "pdf-splitter": {
+        title: "PDF पेज स्प्लिटर और रिमूवर",
+        hint: "PDF से जरूरी पेज निकालें या अतिरिक्त पेज हटाएं",
+        desc: "किसी भी PDF से केवल जरूरी पेज चुनें या अनचाहे पेज हटाकर नई PDF डाउनलोड करें।",
+      },
+      "exam-score": {
+        title: "नेगेटिव मार्किंग और स्कोर कैलकुलेटर",
+        hint: "आंसर की से -0.25 / -0.33 के साथ नेट स्कोर गिनें",
+        desc: "GPSC, SSC, UPSC और NEET के लिए नेगेटिव मार्किंग के बाद नेट स्कोर, प्रतिशत और सटीकता जानें।",
+      },
+      "photo-bg-changer": {
+        title: "फोटो बैकग्राउंड चेंजर",
+        hint: "पासपोर्ट फोटो का बैकग्राउंड सफेद या लाइट ब्लू करें",
+        desc: "परीक्षा और पासपोर्ट फॉर्म के लिए अपने फोटो के पीछे शुद्ध सफेद या लाइट ब्लू बैकग्राउंड लगाएं।",
       },
     },
   },
