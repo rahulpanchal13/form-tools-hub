@@ -1800,4 +1800,252 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "attendance-calculator": {
+    en: {
+      title: "How to Use the 75% Attendance & Bunk Calculator",
+      steps: [
+        "Enter your total Classes Attended and Total Classes Held so far.",
+        "Pick your required target (75%, 80%, 85%, or a custom percentage).",
+        "Instantly see how many classes you must attend in a row or how many lectures you can safely bunk.",
+      ],
+      faqs: [
+        {
+          question: "How is required classes calculated?",
+          answer:
+            "It solves (Attended + X) / (Total + X) ≥ Target% so you know the exact consecutive classes needed.",
+        },
+        {
+          question: "Can I track individual subjects?",
+          answer:
+            "Yes, use the Subject-Wise Quick Tracker table below the main calculator to track every course separately.",
+        },
+      ],
+    },
+    gu: {
+      title: "75% એટેન્ડન્સ અને બંક કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "તમે અત્યાર સુધી ભરેલા લેક્ચર્સ (Attended) અને કુલ લેક્ચર્સ (Total) નાખો.",
+        "જરૂરી ટકાવારી પસંદ કરો (75%, 80%, કે 85%).",
+        "તરત જ જાણો કે 75% પૂરા કરવા વધુ કેટલા ક્લાસ ભરવા પડશે કે કેટલા બંક કરી શકાય.",
+      ],
+      faqs: [
+        {
+          question: "શું હું દરેક વિષયની અલગ હાજરી ટ્રેક કરી શકું?",
+          answer:
+            "હા, નીચે આપેલા Subject-Wise Quick Tracker માં તમે દરેક વિષય ઉમેરીને અલગ હાજરી જોઈ શકો છો.",
+        },
+        {
+          question: "જો મારી હાજરી 75% થી ઓછી હોય તો શું થાય?",
+          answer:
+            "કેલ્ક્યુલેટર તમને ચોક્કસ બતાવશે કે સતત કેટલા વધુ લેક્ચર ભરવાથી હાજરી 75% થઈ જશે.",
+        },
+      ],
+    },
+    hi: {
+      title: "75% अटेंडेंस और बंक कैलकुलेटर का उपयोग कैसे करें",
+      steps: [
+        "अब तक अटेंड की गई क्लास और कुल हुई क्लास की संख्या दर्ज करें।",
+        "अपना लक्ष्य चुनें (75%, 80%, 85%, या कस्टम प्रतिशत)।",
+        "तुरंत देखें कि 75% के लिए लगातार कितनी क्लास करनी होंगी या कितने लेक्चर बंक कर सकते हैं।",
+      ],
+      faqs: [
+        {
+          question: "क्या मैं हर विषय की अलग अटेंडेंस ट्रैक कर सकता हूँ?",
+          answer:
+            "हाँ, नीचे दिए गए Subject-Wise Quick Tracker में आप हर विषय को अलग से ट्रैक कर सकते हैं।",
+        },
+        {
+          question: "अगर मेरी अटेंडेंस 75% से कम है तो क्या होगा?",
+          answer:
+            "यह टूल आपको बताएगा कि लगातार कितनी क्लास अटेंड करने पर आपकी अटेंडेंस 75% पूरी हो जाएगी।",
+        },
+      ],
+    },
+  },
+  "target-cgpa-calculator": {
+    en: {
+      title: "How to Predict Required SGPA for Your Target CGPA",
+      steps: [
+        "Choose By Semesters (equal credits) or By Credits (credit-weighted).",
+        "Enter your Current CGPA/CPI, Target CGPA, Completed semesters/credits, and Remaining semesters/credits.",
+        "See the exact average SGPA needed in your upcoming semesters.",
+      ],
+      faqs: [
+        {
+          question: "What if the required SGPA is above 10.00?",
+          answer:
+            "That means the target CGPA cannot be reached within the remaining semesters; try adjusting your target slightly.",
+        },
+        {
+          question: "Does this work for GTU CPI and university CGPA?",
+          answer:
+            "Yes, it works for all 10-point CGPA/CPI grading systems including GTU, Gujarat University, and CBSE/UGC colleges.",
+        },
+      ],
+    },
+    gu: {
+      title: "ટાર્ગેટ CGPA માટે જરૂરી SGPA કેવી રીતે ગણવી",
+      steps: [
+        "By Semesters અથવા By Credits મોડ પસંદ કરો.",
+        "તમારો હાલનો CGPA, ટાર્ગેટ CGPA, પૂર્ણ થયેલા અને બાકી રહેલા સેમેસ્ટર/ક્રેડિટ નાખો.",
+        "આવતા સેમેસ્ટરમાં કેટલી સરેરાશ SGPA લાવવી પડશે તે તરત જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "જો જરૂરી SGPA 10.00 થી વધુ બતાવે તો?",
+          answer:
+            "તેનો અર્થ એ કે બાકીના સેમેસ્ટરમાં તે ટાર્ગેટ શક્ય નથી; થોડો ઓછો ટાર્ગેટ સેટ કરીને ચકાસો.",
+        },
+        {
+          question: "શું આ GTU CPI માટે પણ ચાલે?",
+          answer:
+            "હા, GTU સહિત બધી 10-પોઇન્ટ CGPA/CPI સિસ્ટમ માટે એકદમ ચોક્કસ કામ કરે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "टारगेट CGPA के लिए आवश्यक SGPA कैसे निकालें",
+      steps: [
+        "By Semesters या By Credits विकल्प चुनें।",
+        "अपना वर्तमान CGPA, टारगेट CGPA, पूरे हो चुके और बचे हुए सेमेस्टर/क्रेडिट दर्ज करें।",
+        "आने वाले सेमेस्टर में औसतन कितनी SGPA चाहिए, यह तुरंत देखें।",
+      ],
+      faqs: [
+        {
+          question: "यदि आवश्यक SGPA 10.00 से अधिक दिखे तो?",
+          answer:
+            "इसका मतलब है कि बचे हुए सेमेस्टर में वह लक्ष्य संभव नहीं है; थोड़ा कम टारगेट रखकर देखें।",
+        },
+        {
+          question: "क्या यह GTU CPI के लिए भी काम करता है?",
+          answer:
+            "हाँ, यह GTU सहित सभी 10-पॉइंट CGPA/CPI सिस्टम के लिए बिल्कुल सटीक है।",
+        },
+      ],
+    },
+  },
+  "front-page-maker": {
+    en: {
+      title: "How to Create an Assignment or Practical Front Page PDF",
+      steps: [
+        "Select Assignment, Lab Practical File, or Project Report.",
+        "Fill in your University, College, Subject Name/Code, Student Name, and Enrollment Number.",
+        "Click Print / Save as PDF to save a clean, bordered A4 cover page.",
+      ],
+      faqs: [
+        {
+          question: "Is there any watermark on the generated PDF?",
+          answer:
+            "No, FormSeva Hub never adds any branding or watermark to your college front page.",
+        },
+        {
+          question: "How do I save it as a PDF file on mobile or PC?",
+          answer:
+            "Click Print / Save as PDF and choose Save as PDF as the printer destination.",
+        },
+      ],
+    },
+    gu: {
+      title: "અસાઇનમેન્ટ કે પ્રેક્ટિકલ ફ્રન્ટ પેજ PDF કેવી રીતે બનાવવું",
+      steps: [
+        "Assignment, Lab Practical File, કે Project Report પસંદ કરો.",
+        "યુનિવર્સિટી, કોલેજ, વિષય, તમારું નામ અને એનરોલમેન્ટ નંબર ભરો.",
+        "Print / Save as PDF દબાવીને સ્વચ્છ A4 કવર પેજ સેવ કરો.",
+      ],
+      faqs: [
+        {
+          question: "શું PDF માં કોઈ વોટરમાર્ક આવશે?",
+          answer:
+            "ના, તમારી કોલેજ ફાઇલ માટે બિલકુલ ફ્રી અને વોટરમાર્ક વગરનું સ્વચ્છ A4 પેજ બને છે.",
+        },
+        {
+          question: "મોબાઇલ કે PC માં PDF કેવી રીતે સેવ કરવું?",
+          answer:
+            "Print / Save as PDF બટન દબાવીને પ્રિન્ટરમાં Save as PDF પસંદ કરો.",
+        },
+      ],
+    },
+    hi: {
+      title: "असाइनमेंट या प्रैक्टिकल फ्रंट पेज PDF कैसे बनाएं",
+      steps: [
+        "Assignment, Lab Practical File, या Project Report चुनें।",
+        "यूनिवर्सिटी, कॉलेज, विषय, अपना नाम और एनरोलमेंट नंबर भरें।",
+        "Print / Save as PDF दबाकर साफ A4 कवर पेज सेव करें।",
+      ],
+      faqs: [
+        {
+          question: "क्या PDF पर कोई वॉटरमार्क आएगा?",
+          answer:
+            "नहीं, बिना किसी वॉटरमार्क के बिल्कुल साफ A4 फ्रंट पेज तैयार होता है।",
+        },
+        {
+          question: "मोबाइल या PC में PDF कैसे सेव करें?",
+          answer:
+            "Print / Save as PDF बटन पर क्लिक करें और प्रिंटर में Save as PDF चुनें।",
+        },
+      ],
+    },
+  },
+  "self-attest-pdf": {
+    en: {
+      title: "How to Add Self-Attested Stamp & Watermark to Documents",
+      steps: [
+        "Upload your PDF, JPG, PNG, or WebP document (Aadhar, marksheet, or certificate).",
+        "Enter your Name, Date, and Watermark text (e.g. FOR ADMISSION PURPOSE ONLY).",
+        "Click Apply Stamp & Watermark and download your protected PDF or JPG.",
+      ],
+      faqs: [
+        {
+          question: "Are my Aadhar card and marksheets uploaded to a server?",
+          answer:
+            "No, 100% of the stamping and watermarking happens locally in your browser using Canvas and pdf-lib.",
+        },
+        {
+          question: "Can I add only a watermark without the Self-Attested box?",
+          answer:
+            "Yes, toggle the Self-Attested Stamp or Privacy Watermark buttons on/off anytime.",
+        },
+      ],
+    },
+    gu: {
+      title: "ડોક્યુમેન્ટ પર Self-Attested સ્ટેમ્પ અને વોટરમાર્ક કેવી રીતે લગાવવો",
+      steps: [
+        "તમારી PDF, JPG, PNG કે WebP ફાઇલ (આધાર, માર્કશીટ, સર્ટિફિકેટ) અપલોડ કરો.",
+        "તમારું નામ, તારીખ અને વોટરમાર્ક ટેક્સ્ટ (જેમ કે FOR ADMISSION PURPOSE ONLY) લખો.",
+        "Apply Stamp & Watermark દબાવીને તૈયાર PDF કે JPG ડાઉનલોડ કરો.",
+      ],
+      faqs: [
+        {
+          question: "શું મારો આધાર કાર્ડ કે માર્કશીટ સર્વર પર અપલોડ થાય છે?",
+          answer:
+            "ના, 100% પ્રોસેસિંગ તમારા જ બ્રાઉઝરમાં થાય છે — તમારી ફાઇલ ક્યાંય અપલોડ થતી નથી.",
+        },
+        {
+          question: "શું હું ફક્ત વોટરમાર્ક અથવા ફક્ત Self-Attested સ્ટેમ્પ લગાવી શકું?",
+          answer:
+            "હા, તમે ઉપરના બટનથી કોઈ પણ એકને ON કે OFF કરી શકો છો.",
+        },
+      ],
+    },
+    hi: {
+      title: "डॉक्यूमेंट पर Self-Attested स्टैम्प और वॉटरमार्क कैसे लगाएं",
+      steps: [
+        "अपनी PDF, JPG, PNG या WebP फाइल (आधार, मार्कशीट, सर्टिफिकेट) अपलोड करें।",
+        "अपना नाम, तारीख और वॉटरमार्क टेक्स्ट (जैसे FOR ADMISSION PURPOSE ONLY) दर्ज करें।",
+        "Apply Stamp & Watermark दबाकर अपनी सुरक्षित PDF या JPG डाउनलोड करें।",
+      ],
+      faqs: [
+        {
+          question: "क्या मेरा आधार कार्ड या मार्कशीट सर्वर पर अपलोड होता है?",
+          answer:
+            "नहीं, 100% प्रोसेसिंग आपके ब्राउज़र में लोकली होती है — कोई भी फाइल कहीं भेजी नहीं जाती।",
+        },
+        {
+          question: "क्या मैं केवल वॉटरमार्क या केवल Self-Attested स्टैम्प लगा सकता हूँ?",
+          answer:
+            "हाँ, आप ऊपर दिए गए टॉगल बटन से दोनों को अपनी जरूरत के अनुसार ON/OFF कर सकते हैं।",
+        },
+      ],
+    },
+  },
 };

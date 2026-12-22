@@ -289,4 +289,44 @@ export const TOOLS: ToolMeta[] = [
     badge: "College",
     category: "Calculators",
   },
+  {
+    id: "attendance-calculator",
+    href: "/tools/attendance-calculator",
+    title: "75% Attendance Calculator",
+    gujaratiHint: "75% attendance rakhva ketla lecture bharva ke bunk thay",
+    description:
+      "Check how many classes you must attend to reach 75% attendance or how many lectures you can safely bunk.",
+    badge: "Students",
+    category: "Calculators",
+  },
+  {
+    id: "target-cgpa-calculator",
+    href: "/tools/target-cgpa-calculator",
+    title: "Target CGPA Predictor",
+    gujaratiHint: "7.5 ya 8.0 CGPA mate next sem ma ketli SGPA joie",
+    description:
+      "Find the exact SGPA/SPI required in your remaining semesters or credits to hit your target CGPA.",
+    badge: "College",
+    category: "Calculators",
+  },
+  {
+    id: "front-page-maker",
+    href: "/tools/front-page-maker",
+    title: "Assignment Front Page PDF",
+    gujaratiHint: "College assignment & practical file mate A4 front page PDF",
+    description:
+      "Generate a clean, bordered A4 Assignment, Practical Lab File, or Project Front Page PDF in 1 minute.",
+    badge: "College",
+    category: "PDF & Docs",
+  },
+  {
+    id: "self-attest-pdf",
+    href: "/tools/self-attest-pdf",
+    title: "Self-Attested & Watermark",
+    gujaratiHint: "Marksheet/Aadhar par Self-Attested stamp & watermark mukvo",
+    description:
+      "Add a Self-Attested + Date stamp and privacy watermark onto your PDF, Aadhar, or marksheet locally.",
+    badge: "Privacy",
+    category: "PDF & Docs",
+  },
 ];

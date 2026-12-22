@@ -269,6 +269,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Calculate GTU CPI, CGPA & % from Sem 1–8 SGPAs",
         desc: "Calculate credit-weighted Overall CGPA/CPI and university percentage from Sem 1 to Sem 8 SGPAs.",
       },
+      "attendance-calculator": {
+        title: "75% Attendance Calculator",
+        hint: "Find classes needed for 75% or safe bunks left",
+        desc: "Check how many classes you must attend to reach 75% attendance or how many lectures you can safely bunk.",
+      },
+      "target-cgpa-calculator": {
+        title: "Target CGPA Predictor",
+        hint: "Find SGPA needed in next semesters for your target CGPA",
+        desc: "Find the exact SGPA/SPI required in your remaining semesters or credits to hit your target CGPA.",
+      },
+      "front-page-maker": {
+        title: "Assignment Front Page PDF",
+        hint: "Clean A4 cover page for assignments & lab practicals",
+        desc: "Generate a clean, bordered A4 Assignment, Practical Lab File, or Project Front Page PDF in 1 minute.",
+      },
+      "self-attest-pdf": {
+        title: "Self-Attested & Watermark",
+        hint: "Add Self-Attested stamp + date & privacy watermark",
+        desc: "Add a Self-Attested + Date stamp and privacy watermark onto your PDF, Aadhar, or marksheet locally.",
+      },
     },
   },
   gu: {
@@ -487,6 +507,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Sem 1–8 SPI/SGPA માંથી GTU CPI, CGPA અને % ગણો",
         desc: "સેમેસ્ટર 1 થી 8 ના SGPA અને ક્રેડિટ પરથી કુલ CGPA/CPI અને યુનિવર્સિટી ટકાવારી ગણો.",
       },
+      "attendance-calculator": {
+        title: "75% એટેન્ડન્સ કેલ્ક્યુલેટર",
+        hint: "75% હાજરી માટે કેટલા લેક્ચર ભરવા કે બંક થાય તે ગણો",
+        desc: "કોલેજમાં 75% હાજરી જાળવવા વધુ કેટલા ક્લાસ ભરવા પડશે કે કેટલા બંક કરી શકાય તે તરત જાણો.",
+      },
+      "target-cgpa-calculator": {
+        title: "ટાર્ગેટ CGPA પ્રિડિક્ટર",
+        hint: "7.5 કે 8.0 CGPA માટે આવતા સેમેસ્ટરમાં કેટલી SGPA જોઈએ",
+        desc: "તમારા ટાર્ગેટ CGPA સુધી પહોંચવા બાકીના સેમેસ્ટર કે ક્રેડિટમાં કેટલી SGPA લાવવી પડશે તે ગણો.",
+      },
+      "front-page-maker": {
+        title: "અસાઇનમેન્ટ ફ્રન્ટ પેજ PDF",
+        hint: "કોલેજ અસાઇનમેન્ટ અને પ્રેક્ટિકલ ફાઇલ માટે A4 કવર પેજ",
+        desc: "1 મિનિટમાં કોલેજ અસાઇનમેન્ટ, લેબ પ્રેક્ટિકલ કે પ્રોજેક્ટ માટે સ્વચ્છ A4 ફ્રન્ટ પેજ PDF બનાવો.",
+      },
+      "self-attest-pdf": {
+        title: "સેલ્ફ-અટેસ્ટેડ અને વોટરમાર્ક",
+        hint: "માર્કશીટ/આધાર પર Self-Attested સ્ટેમ્પ અને વોટરમાર્ક",
+        desc: "એડમિશન કે સ્કોલરશિપ ફોર્મ માટે PDF કે ફોટા પર Self-Attested + Date સ્ટેમ્પ અને વોટરમાર્ક લગાવો.",
+      },
     },
   },
   hi: {
@@ -704,6 +744,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "सेमेस्टर SGPA से CGPA कैलकुलेटर",
         hint: "Sem 1–8 SPI/SGPA से GTU CPI, CGPA और % गिनें",
         desc: "सेमेस्टर 1 से 8 के SGPA और क्रेडिट से कुल CGPA/CPI और विश्वविद्यालय प्रतिशत निकालें।",
+      },
+      "attendance-calculator": {
+        title: "75% अटेंडेंस कैलकुलेटर",
+        hint: "75% हाजिरी के लिए कितनी क्लास जरूरी या बंक संभव",
+        desc: "कॉलेज में 75% अटेंडेंस रखने के लिए कितने लेक्चर अटेंड करने होंगे या कितने बंक कर सकते हैं, तुरंत जानें।",
+      },
+      "target-cgpa-calculator": {
+        title: "टारगेट CGPA प्रिडिक्टर",
+        hint: "7.5 या 8.0 CGPA के लिए अगले सेमेस्टर में कितनी SGPA चाहिए",
+        desc: "अपने टारगेट CGPA तक पहुँचने के लिए बचे हुए सेमेस्टर या क्रेडिट में कितनी SGPA लानी होगी, यह गिनें।",
+      },
+      "front-page-maker": {
+        title: "असाइनमेंट फ्रंट पेज PDF",
+        hint: "कॉलेज असाइनमेंट और प्रैक्टिकल फाइल के लिए A4 कवर पेज",
+        desc: "1 मिनट में कॉलेज असाइनमेंट, लैब प्रैक्टिकल या प्रोजेक्ट के लिए साफ A4 फ्रंट पेज PDF बनाएं।",
+      },
+      "self-attest-pdf": {
+        title: "सेल्फ-अटेस्टेड और वॉटरमार्क",
+        hint: "मार्कशीट/आधार पर Self-Attested स्टैम्प और वॉटरमार्क",
+        desc: "एडमिशन या स्कॉलरशिप फॉर्म के लिए PDF या फोटो पर Self-Attested + Date स्टैम्प और वॉटरमार्क लगाएं।",
       },
     },
   },
