@@ -10871,4 +10871,285 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       faqs: [{ question: "मासिक किराया क्यों घटाएं?", answer: "महानगरों में अधिक किराये से वास्तविक बचत कम हो सकती है।" }],
     },
   },
+  "kepler-orbit-calculator": {
+    en: {
+      title: "How to Use Kepler's Third Law Calculator",
+      steps: [
+        "Choose a preset (Geostationary or 1 AU) or enter Central Mass M (kg) and Orbital Radius r (km).",
+        "Read Orbital Period in hours/days and Orbital Speed in km/s.",
+      ],
+      faqs: [{ question: "What is the period of a Geostationary satellite?", answer: "24 hours (1 sidereal day ~23.93 hrs) at r ≈ 42,164 km from Earth's center." }],
+    },
+    gu: {
+      title: "કેપ્લર ત્રીજો નિયમ કેવી રીતે વાપરવો",
+      steps: ["કેન્દ્રીય દળ M (kg) અને ઓર્બિટલ ત્રિજ્યા r (km) નાખીને આવર્તકાળ અને ઝડપ મેળવો."],
+      faqs: [{ question: "જીઓસ્ટેશનરી સેટેલાઇટનો આવર્તકાળ કેટલો હોય?", answer: "24 કલાક." }],
+    },
+    hi: {
+      title: "केप्लर का तीसरा नियम कैलकुलेटर कैसे उपयोग करें",
+      steps: ["केंद्रीय द्रव्यमान M (kg) और कक्षीय त्रिज्या r (km) डालकर आवर्तकाल व गति देखें।"],
+      faqs: [{ question: "भू-स्थिर उपग्रह का आवर्तकाल कितना होता है?", answer: "24 घंटे।" }],
+    },
+  },
+  "ktg-speed-calculator": {
+    en: {
+      title: "How to Calculate Gas Molecular Speeds",
+      steps: [
+        "Select a gas preset (H₂, N₂, O₂) or enter Molar Mass in g/mol.",
+        "Enter Temperature in Kelvin (K = °C + 273.15).",
+        "Read v_rms, v_avg, v_mp, and Translational Kinetic Energy.",
+      ],
+      faqs: [{ question: "What is the order of gas speeds?", answer: "v_rms > v_avg > v_mp (ratio 1.732 : 1.596 : 1.414)." }],
+    },
+    gu: {
+      title: "વાયુ અણુઓની ઝડપ કેવી રીતે ગણવી",
+      steps: ["તાપમાન (Kelvin) અને મોલર દળ (g/mol) નાખીને v_rms, v_avg અને v_mp મેળવો."],
+      faqs: [{ question: "ઝડપનો ઉતરતો ક્રમ શું છે?", answer: "v_rms > v_avg > v_mp." }],
+    },
+    hi: {
+      title: "गैस अणुओं की गति कैसे निकालें",
+      steps: ["तापमान (केल्विन) और मोलर द्रव्यमान (g/mol) डालकर v_rms, v_avg व v_mp देखें।"],
+      faqs: [{ question: "गतियों का क्रम क्या है?", answer: "v_rms > v_avg > v_mp।" }],
+    },
+  },
+  "solenoid-field-calculator": {
+    en: {
+      title: "How to Calculate Magnetic Field B",
+      steps: [
+        "Enter Current I (A), Solenoid Turn Density n (turns/meter), and Radius/Distance (cm).",
+        "Read Magnetic Field in millitesla (mT) and microtesla (µT).",
+      ],
+      faqs: [{ question: "What is μ₀?", answer: "Permeability of free space μ₀ = 4π × 10⁻⁷ T·m/A." }],
+    },
+    gu: {
+      title: "ચુંબકીય ક્ષેત્ર B કેવી રીતે ગણવું",
+      steps: ["પ્રવાહ I (A), ટર્ન્સ/મીટર n અને અંતર/ત્રિજ્યા (cm) નાખીને B મેળવો."],
+      faqs: [{ question: "μ₀ ની કિંમત શું છે?", answer: "4π × 10⁻⁷ T·m/A." }],
+    },
+    hi: {
+      title: "चुंबकीय क्षेत्र B कैसे निकालें",
+      steps: ["धारा I (A), फेरे/मीटर n और दूरी/त्रिज्या (cm) डालकर B देखें।"],
+      faqs: [{ question: "μ₀ का मान क्या है?", answer: "4π × 10⁻⁷ T·m/A।" }],
+    },
+  },
+  "electric-flux-calculator": {
+    en: {
+      title: "How to Use the Gauss's Law Calculator",
+      steps: [
+        "Enter Enclosed Charge q in microcoulombs (µC) and Distance r in meters.",
+        "Read Total Electric Flux Φ and Electric Field Strength |E|.",
+      ],
+      faqs: [{ question: "Does Electric Flux depend on sphere radius?", answer: "No, Φ = q/ε₀ depends only on enclosed charge." }],
+    },
+    gu: {
+      title: "ગૌસનો નિયમ અને ફ્લક્સ કેવી રીતે ગણવો",
+      steps: ["ઘેરાયેલ વિદ્યુતભાર q (µC) અને અંતર r (m) નાખીને Φ અને |E| મેળવો."],
+      faqs: [{ question: "શું ફ્લક્સ ત્રિજ્યા પર આધાર રાખે?", answer: "ના, Φ = q/ε₀ ફક્ત ચાર્જ પર આધાર રાખે છે." }],
+    },
+    hi: {
+      title: "गॉस का नियम कैलकुलेटर कैसे उपयोग करें",
+      steps: ["आवेश q (µC) और दूरी r (m) डालकर कुल फ्लक्स Φ व विद्युत क्षेत्र |E| देखें।"],
+      faqs: [{ question: "क्या फ्लक्स त्रिज्या पर निर्भर करता है?", answer: "नहीं, Φ = q/ε₀ केवल आवेश पर निर्भर है।" }],
+    },
+  },
+  "titration-calculator": {
+    en: {
+      title: "How to Use the Titration Calculator",
+      steps: [
+        "Enter Known Titrant Normality N₁, Burette Volume V₁ (mL), and Pipette Volume V₂ (mL).",
+        "Set Analyte n-factor (1 for HCl/NaOH, 2 for H₂SO₄).",
+      ],
+      faqs: [{ question: "How are Normality and Molarity related?", answer: "Normality = Molarity × n-factor." }],
+    },
+    gu: {
+      title: "ટાઇટ્રેશન કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: ["જાણીતી નોર્માલિટી N₁, બ્યુરેટ V₁ અને પિપેટ V₂ નાખીને અજ્ઞાત N₂ અને M₂ મેળવો."],
+      faqs: [{ question: "નોર્માલિટી અને મોલારિટી વચ્ચે શું સંબંધ છે?", answer: "Normality = Molarity × n-factor." }],
+    },
+    hi: {
+      title: "अनुमापन कैलकुलेटर कैसे उपयोग करें",
+      steps: ["ज्ञात नॉर्मलता N₁, ब्यूरेट V₁ और पिपेट V₂ डालकर N₂ व M₂ देखें।"],
+      faqs: [{ question: "नॉर्मलता और मोलरता में संबंध?", answer: "Normality = Molarity × n-factor।" }],
+    },
+  },
+  "empirical-formula-calculator": {
+    en: {
+      title: "How to Find Empirical & Molecular Formula",
+      steps: [
+        "Enter % composition of C, H, N, and O (leave 0 for absent elements).",
+        "Enter Compound Molar Mass (g/mol) to get Empirical and Molecular Formula.",
+      ],
+      faqs: [{ question: "Example: Glucose (40% C, 6.7% H, 53.3% O, M=180)?", answer: "Empirical CH2O, Molecular C6H12O6." }],
+    },
+    gu: {
+      title: "પ્રમાણસૂચક અને અણુસૂત્ર કેવી રીતે શોધવું",
+      steps: ["C, H, N, O ના % અને અણુભાર નાખીને Empirical અને Molecular Formula મેળવો."],
+      faqs: [{ question: "ગ્લુકોઝનું પ્રમાણસૂચક સૂત્ર શું છે?", answer: "CH2O (અણુસૂત્ર C6H12O6)." }],
+    },
+    hi: {
+      title: "मूलानुपाती और अणुसूत्र कैसे निकालें",
+      steps: ["C, H, N, O का % और मोलर द्रव्यमान डालकर मूलानुपाती व अणुसूत्र देखें।"],
+      faqs: [{ question: "ग्लूकोज़ का मूलानुपाती सूत्र?", answer: "CH2O (अणुसूत्र C6H12O6)।" }],
+    },
+  },
+  "led-zener-calculator": {
+    en: {
+      title: "How to Choose an LED Series Resistor",
+      steps: [
+        "Enter Supply Voltage (e.g. 5V for Arduino, 3.3V for ESP32), LED V_f, and Current (mA).",
+        "Pick the nearest standard resistor value (e.g. 220 Ω or 330 Ω).",
+      ],
+      faqs: [{ question: "Why use a series resistor with an LED?", answer: "To limit current and prevent burning out the LED or GPIO pin." }],
+    },
+    gu: {
+      title: "LED રઝિસ્ટર કેવી રીતે ગણવો",
+      steps: ["સપ્લાય વોલ્ટેજ Vs, LED Vf અને કરંટ (mA) નાખીને જરૂરી ઓહ્મ R મેળવો."],
+      faqs: [{ question: "LED સાથે રઝિસ્ટર કેમ લગાવાય છે?", answer: "વધુ કરંટથી LED બળી ન જાય તે માટે." }],
+    },
+    hi: {
+      title: "LED सीरीज रेसिस्टर कैसे चुनें",
+      steps: ["सप्लाई वोल्टेज Vs, LED Vf और करंट (mA) डालकर आवश्यक प्रतिरोध देखें।"],
+      faqs: [{ question: "LED के साथ रेसिस्टर क्यों लगाते हैं?", answer: "अधिक धारा से LED को जलने से बचाने के लिए।" }],
+    },
+  },
+  "bjt-transistor-calculator": {
+    en: {
+      title: "How to Use the BJT Transistor Calculator",
+      steps: [
+        "Enter Current Gain β and Base Current I_b (µA).",
+        "Read Collector Current I_c, Emitter Current I_e, and Common-Base Gain α.",
+      ],
+      faqs: [{ question: "How are α and β related?", answer: "α = β / (β + 1)." }],
+    },
+    gu: {
+      title: "BJT ટ્રાન્ઝિસ્ટર કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: ["ગેઇન β અને બેઝ કરંટ I_b (µA) નાખીને I_c, I_e અને α મેળવો."],
+      faqs: [{ question: "α અને β વચ્ચે શું સંબંધ છે?", answer: "α = β / (β + 1)." }],
+    },
+    hi: {
+      title: "BJT ट्रांजिस्टर कैलकुलेटर कैसे उपयोग करें",
+      steps: ["गेन β और बेस करंट I_b (µA) डालकर I_c, I_e व α देखें।"],
+      faqs: [{ question: "α और β में संबंध?", answer: "α = β / (β + 1)।" }],
+    },
+  },
+  "twos-complement-calculator": {
+    en: {
+      title: "How 2's Complement Works",
+      steps: [
+        "Choose 8-bit or 16-bit width and enter any signed integer.",
+        "Negative numbers invert all bits (1's complement) and add 1.",
+      ],
+      faqs: [{ question: "Why do CPUs use 2's complement?", answer: "Single zero representation and unified add/subtract hardware." }],
+    },
+    gu: {
+      title: "2's કોમ્પ્લિમેન્ટ કેવી રીતે ગણાય",
+      steps: ["8-bit કે 16-bit પસંદ કરી કોઈપણ પૂર્ણાંક નાખી 1's/2's બાયનરી અને Hex મેળવો."],
+      faqs: [{ question: "CPU માં 2's કોમ્પ્લિમેન્ટ કેમ વપરાય છે?", answer: "સરવાળા અને બાદબાકી સરળ બનાવવા માટે." }],
+    },
+    hi: {
+      title: "2's कॉम्प्लीमेंट कैसे काम करता है",
+      steps: ["8-bit या 16-bit चुनकर कोई भी पूर्णांक दर्ज करें और बाइनरी/Hex देखें।"],
+      faqs: [{ question: "CPU में 2's कॉम्प्लीमेंट क्यों उपयोग होता है?", answer: "जोड़ और घटाव को सरल बनाने के लिए।" }],
+    },
+  },
+  "parity-checksum-calculator": {
+    en: {
+      title: "How Parity & Hamming Distance Work",
+      steps: [
+        "Enter Binary Dataword A to see Even and Odd Parity bits.",
+        "Enter Codeword B to compute Hamming Distance.",
+      ],
+      faqs: [{ question: "What does Hamming Distance measure?", answer: "Number of differing bit positions between two binary strings." }],
+    },
+    gu: {
+      title: "પેરિટી અને હેમિંગ ડિસ્ટન્સ કેવી રીતે ગણવું",
+      steps: ["બાયનરી ડેટા A અને B નાખીને Even/Odd પેરિટી અને હેમિંગ અંતર મેળવો."],
+      faqs: [{ question: "હેમિંગ ડિસ્ટન્સ શું દર્શાવે છે?", answer: "બે બાયનરી શબ્દોમાં અલગ પડતા બિટ્સની સંખ્યા." }],
+    },
+    hi: {
+      title: "पैरिटी और हैमिंग दूरी कैसे निकालें",
+      steps: ["बाइनरी शब्द A और B डालकर पैरिटी बिट व हैमिंग दूरी देखें।"],
+      faqs: [{ question: "हैमिंग दूरी क्या मापती है?", answer: "दो बाइनरी शब्दों में भिन्न बिट स्थानों की संख्या।" }],
+    },
+  },
+  "ap-gp-calculator": {
+    en: {
+      title: "How to Use the AP & GP Calculator",
+      steps: [
+        "Select AP or GP, enter First Term a, Difference d (or Ratio r), and Term Count n.",
+        "Read n-th term, Sum Sₙ, and Infinite GP Sum.",
+      ],
+      faqs: [{ question: "When does an Infinite GP converge?", answer: "When |r| < 1, S_∞ = a / (1 − r)." }],
+    },
+    gu: {
+      title: "AP અને GP કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: ["AP કે GP પસંદ કરી પ્રથમ પદ a, d/r અને n નાખીને aₙ અને સરવાળો Sₙ મેળવો."],
+      faqs: [{ question: "અનંત GP નો સરવાળો ક્યારે મળે?", answer: "જ્યારે |r| < 1 હોય ત્યારે." }],
+    },
+    hi: {
+      title: "AP और GP कैलकुलेटर कैसे उपयोग करें",
+      steps: ["AP या GP चुनकर प्रथम पद a, d/r और n डालकर aₙ व योग Sₙ देखें।"],
+      faqs: [{ question: "अनंत GP का योग कब संभव है?", answer: "जब |r| < 1 हो।" }],
+    },
+  },
+  "npv-pv-calculator": {
+    en: {
+      title: "How to Calculate NPV",
+      steps: [
+        "Enter Initial Outlay, Discount Rate %, and Annual Cash Inflows separated by commas.",
+        "Read NPV, PV of Inflows, and Profitability Index.",
+      ],
+      faqs: [{ question: "When should a project be accepted under NPV?", answer: "Accept when NPV ≥ 0." }],
+    },
+    gu: {
+      title: "NPV કેવી રીતે ગણવો",
+      steps: ["રોકાણ રકમ, ડિસ્કાઉન્ટ દર % અને વાર્ષિક કેશ ઇનફ્લો નાખીને NPV અને PI મેળવો."],
+      faqs: [{ question: "પ્રોજેક્ટ ક્યારે સ્વીકારવો જોઈએ?", answer: "જ્યારે NPV ≥ 0 હોય." }],
+    },
+    hi: {
+      title: "NPV कैसे निकालें",
+      steps: ["प्रारंभिक निवेश, छूट दर % और वार्षिक कैश इनफ्लो डालकर NPV व PI देखें।"],
+      faqs: [{ question: "प्रोजेक्ट कब स्वीकार करें?", answer: "जब NPV ≥ 0 हो।" }],
+    },
+  },
+  "financial-ratios-calculator": {
+    en: {
+      title: "How to Interpret Financial Ratios",
+      steps: [
+        "Enter Current Assets, Inventory, Current Liabilities, Debt, Equity, and Net Income.",
+        "Read Current Ratio, Quick Ratio, Debt-to-Equity, and ROE %.",
+      ],
+      faqs: [{ question: "What is an ideal Current Ratio?", answer: "Typically 2:1 in textbook problems." }],
+    },
+    gu: {
+      title: "એકાઉન્ટિંગ રેશિયો કેવી રીતે ગણવા",
+      steps: ["ચાલુ મિલકતો, સ્ટોક, જવાબદારીઓ, દેવું અને નફો નાખીને બધા રેશિયો મેળવો."],
+      faqs: [{ question: "આદર્શ Current Ratio કેટલો ગણાય?", answer: "સામાન્ય રીતે 2:1." }],
+    },
+    hi: {
+      title: "लेखांकन अनुपात कैसे निकालें",
+      steps: ["चालू संपत्ति, स्टॉक, देनदारियां, ऋण व शुद्ध लाभ डालकर सभी अनुपात देखें।"],
+      faqs: [{ question: "आदर्श Current Ratio क्या है?", answer: "सामान्यतः 2:1।" }],
+    },
+  },
+  "exam-scratchpad": {
+    en: {
+      title: "How to Use the Offline Study Scratchpad",
+      steps: [
+        "Type rough calculations, formulas, or lecture notes in the pad.",
+        "Everything auto-saves in your browser's localStorage.",
+      ],
+      faqs: [{ question: "Will my rough notes stay if I close the tab?", answer: "Yes, until you click Clear." }],
+    },
+    gu: {
+      title: "ઓફલાઇન સ્ટડી સ્ક્રેચપેડ કેવી રીતે વાપરવું",
+      steps: ["રફ ગણતરી કે ફોર્મ્યુલા લખો; બધું તમારા બ્રાઉઝરમાં ઓટો-સેવ રહેશે."],
+      faqs: [{ question: "ટેબ બંધ કરવાથી નોટ્સ જતી રહેશે?", answer: "ના, Clear ન કરો ત્યાં સુધી સેવ રહેશે." }],
+    },
+    hi: {
+      title: "ऑफलाइन स्टडी स्क्रैचपैड कैसे उपयोग करें",
+      steps: ["रफ गणना या सूत्र लिखें; सब कुछ आपके ब्राउज़र में ऑटो-सेव रहेगा।"],
+      faqs: [{ question: "टैब बंद करने पर नोट्स रहेंगे?", answer: "हाँ, Clear करने तक सुरक्षित रहेंगे।" }],
+    },
+  },
 };

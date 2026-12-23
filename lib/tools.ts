@@ -1997,4 +1997,144 @@ export const TOOLS: ToolMeta[] = [
     badge: "Career",
     category: "Calculators",
   },
+  {
+    id: "kepler-orbit-calculator",
+    href: "/tools/kepler-orbit-calculator",
+    title: "Kepler's Third Law & Orbit",
+    gujaratiHint: "Planet ke Satellite no Orbital Period T² = 4π²r³/GM & Speed gano",
+    description:
+      "Calculate Planetary/Satellite Orbital Period & Speed using Kepler's 3rd Law.",
+    badge: "Physics",
+    category: "Calculators",
+  },
+  {
+    id: "ktg-speed-calculator",
+    href: "/tools/ktg-speed-calculator",
+    title: "Gas Speeds (v_rms, v_avg)",
+    gujaratiHint: "JEE/NEET KTG mate Gas v_rms, v_avg, v_mp & Average Kinetic Energy gano",
+    description:
+      "Compute Gas RMS, Average & Most Probable Speeds and Molar Kinetic Energy.",
+    badge: "Physics",
+    category: "Calculators",
+  },
+  {
+    id: "solenoid-field-calculator",
+    href: "/tools/solenoid-field-calculator",
+    title: "Solenoid & Loop B-Field",
+    gujaratiHint: "Solenoid μ0nI, Straight Wire μ0I/2πr & Circular Loop Magnetic Field gano",
+    description:
+      "Calculate Magnetic Field B for Solenoid, Straight Wire & Circular Loop.",
+    badge: "Physics",
+    category: "Calculators",
+  },
+  {
+    id: "electric-flux-calculator",
+    href: "/tools/electric-flux-calculator",
+    title: "Gauss's Law & Flux Calc",
+    gujaratiHint: "Electrostatics mate Electric Flux Φ = q/ε0 & Electric Field kq/r² gano",
+    description:
+      "Compute Total Electric Flux (Φ = q/ε0) & Radial Electric Field |E|.",
+    badge: "Physics",
+    category: "Calculators",
+  },
+  {
+    id: "titration-calculator",
+    href: "/tools/titration-calculator",
+    title: "Titration (N1V1 = N2V2)",
+    gujaratiHint: "Chemistry & Pharmacy lab mate Burette V1 parthi Normality N2 & Molarity M2",
+    description:
+      "Solve Acid-Base Titration equivalence N1V1 = N2V2 & Molarity/Normality.",
+    badge: "Chemistry",
+    category: "Calculators",
+  },
+  {
+    id: "empirical-formula-calculator",
+    href: "/tools/empirical-formula-calculator",
+    title: "Empirical & Molecular Formula",
+    gujaratiHint: "% C, H, N, O & Molar Mass parthi Empirical & Molecular Formula gano",
+    description:
+      "Find Empirical & Molecular Formulas from % mass composition and molar mass.",
+    badge: "Chemistry",
+    category: "Calculators",
+  },
+  {
+    id: "led-zener-calculator",
+    href: "/tools/led-zener-calculator",
+    title: "LED Series Resistor Calc",
+    gujaratiHint: "Arduino/Electronics mate LED resistor R = (Vs-Vf)/If & Wattage gano",
+    description:
+      "Calculate LED current-limiting series resistor & wattage for circuits.",
+    badge: "Electronics",
+    category: "Calculators",
+  },
+  {
+    id: "bjt-transistor-calculator",
+    href: "/tools/bjt-transistor-calculator",
+    title: "BJT Transistor Gain (β, α)",
+    gujaratiHint: "Analog Electronics mate Gain β, α = β/(β+1), Collector Ic & Ie gano",
+    description:
+      "Compute BJT Collector/Emitter currents & Common-Base Gain α from β.",
+    badge: "Electronics",
+    category: "Calculators",
+  },
+  {
+    id: "twos-complement-calculator",
+    href: "/tools/twos-complement-calculator",
+    title: "2's Complement (8/16-bit)",
+    gujaratiHint: "COA & DLD mate Signed Integer mathi 1's & 2's Complement Binary/Hex",
+    description:
+      "Convert signed integers to 8-bit/16-bit 1's & 2's Complement Binary & Hex.",
+    badge: "Coding",
+    category: "Calculators",
+  },
+  {
+    id: "parity-checksum-calculator",
+    href: "/tools/parity-checksum-calculator",
+    title: "Parity & Hamming Distance",
+    gujaratiHint: "Networking lab mate Even/Odd Parity bit & Binary Hamming Distance gano",
+    description:
+      "Compute Even/Odd Parity bits & Hamming Distance between binary strings.",
+    badge: "Coding",
+    category: "Calculators",
+  },
+  {
+    id: "ap-gp-calculator",
+    href: "/tools/ap-gp-calculator",
+    title: "AP & GP Sequence Sum",
+    gujaratiHint: "Class 11 Maths/JEE mate AP/GP n-th term, Sum Sn & Infinite GP gano",
+    description:
+      "Calculate n-th term, Sum of n terms & Infinite GP sum for AP and GP.",
+    badge: "Science",
+    category: "Calculators",
+  },
+  {
+    id: "npv-pv-calculator",
+    href: "/tools/npv-pv-calculator",
+    title: "NPV & Present Value Calc",
+    gujaratiHint: "BBA/MBA Finance mate Net Present Value (NPV) & Profitability Index gano",
+    description:
+      "Compute Net Present Value (NPV), Discounted Cash Flows & PI for Finance.",
+    badge: "Finance",
+    category: "Calculators",
+  },
+  {
+    id: "financial-ratios-calculator",
+    href: "/tools/financial-ratios-calculator",
+    title: "Accounting Ratios (ROE/CR)",
+    gujaratiHint: "B.Com/CA Accountancy mate Current, Quick, Debt-Equity & ROE % gano",
+    description:
+      "Calculate Current Ratio, Quick Ratio, Debt-to-Equity & ROE % offline.",
+    badge: "Commerce",
+    category: "Calculators",
+  },
+  {
+    id: "exam-scratchpad",
+    href: "/tools/exam-scratchpad",
+    title: "Offline Study Scratchpad",
+    gujaratiHint: "Numericals & rough work mate auto-save offline rough notepad",
+    description:
+      "Distraction-free offline scratchpad for rough work & formulas saved locally.",
+    badge: "Study",
+    category: "PDF & Docs",
+  },
 ];

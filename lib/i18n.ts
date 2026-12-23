@@ -1104,6 +1104,76 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Compare 2 job offers after rent & commute costs",
         desc: "Compare two job offers side-by-side after city rent & commute expenses.",
       },
+      "kepler-orbit-calculator": {
+        title: "Kepler's Third Law & Orbit",
+        hint: "Solve Orbital Period T² = 4π²r³/GM & Speed",
+        desc: "Calculate Planetary/Satellite Orbital Period & Speed using Kepler's 3rd Law.",
+      },
+      "ktg-speed-calculator": {
+        title: "Gas Speeds (v_rms, v_avg)",
+        hint: "Compute RMS, Average & Most Probable Gas Speeds",
+        desc: "Compute Gas RMS, Average & Most Probable Speeds and Molar Kinetic Energy.",
+      },
+      "solenoid-field-calculator": {
+        title: "Solenoid & Loop B-Field",
+        hint: "Solve Solenoid μ0nI, Wire & Loop Magnetic Field",
+        desc: "Calculate Magnetic Field B for Solenoid, Straight Wire & Circular Loop.",
+      },
+      "electric-flux-calculator": {
+        title: "Gauss's Law & Flux Calc",
+        hint: "Compute Electric Flux Φ = q/ε0 & Field |E|",
+        desc: "Compute Total Electric Flux (Φ = q/ε0) & Radial Electric Field |E|.",
+      },
+      "titration-calculator": {
+        title: "Titration (N1V1 = N2V2)",
+        hint: "Find Unknown Normality N2 & Molarity M2",
+        desc: "Solve Acid-Base Titration equivalence N1V1 = N2V2 & Molarity/Normality.",
+      },
+      "empirical-formula-calculator": {
+        title: "Empirical & Molecular Formula",
+        hint: "Find Formulas from % C, H, N, O & Molar Mass",
+        desc: "Find Empirical & Molecular Formulas from % mass composition and molar mass.",
+      },
+      "led-zener-calculator": {
+        title: "LED Series Resistor Calc",
+        hint: "Calculate LED Resistor R = (Vs-Vf)/If & Wattage",
+        desc: "Calculate LED current-limiting series resistor & wattage for circuits.",
+      },
+      "bjt-transistor-calculator": {
+        title: "BJT Transistor Gain (β, α)",
+        hint: "Compute Ic, Ie & Common-Base Gain α from β",
+        desc: "Compute BJT Collector/Emitter currents & Common-Base Gain α from β.",
+      },
+      "twos-complement-calculator": {
+        title: "2's Complement (8/16-bit)",
+        hint: "Convert Signed Integers to 1's/2's Binary & Hex",
+        desc: "Convert signed integers to 8-bit/16-bit 1's & 2's Complement Binary & Hex.",
+      },
+      "parity-checksum-calculator": {
+        title: "Parity & Hamming Distance",
+        hint: "Find Even/Odd Parity Bit & Hamming Distance",
+        desc: "Compute Even/Odd Parity bits & Hamming Distance between binary strings.",
+      },
+      "ap-gp-calculator": {
+        title: "AP & GP Sequence Sum",
+        hint: "Solve n-th Term, Sum Sn & Infinite GP Sum",
+        desc: "Calculate n-th term, Sum of n terms & Infinite GP sum for AP and GP.",
+      },
+      "npv-pv-calculator": {
+        title: "NPV & Present Value Calc",
+        hint: "Compute Net Present Value & Profitability Index",
+        desc: "Compute Net Present Value (NPV), Discounted Cash Flows & PI for Finance.",
+      },
+      "financial-ratios-calculator": {
+        title: "Accounting Ratios (ROE/CR)",
+        hint: "Calculate Current, Quick, Debt-Equity & ROE %",
+        desc: "Calculate Current Ratio, Quick Ratio, Debt-to-Equity & ROE % offline.",
+      },
+      "exam-scratchpad": {
+        title: "Offline Study Scratchpad",
+        hint: "Auto-saving offline rough work & formula pad",
+        desc: "Distraction-free offline scratchpad for rough work & formulas saved locally.",
+      },
     },
   },
   gu: {
@@ -2157,6 +2227,76 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "પ્લેસમેન્ટમાં 2 ઓફર (પગાર, બોનસ, ભાડું) ની નેટ બચત સરખાવો",
         desc: "મેટ્રો vs હોમટાઉન જોબ ઓફરની વાસ્તવિક બચત સરખાવો.",
       },
+      "kepler-orbit-calculator": {
+        title: "કેપ્લર ત્રીજો નિયમ અને ઓર્બિટ",
+        hint: "ગ્રહ કે ઉપગ્રહનો આવર્તકાળ T² = 4π²r³/GM અને ઝડપ ગણો",
+        desc: "ઓર્બિટલ ત્રિજ્યા પરથી આવર્તકાળ અને ઝડપ તરત ગણો.",
+      },
+      "ktg-speed-calculator": {
+        title: "વાયુની ઝડપ (v_rms, v_avg)",
+        hint: "KTG માટે v_rms, v_avg, v_mp અને સરેરાશ ગતિ ઊર્જા ગણો",
+        desc: "તાપમાન અને મોલર દળ પરથી વાયુ અણુઓની ઝડપ ગણો.",
+      },
+      "solenoid-field-calculator": {
+        title: "સોલેનોઇડ અને લૂપ ચુંબકીય ક્ષેત્ર",
+        hint: "સોલેનોઇડ μ₀nI, સીધો તાર અને લૂપના કેન્દ્ર પરનું ક્ષેત્ર ગણો",
+        desc: "Class 12 ફિઝિક્સ માટે ચુંબકીય ક્ષેત્ર B ના દાખલા ઉકેલો.",
+      },
+      "electric-flux-calculator": {
+        title: "ગૌસનો નિયમ અને ફ્લક્સ",
+        hint: "વિદ્યુત ફ્લક્સ Φ = q/ε₀ અને વિદ્યુત ક્ષેત્ર kq/r² ગણો",
+        desc: "ઘેરાયેલા વિદ્યુતભાર પરથી કુલ ફ્લક્સ અને ક્ષેત્ર ગણો.",
+      },
+      "titration-calculator": {
+        title: "ટાઇટ્રેશન (N₁V₁ = N₂V₂)",
+        hint: "બ્યુરેટ રીડિંગ પરથી અજ્ઞાત નોર્માલિટી N₂ અને મોલારિટી M₂ ગણો",
+        desc: "કેમિસ્ટ્રી અને ફાર્મસી પ્રેક્ટિકલ માટે ટાઇટ્રેશન ગણતરી.",
+      },
+      "empirical-formula-calculator": {
+        title: "પ્રમાણસૂચક અને અણુસૂત્ર",
+        hint: "C, H, N, O ના % અને મોલર દળ પરથી સૂત્ર શોધો",
+        desc: "મોલ કોન્સેપ્ટ માટે Empirical અને Molecular Formula ગણો.",
+      },
+      "led-zener-calculator": {
+        title: "LED સીરીઝ રઝિસ્ટર કેલ્ક્યુલેટર",
+        hint: "Arduino/સર્કિટ માટે LED રઝિસ્ટર R = (Vs-Vf)/If અને વોટેજ ગણો",
+        desc: "ઇલેક્ટ્રોનિક્સ પ્રોજેક્ટ માટે ચોક્કસ રઝિસ્ટર કિંમત મેળવો.",
+      },
+      "bjt-transistor-calculator": {
+        title: "BJT ટ્રાન્ઝિસ્ટર ગેઇન (β, α)",
+        hint: "કલેક્ટર કરંટ I_c, I_e અને કોમન-બેઝ ગેઇન α ગણો",
+        desc: "એનાલોગ ઇલેક્ટ્રોનિક્સ માટે BJT ટ્રાન્ઝિસ્ટરના દાખલા ઉકેલો.",
+      },
+      "twos-complement-calculator": {
+        title: "2's કોમ્પ્લિમેન્ટ (8/16-bit)",
+        hint: "ધન/ઋણ સંખ્યાને 1's અને 2's કોમ્પ્લિમેન્ટ બાયનરી/Hex માં ફેરવો",
+        desc: "COA અને DLD માટે સાઇન્ડ બાયનરી કન્વર્ટર.",
+      },
+      "parity-checksum-calculator": {
+        title: "પેરિટી અને હેમિંગ ડિસ્ટન્સ",
+        hint: "Even/Odd પેરિટી બિટ અને બે બાયનરી વચ્ચેનું હેમિંગ અંતર ગણો",
+        desc: "કમ્પ્યુટર નેટવર્ક્સ માટે એરર ડિટેક્શન કેલ્ક્યુલેટર.",
+      },
+      "ap-gp-calculator": {
+        title: "AP અને GP શ્રેણી સરવાળો",
+        hint: "સમાંતર અને ગુણોત્તર શ્રેણીનું n-મું પદ, સરવાળો અને અનંત GP ગણો",
+        desc: "ધોરણ 11 મેથ્સ, JEE અને એપ્ટિટ્યુડ માટે AP/GP કેલ્ક્યુલેટર.",
+      },
+      "npv-pv-calculator": {
+        title: "NPV અને પ્રેઝન્ટ વેલ્યુ",
+        hint: "ફાઇનાન્સ માટે નેટ પ્રેઝન્ટ વેલ્યુ (NPV) અને PI ગણો",
+        desc: "BBA, MBA અને કોમર્સ માટે કેશ ફ્લો ડિસ્કાઉન્ટિંગ કેલ્ક્યુલેટર.",
+      },
+      "financial-ratios-calculator": {
+        title: "એકાઉન્ટિંગ રેશિયો (ROE/CR)",
+        hint: "Current Ratio, Quick Ratio, Debt-Equity અને ROE % ગણો",
+        desc: "બેલેન્સ શીટ પરથી નાણાકીય ગુણોત્તર તરત ગણો.",
+      },
+      "exam-scratchpad": {
+        title: "ઓફલાઇન સ્ટડી સ્ક્રેચપેડ",
+        hint: "રફ ગણતરી અને ફોર્મ્યુલા નોંધવા ઓટો-સેવ નોટપેડ",
+        desc: "બ્રાઉઝરમાં ઓફલાઇન સેવ રહેતું સરળ રફ-વર્ક પેડ.",
+      },
     },
   },
   hi: {
@@ -3209,6 +3349,76 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "जॉब ऑफर A vs B तुलना",
         hint: "प्लेसमेंट में 2 ऑफर (वेतन, बोनस, किराया) की शुद्ध बचत तुलना",
         desc: "मेट्रो बनाम होमटाउन जॉब ऑफर की वास्तविक बचत जांचें।",
+      },
+      "kepler-orbit-calculator": {
+        title: "केप्लर का तीसरा नियम और कक्षा",
+        hint: "कक्षीय आवर्तकाल T² = 4π²r³/GM और गति गिनें",
+        desc: "ग्रहों व उपग्रहों का कक्षीय आवर्तकाल और गति तुरंत निकालें।",
+      },
+      "ktg-speed-calculator": {
+        title: "गैस अणुओं की गति (v_rms, v_avg)",
+        hint: "KTG के लिए v_rms, v_avg, v_mp और औसत गतिज ऊर्जा गिनें",
+        desc: "तापमान व मोलर द्रव्यमान से गैस अणुओं की गति निकालें।",
+      },
+      "solenoid-field-calculator": {
+        title: "सॉलेनॉइड और लूप चुंबकीय क्षेत्र",
+        hint: "सॉलेनॉइड μ₀nI, सीधे तार और वृत्ताकार लूप का चुंबकीय क्षेत्र गिनें",
+        desc: "कक्षा 12 भौतिकी के चुंबकीय क्षेत्र के सवाल हल करें।",
+      },
+      "electric-flux-calculator": {
+        title: "गॉस का नियम और विद्युत फ्लक्स",
+        hint: "विद्युत फ्लक्स Φ = q/ε₀ और विद्युत क्षेत्र kq/r² निकालें",
+        desc: "बंद पृष्ठ के भीतर आवेश से कुल विद्युत फ्लक्स गिनें।",
+      },
+      "titration-calculator": {
+        title: "अनुमापन (N₁V₁ = N₂V₂)",
+        hint: "ब्यूरेट रीडिंग से अज्ञात नॉर्मलता N₂ और मोलरता M₂ निकालें",
+        desc: "रसायन व फार्मेसी लैब के लिए सटीक अनुमापन कैलकुलेटर।",
+      },
+      "empirical-formula-calculator": {
+        title: "मूलानुपाती और अणुसूत्र",
+        hint: "C, H, N, O के % और मोलर द्रव्यमान से सूत्र निकालें",
+        desc: "मोल अवधारणा के लिए Empirical और Molecular Formula पाएं।",
+      },
+      "led-zener-calculator": {
+        title: "LED सीरीज रेसिस्टर कैलकुलेटर",
+        hint: "Arduino/सर्किट के लिए LED रेसिस्टर R = (Vs-Vf)/If व वाट गिनें",
+        desc: "इलेक्ट्रॉनिक्स प्रोजेक्ट के लिए सही रेसिस्टर मान निकालें।",
+      },
+      "bjt-transistor-calculator": {
+        title: "BJT ट्रांजिस्टर गेन (β, α)",
+        hint: "कलेक्टर धारा I_c, I_e और कॉमन-बेस गेन α गिनें",
+        desc: "एनालॉग इलेक्ट्रॉनिक्स के लिए BJT ट्रांजिस्टर न्यूमेरिकल हल करें।",
+      },
+      "twos-complement-calculator": {
+        title: "2's कॉम्प्लीमेंट (8/16-bit)",
+        hint: "चिह्नित पूर्णांक को 1's व 2's कॉम्प्लीमेंट बाइनरी/Hex में बदलें",
+        desc: "COA और डिजिटल लॉजिक के लिए साइन्ड बाइनरी कनवर्टर।",
+      },
+      "parity-checksum-calculator": {
+        title: "पैरिटी और हैमिंग दूरी",
+        hint: "Even/Odd पैरिटी बिट और दो बाइनरी शब्दों की हैमिंग दूरी गिनें",
+        desc: "कंप्यूटर नेटवर्क्स के लिए त्रुटि पहचान कैलकुलेटर।",
+      },
+      "ap-gp-calculator": {
+        title: "AP और GP श्रेणी योग",
+        hint: "समांतर व गुणोत्तर श्रेणी का n-वां पद, योग Sₙ और अनंत GP गिनें",
+        desc: "कक्षा 11 गणित, JEE व एप्टीट्यूड के लिए AP/GP कैलकुलेटर।",
+      },
+      "npv-pv-calculator": {
+        title: "NPV और प्रेजेंट वैल्यू",
+        hint: "फाइनेंस के लिए शुद्ध वर्तमान मूल्य (NPV) व PI गिनें",
+        desc: "BBA, MBA और कॉमर्स के लिए कैश फ्लो डिस्काउंटिंग कैलकुलेटर।",
+      },
+      "financial-ratios-calculator": {
+        title: "लेखांकन अनुपात (ROE/CR)",
+        hint: "Current Ratio, Quick Ratio, Debt-Equity और ROE % गिनें",
+        desc: "वित्तीय विवरण विश्लेषण के लिए प्रमुख अनुपात तुरंत निकालें।",
+      },
+      "exam-scratchpad": {
+        title: "ऑफलाइन स्टडी स्क्रैचपैड",
+        hint: "रफ गणना और सूत्र लिखने के लिए ऑटो-सेव नोटपैड",
+        desc: "ब्राउज़र में ऑफलाइन सेव रहने वाला आसान रफ-वर्क पैड।",
       },
     },
   },
