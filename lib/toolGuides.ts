@@ -12837,4 +12837,46 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       faqs: [{ question: "बोलने की गति कितनी मानी जाती है?", answer: "लगभग 130 शब्द प्रति मिनट।" }],
     },
   },
+  "gold-jewellery-bill-calculator": {
+    en: {
+      title: "How to Estimate a Gold Jewellery Bill",
+      steps: [
+        "Select 22K, 24K, or 18K purity and confirm or edit today's per-10g gold rate.",
+        "Enter jewellery weight in grams, making charges (% or ₹), and optional old gold exchange.",
+        "Review the itemized 3% GST and final estimated payable amount.",
+      ],
+      faqs: [
+        {
+          question: "How is 3% GST applied on gold jewellery?",
+          answer: "In India, 3% GST applies to the sum of Gold Value + Making Charges.",
+        },
+      ],
+    },
+    gu: {
+      title: "ગોલ્ડ જ્વેલરી બિલનો અંદાજ કેવી રીતે મેળવવો",
+      steps: [
+        "22K, 24K કે 18K શુદ્ધતા પસંદ કરી આજનો 10 ગ્રામનો ભાવ તપાસો અથવા દાખલ કરો.",
+        "વજન (ગ્રામ), મેકિંગ ચાર્જ (% કે ₹) અને જરૂર હોય તો જૂના સોનાનું એક્સચેન્જ ઉમેરો.",
+      ],
+      faqs: [
+        {
+          question: "સોનાના દાગીના પર કેટલો GST લાગે છે?",
+          answer: "ભારતમાં સોનાની કિંમત અને મેકિંગ ચાર્જ બંનેના સરવાળા પર 3% GST લાગે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "गोल्ड ज्वेलरी बिल का अनुमान कैसे लगाएं",
+      steps: [
+        "22K, 24K या 18K शुद्धता चुनें और आज का प्रति 10 ग्राम भाव जांचें या दर्ज करें।",
+        "वजन (ग्राम), मेकिंग चार्ज (% या ₹) और वैकल्पिक पुराना सोना एक्सचेंज जोड़ें।",
+      ],
+      faqs: [
+        {
+          question: "सोने के गहनों पर कितना GST लगता है?",
+          answer: "भारत में सोने के मूल्य और मेकिंग चार्ज के योग पर 3% GST लगता है।",
+        },
+      ],
+    },
+  },
 };

@@ -1624,6 +1624,11 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Fair per-speaker minutes & Q&A buffer",
         desc: "Divide presentation slot minutes fairly among team members with a built-in Q&A buffer.",
       },
+      "gold-jewellery-bill-calculator": {
+        title: "Gold Jewellery Bill Calculator",
+        hint: "22K/24K rate, making charge, 3% GST & old gold exchange",
+        desc: "Estimate gold jewellery bills with 22K/24K/18K rates, making charges (% or ₹), 3% GST, and old gold exchange.",
+      },
     },
   },
   gu: {
@@ -3197,6 +3202,11 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "દરેક સભ્યનો બોલવાનો સમય અને Q&A બફર",
         desc: "કોલેજ સેમિનાર અને વાઇવા માટે ટીમના દરેક સભ્યનો સમય વહેંચો.",
       },
+      "gold-jewellery-bill-calculator": {
+        title: "ગોલ્ડ જ્વેલરી બિલ કેલ્ક્યુલેટર",
+        hint: "22K/24K આજનો ભાવ, મેકિંગ ચાર્જ, 3% GST અને જૂના સોનાનું એક્સચેન્જ",
+        desc: "સોનું ખરીદતા પહેલા 22K/24K ભાવ, મેકિંગ ચાર્જ, 3% GST અને જૂના સોનાના એક્સચેન્જ સાથે કુલ બિલનો અંદાજ મેળવો.",
+      },
     },
   },
   hi: {
@@ -4769,6 +4779,11 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "ग्रुप प्रेजेंटेशन टाइम-स्प्लिट",
         hint: "प्रति सदस्य बोलने का समय व Q&A बफर",
         desc: "कॉलेज सेमिनार और वाइवा के लिए टीम के प्रत्येक सदस्य का समय तय करें।",
+      },
+      "gold-jewellery-bill-calculator": {
+        title: "गोल्ड ज्वेलरी बिल कैलकुलेटर",
+        hint: "22K/24K आज का भाव, मेकिंग चार्ज, 3% GST व पुराना सोना एक्सचेंज",
+        desc: "सोना खरीदने से पहले 22K/24K भाव, मेकिंग चार्ज, 3% GST और पुराने सोने के एक्सचेंज सहित कुल बिल का अनुमान लगाएं।",
       },
     },
   },

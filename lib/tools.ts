@@ -3037,4 +3037,14 @@ export const TOOLS: ToolMeta[] = [
     badge: "Study",
     category: "Calculators",
   },
+  {
+    id: "gold-jewellery-bill-calculator",
+    href: "/tools/gold-jewellery-bill-calculator",
+    title: "Gold Jewellery Bill Calculator",
+    gujaratiHint: "22K/24K aajno gold rate, making charge, 3% GST ane old gold exchange sathe bill andaj",
+    description:
+      "Estimate gold jewellery bills with 22K/24K/18K rates, making charges (% or ₹), 3% GST, and old gold exchange.",
+    badge: "Finance",
+    category: "Calculators",
+  },
 ];
