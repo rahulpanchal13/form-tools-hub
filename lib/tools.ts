@@ -1389,4 +1389,44 @@ export const TOOLS: ToolMeta[] = [
     badge: "Study",
     category: "Calculators",
   },
+  {
+    id: "snells-law-calculator",
+    href: "/tools/snells-law-calculator",
+    title: "Snell's Law & TIR Calc",
+    gujaratiHint: "Optics mate n1 sinθ1 = n2 sinθ2, Critical Angle & TIR check karo",
+    description:
+      "Solve Snell's Law refraction angle, Critical Angle & Total Internal Reflection.",
+    badge: "Physics",
+    category: "Calculators",
+  },
+  {
+    id: "bohr-atom-calculator",
+    href: "/tools/bohr-atom-calculator",
+    title: "Bohr Atom & Spectrum",
+    gujaratiHint: "JEE/NEET mate Bohr Orbit Energy, Radius & Hydrogen Spectrum λ gano",
+    description:
+      "Calculate Bohr Orbit Energy, Radius & Rydberg Hydrogen Spectrum wavelength.",
+    badge: "Science",
+    category: "Calculators",
+  },
+  {
+    id: "mess-bill-calculator",
+    href: "/tools/mess-bill-calculator",
+    title: "Hostel Mess Bill & Rebate",
+    gujaratiHint: "Vacation ma mess skip karya pachhi rebate & net mess bill gano",
+    description:
+      "Calculate monthly hostel mess bill after deducting skipped days & guest meals.",
+    badge: "Hostel",
+    category: "Calculators",
+  },
+  {
+    id: "viva-prep-spinner",
+    href: "/tools/viva-prep-spinner",
+    title: "Lab Viva Question Picker",
+    gujaratiHint: "Viva questions paste kari 30s timer sathe random oral mock practice karo",
+    description:
+      "Pick random practical viva questions with a 30-second countdown timer offline.",
+    badge: "Viva",
+    category: "Calculators",
+  },
 ];

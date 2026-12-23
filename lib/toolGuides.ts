@@ -8295,4 +8295,233 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "snells-law-calculator": {
+    en: {
+      title: "How to Use the Snell's Law & Critical Angle Calculator",
+      steps: [
+        "Pick a preset (Air → Glass, Glass → Air, Water → Air) or enter custom refractive indices n₁ and n₂.",
+        "Enter the Angle of Incidence θ₁ in degrees (0° to 90°).",
+        "Read the Angle of Refraction θ₂ and Critical Angle θ_c, or see if Total Internal Reflection occurs.",
+      ],
+      faqs: [
+        {
+          question: "When does Total Internal Reflection (TIR) happen?",
+          answer:
+            "TIR happens when light travels from a denser medium (n₁ > n₂) and the incidence angle θ₁ exceeds the Critical Angle θ_c.",
+        },
+        {
+          question: "What is the refractive index of Glass and Water?",
+          answer: "Crown Glass is approximately 1.50 and Water is 1.33.",
+        },
+      ],
+    },
+    gu: {
+      title: "સ્નેલનો નિયમ અને ક્રાંતિકોણ કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "Air → Glass કે Glass → Air પ્રીસેટ પસંદ કરો અથવા n₁ અને n₂ નાખો.",
+        "આપાતકોણ θ₁ (0° થી 90°) નાખો.",
+        "તરત જ વક્રીભવન ખૂણો θ₂, ક્રાંતિકોણ θ_c અને TIR ની સ્થિતિ જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "પૂર્ણ આંતરિક પરાવર્તન (TIR) ક્યારે થાય?",
+          answer: "જ્યારે પ્રકાશ ઘટ્ટ માધ્યમમાંથી પાતળા માધ્યમમાં (n₁ > n₂) ક્રાંતિકોણથી વધુ ખૂણે પ્રવેશે.",
+        },
+        {
+          question: "કાચ અને પાણીનો વક્રીભવનાંક કેટલો હોય?",
+          answer: "કાચ માટે ~1.50 અને પાણી માટે 1.33.",
+        },
+      ],
+    },
+    hi: {
+      title: "स्नेल का नियम और क्रांतिक कोण कैलकुलेटर कैसे उपयोग करें",
+      steps: [
+        "प्रीसेट (Air → Glass, Glass → Air) चुनें या n₁ और n₂ दर्ज करें।",
+        "आपतन कोण θ₁ (0° से 90°) डालें।",
+        "तुरंत अपवर्तन कोण θ₂, क्रांतिक कोण θ_c और TIR की स्थिति देखें।",
+      ],
+      faqs: [
+        {
+          question: "पूर्ण आंतरिक परावर्तन (TIR) कब होता है?",
+          answer: "जब प्रकाश सघन से विरल माध्यम (n₁ > n₂) में क्रांतिक कोण से अधिक कोण पर जाए।",
+        },
+        {
+          question: "कांच और पानी का अपवर्तनांक कितना होता है?",
+          answer: "कांच ~1.50 और पानी 1.33 होता है।",
+        },
+      ],
+    },
+  },
+  "bohr-atom-calculator": {
+    en: {
+      title: "How to Use the Bohr Atom & Spectrum Calculator",
+      steps: [
+        "Enter Atomic Number Z (1 for Hydrogen, 2 for He⁺, 3 for Li²⁺) and Orbit n.",
+        "Read Orbit Energy (eV), Radius (Å), and Electron Speed (m/s).",
+        "Enter Upper Level n₂ and Lower Level n₁ to find the emitted photon wavelength and spectral series.",
+      ],
+      faqs: [
+        {
+          question: "Which spectral series falls in the visible region for Hydrogen?",
+          answer: "The Balmer series (transitions ending at n₁ = 2) lies in the visible spectrum.",
+        },
+        {
+          question: "Does Bohr's formula apply to multi-electron neutral atoms?",
+          answer:
+            "No, it strictly applies to single-electron hydrogen-like species (H, He⁺, Li²⁺, Be³⁺).",
+        },
+      ],
+    },
+    gu: {
+      title: "બોહ્ર પરમાણુ અને સ્પેક્ટ્રમ કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "પરમાણુ ક્રમાંક Z (H=1, He⁺=2, Li²⁺=3) અને કક્ષા n નાખો.",
+        "કક્ષાની ઊર્જા (eV), ત્રિજ્યા (Å) અને ઇલેક્ટ્રોનની ઝડપ જુઓ.",
+        "ઉચ્ચ કક્ષા n₂ અને નીચી કક્ષા n₁ નાખીને ઉત્સર્જિત તરંગલંબાઈ λ મેળવો.",
+      ],
+      faqs: [
+        {
+          question: "હાઇડ્રોજનની કઈ શ્રેણી દ્રશ્ય પ્રકાશમાં આવે છે?",
+          answer: "બામર (Balmer) શ્રેણી (n₁ = 2).",
+        },
+        {
+          question: "શું આ બધા પરમાણુઓને લાગુ પડે છે?",
+          answer: "ના, ફક્ત એક-ઇલેક્ટ્રોન ધરાવતી પ્રજાતિઓ (H, He⁺, Li²⁺) ને લાગુ પડે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "बोर परमाणु और स्पेक्ट्रम कैलकुलेटर कैसे उपयोग करें",
+      steps: [
+        "परमाणु क्रमांक Z (H=1, He⁺=2, Li²⁺=3) और कक्षा n दर्ज करें।",
+        "कक्षा की ऊर्जा (eV), त्रिज्या (Å) और इलेक्ट्रॉन वेग देखें।",
+        "n₂ और n₁ डालकर उत्सर्जित फोटॉन की तरंगदैर्घ्य λ और श्रेणी पाएं।",
+      ],
+      faqs: [
+        {
+          question: "हाइड्रोजन की कौन-सी श्रेणी दृश्य प्रकाश में आती है?",
+          answer: "बामर (Balmer) श्रेणी (n₁ = 2)।",
+        },
+        {
+          question: "क्या बोर सूत्र बहु-इलेक्ट्रॉन परमाणुओं पर लागू होता है?",
+          answer: "नहीं, यह केवल एक-इलेक्ट्रॉन वाले आयनों (H, He⁺, Li²⁺) पर लागू होता है।",
+        },
+      ],
+    },
+  },
+  "mess-bill-calculator": {
+    en: {
+      title: "How to Calculate Hostel Mess Rebate & Bill",
+      steps: [
+        "Enter your Monthly Mess / Tiffin Fee (₹) and Days in the Month (28, 30, or 31).",
+        "Enter Skipped Days (mess off) and Rebate % (some hostels allow 80%–100% rebate).",
+        "Add any Extra or Guest Meals to see your exact Net Payable Mess Bill.",
+      ],
+      faqs: [
+        {
+          question: "Why is Rebate % adjustable?",
+          answer:
+            "Many college hostels deduct a small fixed establishment charge and refund 80% to 100% of the daily food cost on skipped days.",
+        },
+        {
+          question: "Can I also split hostel light bills and room expenses?",
+          answer:
+            "Yes, use our Hostel Light Bill Splitter and Group Expense Splitter.",
+        },
+      ],
+    },
+    gu: {
+      title: "હોસ્ટેલ મેસ બિલ અને રિબેટ કેવી રીતે ગણવું",
+      steps: [
+        "માસિક મેસ/ટિફિન ફી (₹) અને મહિનાના કુલ દિવસો નાખો.",
+        "તમે જેટલા દિવસ મેસ બંધ રાખી હોય તે Skipped Days અને Rebate % નાખો.",
+        "જો કોઈ વધારાના ગેસ્ટ મીલ લીધા હોય તો તે ઉમેરો એટલે ચોખ્ખું બિલ મળશે.",
+      ],
+      faqs: [
+        {
+          question: "Rebate % બદલવાની સુવિધા કેમ છે?",
+          answer: "ઘણી હોસ્ટેલમાં ફિક્સ ચાર્જ કાપીને 80% થી 100% રિફંડ અપાય છે.",
+        },
+        {
+          question: "હોસ્ટેલ લાઇટ બિલ વહેંચવું હોય તો?",
+          answer: "અમારો Hostel Light Bill Splitter ટૂલ વાપરો.",
+        },
+      ],
+    },
+    hi: {
+      title: "हॉस्टल मेस बिल और रिबेट कैसे निकालें",
+      steps: [
+        "मासिक मेस/टिफिन शुल्क (₹) और महीने के कुल दिन दर्ज करें।",
+        "छोड़े गए दिन (Skipped Days) और रिबेट % डालें।",
+        "यदि कोई अतिरिक्त गेस्ट मील हो तो जोड़ें और शुद्ध देय बिल देखें।",
+      ],
+      faqs: [
+        {
+          question: "रिबेट % बदलने का विकल्प क्यों है?",
+          answer: "कई हॉस्टल फिक्स चार्ज काटकर 80% से 100% तक रिबेट देते हैं।",
+        },
+        {
+          question: "हॉस्टल का बिजली बिल बांटने के लिए?",
+          answer: "हमारा Hostel Light Bill Splitter उपयोग करें।",
+        },
+      ],
+    },
+  },
+  "viva-prep-spinner": {
+    en: {
+      title: "How to Practice for Lab Viva & Oral Exams",
+      steps: [
+        "Paste your subject's viva or interview questions into the text box (one per line).",
+        "Click Pick Random Question to draw a surprise prompt and start the 30-second timer.",
+        "Speak your answer aloud before time runs out to build confidence for external vivas.",
+      ],
+      faqs: [
+        {
+          question: "Why practice with a 30-second timer?",
+          answer:
+            "External examiners usually expect a crisp, accurate definition within the first 20–30 seconds.",
+        },
+        {
+          question: "Can I also prepare flashcards with answers?",
+          answer: "Yes, use our Study Flashcards tool for front-and-back Q&A cards.",
+        },
+      ],
+    },
+    gu: {
+      title: "લેબ વાઇવા અને મૌખિક પરીક્ષાની તૈયારી કેવી રીતે કરવી",
+      steps: [
+        "તમારા વિષયના વાઇવા પ્રશ્નો બોક્સમાં પેસ્ટ કરો (દરેક લીટીમાં એક).",
+        "Pick Random Question દબાવીને સરપ્રાઇઝ પ્રશ્ન અને 30-સેકન્ડ ટાઇમર શરૂ કરો.",
+        "ટાઇમર પૂરો થાય તે પહેલાં મોટેથી જવાબ બોલીને પ્રેક્ટિસ કરો.",
+      ],
+      faqs: [
+        {
+          question: "30-સેકન્ડના ટાઇમરથી પ્રેક્ટિસ કેમ કરવી?",
+          answer: "વાઇવામાં પરીક્ષક પ્રથમ 20–30 સેકન્ડમાં સચોટ વ્યાખ્યાની અપેક્ષા રાખે છે.",
+        },
+        {
+          question: "જવાબો સાથે ફ્લેશકાર્ડ બનાવવા હોય તો?",
+          answer: "અમારો Study Flashcards ટૂલ વાપરો.",
+        },
+      ],
+    },
+    hi: {
+      title: "लैब वाइवा और मौखिक परीक्षा का अभ्यास कैसे करें",
+      steps: [
+        "अपने विषय के वाइवा प्रश्न बॉक्स में पेस्ट करें (एक लाइन में एक)।",
+        "Pick Random Question दबाकर रैंडम प्रश्न और 30-सेकंड टाइमर शुरू करें।",
+        "समय समाप्त होने से पहले बोलकर उत्तर देने का अभ्यास करें।",
+      ],
+      faqs: [
+        {
+          question: "30-सेकंड टाइमर के साथ अभ्यास क्यों करें?",
+          answer: "बाहरी परीक्षक पहले 20–30 सेकंड में सटीक परिभाषा की उम्मीद करते हैं।",
+        },
+        {
+          question: "उत्तर के साथ फ्लैशकार्ड बनाने के लिए?",
+          answer: "हमारा Study Flashcards टूल उपयोग करें।",
+        },
+      ],
+    },
+  },
 };

@@ -819,6 +819,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Check off Mon–Sun study habits & track weekly %",
         desc: "Track daily study routines across Mon–Sun and measure weekly consistency %.",
       },
+      "snells-law-calculator": {
+        title: "Snell's Law & TIR Calc",
+        hint: "Solve Refraction Angle, Critical Angle & TIR",
+        desc: "Solve Snell's Law refraction angle, Critical Angle & Total Internal Reflection.",
+      },
+      "bohr-atom-calculator": {
+        title: "Bohr Atom & Spectrum",
+        hint: "Compute Orbit Energy, Radius & Hydrogen Spectrum λ",
+        desc: "Calculate Bohr Orbit Energy, Radius & Rydberg Hydrogen Spectrum wavelength.",
+      },
+      "mess-bill-calculator": {
+        title: "Hostel Mess Bill & Rebate",
+        hint: "Deduct skipped mess days & calculate net payable bill",
+        desc: "Calculate monthly hostel mess bill after deducting skipped days & guest meals.",
+      },
+      "viva-prep-spinner": {
+        title: "Lab Viva Question Picker",
+        hint: "Practice random viva questions with a 30s timer",
+        desc: "Pick random practical viva questions with a 30-second countdown timer offline.",
+      },
     },
   },
   gu: {
@@ -1587,6 +1607,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "સોમ–રવિ દૈનિક અભ્યાસ આદતો ટિક કરી સાપ્તાહિક % ટ્રેક કરો",
         desc: "રોજની વાંચન અને પ્રેક્ટિસ આદતોનું સાપ્તાહિક પ્રોગ્રેસ ટેબલ.",
       },
+      "snells-law-calculator": {
+        title: "સ્નેલનો નિયમ અને TIR કેલ્ક્યુલેટર",
+        hint: "વક્રીભવન ખૂણો θ₂, ક્રાંતિકોણ અને પૂર્ણ આંતરિક પરાવર્તન ગણો",
+        desc: "n₁ sin(θ₁) = n₂ sin(θ₂) અને Critical Angle તરત ઉકેલો.",
+      },
+      "bohr-atom-calculator": {
+        title: "બોહ્ર પરમાણુ અને સ્પેક્ટ્રમ",
+        hint: "કક્ષા ઊર્જા Eₙ, ત્રિજ્યા rₙ અને હાઇડ્રોજન સ્પેક્ટ્રમ λ ગણો",
+        desc: "JEE/NEET માટે Bohr Orbit Energy, Radius અને Rydberg તરંગલંબાઈ ગણો.",
+      },
+      "mess-bill-calculator": {
+        title: "હોસ્ટેલ મેસ બિલ અને રિબેટ",
+        hint: "રજામાં મેસ બંધ રાખ્યા પછીનું ચોખ્ખું મેસ બિલ ગણો",
+        desc: "સ્કિપ કરેલા દિવસોનું રિબેટ અને ગેસ્ટ મીલ ઉમેરીને કુલ બિલ ગણો.",
+      },
+      "viva-prep-spinner": {
+        title: "લેબ વાઇવા ક્વેશ્ચન પિકર",
+        hint: "વાઇવા પ્રશ્નો નાખીને 30 સેકન્ડ ટાઇમર સાથે ઓરલ પ્રેક્ટિસ કરો",
+        desc: "પ્રેક્ટિકલ વાઇવા અને ઇન્ટરવ્યુ માટે રેન્ડમ પ્રશ્નોની ઝડપી પ્રેક્ટિસ.",
+      },
     },
   },
   hi: {
@@ -2354,6 +2394,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "स्टडी हैबिट और कंसिस्टेंसी",
         hint: "सोम–रवि दैनिक पढ़ाई आदतें टिक करके साप्ताहिक % ट्रैक करें",
         desc: "दैनिक रिवीजन और अभ्यास आदतों का साप्ताहिक ट्रैकर।",
+      },
+      "snells-law-calculator": {
+        title: "स्नेल का नियम और TIR कैलकुलेटर",
+        hint: "अपवर्तन कोण θ₂, क्रांतिक कोण और TIR की गणना करें",
+        desc: "n₁ sin(θ₁) = n₂ sin(θ₂) और क्रांतिक कोण तुरंत हल करें।",
+      },
+      "bohr-atom-calculator": {
+        title: "बोर परमाणु और स्पेक्ट्रम",
+        hint: "कक्षा ऊर्जा Eₙ, त्रिज्या rₙ और हाइड्रोजन स्पेक्ट्रम λ गिनें",
+        desc: "JEE/NEET के लिए बोर ऊर्जा, त्रिज्या और रिडबर्ग तरंगदैर्घ्य निकालें।",
+      },
+      "mess-bill-calculator": {
+        title: "हॉस्टल मेस बिल और रिबेट",
+        hint: "छुट्टी में मेस बंद रखने के बाद शुद्ध मेस बिल निकालें",
+        desc: "स्किप किए गए दिनों की छूट और गेस्ट मील जोड़कर शुद्ध बिल गिनें।",
+      },
+      "viva-prep-spinner": {
+        title: "लैब वाइवा क्वेश्चन पिकर",
+        hint: "वाइवा प्रश्न डालकर 30 सेकंड टाइमर के साथ अभ्यास करें",
+        desc: "प्रैक्टिकल वाइवा और सेमिनार के लिए रैंडम प्रश्नों का त्वरित अभ्यास।",
       },
     },
   },
