@@ -2277,4 +2277,184 @@ export const TOOLS: ToolMeta[] = [
     badge: "Study",
     category: "PDF & Docs",
   },
+  {
+    id: "disk-scheduling-calculator",
+    href: "/tools/disk-scheduling-calculator",
+    title: "OS Disk Scheduling (FCFS/SSTF/SCAN)",
+    gujaratiHint: "Operating Systems mate Disk Head Movement ane Seek Sequence gano",
+    description:
+      "Calculate Total Head Movement and Seek Sequence for FCFS, SSTF, and SCAN Disk Scheduling.",
+    badge: "Coding",
+    category: "Calculators",
+  },
+  {
+    id: "bankers-algorithm-checker",
+    href: "/tools/bankers-algorithm-checker",
+    title: "Banker's Algorithm Safety Checker",
+    gujaratiHint: "OS Deadlock Avoidance mate Need Matrix ane Safe Sequence check karo",
+    description:
+      "Compute Need Matrix and find a Safe Sequence using Banker's Algorithm for Deadlock Safety.",
+    badge: "Coding",
+    category: "Calculators",
+  },
+  {
+    id: "gray-bcd-converter",
+    href: "/tools/gray-bcd-converter",
+    title: "Gray Code, BCD & Excess-3",
+    gujaratiHint: "DLD & COA mate Binary, Gray Code, 8421 BCD & Excess-3 conversion",
+    description:
+      "Convert decimal integers to Binary, Reflected Gray Code, 8421 BCD, and Excess-3.",
+    badge: "Coding",
+    category: "Calculators",
+  },
+  {
+    id: "chmod-cron-helper",
+    href: "/tools/chmod-cron-helper",
+    title: "Unix Chmod & Cron Helper",
+    gujaratiHint: "Linux lab mate chmod 755 / rwxr-xr-x permissions & Cron expression banavo",
+    description:
+      "Calculate Linux chmod octal/symbolic permissions and build 5-field Cron schedules.",
+    badge: "Coding",
+    category: "Calculators",
+  },
+  {
+    id: "projectile-motion-calculator",
+    href: "/tools/projectile-motion-calculator",
+    title: "Projectile Motion Calculator",
+    gujaratiHint: "JEE/NEET Kinematics mate Range R, Max Height H & Time of Flight T gano",
+    description:
+      "Compute Horizontal Range, Maximum Height, and Time of Flight from speed u and angle θ.",
+    badge: "Science",
+    category: "Calculators",
+  },
+  {
+    id: "calorimetry-conduction-calculator",
+    href: "/tools/calorimetry-conduction-calculator",
+    title: "Calorimetry & Conduction Calc",
+    gujaratiHint: "Heat & Thermodynamics mate Mixing Temp (Q=mcΔT) & Conduction kAΔT/L gano",
+    description:
+      "Calculate Calorimetry equilibrium temperature and steady-state thermal conduction rate.",
+    badge: "Science",
+    category: "Calculators",
+  },
+  {
+    id: "punnett-square-simulator",
+    href: "/tools/punnett-square-simulator",
+    title: "Punnett Square Simulator",
+    gujaratiHint: "NEET Biology Genetics mate Monohybrid Cross (1:2:1 & 3:1 ratios) gano",
+    description:
+      "Generate monohybrid Punnett Square grids along with genotype and phenotype ratios.",
+    badge: "Science",
+    category: "Calculators",
+  },
+  {
+    id: "dna-primer-tm-calculator",
+    href: "/tools/dna-primer-tm-calculator",
+    title: "DNA Primer Tm & GC% Calc",
+    gujaratiHint: "Biotech/Biology mate DNA sequence parthi GC% ane Annealing Temp Tm gano",
+    description:
+      "Compute oligonucleotide length, GC%, and Melting Temperature (Tm) from a DNA sequence.",
+    badge: "Science",
+    category: "Calculators",
+  },
+  {
+    id: "linear-regression-calculator",
+    href: "/tools/linear-regression-calculator",
+    title: "Linear Regression & Pearson r",
+    gujaratiHint: "Statistics & Lab practicals mate Best-Fit Line y=mx+c, r & R² gano",
+    description:
+      "Compute Least-Squares regression line y = mx + c, Pearson correlation r, and R².",
+    badge: "Science",
+    category: "Calculators",
+  },
+  {
+    id: "poisson-distribution-calculator",
+    href: "/tools/poisson-distribution-calculator",
+    title: "Poisson Distribution P(X = k)",
+    gujaratiHint: "Probability & Stats mate Poisson P(X=k), Cumulative & Std Dev gano",
+    description:
+      "Calculate exact and cumulative Poisson probabilities along with Mean and SD.",
+    badge: "Science",
+    category: "Calculators",
+  },
+  {
+    id: "normal-distribution-calculator",
+    href: "/tools/normal-distribution-calculator",
+    title: "Normal Distribution & Z-Area",
+    gujaratiHint: "Z-Table vagar Normal Curve Area P(Z ≤ z) ane Two-Tailed probability gano",
+    description:
+      "Compute Z-score, Standard Normal CDF Area P(Z ≤ z), and Upper/Two-Tail probabilities.",
+    badge: "Science",
+    category: "Calculators",
+  },
+  {
+    id: "root-finding-calculator",
+    href: "/tools/root-finding-calculator",
+    title: "Bisection & Newton-Raphson",
+    gujaratiHint: "Engineering Maths mate Numerical Root Finding step-by-step iterations",
+    description:
+      "Solve cubic/quadratic equations step-by-step using Bisection and Newton-Raphson methods.",
+    badge: "Engineering",
+    category: "Calculators",
+  },
+  {
+    id: "eoq-inventory-calculator",
+    href: "/tools/eoq-inventory-calculator",
+    title: "EOQ & Reorder Level Calc",
+    gujaratiHint: "Cost Accounting/CA mate Economic Order Quantity √(2DS/H) & ROL gano",
+    description:
+      "Calculate Economic Order Quantity (EOQ), Ordering/Holding Costs, and Reorder Level.",
+    badge: "Finance",
+    category: "Calculators",
+  },
+  {
+    id: "ear-compound-calculator",
+    href: "/tools/ear-compound-calculator",
+    title: "Nominal vs Effective Rate (EAR)",
+    gujaratiHint: "Finance mate Monthly, Quarterly & Continuous Compounding EAR compare karo",
+    description:
+      "Compare Nominal Interest Rate vs Effective Annual Rate (EAR) across compounding frequencies.",
+    badge: "Finance",
+    category: "Calculators",
+  },
+  {
+    id: "bond-ytm-calculator",
+    href: "/tools/bond-ytm-calculator",
+    title: "Bond Yield (Approx YTM) Calc",
+    gujaratiHint: "BBA/MBA Finance mate Bond Current Yield & Yield to Maturity (YTM) gano",
+    description:
+      "Compute Annual Coupon, Current Yield, and Approximate Yield to Maturity (YTM) for bonds.",
+    badge: "Finance",
+    category: "Calculators",
+  },
+  {
+    id: "mock-mistake-analyzer",
+    href: "/tools/mock-mistake-analyzer",
+    title: "Mock Test Mistake Analyzer",
+    gujaratiHint: "Mock test ma Silly, Conceptual ke Formula mistakes thi kapayela marks track karo",
+    description:
+      "Categorize lost mock-test marks into Silly, Conceptual, Formula, or Time errors locally.",
+    badge: "Study",
+    category: "PDF & Docs",
+  },
+  {
+    id: "multi-sem-gpa-forecaster",
+    href: "/tools/multi-sem-gpa-forecaster",
+    title: "Multi-Sem GPA & Credit Planner",
+    gujaratiHint: "Baki rahela credits ma ketlo SGPA laavo to Target CGPA pohnchay te gano",
+    description:
+      "Calculate the credit-weighted average SGPA needed in remaining semesters to hit your goal.",
+    badge: "Study",
+    category: "Calculators",
+  },
+  {
+    id: "si-prefix-dimension-checker",
+    href: "/tools/si-prefix-dimension-checker",
+    title: "SI Prefix & Dimension Checker",
+    gujaratiHint: "Micro, Nano, Pico conversion ane Physics SI Dimensional Formulas check karo",
+    description:
+      "Convert between SI metric prefixes (Tera to Femto) and verify Physics SI dimensions.",
+    badge: "Science",
+    category: "Calculators",
+  },
 ];

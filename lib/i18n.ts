@@ -1244,6 +1244,96 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Tag chapters Weak, Medium, or Strong offline",
         desc: "Track chapter-wise syllabus confidence (Weak, Medium, Strong) offline in your browser.",
       },
+      "disk-scheduling-calculator": {
+        title: "OS Disk Scheduling (FCFS/SSTF/SCAN)",
+        hint: "Disk head movement & seek sequence calculator",
+        desc: "Calculate Total Head Movement and Seek Sequence for FCFS, SSTF, and SCAN Disk Scheduling.",
+      },
+      "bankers-algorithm-checker": {
+        title: "Banker's Algorithm Safety Checker",
+        hint: "Need matrix & deadlock-safe sequence finder",
+        desc: "Compute Need Matrix and find a Safe Sequence using Banker's Algorithm for Deadlock Safety.",
+      },
+      "gray-bcd-converter": {
+        title: "Gray Code, BCD & Excess-3",
+        hint: "Binary, Reflected Gray, 8421 BCD & XS-3 converter",
+        desc: "Convert decimal integers to Binary, Reflected Gray Code, 8421 BCD, and Excess-3.",
+      },
+      "chmod-cron-helper": {
+        title: "Unix Chmod & Cron Helper",
+        hint: "Linux chmod 755 permissions & 5-field Cron builder",
+        desc: "Calculate Linux chmod octal/symbolic permissions and build 5-field Cron schedules.",
+      },
+      "projectile-motion-calculator": {
+        title: "Projectile Motion Calculator",
+        hint: "Range R, Max Height H & Flight Time T",
+        desc: "Compute Horizontal Range, Maximum Height, and Time of Flight from speed u and angle θ.",
+      },
+      "calorimetry-conduction-calculator": {
+        title: "Calorimetry & Conduction Calc",
+        hint: "Mixing equilibrium temp & thermal conduction rate",
+        desc: "Calculate Calorimetry equilibrium temperature and steady-state thermal conduction rate.",
+      },
+      "punnett-square-simulator": {
+        title: "Punnett Square Simulator",
+        hint: "Monohybrid Mendelian cross genotype/phenotype ratios",
+        desc: "Generate monohybrid Punnett Square grids along with genotype and phenotype ratios.",
+      },
+      "dna-primer-tm-calculator": {
+        title: "DNA Primer Tm & GC% Calc",
+        hint: "GC content % & Wallace melting temp Tm",
+        desc: "Compute oligonucleotide length, GC%, and Melting Temperature (Tm) from a DNA sequence.",
+      },
+      "linear-regression-calculator": {
+        title: "Linear Regression & Pearson r",
+        hint: "Best-fit line y = mx + c, r & R²",
+        desc: "Compute Least-Squares regression line y = mx + c, Pearson correlation r, and R².",
+      },
+      "poisson-distribution-calculator": {
+        title: "Poisson Distribution P(X = k)",
+        hint: "Exact & cumulative Poisson probability from λ",
+        desc: "Calculate exact and cumulative Poisson probabilities along with Mean and SD.",
+      },
+      "normal-distribution-calculator": {
+        title: "Normal Distribution & Z-Area",
+        hint: "Z-score & Gaussian CDF area P(Z ≤ z)",
+        desc: "Compute Z-score, Standard Normal CDF Area P(Z ≤ z), and Upper/Two-Tail probabilities.",
+      },
+      "root-finding-calculator": {
+        title: "Bisection & Newton-Raphson",
+        hint: "Step-by-step numerical root-finding iterations",
+        desc: "Solve cubic/quadratic equations step-by-step using Bisection and Newton-Raphson methods.",
+      },
+      "eoq-inventory-calculator": {
+        title: "EOQ & Reorder Level Calc",
+        hint: "Economic Order Quantity √(2DS/H) & ROL",
+        desc: "Calculate Economic Order Quantity (EOQ), Ordering/Holding Costs, and Reorder Level.",
+      },
+      "ear-compound-calculator": {
+        title: "Nominal vs Effective Rate (EAR)",
+        hint: "Compare compounding frequencies & continuous EAR",
+        desc: "Compare Nominal Interest Rate vs Effective Annual Rate (EAR) across compounding frequencies.",
+      },
+      "bond-ytm-calculator": {
+        title: "Bond Yield (Approx YTM) Calc",
+        hint: "Current Yield & Yield to Maturity (YTM)",
+        desc: "Compute Annual Coupon, Current Yield, and Approximate Yield to Maturity (YTM) for bonds.",
+      },
+      "mock-mistake-analyzer": {
+        title: "Mock Test Mistake Analyzer",
+        hint: "Track Silly, Conceptual, Formula & Time mark loss",
+        desc: "Categorize lost mock-test marks into Silly, Conceptual, Formula, or Time errors locally.",
+      },
+      "multi-sem-gpa-forecaster": {
+        title: "Multi-Sem GPA & Credit Planner",
+        hint: "Credit-weighted SGPA needed for target CGPA",
+        desc: "Calculate the credit-weighted average SGPA needed in remaining semesters to hit your goal.",
+      },
+      "si-prefix-dimension-checker": {
+        title: "SI Prefix & Dimension Checker",
+        hint: "Tera-to-Femto unit prefixes & SI dimensions",
+        desc: "Convert between SI metric prefixes (Tera to Femto) and verify Physics SI dimensions.",
+      },
     },
   },
   gu: {
@@ -2437,6 +2527,96 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "ચેપ્ટરને Weak, Medium કે Strong ટેગ કરો",
         desc: "પરીક્ષાના રિવિઝન માટે બ્રાઉઝરમાં ઓફલાઇન ચેપ્ટર-વાઇઝ કોન્ફિડન્સ ટ્રેક કરો.",
       },
+      "disk-scheduling-calculator": {
+        title: "OS ડિસ્ક શેડ્યુલિંગ (FCFS/SSTF/SCAN)",
+        hint: "ડિસ્ક હેડ મૂવમેન્ટ અને સીક સિક્વન્સ કેલ્ક",
+        desc: "FCFS, SSTF અને SCAN ડિસ્ક શેડ્યુલિંગ માટે કુલ હેડ મૂવમેન્ટ ગણો.",
+      },
+      "bankers-algorithm-checker": {
+        title: "બેન્કર્સ અલ્ગોરિધમ સેફ્ટી ચેકર",
+        hint: "નીડ મેટ્રિક્સ અને ડેડલોક-સેફ સિક્વન્સ",
+        desc: "ઓપરેટિંગ સિસ્ટમમાં ડેડલોક સેફ્ટી અને સેફ સિક્વન્સ ચકાસો.",
+      },
+      "gray-bcd-converter": {
+        title: "ગ્રે કોડ, BCD અને એક્સેસ-3",
+        hint: "બાયનરી, ગ્રે કોડ, 8421 BCD અને XS-3 કન્વર્ટર",
+        desc: "ડેસિમલ નંબરને બાયનરી, ગ્રે કોડ, BCD અને એક્સેસ-3 માં બદલો.",
+      },
+      "chmod-cron-helper": {
+        title: "યુનિક્સ Chmod અને Cron હેલ્પર",
+        hint: "Linux chmod 755 પરમિશન અને Cron શેડ્યૂલ",
+        desc: "લિનક્સ chmod નંબર/સિમ્બોલિક પરમિશન અને Cron એક્સપ્રેશન બનાવો.",
+      },
+      "projectile-motion-calculator": {
+        title: "પ્રોજેક્ટાઇલ મોશન કેલ્ક્યુલેટર",
+        hint: "રેન્જ R, મહત્તમ ઊંચાઈ H અને ઉડ્ડયન સમય T",
+        desc: "વેગ u અને ખૂણા θ પરથી પ્રોજેક્ટાઇલ ગતિના સૂત્રો ગણો.",
+      },
+      "calorimetry-conduction-calculator": {
+        title: "કેલોરીમેટ્રી અને થર્મલ કન્ડક્શન",
+        hint: "મિશ્રણ તાપમાન (Q=mcΔT) અને હીટ ફ્લો",
+        desc: "કેલોરીમેટ્રી સમતુલન તાપમાન અને ઉષ્મા વહન દર ગણો.",
+      },
+      "punnett-square-simulator": {
+        title: "પનેટ સ્ક્વેર (મેન્ડેલિયન ક્રોસ)",
+        hint: "જીનોટાઇપ અને ફીનોટાઇપ રેશિયો (3:1 / 1:2:1)",
+        desc: "NEET બાયોલોજી માટે મોનોહાઇબ્રિડ પનેટ સ્ક્વેર અને રેશિયો મેળવો.",
+      },
+      "dna-primer-tm-calculator": {
+        title: "DNA પ્રાઇમર Tm અને GC% કેલ્ક",
+        hint: "GC કન્ટેન્ટ % અને વોલેસ મેલ્ટિંગ ટેમ્પ Tm",
+        desc: "DNA સિક્વન્સ પરથી GC% અને PCR એનિલિંગ ટેમ્પરેચર ગણો.",
+      },
+      "linear-regression-calculator": {
+        title: "લિનિયર રિગ્રેશન અને પિયર્સન r",
+        hint: "બેસ્ટ-ફિટ લાઇન y = mx + c, r અને R²",
+        desc: "(x, y) ડેટા પરથી લઘુતમ-વર્ગ રેખા અને સહસંબંધાંક r ગણો.",
+      },
+      "poisson-distribution-calculator": {
+        title: "પોઇસોન વિતરણ P(X = k)",
+        hint: "λ પરથી ચોક્કસ અને સંચિત સંભાવના",
+        desc: "પોઇસોન વિતરણ માટે સંભાવના, મધ્યક અને પ્રમાણિત વિચલન ગણો.",
+      },
+      "normal-distribution-calculator": {
+        title: "નોર્મલ ડિસ્ટ્રિબ્યુશન અને Z-એરિયા",
+        hint: "Z-ટેબલ વગર નોર્મલ કર્વ એરિયા P(Z ≤ z)",
+        desc: "મીન, SD અને x પરથી Z-સ્કોર અને કર્વ એરિયા મેળવો.",
+      },
+      "root-finding-calculator": {
+        title: "બાઇસેક્શન અને ન્યુટન-રાફ્સન",
+        hint: "સમીકરણના મૂળ શોધવા સ્ટેપ-બાય-સ્ટેપ ગણતરી",
+        desc: "બાઇસેક્શન અને ન્યુટન-રાફ્સન પદ્ધતિથી ન્યુમેરિકલ રૂટ શોધો.",
+      },
+      "eoq-inventory-calculator": {
+        title: "EOQ અને રિઓર્ડર લેવલ કેલ્ક",
+        hint: "ઇકોનોમિક ઓર્ડર ક્વોન્ટિટી √(2DS/H) અને ROL",
+        desc: "કોસ્ટ એકાઉન્ટિંગ માટે EOQ, ઓર્ડરિંગ ખર્ચ અને રિઓર્ડર લેવલ ગણો.",
+      },
+      "ear-compound-calculator": {
+        title: "નોમિનલ vs ઇફેક્ટિવ રેટ (EAR)",
+        hint: "માસિક, ત્રિમાસિક અને સતત ચક્રવૃદ્ધિ EAR",
+        desc: "અલગ-અલગ કમ્પાઉન્ડિંગ ફ્રિક્વન્સી માટે વાસ્તવિક વ્યાજ દર (EAR) સરખાવો.",
+      },
+      "bond-ytm-calculator": {
+        title: "બોન્ડ યીલ્ડ (Approx YTM) કેલ્ક",
+        hint: "કરંટ યીલ્ડ અને યીલ્ડ ટુ મેચ્યોરિટી (YTM)",
+        desc: "બોન્ડની ફેસ વેલ્યુ અને માર્કેટ પ્રાઇસ પરથી YTM ગણો.",
+      },
+      "mock-mistake-analyzer": {
+        title: "મોક ટેસ્ટ મિસ્ટેક એનાલાઇઝર",
+        hint: "Silly, Conceptual અને Formula ભૂલો ટ્રેક કરો",
+        desc: "મોક ટેસ્ટમાં કઈ ભૂલોથી માર્ક્સ કપાયા તે બ્રાઉઝરમાં ઓફલાઇન નોંધો.",
+      },
+      "multi-sem-gpa-forecaster": {
+        title: "મલ્ટી-સેમ GPA અને ક્રેડિટ પ્લાનર",
+        hint: "ટાર્ગેટ CGPA માટે બાકી સેમમાં જરૂરી SGPA",
+        desc: "બાકી રહેલી ક્રેડિટ મુજબ ડિગ્રી ટાર્ગેટ CGPA માટે જરૂરી SGPA ગણો.",
+      },
+      "si-prefix-dimension-checker": {
+        title: "SI પ્રિફિક્સ અને ડાયમેન્શન ચેકર",
+        hint: "Tera થી Femto યુનિટ અને SI પારિમાણિક સૂત્રો",
+        desc: "SI મેટ્રિક પ્રિફિક્સ કન્વર્ટ કરો અને ફિઝિક્સ ડાયમેન્શન ચકાસો.",
+      },
     },
   },
   hi: {
@@ -3629,6 +3809,96 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "टॉपिक कॉन्फिडेंस मैट्रिक्स",
         hint: "अध्यायों को Weak, Medium या Strong टैग करें",
         desc: "परीक्षा रिवीजन के लिए ब्राउज़र में ऑफलाइन टॉपिक-वार आत्मविश्वास ट्रैक करें।",
+      },
+      "disk-scheduling-calculator": {
+        title: "OS डिस्क शेड्यूलिंग (FCFS/SSTF/SCAN)",
+        hint: "डिस्क हेड मूवमेंट और सीक सीक्वेंस कैल्क",
+        desc: "FCFS, SSTF और SCAN डिस्क शेड्यूलिंग के लिए कुल हेड मूवमेंट निकालें।",
+      },
+      "bankers-algorithm-checker": {
+        title: "बैंकर्स एल्गोरिदम सेफ्टी चेकर",
+        hint: "नीड मैट्रिक्स और डेडलॉक-सेफ सीक्वेंस",
+        desc: "ऑपरेटिंग सिस्टम में डेडलॉक सेफ्टी और सेफ सीक्वेंस की जांच करें।",
+      },
+      "gray-bcd-converter": {
+        title: "ग्रे कोड, BCD और एक्सेस-3",
+        hint: "बाइनरी, ग्रे कोड, 8421 BCD व XS-3 कन्वर्टर",
+        desc: "दशमलव संख्या को बाइनरी, ग्रे कोड, BCD और एक्सेस-3 में बदलें।",
+      },
+      "chmod-cron-helper": {
+        title: "यूनिक्स Chmod और Cron हेल्पर",
+        hint: "Linux chmod 755 परमिशन और Cron शेड्यूल",
+        desc: "लिनक्स chmod नंबर/प्रतीक परमिशन और 5-फील्ड Cron एक्सप्रेशन बनाएं।",
+      },
+      "projectile-motion-calculator": {
+        title: "प्रक्षेप्य गति (Projectile) कैल्क",
+        hint: "परास R, अधिकतम ऊंचाई H व उड्डयन काल T",
+        desc: "प्रारंभिक वेग u और कोण θ से प्रक्षेप्य गति के मान निकालें।",
+      },
+      "calorimetry-conduction-calculator": {
+        title: "कैलोरीमेट्री और ऊष्मा चालन कैल्क",
+        hint: "मिश्रण संतुलन ताप (Q=mcΔT) और चालन दर",
+        desc: "कैलोरीमेट्री मिश्रण तापमान और स्थिर-अवस्था ऊष्मा चालन दर निकालें।",
+      },
+      "punnett-square-simulator": {
+        title: "पनेट स्क्वायर (मेंडेलियन क्रॉस)",
+        hint: "जीनोटाइप और फीनोटाइप अनुपात (3:1 / 1:2:1)",
+        desc: "NEET बायोलॉजी के लिए मोनोहाइब्रिड पनेट स्क्वायर और अनुपात प्राप्त करें।",
+      },
+      "dna-primer-tm-calculator": {
+        title: "DNA प्राइमर Tm और GC% कैल्क",
+        hint: "GC कंटेंट % और वॉलेस मेल्टिंग टेम्प Tm",
+        desc: "DNA अनुक्रम से GC% और PCR एनीलिंग तापमान (Tm) की गणना करें।",
+      },
+      "linear-regression-calculator": {
+        title: "लीनियर रिग्रेशन और पियर्सन r",
+        hint: "बेस्ट-फिट रेखा y = mx + c, r और R²",
+        desc: "(x, y) डेटा से न्यूनतम-वर्ग रेखा और सहसंबंध गुणांक r निकालें।",
+      },
+      "poisson-distribution-calculator": {
+        title: "पॉइसन बंटन P(X = k) कैल्क",
+        hint: "λ से सटीक और संचयी प्रायिकता",
+        desc: "पॉइसन बंटन के लिए प्रायिकता, माध्य और मानक विचलन निकालें।",
+      },
+      "normal-distribution-calculator": {
+        title: "नॉर्मल डिस्ट्रीब्यूशन और Z-एरिया",
+        hint: "Z-टेबल के बिना नॉर्मल कर्व एरिया P(Z ≤ z)",
+        desc: "माध्य, SD और x से Z-स्कोर व संचयी प्रायिकता निकालें।",
+      },
+      "root-finding-calculator": {
+        title: "बाइसेक्शन और न्यूटन-रैफसन",
+        hint: "समीकरण के मूल हेतु स्टेप-बाय-स्टेप इटरेशन",
+        desc: "बाइसेक्शन और न्यूटन-रैफसन विधि से संख्यात्मक मूल निकालें।",
+      },
+      "eoq-inventory-calculator": {
+        title: "EOQ और रीऑर्डर लेवल कैल्क",
+        hint: "इकोनॉमिक ऑर्डर क्वांटिटी √(2DS/H) और ROL",
+        desc: "कॉस्ट अकाउंटिंग के लिए EOQ, ऑर्डरिंग लागत और रीऑर्डर लेवल निकालें।",
+      },
+      "ear-compound-calculator": {
+        title: "नॉमिनल बनाम इफेक्टिव रेट (EAR)",
+        hint: "मासिक, त्रैमासिक और सतत चक्रवृद्धि EAR",
+        desc: "विभिन्न चक्रवृद्धि आवृत्तियों के लिए प्रभावी वार्षिक ब्याज दर (EAR) की तुलना करें।",
+      },
+      "bond-ytm-calculator": {
+        title: "बॉन्ड यील्ड (Approx YTM) कैल्क",
+        hint: "करंट यील्ड और यील्ड टू मैच्योरिटी (YTM)",
+        desc: "बॉन्ड के अंकित मूल्य और बाजार मूल्य से YTM की गणना करें।",
+      },
+      "mock-mistake-analyzer": {
+        title: "मॉक टेस्ट मिस्टेक एनालाइजर",
+        hint: "Silly, Conceptual व Formula त्रुटियां ट्रैक करें",
+        desc: "मॉक टेस्ट में किन गलतियों से अंक कटे, इसे ब्राउज़र में ऑफलाइन लॉग करें।",
+      },
+      "multi-sem-gpa-forecaster": {
+        title: "मल्टी-सेम GPA और क्रेडिट प्लानर",
+        hint: "टारगेट CGPA के लिए शेष सेम में आवश्यक SGPA",
+        desc: "शेष क्रेडिट के आधार पर लक्ष्य CGPA पाने हेतु आवश्यक औसत SGPA निकालें।",
+      },
+      "si-prefix-dimension-checker": {
+        title: "SI प्रीफिक्स और विमा (Dimension) चेकर",
+        hint: "Tera से Femto उपसर्ग और भौतिकी विमीय सूत्र",
+        desc: "SI मीट्रिक उपसर्ग बदलें और भौतिकी के विमीय सूत्र जांचें।",
       },
     },
   },

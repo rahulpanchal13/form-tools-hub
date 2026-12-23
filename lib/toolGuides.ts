@@ -11432,4 +11432,363 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       faqs: [{ question: "क्या डेटा अपने आप सेव रहता है?", answer: "हाँ, यह आपके ब्राउज़र में स्थानीय रूप से सेव रहता है।" }],
     },
   },
+  "disk-scheduling-calculator": {
+    en: {
+      title: "How to Solve Disk Scheduling Problems",
+      steps: [
+        "Enter the track request queue, initial head position, and max cylinder.",
+        "Switch between FCFS, SSTF, and SCAN to compare total head movement.",
+      ],
+      faqs: [{ question: "Which gives minimum seek movement?", answer: "SSTF and SCAN typically reduce head movement compared to FCFS." }],
+    },
+    gu: {
+      title: "ડિસ્ક શેડ્યુલિંગ કેવી રીતે ગણવું",
+      steps: ["ટ્રેક ક્યુ અને ઇનિશિયલ હેડ દાખલ કરી FCFS, SSTF અને SCAN સરખાવો."],
+      faqs: [{ question: "કયા અલ્ગોરિધમમાં હેડ મૂવમેન્ટ ઓછી થાય?", answer: "સામાન્ય રીતે SSTF અને SCAN માં." }],
+    },
+    hi: {
+      title: "डिस्क शेड्यूलिंग कैसे हल करें",
+      steps: ["ट्रैक क्यू और प्रारंभिक हेड दर्ज करके FCFS, SSTF और SCAN की तुलना करें।"],
+      faqs: [{ question: "किसमें हेड मूवमेंट सबसे कम होती है?", answer: "आमतौर पर SSTF और SCAN में।" }],
+    },
+  },
+  "bankers-algorithm-checker": {
+    en: {
+      title: "How Banker's Algorithm Works",
+      steps: [
+        "Enter Available vector, Allocation matrix, and Max matrix.",
+        "The tool calculates Need = Max − Allocation and finds a Safe Sequence if one exists.",
+      ],
+      faqs: [{ question: "What is Need Matrix?", answer: "Need[i][j] = Max[i][j] − Allocation[i][j]." }],
+    },
+    gu: {
+      title: "બેન્કર્સ અલ્ગોરિધમ કેવી રીતે કામ કરે છે",
+      steps: ["Available, Allocation અને Max મેટ્રિક્સ દાખલ કરી Safe Sequence ચકાસો."],
+      faqs: [{ question: "Need મેટ્રિક્સનું સૂત્ર શું છે?", answer: "Need = Max − Allocation." }],
+    },
+    hi: {
+      title: "बैंकर्स एल्गोरिदम कैसे काम करता है",
+      steps: ["Available, Allocation और Max मैट्रिक्स दर्ज करके Safe Sequence जांचें।"],
+      faqs: [{ question: "Need मैट्रिक्स का सूत्र क्या है?", answer: "Need = Max − Allocation।" }],
+    },
+  },
+  "gray-bcd-converter": {
+    en: {
+      title: "How to Convert Gray, BCD & Excess-3",
+      steps: [
+        "Enter a non-negative integer to get Binary, Reflected Gray Code, 8421 BCD, and Excess-3.",
+      ],
+      faqs: [{ question: "How is Excess-3 formed?", answer: "Add 3 (0011) to each decimal digit before converting to 4-bit binary." }],
+    },
+    gu: {
+      title: "ગ્રે કોડ, BCD અને એક્સેસ-3 કેવી રીતે બદલવું",
+      steps: ["કોઈપણ ડેસિમલ નંબર દાખલ કરી બાયનરી, ગ્રે કોડ, BCD અને એક્સેસ-3 મેળવો."],
+      faqs: [{ question: "એક્સેસ-3 કોડ કેવી રીતે બને?", answer: "દરેક અંકમાં 3 ઉમેરી 4-બિટ બાયનરી લખવાથી." }],
+    },
+    hi: {
+      title: "ग्रे, BCD और एक्सेस-3 कन्वर्जन कैसे करें",
+      steps: ["दशमलव संख्या दर्ज करें और बाइनरी, ग्रे, BCD व एक्सेस-3 कोड प्राप्त करें।"],
+      faqs: [{ question: "एक्सेस-3 कोड कैसे बनता है?", answer: "प्रत्येक अंक में 3 जोड़कर 4-बिट बाइनरी लिखने से।" }],
+    },
+  },
+  "chmod-cron-helper": {
+    en: {
+      title: "How to Use Chmod & Cron Helper",
+      steps: [
+        "Check Read/Write/Execute boxes for Owner, Group, and Others to generate chmod octal.",
+        "Fill the 5 Cron fields (Min, Hour, Day, Month, Weekday) to preview a schedule.",
+      ],
+      faqs: [{ question: "What is chmod 755?", answer: "rwxr-xr-x (Owner full access, Group & Others read+execute)." }],
+    },
+    gu: {
+      title: "Chmod અને Cron હેલ્પર કેવી રીતે વાપરવું",
+      steps: ["Owner, Group અને Others ના Read/Write/Exec બોક્સ ટીક કરી chmod 755 મેળવો."],
+      faqs: [{ question: "chmod 755 એટલે શું?", answer: "માલિકને rwx અને બાકી બધાને r-x પરમિશન." }],
+    },
+    hi: {
+      title: "Chmod और Cron हेल्पर का उपयोग कैसे करें",
+      steps: ["Owner, Group और Others के लिए परमिशन चुनें और 5-फील्ड Cron एक्सप्रेशन बनाएं।"],
+      faqs: [{ question: "chmod 755 क्या है?", answer: "rwxr-xr-x (ओनर को पूर्ण अधिकार, अन्य को रीड+एक्ज़ीक्यूट)।" }],
+    },
+  },
+  "projectile-motion-calculator": {
+    en: {
+      title: "How to Solve Projectile Motion",
+      steps: [
+        "Enter initial speed u, launch angle θ, and gravity g.",
+        "View Range R, Max Height H, and Time of Flight T.",
+      ],
+      faqs: [{ question: "Which angle maximizes horizontal range?", answer: "θ = 45° on level ground without air resistance." }],
+    },
+    gu: {
+      title: "પ્રોજેક્ટાઇલ મોશન કેવી રીતે ગણવી",
+      steps: ["પ્રારંભિક વેગ u, ખૂણો θ અને g દાખલ કરી રેન્જ, ઊંચાઈ અને સમય મેળવો."],
+      faqs: [{ question: "કયા ખૂણે રેન્જ મહત્તમ હોય?", answer: "θ = 45° પર." }],
+    },
+    hi: {
+      title: "प्रक्षेप्य गति की गणना कैसे करें",
+      steps: ["वेग u, कोण θ और गुरुत्व g दर्ज करके परास, ऊंचाई और उड्डयन काल निकालें।"],
+      faqs: [{ question: "अधिकतम परास किस कोण पर मिलता है?", answer: "θ = 45° पर।" }],
+    },
+  },
+  "calorimetry-conduction-calculator": {
+    en: {
+      title: "How to Calculate Mixing Temp & Conduction",
+      steps: [
+        "Enter m, c, T for two substances to find equilibrium mixing temperature.",
+        "Enter k, A, ΔT, L to compute steady-state heat conduction rate.",
+      ],
+      faqs: [{ question: "What is Thermal Resistance?", answer: "R_th = L / (k · A)." }],
+    },
+    gu: {
+      title: "કેલોરીમેટ્રી અને કન્ડક્શન કેવી રીતે ગણવું",
+      steps: ["બે પદાર્થના m, c, T દાખલ કરી સમતુલન તાપમાન અને k, A, L પરથી હીટ ફ્લો મેળવો."],
+      faqs: [{ question: "થર્મલ રેઝિસ્ટન્સ શું છે?", answer: "R_th = L / (k · A)." }],
+    },
+    hi: {
+      title: "कैलोरीमेट्री और ऊष्मा चालन कैसे निकालें",
+      steps: ["दो वस्तुओं के m, c, T से मिश्रण ताप और k, A, ΔT, L से ऊष्मा प्रवाह दर निकालें।"],
+      faqs: [{ question: "ऊष्मीय प्रतिरोध क्या है?", answer: "R_th = L / (k · A)।" }],
+    },
+  },
+  "punnett-square-simulator": {
+    en: {
+      title: "How to Read a Punnett Square",
+      steps: [
+        "Enter 2-letter genotypes for Parent 1 and Parent 2 (e.g. Tt and Tt).",
+        "Inspect the 2×2 grid, genotype split, and dominant:recessive phenotype ratio.",
+      ],
+      faqs: [{ question: "What is Tt × Tt phenotype ratio?", answer: "3 Dominant : 1 Recessive." }],
+    },
+    gu: {
+      title: "પનેટ સ્ક્વેર કેવી રીતે વાપરવું",
+      steps: ["બંને પિતૃઓના જીનોટાઇપ (જેમ કે Tt, Tt) દાખલ કરી 2×2 ગ્રીડ અને રેશિયો જુઓ."],
+      faqs: [{ question: "Tt × Tt નો ફીનોટાઇપ રેશિયો શું છે?", answer: "3 : 1." }],
+    },
+    hi: {
+      title: "पनेट स्क्वायर का उपयोग कैसे करें",
+      steps: ["दोनों जनकों के जीनोटाइप (जैसे Tt, Tt) दर्ज करके 2×2 ग्रिड और अनुपात देखें।"],
+      faqs: [{ question: "Tt × Tt का फीनोटाइप अनुपात क्या है?", answer: "3 : 1।" }],
+    },
+  },
+  "dna-primer-tm-calculator": {
+    en: {
+      title: "How to Calculate Primer Tm & GC%",
+      steps: [
+        "Paste your 5'→3' DNA sequence (A, T, G, C).",
+        "Read base counts, GC%, Wallace Tm, and long-primer Tm.",
+      ],
+      faqs: [{ question: "What is ideal primer GC%?", answer: "Usually between 40% and 60%." }],
+    },
+    gu: {
+      title: "DNA પ્રાઇમર Tm અને GC% કેવી રીતે ગણવું",
+      steps: ["તમારો 5'→3' DNA સિક્વન્સ પેસ્ટ કરી GC% અને મેલ્ટિંગ ટેમ્પરેચર મેળવો."],
+      faqs: [{ question: "આદર્શ GC% કેટલા હોય?", answer: "સામાન્ય રીતે 40% થી 60% વચ્ચે." }],
+    },
+    hi: {
+      title: "DNA प्राइमर Tm और GC% कैसे निकालें",
+      steps: ["अपना 5'→3' DNA अनुक्रम दर्ज करके GC% और Tm देखें।"],
+      faqs: [{ question: "आदर्श GC% कितना होता है?", answer: "आमतौर पर 40% से 60% के बीच।" }],
+    },
+  },
+  "linear-regression-calculator": {
+    en: {
+      title: "How to Compute Linear Regression",
+      steps: [
+        "Enter comma-separated X and Y data lists.",
+        "View slope m, intercept c, Pearson r, and R².",
+      ],
+      faqs: [{ question: "What does r = -1 mean?", answer: "Perfect negative linear correlation." }],
+    },
+    gu: {
+      title: "લિનિયર રિગ્રેશન કેવી રીતે ગણવું",
+      steps: ["X અને Y ની કિંમતો દાખલ કરી y = mx + c, r અને R² મેળવો."],
+      faqs: [{ question: "r = -1 નો અર્થ શું?", answer: "સંપૂર્ણ નેગેટિવ લિનિયર સંબંધ." }],
+    },
+    hi: {
+      title: "लीनियर रिग्रेशन की गणना कैसे करें",
+      steps: ["X और Y मान दर्ज करके y = mx + c, पियर्सन r और R² निकालें।"],
+      faqs: [{ question: "r = -1 का क्या अर्थ है?", answer: "पूर्ण ऋणात्मक रैखिक सहसंबंध।" }],
+    },
+  },
+  "poisson-distribution-calculator": {
+    en: {
+      title: "How to Use Poisson Distribution Calculator",
+      steps: [
+        "Enter average rate λ and target events k.",
+        "Check P(X = k), P(X ≤ k), P(X ≥ k), Mean, and SD.",
+      ],
+      faqs: [{ question: "What is Poisson SD?", answer: "Standard Deviation = √λ." }],
+    },
+    gu: {
+      title: "પોઇસોન વિતરણ કેવી રીતે ગણવું",
+      steps: ["સરેરાશ દર λ અને ઘટના k દાખલ કરી સંભાવના અને SD મેળવો."],
+      faqs: [{ question: "પોઇસોન SD નું સૂત્ર શું છે?", answer: "√λ." }],
+    },
+    hi: {
+      title: "पॉइसन बंटन कैसे निकालें",
+      steps: ["औसत दर λ और घटना संख्या k दर्ज करके प्रायिकता और SD देखें।"],
+      faqs: [{ question: "पॉइसन SD क्या होता है?", answer: "√λ।" }],
+    },
+  },
+  "normal-distribution-calculator": {
+    en: {
+      title: "How to Find Normal Distribution Area",
+      steps: [
+        "Enter value x, mean μ, and standard deviation σ.",
+        "Read Z-score and left/right/two-tail curve probabilities.",
+      ],
+      faqs: [{ question: "What is P(Z ≤ 0)?", answer: "Exactly 0.5 (50%)." }],
+    },
+    gu: {
+      title: "નોર્મલ કર્વ એરિયા કેવી રીતે ગણવો",
+      steps: ["x, મીન μ અને SD σ દાખલ કરી Z-સ્કોર અને સંભાવના મેળવો."],
+      faqs: [{ question: "P(Z ≤ 0) કેટલા થાય?", answer: "બરાબર 0.5 (50%)." }],
+    },
+    hi: {
+      title: "नॉर्मल कर्व एरिया कैसे निकालें",
+      steps: ["x, माध्य μ और मानक विचलन σ दर्ज करके Z-स्कोर व क्षेत्रफल देखें।"],
+      faqs: [{ question: "P(Z ≤ 0) कितना होता है?", answer: "ठीक 0.5 (50%)।" }],
+    },
+  },
+  "root-finding-calculator": {
+    en: {
+      title: "How to Use Bisection & Newton-Raphson",
+      steps: [
+        "Enter polynomial coefficients a, b, c, d.",
+        "Select Newton-Raphson or Bisection to view step-by-step iterations.",
+      ],
+      faqs: [{ question: "When does Bisection fail?", answer: "When f(a) and f(b) have the same sign." }],
+    },
+    gu: {
+      title: "બાઇસેક્શન અને ન્યુટન-રાફ્સન કેવી રીતે વાપરવું",
+      steps: ["બહુપદીના સહગુણકો a, b, c, d દાખલ કરી સ્ટેપ-બાય-સ્ટેપ રૂટ મેળવો."],
+      faqs: [{ question: "બાઇસેક્શન ક્યારે ન ચાલે?", answer: "જ્યારે f(a) અને f(b) બંનેની નિશાની સરખી હોય." }],
+    },
+    hi: {
+      title: "बाइसेक्शन और न्यूटन-रैफसन का उपयोग कैसे करें",
+      steps: ["बहुपद के गुणांक a, b, c, d दर्ज करें और चरण-दर-चरण मूल देखें।"],
+      faqs: [{ question: "बाइसेक्शन कब काम नहीं करता?", answer: "जब f(a) और f(b) का चिह्न समान हो।" }],
+    },
+  },
+  "eoq-inventory-calculator": {
+    en: {
+      title: "How to Calculate EOQ & Reorder Level",
+      steps: [
+        "Enter Annual Demand D, Ordering Cost S, and Holding Cost H.",
+        "Enter Lead Time and Daily Usage to find Reorder Level.",
+      ],
+      faqs: [{ question: "What is EOQ?", answer: "EOQ = √(2DS / H)." }],
+    },
+    gu: {
+      title: "EOQ અને ROL કેવી રીતે ગણવું",
+      steps: ["વાર્ષિક માંગ D, ઓર્ડરિંગ ખર્ચ S અને હોલ્ડિંગ ખર્ચ H દાખલ કરો."],
+      faqs: [{ question: "EOQ નું સૂત્ર શું છે?", answer: "EOQ = √(2DS / H)." }],
+    },
+    hi: {
+      title: "EOQ और ROL कैसे निकालें",
+      steps: ["वार्षिक मांग D, ऑर्डरिंग लागत S और होल्डिंग लागत H दर्ज करें।"],
+      faqs: [{ question: "EOQ का सूत्र क्या है?", answer: "EOQ = √(2DS / H)।" }],
+    },
+  },
+  "ear-compound-calculator": {
+    en: {
+      title: "How to Compare Nominal Rate vs EAR",
+      steps: [
+        "Enter Nominal Annual Rate (%) and Principal.",
+        "Compare EAR across Annual, Quarterly, Monthly, Daily, and Continuous compounding.",
+      ],
+      faqs: [{ question: "What is Continuous EAR?", answer: "EAR = eʳ − 1." }],
+    },
+    gu: {
+      title: "નોમિનલ અને ઇફેક્ટિવ રેટ (EAR) કેવી રીતે સરખાવવો",
+      steps: ["વ્યાજ દર (%) અને મુદ્દલ દાખલ કરી અલગ-અલગ કમ્પાઉન્ડિંગ EAR જુઓ."],
+      faqs: [{ question: "સતત કમ્પાઉન્ડિંગ EAR શું છે?", answer: "EAR = eʳ − 1." }],
+    },
+    hi: {
+      title: "नॉमिनल व इफेक्टिव रेट (EAR) की तुलना कैसे करें",
+      steps: ["वार्षिक दर (%) और मूलधन दर्ज करके विभिन्न चक्रवृद्धि EAR देखें।"],
+      faqs: [{ question: "सतत चक्रवृद्धि EAR क्या है?", answer: "EAR = eʳ − 1।" }],
+    },
+  },
+  "bond-ytm-calculator": {
+    en: {
+      title: "How to Estimate Bond YTM",
+      steps: [
+        "Enter Face Value, Coupon Rate %, Market Price, and Years to Maturity.",
+        "Inspect Annual Coupon, Current Yield, and Approximate YTM.",
+      ],
+      faqs: [{ question: "What if Market Price < Face Value?", answer: "The bond trades at a discount and YTM > Coupon Rate." }],
+    },
+    gu: {
+      title: "બોન્ડ YTM કેવી રીતે ગણવો",
+      steps: ["ફેસ વેલ્યુ, કૂપન રેટ, માર્કેટ પ્રાઇસ અને વર્ષ દાખલ કરી YTM મેળવો."],
+      faqs: [{ question: "બોન્ડ ડિસ્કાઉન્ટમાં હોય તો શું થાય?", answer: "YTM કૂપન રેટ કરતાં વધુ હોય છે." }],
+    },
+    hi: {
+      title: "बॉन्ड YTM की गणना कैसे करें",
+      steps: ["अंकित मूल्य, कूपन दर, बाजार मूल्य और वर्ष दर्ज करके YTM देखें।"],
+      faqs: [{ question: "बॉन्ड डिस्काउंट पर हो तो क्या होता है?", answer: "YTM कूपन दर से अधिक होता है।" }],
+    },
+  },
+  "mock-mistake-analyzer": {
+    en: {
+      title: "How to Use Mock Test Mistake Analyzer",
+      steps: [
+        "Log each lost-mark question under Silly, Conceptual, Formula, or Time.",
+        "Focus on fixing Silly & Formula leaks first for rapid score gains.",
+      ],
+      faqs: [{ question: "Is my error log saved?", answer: "Yes, saved locally in your browser's localStorage." }],
+    },
+    gu: {
+      title: "મોક ટેસ્ટ મિસ્ટેક એનાલાઇઝર કેવી રીતે વાપરવું",
+      steps: ["દરેક ખોટા પ્રશ્નને Silly, Conceptual કે Formula માં નોંધો."],
+      faqs: [{ question: "શું ડેટા સેવ રહેશે?", answer: "હા, તમારા બ્રાઉઝરમાં ઓફલાઇન સેવ રહેશે." }],
+    },
+    hi: {
+      title: "मॉक टेस्ट मिस्टेक एनालाइजर का उपयोग कैसे करें",
+      steps: ["प्रत्येक गलत प्रश्न को Silly, Conceptual या Formula श्रेणी में दर्ज करें।"],
+      faqs: [{ question: "क्या डेटा सेव रहेगा?", answer: "हाँ, ब्राउज़र में स्थानीय रूप से सेव रहेगा।" }],
+    },
+  },
+  "multi-sem-gpa-forecaster": {
+    en: {
+      title: "How to Forecast Required SGPA",
+      steps: [
+        "Enter current CGPA, completed credits, remaining credits, and target CGPA.",
+        "Check whether your target is feasible and what average SGPA is needed.",
+      ],
+      faqs: [{ question: "What if required SGPA > 10?", answer: "Your target CGPA cannot be reached within the remaining credits." }],
+    },
+    gu: {
+      title: "મલ્ટી-સેમ GPA પ્લાનર કેવી રીતે વાપરવું",
+      steps: ["હાલનો CGPA, પૂર્ણ ક્રેડિટ, બાકી ક્રેડિટ અને ટાર્ગેટ CGPA દાખલ કરો."],
+      faqs: [{ question: "જરૂરી SGPA 10 થી વધુ આવે તો?", answer: "બાકી ક્રેડિટમાં તે ટાર્ગેટ શક્ય નથી." }],
+    },
+    hi: {
+      title: "मल्टी-सेम GPA प्लानर का उपयोग कैसे करें",
+      steps: ["वर्तमान CGPA, पूर्ण क्रेडिट, शेष क्रेडिट और लक्ष्य CGPA दर्ज करें।"],
+      faqs: [{ question: "यदि आवश्यक SGPA > 10 हो तो?", answer: "शेष क्रेडिट में वह लक्ष्य संभव नहीं है।" }],
+    },
+  },
+  "si-prefix-dimension-checker": {
+    en: {
+      title: "How to Use SI Prefix & Dimension Checker",
+      steps: [
+        "Enter a value and choose From/To SI prefixes (Tera to Femto).",
+        "Check the Physics SI dimensional formula table below.",
+      ],
+      faqs: [{ question: "What is 1 Micro in Base units?", answer: "10⁻⁶ (0.000001)." }],
+    },
+    gu: {
+      title: "SI પ્રિફિક્સ અને ડાયમેન્શન ચેકર કેવી રીતે વાપરવું",
+      steps: ["કિંમત દાખલ કરી From/To પ્રિફિક્સ પસંદ કરો અને નીચે ડાયમેન્શન ટેબલ જુઓ."],
+      faqs: [{ question: "1 માઇક્રો એટલે કેટલા?", answer: "10⁻⁶." }],
+    },
+    hi: {
+      title: "SI प्रीफिक्स और विमा चेकर का उपयोग कैसे करें",
+      steps: ["मान दर्ज करें और From/To उपसर्ग चुनें, साथ ही नीचे विमीय सूत्र देखें।"],
+      faqs: [{ question: "1 माइक्रो कितना होता है?", answer: "10⁻⁶।" }],
+    },
+  },
 };
