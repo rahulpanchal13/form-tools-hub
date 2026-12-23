@@ -899,6 +899,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Formal emails for Internship, LOR & Extension",
         desc: "Generate ready-to-send formal emails for Internship, LOR & Faculty requests.",
       },
+      "colligative-calculator": {
+        title: "Colligative Properties",
+        hint: "Solve ΔTb, ΔTf & Osmotic Pressure (π = iMRT)",
+        desc: "Solve Boiling Elevation (ΔTb), Freezing Depression (ΔTf) & Osmotic Pressure.",
+      },
+      "elasticity-modulus-calculator": {
+        title: "Stress, Strain & Young's",
+        hint: "Calculate Stress, Strain, Young's Modulus & Energy",
+        desc: "Calculate Tensile Stress, Longitudinal Strain, Young's Modulus & Energy Density.",
+      },
+      "doppler-effect-calculator": {
+        title: "Doppler Effect Calc",
+        hint: "Find Observed Sound Frequency f' & Shift",
+        desc: "Compute Observed Sound Frequency f' & Shift for moving source and observer.",
+      },
+      "exam-bag-checklist": {
+        title: "Exam & Hostel Checklist",
+        hint: "Interactive checklist for Exam Day & Hostel Packing",
+        desc: "Interactive Exam Day Bag & Hostel Shifting packing checklist saved offline.",
+      },
     },
   },
   gu: {
@@ -1747,6 +1767,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "પ્રોફેસર કે HR ને ઇન્ટર્નશિપ, LOR કે એક્સટેન્શન ઈમેલ બનાવો",
         desc: "કોલેજ અને પ્લેસમેન્ટ માટે તૈયાર સબ્જેક્ટ અને બોડી ઈમેલ કોપી કરો.",
       },
+      "colligative-calculator": {
+        title: "કોલિગેટિવ પ્રોપર્ટીઝ (ΔTb/ΔTf)",
+        hint: "ઉત્કલનબિંદુ વધારો, ઠારબિંદુ ઘટાડો અને ઓસ્મોટિક દબાણ ગણો",
+        desc: "JEE/NEET સોલ્યુશન્સ ચેપ્ટર માટે ΔTb, ΔTf અને π = iMRT ગણો.",
+      },
+      "elasticity-modulus-calculator": {
+        title: "સ્ટ્રેસ, સ્ટ્રેન અને યંગ મોડ્યુલસ",
+        hint: "ટેન્સાઇલ સ્ટ્રેસ, સ્ટ્રેન અને યંગનો સ્થિતિસ્થાપકતા અંક Y ગણો",
+        desc: "ફિઝિક્સ અને એન્જિનિયરિંગ માટે Stress, Strain અને Y (GPa) ગણો.",
+      },
+      "doppler-effect-calculator": {
+        title: "ડોપ્લર અસર કેલ્ક્યુલેટર",
+        hint: "ગતિમાન સ્ત્રોત અને શ્રોતા માટે આભાસી આવૃત્તિ f' ગણો",
+        desc: "અવાજના તરંગો માટે Doppler Effect આવૃત્તિ ફેરફાર ગણો.",
+      },
+      "exam-bag-checklist": {
+        title: "પરીક્ષા બેગ અને હોસ્ટેલ ચેકલિસ્ટ",
+        hint: "હોલ ટિકિટ, ID, પેન અને હોસ્ટેલ સામાનની ઇન્ટરેક્ટિવ યાદી",
+        desc: "પરીક્ષાના દિવસે કોઈ વસ્તુ ભુલાય નહીં તે માટે ઓફલાઇન ચેકલિસ્ટ.",
+      },
     },
   },
   hi: {
@@ -2594,6 +2634,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "स्टूडेंट फॉर्मल ईमेल मेकर",
         hint: "प्रोफेसर या HR को इंटर्नशिप, LOR व एक्सटेंशन ईमेल बनाएं",
         desc: "कॉलेज और प्लेसमेंट के लिए तैयार औपचारिक ईमेल एक क्लिक में कॉपी करें।",
+      },
+      "colligative-calculator": {
+        title: "अणुसंख्यक गुणधर्म (ΔTb/ΔTf)",
+        hint: "क्वथनांक उन्नयन, हिमांक अवनमन और परासरण दाब (π) गिनें",
+        desc: "JEE/NEET के लिए ΔTb = iKbm, ΔTf और π = iMRT हल करें।",
+      },
+      "elasticity-modulus-calculator": {
+        title: "प्रतिबल, विकृति और यंग मापांक",
+        hint: "तनाव प्रतिबल, विकृति और यंग मापांक (Y) निकालें",
+        desc: "भौतिकी व इंजीनियरिंग के लिए Stress, Strain और Young's Modulus गिनें।",
+      },
+      "doppler-effect-calculator": {
+        title: "डॉप्लर प्रभाव कैलकुलेटर",
+        hint: "गतिमान स्रोत व श्रोता के लिए आभासी आवृत्ति f' निकालें",
+        desc: "ध्वनि तरंगों में डॉप्लर प्रभाव से आवृत्ति परिवर्तन गिनें।",
+      },
+      "exam-bag-checklist": {
+        title: "परीक्षा बैग और हॉस्टल चेकलिस्ट",
+        hint: "एडमिट कार्ड, ID, पेन और हॉस्टल पैकिंग की इंटरैक्टिव सूची",
+        desc: "परीक्षा और हॉस्टल शिफ्टिंग के लिए ऑफलाइन पैकिंग चेकलिस्ट।",
       },
     },
   },

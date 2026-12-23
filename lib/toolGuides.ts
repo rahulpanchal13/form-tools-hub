@@ -9207,4 +9207,328 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
-};
+  "colligative-calculator": {
+    en: {
+      title: "How to Use the Colligative Properties Calculator",
+      steps: [
+        "Enter the van't Hoff factor i (1 for Urea/Glucose, 2 for NaCl, 3 for CaCl₂).",
+        "Enter Molality m (mol/kg) for ΔT_b / ΔT_f and Molarity M (mol/L) for Osmotic Pressure π.",
+        "Adjust Kb, Kf, and Temperature T if using a non-aqueous solvent.",
+      ],
+      faqs: [
+        {
+          question: "Why does NaCl have i ≈ 2 while Glucose has i = 1?",
+          answer:
+            "NaCl dissociates completely into Na⁺ and Cl⁻ (2 particles per formula unit), whereas Glucose does not dissociate.",
+        },
+        {
+          question: "What are Kb and Kf for pure water?",
+          answer: "For water, Kb = 0.52 K·kg/mol and Kf = 1.86 K·kg/mol.",
+        },
+      ],
+    },
+    gu: {
+      title: "કોલિગેટિવ પ્રોપર્ટીઝ કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "van't Hoff અવયવ i નાખો (Glucose = 1, NaCl = 2, CaCl₂ = 3).",
+        "મોલાલિટી m (mol/kg) અને મોલારિટી M (mol/L) નાખો.",
+        "તરત જ ΔT_b, ΔT_f અને ઓસ્મોટિક પ્રેશર π (atm) મેળવો.",
+      ],
+      faqs: [
+        {
+          question: "NaCl માટે i = 2 કેમ હોય છે?",
+          answer: "કારણ કે NaCl પાણીમાં Na⁺ અને Cl⁻ એમ 2 આયનોમાં વિભાજિત થાય છે.",
+        },
+        {
+          question: "શુદ્ધ પાણી માટે Kb અને Kf કેટલા હોય?",
+          answer: "Kb = 0.52 અને Kf = 1.86 K·kg/mol.",
+        },
+      ],
+    },
+    hi: {
+      title: "अणुसंख्यक गुणधर्म कैलकुलेटर कैसे उपयोग करें",
+      steps: [
+        "वॉन्ट हॉफ गुणांक i दर्ज करें (ग्लूकोज़ = 1, NaCl = 2, CaCl₂ = 3)।",
+        "मोललता m (mol/kg) और मोलरता M (mol/L) डालें।",
+        "तुरंत ΔT_b, ΔT_f और परासरण दाब π (atm) देखें।",
+      ],
+      faqs: [
+        {
+          question: "NaCl के लिए i = 2 क्यों होता है?",
+          answer: "क्योंकि NaCl जल में Na⁺ और Cl⁻ दो आयनों में टूटता है।",
+        },
+        {
+          question: "शुद्ध जल के लिए Kb और Kf कितने हैं?",
+          answer: "Kb = 0.52 और Kf = 1.86 K·kg/mol।",
+        },
+      ],
+    },
+  },
+  "elasticity-modulus-calculator": {
+    en: {
+      title: "How to Use the Stress, Strain & Young's Modulus Calculator",
+      steps: [
+        "Enter the Tensile Force F in Newtons and Cross-Sectional Area A in mm².",
+        "Enter Original Length L (m) and measured Elongation ΔL (mm).",
+        "Read Stress (MPa), dimensionless Strain, Young's Modulus (GPa), and Elastic Energy Density.",
+      ],
+      faqs: [
+        {
+          question: "What is the Young's Modulus of Steel?",
+          answer: "Structural steel typically has Young's Modulus Y ≈ 200 GPa (2 × 10¹¹ N/m²).",
+        },
+        {
+          question: "Does Strain have any unit?",
+          answer: "No, Strain (ΔL / L) is a dimensionless ratio.",
+        },
+      ],
+    },
+    gu: {
+      title: "સ્ટ્રેસ, સ્ટ્રેન અને યંગ મોડ્યુલસ કેવી રીતે ગણવો",
+      steps: [
+        "લાગુ કરેલ બળ F (N માં) અને ક્ષેત્રફળ A (mm² માં) નાખો.",
+        "મૂળ લંબાઈ L (m) અને લંબાઈમાં વધારો ΔL (mm) નાખો.",
+        "તરત જ Stress (MPa), Strain, Young's Modulus (GPa) અને Energy Density જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "સ્ટીલનો યંગ મોડ્યુલસ કેટલો હોય છે?",
+          answer: "લગભગ 200 GPa.",
+        },
+        {
+          question: "શું Strain ને કોઈ એકમ હોય છે?",
+          answer: "ના, Strain (ΔL/L) એકમરહિત છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "प्रतिबल, विकृति और यंग मापांक कैलकुलेटर कैसे उपयोग करें",
+      steps: [
+        "लगाया गया बल F (न्यूटन) और क्षेत्रफल A (mm²) दर्ज करें।",
+        "मूल लंबाई L (m) और लंबाई में वृद्धि ΔL (mm) डालें।",
+        "तुरंत प्रतिबल (MPa), विकृति, यंग मापांक (GPa) और ऊर्जा घनत्व देखें।",
+      ],
+      faqs: [
+        {
+          question: "स्टील का यंग मापांक कितना होता है?",
+          answer: "लगभग 200 GPa।",
+        },
+        {
+          question: "क्या विकृति (Strain) की कोई इकाई होती है?",
+          answer: "नहीं, यह एक मात्रकहीन अनुपात है।",
+        },
+      ],
+    },
+  },
+  "doppler-effect-calculator": {
+    en: {
+      title: "How to Use the Doppler Effect Calculator",
+      steps: [
+        "Enter the emitted Source Frequency f (Hz) and Speed of Sound v (343 m/s in air at 20°C).",
+        "Enter Observer Speed v₀ and Source Speed v_s (use 0 if stationary).",
+        "Select whether each is moving Toward or Away to read the Observed Frequency f'.",
+      ],
+      faqs: [
+        {
+          question: "Why does pitch increase when an ambulance approaches?",
+          answer:
+            "When the source moves toward you, sound wavefronts are compressed, increasing observed frequency f' > f.",
+        },
+        {
+          question: "What happens if source speed equals sound speed (v_s = v)?",
+          answer: "A shock wave (Sonic Boom) is formed at Mach 1.",
+        },
+      ],
+    },
+    gu: {
+      title: "ડોપ્લર અસર કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "સ્ત્રોતની આવૃત્તિ f (Hz) અને અવાજની ઝડપ v (343 m/s) નાખો.",
+        "શ્રોતાની ઝડપ v₀ અને સ્ત્રોતની ઝડપ v_s નાખો.",
+        "નજીક આવે છે કે દૂર જાય છે તે પસંદ કરીને આભાસી આવૃત્તિ f' મેળવો.",
+      ],
+      faqs: [
+        {
+          question: "એમ્બ્યુલન્સ નજીક આવે ત્યારે અવાજ તીણો કેમ લાગે?",
+          answer: "કારણ કે તરંગો સંકોચાતા હોવાથી આભાસી આવૃત્તિ f' વધી જાય છે.",
+        },
+        {
+          question: "જો v_s = v થાય તો શું થાય?",
+          answer: "Mach 1 પર સોનિક બૂમ (Sonic Boom) ઉત્પન્ન થાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "डॉप्लर प्रभाव कैलकुलेटर कैसे उपयोग करें",
+      steps: [
+        "स्रोत की आवृत्ति f (Hz) और ध्वनि का वेग v (343 m/s) दर्ज करें।",
+        "श्रोता की गति v₀ और स्रोत की गति v_s डालें।",
+        "पास या दूर जाने की दिशा चुनकर आभासी आवृत्ति f' देखें।",
+      ],
+      faqs: [
+        {
+          question: "एम्बुलेंस पास आने पर आवाज तीखी क्यों लगती है?",
+          answer: "तरंगों के संपीड़न से आभासी आवृत्ति f' बढ़ जाती है।",
+        },
+        {
+          question: "यदि स्रोत की गति ध्वनि के बराबर हो जाए?",
+          answer: "मैक 1 पर सोनिक बूम उत्पन्न होता है।",
+        },
+      ],
+    },
+  },
+  "exam-bag-checklist": {
+    en: {
+      title: "How to Use the Exam Day & Hostel Checklist",
+      steps: [
+        "Switch between Exam Day Bag and Hostel Shifting Bag tabs.",
+        "Add any exam-specific requirement (like Scientific Calculator for engineering exams).",
+        "Tick off each item the night before your exam or travel.",
+      ],
+      faqs: [
+        {
+          question: "Are smartwatches allowed inside competitive exam halls?",
+          answer:
+            "No, NTA, UPSC, GPSC, and SSC strictly prohibit smartwatches and electronic gadgets—carry only a simple analog watch if permitted.",
+        },
+        {
+          question: "Do you also have a Document Verification checklist?",
+          answer: "Yes, use our Document Verification (DV) Checklist tool.",
+        },
+      ],
+    },
+    gu: {
+      title: "પરીક્ષા બેગ અને હોસ્ટેલ ચેકલિસ્ટ કેવી રીતે વાપરવી",
+      steps: [
+        "Exam Day Bag અથવા Hostel Shifting Bag ટેબ પસંદ કરો.",
+        "તમારી જરૂરિયાત મુજબ નવી વસ્તુ ઉમેરો.",
+        "પરીક્ષાની આગલી રાત્રે દરેક વસ્તુ બેગમાં મૂકીને ટિક કરો.",
+      ],
+      faqs: [
+        {
+          question: "શું પરીક્ષા હોલમાં સ્માર્ટવોચ લઈ જઈ શકાય?",
+          answer: "ના, સ્પર્ધાત્મક પરીક્ષાઓમાં સ્માર્ટવોચ અને ઇલેક્ટ્રોનિક ગેજેટ્સ પ્રતિબંધિત હોય છે.",
+        },
+        {
+          question: "ડોક્યુમેન્ટ વેરિફિકેશન ચેકલિસ્ટ ક્યાં છે?",
+          answer: "અમારો DV Document Checklist ટૂલ વાપરો.",
+        },
+      ],
+    },
+    hi: {
+      title: "परीक्षा बैग और हॉस्टल चेकलिस्ट कैसे उपयोग करें",
+      steps: [
+        "Exam Day Bag या Hostel Shifting Bag टैब चुनें।",
+        "अपनी जरूरत के अनुसार नया सामान जोड़ें।",
+        "परीक्षा से एक रात पहले हर सामान बैग में रखकर टिक करें।",
+      ],
+      faqs: [
+        {
+          question: "क्या परीक्षा हॉल में स्मार्टवॉच ले जा सकते हैं?",
+          answer: "नहीं, अधिकांश परीक्षाओं में स्मार्टवॉच और इलेक्ट्रॉनिक उपकरण सख्त वर्जित हैं।",
+        },
+        {
+          question: "डॉक्यूमेंट वेरिफिकेशन चेकलिस्ट के लिए?",
+          answer: "हमारा DV Document Checklist टूल उपयोग करें।",
+        },
+      ],
+    },
+  },
+  "colligative-calculator": {
+    en: {
+      title: "How to Use the Colligative Properties Calculator",
+      steps: [
+        "Enter the van't Hoff factor i (1 for Urea/Glucose, 2 for NaCl, 3 for CaCl₂).",
+        "Enter Molality m (mol/kg) for ΔT_b / ΔT_f and Molarity M (mol/L) for Osmotic Pressure π.",
+        "Adjust Kb, Kf, and Temperature T if using a non-aqueous solvent.",
+      ],
+      faqs: [
+        {
+          question: "Why does NaCl have i ≈ 2 while Glucose has i = 1?",
+          answer:
+            "NaCl dissociates completely into Na⁺ and Cl⁻ (2 particles per formula unit), whereas Glucose does not dissociate.",
+        },
+        {
+          question: "What are Kb and Kf for pure water?",
+          answer: "For water, Kb = 0.52 K·kg/mol and Kf = 1.86 K·kg/mol.",
+        },
+      ],
+    },
+    gu: {
+      title: "કોલિગેટિવ પ્રોપર્ટીઝ કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "van't Hoff અવયવ i નાખો (Glucose = 1, NaCl = 2, CaCl₂ = 3).",
+        "મોલાલિટી m (mol/kg) અને મોલારિટી M (mol/L) નાખો.",
+        "તરત જ ΔT_b, ΔT_f અને ઓસ્મોટિક પ્રેશર π (atm) મેળવો.",
+      ],
+      faqs: [
+        {
+          question: "NaCl માટે i = 2 કેમ હોય છે?",
+          answer: "કારણ કે NaCl પાણીમાં Na⁺ અને Cl⁻ એમ 2 આયનોમાં વિભાજિત થાય છે.",
+        },
+        {
+          question: "શુદ્ધ પાણી માટે Kb અને Kf કેટલા હોય?",
+          answer: "Kb = 0.52 અને Kf = 1.86 K·kg/mol.",
+        },
+      ],
+    },
+    hi: {
+      title: "अणुसंख्यक गुणधर्म कैलकुलेटर कैसे उपयोग करें",
+      steps: [
+        "वॉन्ट हॉफ गुणांक i दर्ज करें (ग्लूकोज़ = 1, NaCl = 2, CaCl₂ = 3)।",
+        "मोललता m (mol/kg) और मोलरता M (mol/L) डालें।",
+        "तुरंत ΔT_b, ΔT_f और परासरण दाब π (atm) देखें।",
+      ],
+      faqs: [
+        {
+          question: "NaCl के लिए i = 2 क्यों होता है?",
+          answer: "क्योंकि NaCl जल में Na⁺ और Cl⁻ दो आयनों में टूटता है।",
+        },
+        {
+          question: "शुद्ध जल के लिए Kb और Kf कितने हैं?",
+          answer: "Kb = 0.52 और Kf = 1.86 K·kg/mol।",
+        },
+      ],
+    },
+  },
+  "elasticity-modulus-calculator": {
+    en: {
+      title: "How to Use the Stress, Strain & Young's Modulus Calculator",
+      steps: [
+        "Enter the Tensile Force F in Newtons and Cross-Sectional Area A in mm².",
+        "Enter Original Length L (m) and measured Elongation ΔL (mm).",
+        "Read Stress (MPa), dimensionless Strain, Young's Modulus (GPa), and Elastic Energy Density.",
+      ],
+      faqs: [
+        {
+          question: "What is the Young's Modulus of Steel?",
+          answer: "Structural steel typically has Young's Modulus Y ≈ 200 GPa (2 × 10¹¹ N/m²).",
+        },
+        {
+          question: "Does Strain have any unit?",
+          answer: "No, Strain (ΔL / L) is a dimensionless ratio.",
+        },
+      ],
+    },
+    gu: {
+      title: "સ્ટ્રેસ, સ્ટ્રેન અને યંગ મોડ્યુલસ કેવી રીતે ગણવો",
+      steps: [
+        "લાગુ કરેલ બળ F (N માં) અને ક્ષેત્રફળ A (mm² માં) નાખો.",
+        "મૂળ લંબાઈ L (m) અને લંબાઈમાં વધારો ΔL (mm) નાખો.",
+        "તરત જ Stress (MPa), Strain, Young's Modulus (GPa) અને Energy Density જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "સ્ટીલનો યંગ મોડ્યુલસ કેટલો હોય છે?",
+          answer: "લગભગ 200 GPa.",
+        },
+        {
+          question: "શું Strain ને કોઈ એકમ હોય છે?",
+          answer: "ના, Strain (ΔL/L) એકમરહિત છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "प्रतिबल, विकृति और यंग मापांक कैलकुलेटर कैसे उपयोग करें",
+      steps: [
+... [truncated for diff preview]

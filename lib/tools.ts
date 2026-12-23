@@ -1549,4 +1549,44 @@ export const TOOLS: ToolMeta[] = [
     badge: "Career",
     category: "PDF & Docs",
   },
+  {
+    id: "colligative-calculator",
+    href: "/tools/colligative-calculator",
+    title: "Colligative Properties",
+    gujaratiHint: "JEE/NEET Solutions mate ΔTb, ΔTf & Osmotic Pressure (π = iMRT) gano",
+    description:
+      "Solve Boiling Elevation (ΔTb), Freezing Depression (ΔTf) & Osmotic Pressure.",
+    badge: "Chemistry",
+    category: "Calculators",
+  },
+  {
+    id: "elasticity-modulus-calculator",
+    href: "/tools/elasticity-modulus-calculator",
+    title: "Stress, Strain & Young's",
+    gujaratiHint: "Physics & Mech/Civil mate Tensile Stress, Strain & Young's Modulus gano",
+    description:
+      "Calculate Tensile Stress, Longitudinal Strain, Young's Modulus & Energy Density.",
+    badge: "Physics",
+    category: "Calculators",
+  },
+  {
+    id: "doppler-effect-calculator",
+    href: "/tools/doppler-effect-calculator",
+    title: "Doppler Effect Calc",
+    gujaratiHint: "Moving source & observer mate Apparent Sound Frequency f' gano",
+    description:
+      "Compute Observed Sound Frequency f' & Shift for moving source and observer.",
+    badge: "Physics",
+    category: "Calculators",
+  },
+  {
+    id: "exam-bag-checklist",
+    href: "/tools/exam-bag-checklist",
+    title: "Exam & Hostel Checklist",
+    gujaratiHint: "Exam hall (Admit Card/ID/Pen) ane Hostel shifting mate interactive list",
+    description:
+      "Interactive Exam Day Bag & Hostel Shifting packing checklist saved offline.",
+    badge: "Exam",
+    category: "Calculators",
+  },
 ];
