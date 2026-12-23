@@ -7843,4 +7843,230 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "half-life-calculator": {
+    en: {
+      title: "How to Use the Half-Life & First-Order Kinetics Calculator",
+      steps: [
+        "Enter the Initial Quantity N₀ (grams, nuclei, or % = 100).",
+        "Enter the Half-Life t½ and Elapsed Time t in the same time unit (seconds, minutes, days, or years).",
+        "Read the Remaining Quantity N, Decayed Amount, Rate/Decay Constant λ, and Mean Life τ.",
+      ],
+      faqs: [
+        {
+          question: "How does decay constant λ relate to half-life t½?",
+          answer: "λ = ln(2) / t½ ≈ 0.69315 / t½.",
+        },
+        {
+          question: "Does this work for First-Order Chemical Reactions too?",
+          answer:
+            "Yes, 1st-order chemical kinetics follows the exact same exponential decay law [A] = [A]₀ e^(−kt).",
+        },
+      ],
+    },
+    gu: {
+      title: "હાફ-લાઇફ અને ડિકે કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "પ્રારંભિક જથ્થો N₀ નાખો (ગ્રામ, પરમાણુ કે 100%).",
+        "અર્ધ-આયુષ્ય સમય t½ અને પસાર થયેલ સમય t એક જ એકમમાં નાખો.",
+        "તરત જ બાકી રહેલો જથ્થો N, ક્ષય અચળાંક λ અને સરેરાશ આયુષ્ય τ જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "λ અને t½ વચ્ચે શું સંબંધ છે?",
+          answer: "λ = 0.69315 / t½.",
+        },
+        {
+          question: "શું આ પ્રથમ ક્રમની રાસાયણિક પ્રક્રિયા માટે પણ ચાલે?",
+          answer: "હા, બંનેમાં એક જ સૂત્ર લાગુ પડે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "हाफ-लाइफ और क्षय कैलकुलेटर कैसे उपयोग करें",
+      steps: [
+        "प्रारंभिक मात्रा N₀ दर्ज करें।",
+        "अर्ध-आयु t½ और बीता हुआ समय t समान इकाई में डालें।",
+        "तुरंत शेष मात्रा N, क्षय स्थिरांक λ और औसत आयु τ देखें।",
+      ],
+      faqs: [
+        {
+          question: "λ और t½ में क्या संबंध है?",
+          answer: "λ = ln(2) / t½ ≈ 0.69315 / t½।",
+        },
+        {
+          question: "क्या यह प्रथम-कोटि रासायनिक अभिक्रिया के लिए भी है?",
+          answer: "हाँ, दोनों में एक ही घातीय क्षय नियम लागू होता है।",
+        },
+      ],
+    },
+  },
+  "wave-frequency-calculator": {
+    en: {
+      title: "How to Calculate Wave Frequency & Photon Energy",
+      steps: [
+        "Select Light in Vacuum (c) or Sound in Air (343 m/s), or type a custom wave speed.",
+        "Enter the Wavelength λ in nanometers (e.g. 550 nm for green light, 400–700 nm visible).",
+        "Read Frequency (Hz & THz), Time Period (s), and Photon Energy in both eV and Joules.",
+      ],
+      faqs: [
+        {
+          question: "What is the quick JEE/NEET shortcut for photon energy in eV?",
+          answer: "E (in eV) ≈ 1240 / λ (in nm). For example, at 620 nm, E ≈ 1240 / 620 = 2.0 eV.",
+        },
+        {
+          question: "How is 1 nanometer related to meters?",
+          answer: "1 nm = 10⁻⁹ meters.",
+        },
+      ],
+    },
+    gu: {
+      title: "તરંગ આવૃત્તિ અને ફોટોન ઊર્જા કેવી રીતે ગણવી",
+      steps: [
+        "પ્રકાશનો વેગ (c) અથવા હવામાં અવાજનો વેગ (343 m/s) પસંદ કરો.",
+        "તરંગલંબાઈ λ નેનોમીટર (nm) માં નાખો.",
+        "તરત જ આવૃત્તિ (Hz/THz), આવર્તકાળ અને ફોટોન ઊર્જા (eV & J) મેળવો.",
+      ],
+      faqs: [
+        {
+          question: "eV માં ફોટોન ઊર્જા ગણવાની શોર્ટકટ શું છે?",
+          answer: "E (eV) ≈ 1240 / λ (nm).",
+        },
+        {
+          question: "1 નેનોમીટર એટલે કેટલા મીટર?",
+          answer: "1 nm = 10⁻⁹ મીટર.",
+        },
+      ],
+    },
+    hi: {
+      title: "तरंग आवृत्ति और फोटॉन ऊर्जा कैसे निकालें",
+      steps: [
+        "निर्वात में प्रकाश (c) या हवा में ध्वनि (343 m/s) चुनें।",
+        "तरंगदैर्घ्य λ नैनोमीटर (nm) में दर्ज करें।",
+        "तुरंत आवृत्ति (Hz/THz), आवर्तकाल और फोटॉन ऊर्जा (eV व जूल) देखें।",
+      ],
+      faqs: [
+        {
+          question: "eV में फोटॉन ऊर्जा का त्वरित सूत्र क्या है?",
+          answer: "E (eV) ≈ 1240 / λ (nm)।",
+        },
+        {
+          question: "1 नैनोमीटर कितने मीटर के बराबर होता है?",
+          answer: "1 nm = 10⁻⁹ मीटर।",
+        },
+      ],
+    },
+  },
+  "group-project-tracker": {
+    en: {
+      title: "How to Manage a College Group Project",
+      steps: [
+        "Enter your Project Title and add each module with teammate name and due date.",
+        "Click the status button on any task to cycle between Pending, In Progress, and Done.",
+        "Click Copy Status to share a clean progress update on your team WhatsApp group.",
+      ],
+      faqs: [
+        {
+          question: "Are my project tasks saved automatically?",
+          answer: "Yes, tasks are saved in your browser's localStorage with zero account required.",
+        },
+        {
+          question: "Can we also divide a class into random teams?",
+          answer: "Yes, check our Team & Group Randomizer tool.",
+        },
+      ],
+    },
+    gu: {
+      title: "કોલેજ ગ્રુપ પ્રોજેક્ટ કેવી રીતે મેનેજ કરવો",
+      steps: [
+        "પ્રોજેક્ટનું નામ લખો અને દરેક મોડ્યુલ સાથે ટીમ મેમ્બર અને તારીખ ઉમેરો.",
+        "Pending, In Progress અને Done બદલવા સ્ટેટસ બટન પર ક્લિક કરો.",
+        "Copy Status દબાવીને ટીમના WhatsApp ગ્રુપમાં અપડેટ શેર કરો.",
+      ],
+      faqs: [
+        {
+          question: "શું ટાસ્ક ઓટોમેટિક સેવ રહેશે?",
+          answer: "હા, બધો ડેટા તમારા બ્રાઉઝરના localStorage માં સેવ રહે છે.",
+        },
+        {
+          question: "રેન્ડમ ટીમ બનાવવી હોય તો?",
+          answer: "અમારો Team & Group Randomizer ટૂલ વાપરો.",
+        },
+      ],
+    },
+    hi: {
+      title: "कॉलेज ग्रुप प्रोजेक्ट कैसे मैनेज करें",
+      steps: [
+        "प्रोजेक्ट का नाम और हर मॉड्यूल के साथ साथी का नाम व तारीख जोड़ें।",
+        "Pending, In Progress और Done बदलने के लिए स्टेटस बटन पर क्लिक करें।",
+        "Copy Status दबाकर अपनी टीम को प्रोग्रेस अपडेट भेजें।",
+      ],
+      faqs: [
+        {
+          question: "क्या मेरे प्रोजेक्ट टास्क सेव रहते हैं?",
+          answer: "हाँ, सब कुछ आपके ब्राउज़र के localStorage में सुरक्षित रहता है।",
+        },
+        {
+          question: "रैंडम टीम बनाने के लिए?",
+          answer: "हमारा Team & Group Randomizer टूल उपयोग करें।",
+        },
+      ],
+    },
+  },
+  "essay-outline-builder": {
+    en: {
+      title: "How to Structure an Essay or Seminar Outline",
+      steps: [
+        "Enter your Essay or Seminar Topic at the top.",
+        "Write a strong Opening Hook/Thesis, 3 supporting Body Points with examples, and a crisp Conclusion.",
+        "Click Copy Outline to paste into your document or Print / Save PDF for speaking notes.",
+      ],
+      faqs: [
+        {
+          question: "Why use a 5-part essay outline?",
+          answer:
+            "Exam evaluators reward logical flow: clear introduction, 3 distinct evidence-backed arguments, and a forward-looking conclusion.",
+        },
+        {
+          question: "Can I check speaking time for my seminar?",
+          answer: "Yes, use our Seminar & Speech Timer tool after drafting your script.",
+        },
+      ],
+    },
+    gu: {
+      title: "નિબંધ કે સેમિનારની રૂપરેખા કેવી રીતે બનાવવી",
+      steps: [
+        "ઉપર નિબંધ કે સેમિનારનો વિષય લખો.",
+        "પ્રસ્તાવના (Hook), 3 મુખ્ય મુદ્દાઓ અને અંતિમ સારાંશ (Conclusion) લખો.",
+        "Copy Outline અથવા Print / Save PDF વડે તરત ઉપયોગ કરો.",
+      ],
+      faqs: [
+        {
+          question: "5-ભાગમાં નિબંધ આઉટલાઇન કેમ ઉપયોગી છે?",
+          answer: "તેનાથી પરીક્ષામાં જવાબ સુવ્યવસ્થિત અને મુદ્દાસર લખાય છે.",
+        },
+        {
+          question: "સેમિનારનો બોલવાનો સમય ગણવો હોય તો?",
+          answer: "અમારો Seminar & Speech Timer ટૂલ વાપરો.",
+        },
+      ],
+    },
+    hi: {
+      title: "निबंध या सेमिनार आउटलाइन कैसे बनाएं",
+      steps: [
+        "सबसे ऊपर निबंध या सेमिनार का विषय लिखें।",
+        "प्रस्तावना, 3 मुख्य बिंदु और निष्कर्ष भरें।",
+        "Copy Outline से कॉपी करें या Print / Save PDF से सेव करें।",
+      ],
+      faqs: [
+        {
+          question: "5-भाग की रूपरेखा क्यों उपयोगी है?",
+          answer: "इससे परीक्षा में निबंध स्पष्ट और प्रभावी क्रम में लिखा जाता है।",
+        },
+        {
+          question: "सेमिनार बोलने का समय जांचने के लिए?",
+          answer: "हमारा Seminar & Speech Timer टूल उपयोग करें।",
+        },
+      ],
+    },
+  },
 };

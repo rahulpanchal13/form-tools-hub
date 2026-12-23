@@ -1309,4 +1309,44 @@ export const TOOLS: ToolMeta[] = [
     badge: "Lab",
     category: "Calculators",
   },
+  {
+    id: "half-life-calculator",
+    href: "/tools/half-life-calculator",
+    title: "Half-Life & Decay Calc",
+    gujaratiHint: "JEE/NEET mate Half-life t½, Decay Constant λ & Remaining Amount N gano",
+    description:
+      "Solve radioactive decay and 1st-order chemical kinetics (N = N₀(½)^(t/t½)).",
+    badge: "Science",
+    category: "Calculators",
+  },
+  {
+    id: "wave-frequency-calculator",
+    href: "/tools/wave-frequency-calculator",
+    title: "Wave & Photon Energy",
+    gujaratiHint: "Wavelength λ parthi Frequency f, Period T & Photon Energy (eV/J) gano",
+    description:
+      "Calculate Wave Frequency (f = v/λ), Time Period, and Photon Energy in eV & J.",
+    badge: "Physics",
+    category: "Calculators",
+  },
+  {
+    id: "group-project-tracker",
+    href: "/tools/group-project-tracker",
+    title: "Group Project Tracker",
+    gujaratiHint: "Semester team project na modules, member names & deadline track karo",
+    description:
+      "Assign project modules to teammates, track deadlines & copy status offline.",
+    badge: "College",
+    category: "Calculators",
+  },
+  {
+    id: "essay-outline-builder",
+    href: "/tools/essay-outline-builder",
+    title: "Essay & Seminar Outline",
+    gujaratiHint: "Exam essay ke seminar mate Hook, 3 Body Points & Conclusion outline banavo",
+    description:
+      "Structure exam essays and seminars into Intro, Body Points & Conclusion PDF.",
+    badge: "Writing",
+    category: "PDF & Docs",
+  },
 ];

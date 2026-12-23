@@ -779,6 +779,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Compute Best-Fit Slope (dy/dx) from X-Y lab readings",
         desc: "Record X-Y lab readings, compute Best-Fit Linear Slope (dy/dx) & export CSV/PDF.",
       },
+      "half-life-calculator": {
+        title: "Half-Life & Decay Calc",
+        hint: "Solve Half-life t½, Decay Constant λ & Remaining N",
+        desc: "Solve radioactive decay and 1st-order chemical kinetics (N = N₀(½)^(t/t½)).",
+      },
+      "wave-frequency-calculator": {
+        title: "Wave & Photon Energy",
+        hint: "Find Frequency f, Period T & Photon Energy (eV/J)",
+        desc: "Calculate Wave Frequency (f = v/λ), Time Period, and Photon Energy in eV & J.",
+      },
+      "group-project-tracker": {
+        title: "Group Project Tracker",
+        hint: "Assign modules, due dates & track team progress",
+        desc: "Assign project modules to teammates, track deadlines & copy status offline.",
+      },
+      "essay-outline-builder": {
+        title: "Essay & Seminar Outline",
+        hint: "Structure essays & talks into Intro, Body & Conclusion",
+        desc: "Structure exam essays and seminars into Intro, Body Points & Conclusion PDF.",
+      },
     },
   },
   gu: {
@@ -1507,6 +1527,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "X-Y પ્રેક્ટિકલ રીડિંગ પરથી Best-Fit Slope અને CSV/PDF મેળવો",
         desc: "પ્રેક્ટિકલ જર્નલ માટે X-Y રીડિંગ, ઢાળ (dy/dx) અને CSV/PDF બનાવો.",
       },
+      "half-life-calculator": {
+        title: "હાફ-લાઇફ અને ડિકે કેલ્ક્યુલેટર",
+        hint: "Half-life t½, Decay Constant λ અને બાકી જથ્થો N ગણો",
+        desc: "રેડિયોએક્ટિવ ક્ષય અને 1st-order રસાયણ ગતિશાસ્ત્રના દાખલા ઉકેલો.",
+      },
+      "wave-frequency-calculator": {
+        title: "તરંગ આવૃત્તિ અને ફોટોન ઊર્જા",
+        hint: "તરંગલંબાઈ λ પરથી આવૃત્તિ f અને ફોટોન ઊર્જા (eV/J) ગણો",
+        desc: "ફિઝિક્સ માટે Frequency (f = v/λ), આવર્તકાળ T અને Photon Energy ગણો.",
+      },
+      "group-project-tracker": {
+        title: "ગ્રુપ પ્રોજેક્ટ ટાસ્ક ટ્રેકર",
+        hint: "સેમેસ્ટર ટીમ પ્રોજેક્ટના મોડ્યુલ્સ અને ડેડલાઇન ટ્રેક કરો",
+        desc: "ટીમ મેમ્બર્સને કામ સોંપો અને ઓફલાઇન પ્રોગ્રેસ સ્ટેટસ સેવ કરો.",
+      },
+      "essay-outline-builder": {
+        title: "નિબંધ અને સેમિનાર આઉટલાઇન",
+        hint: "પરીક્ષાના નિબંધ કે સેમિનાર માટે Intro, Body અને Conclusion બનાવો",
+        desc: "વ્યવસ્થિત 5-ભાગમાં નિબંધ કે સ્પીચની રૂપરેખા બનાવી PDF પ્રિન્ટ કરો.",
+      },
     },
   },
   hi: {
@@ -2234,6 +2274,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "लैब ऑब्जर्वेशन और स्लोप",
         hint: "X-Y प्रैक्टिकल रीडिंग से Best-Fit Slope (dy/dx) व CSV/PDF बनाएं",
         desc: "प्रैक्टिकल जर्नल के लिए X-Y रीडिंग, स्लोप और CSV/PDF निर्यात करें।",
+      },
+      "half-life-calculator": {
+        title: "हाफ-लाइफ और क्षय कैलकुलेटर",
+        hint: "Half-life t½, क्षय स्थिरांक λ और शेष मात्रा N गिनें",
+        desc: "रेडियोधर्मी क्षय और प्रथम-कोटि अभिक्रिया के सवाल तुरंत हल करें।",
+      },
+      "wave-frequency-calculator": {
+        title: "तरंग आवृत्ति और फोटॉन ऊर्जा",
+        hint: "तरंगदैर्घ्य λ से आवृत्ति f और फोटॉन ऊर्जा (eV/J) निकालें",
+        desc: "Frequency (f = v/λ), आवर्तकाल T और फोटॉन ऊर्जा eV व जूल में गिनें।",
+      },
+      "group-project-tracker": {
+        title: "ग्रुप प्रोजेक्ट टास्क ट्रैकर",
+        hint: "सेमेस्टर टीम प्रोजेक्ट के मॉड्यूल, सदस्य और डेडलाइन ट्रैक करें",
+        desc: "साथियों को कार्य सौंपें और ऑफलाइन प्रोजेक्ट प्रगति ट्रैक करें।",
+      },
+      "essay-outline-builder": {
+        title: "निबंध और सेमिनार आउटलाइन",
+        hint: "निबंध या सेमिनार के लिए Intro, Body और Conclusion रूपरेखा बनाएं",
+        desc: "परीक्षा निबंध और भाषण की साफ रूपरेखा बनाकर कॉपी या PDF प्रिंट करें।",
       },
     },
   },
