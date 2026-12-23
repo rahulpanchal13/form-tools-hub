@@ -12531,4 +12531,310 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       faqs: [{ question: "क्या ब्राउज़र बंद करने पर डेटा रहेगा?", answer: "हाँ, localStorage में सुरक्षित रहेगा।" }],
     },
   },
+  "sql-join-visualizer": {
+    en: {
+      title: "How SQL JOIN Types Differ",
+      steps: ["Select INNER, LEFT, RIGHT, or FULL JOIN.", "Inspect matched rows, NULL padding, and generated SQL."],
+      faqs: [{ question: "What does LEFT JOIN keep?", answer: "All rows from the left table, even if no right-table match exists." }],
+    },
+    gu: {
+      title: "SQL JOIN કેવી રીતે કામ કરે છે",
+      steps: ["INNER, LEFT, RIGHT કે FULL JOIN પસંદ કરી લાઇવ ટેબલ રિઝલ્ટ જુઓ."],
+      faqs: [{ question: "LEFT JOIN માં શું રહે?", answer: "ડાબા ટેબલની બધી જ રો (rows)." }],
+    },
+    hi: {
+      title: "SQL JOIN कैसे काम करता है",
+      steps: ["INNER, LEFT, RIGHT या FULL JOIN चुनकर लाइव परिणाम देखें।"],
+      faqs: [{ question: "LEFT JOIN क्या रखता है?", answer: "बाईं तालिका की सभी पंक्तियाँ।" }],
+    },
+  },
+  "jwt-decoder-checker": {
+    en: {
+      title: "How to Decode JWT Safely Offline",
+      steps: ["Paste a 3-part JWT token.", "Header and Payload JSON decode locally in your browser."],
+      faqs: [{ question: "Is my token sent to any server?", answer: "Never — decoding happens 100% in browser memory." }],
+    },
+    gu: {
+      title: "JWT ઓફલાઇન કેવી રીતે ડિકોડ કરવો",
+      steps: ["JWT ટોકન પેસ્ટ કરી Header, Payload અને Expiry તપાસો."],
+      faqs: [{ question: "શું ટોકન કોઈ સર્વર પર જાય છે?", answer: "ના, બધું બ્રાઉઝરમાં જ થાય છે." }],
+    },
+    hi: {
+      title: "JWT ऑफलाइन कैसे डिकोड करें",
+      steps: ["JWT टोकन पेस्ट करें और Header, Payload व समय सीमा देखें।"],
+      faqs: [{ question: "क्या टोकन किसी सर्वर पर जाता है?", answer: "नहीं, सब कुछ ब्राउज़र में ही होता है।" }],
+    },
+  },
+  "hamming-code-calculator": {
+    en: {
+      title: "How Hamming (7,4) Corrects Errors",
+      steps: ["Enter 4 data bits to generate a 7-bit codeword.", "Enter a 7-bit received word to locate any single-bit flip."],
+      faqs: [{ question: "What does syndrome 000 mean?", answer: "No single-bit error detected." }],
+    },
+    gu: {
+      title: "હેમિંગ (7,4) કોડ કેવી રીતે એરર સુધારે છે",
+      steps: ["4 ડેટા બિટ્સ પરથી 7-બિટ કોડ બનાવો અથવા 7-બિટ વર્ડમાં એરર શોધો."],
+      faqs: [{ question: "સિન્ડ્રોમ 000 નો અર્થ શું?", answer: "કોઈ એરર નથી." }],
+    },
+    hi: {
+      title: "हैमिंग (7,4) त्रुटि कैसे ठीक करता है",
+      steps: ["4 डेटा बिट्स से 7-बिट कोड बनाएं या प्राप्त कोड में त्रुटि खोजें।"],
+      faqs: [{ question: "सिंड्रोम 000 का अर्थ क्या है?", answer: "कोई त्रुटि नहीं है।" }],
+    },
+  },
+  "uuid-dummy-json-generator": {
+    en: {
+      title: "How to Generate Mock UUIDs & JSON",
+      steps: ["Set record count (1–25) and click Regenerate.", "Copy UUIDs or placeholder JSON into your project."],
+      faqs: [{ question: "Which UUID version is generated?", answer: "RFC 4122 UUID v4." }],
+    },
+    gu: {
+      title: "UUID અને ડમી JSON કેવી રીતે બનાવવા",
+      steps: ["સંખ્યા પસંદ કરી Regenerate દબાવો અને JSON કોપી કરો."],
+      faqs: [{ question: "કયું UUID વર્ઝન બને છે?", answer: "UUID v4." }],
+    },
+    hi: {
+      title: "UUID व डमी JSON कैसे बनाएं",
+      steps: ["संख्या चुनें और Regenerate पर क्लिक करके डेटा कॉपी करें।"],
+      faqs: [{ question: "कौन सा UUID वर्जन बनता है?", answer: "UUID v4।" }],
+    },
+  },
+  "decibel-cutoff-calculator": {
+    en: {
+      title: "How to Compute dB Gain & RC Cutoff",
+      steps: ["Enter gain ratio for 20·log₁₀ (voltage) and 10·log₁₀ (power).", "Enter R and C for −3 dB cutoff frequency."],
+      faqs: [{ question: "What is fc at R=1kΩ, C=0.1μF?", answer: "≈ 1591.55 Hz." }],
+    },
+    gu: {
+      title: "dB ગેઇન અને RC કટઓફ કેવી રીતે ગણવું",
+      steps: ["ગેઇન રેશિયો અથવા R અને C દાખલ કરી dB અને f_c મેળવો."],
+      faqs: [{ question: "R=1kΩ, C=0.1μF પર f_c કેટલું?", answer: "લગભગ 1591.55 Hz." }],
+    },
+    hi: {
+      title: "dB गेन व RC कटऑफ कैसे निकालें",
+      steps: ["गेन अनुपात या R व C दर्ज करके dB और f_c देखें।"],
+      faqs: [{ question: "R=1kΩ, C=0.1μF पर f_c क्या होगा?", answer: "लगभग 1591.55 Hz।" }],
+    },
+  },
+  "gear-ratio-torque-calculator": {
+    en: {
+      title: "How Gear Ratio Affects RPM & Torque",
+      steps: ["Enter teeth Z₁, Z₂, input RPM, input torque, and efficiency.", "Inspect Gear Ratio, Output RPM, and Output Torque."],
+      faqs: [{ question: "What is Gear Ratio formula?", answer: "Driven teeth Z₂ / Driver teeth Z₁." }],
+    },
+    gu: {
+      title: "ગિયર રેશિયો કેવી રીતે ગણવો",
+      steps: ["Z₁, Z₂, RPM અને ટોર્ક દાખલ કરી આઉટપુટ RPM અને ટોર્ક મેળવો."],
+      faqs: [{ question: "ગિયર રેશિયોનું સૂત્ર?", answer: "Z₂ / Z₁." }],
+    },
+    hi: {
+      title: "गियर अनुपात कैसे निकालें",
+      steps: ["Z₁, Z₂, RPM और टॉर्क दर्ज करके आउटपुट मान देखें।"],
+      faqs: [{ question: "गियर अनुपात का सूत्र?", answer: "Z₂ / Z₁।" }],
+    },
+  },
+  "surveying-rl-level-calculator": {
+    en: {
+      title: "How to Compute Surveying Reduced Levels",
+      steps: ["Enter Benchmark RL, BS, IS readings, and FS.", "Verify HI, station RLs, and ΣBS − ΣFS check."],
+      faqs: [{ question: "What is HI?", answer: "Height of Instrument = Benchmark RL + Backsight." }],
+    },
+    gu: {
+      title: "સર્વેઇંગ RL કેવી રીતે ગણવું",
+      steps: ["BM RL, BS, IS અને FS દાખલ કરી HI અને સ્ટેશન RL મેળવો."],
+      faqs: [{ question: "HI એટલે શું?", answer: "Height of Instrument = BM + BS." }],
+    },
+    hi: {
+      title: "सर्वेइंग RL कैसे निकालें",
+      steps: ["BM RL, BS, IS और FS दर्ज करके HI व स्टेशन RL देखें।"],
+      faqs: [{ question: "HI क्या होता है?", answer: "Height of Instrument = BM + BS।" }],
+    },
+  },
+  "compton-scattering-calculator": {
+    en: {
+      title: "How Compton Shift Is Calculated",
+      steps: ["Enter incident wavelength λ₀ (pm) and scattering angle θ.", "Read Δλ, scattered λ', and recoil electron energy."],
+      faqs: [{ question: "What is Compton wavelength of an electron?", answer: "≈ 2.4263 pm." }],
+    },
+    gu: {
+      title: "કોમ્પ્ટન શિફ્ટ Δλ કેવી રીતે ગણવો",
+      steps: ["λ₀ (pm) અને ખૂણો θ દાખલ કરી Δλ અને λ' મેળવો."],
+      faqs: [{ question: "ઇલેક્ટ્રોનની કોમ્પ્ટન તરંગલંબાઈ?", answer: "≈ 2.4263 pm." }],
+    },
+    hi: {
+      title: "कॉम्पटन शिफ्ट Δλ कैसे निकालें",
+      steps: ["λ₀ (pm) और कोण θ दर्ज करके Δλ व प्रकीर्णित λ' देखें।"],
+      faqs: [{ question: "इलेक्ट्रॉन की कॉम्पटन तरंगदैर्ध्य?", answer: "≈ 2.4263 pm।" }],
+    },
+  },
+  "isoelectric-point-calculator": {
+    en: {
+      title: "How to Find Isoelectric Point pI",
+      steps: ["Enter pKₐ₁, pKₐ₂, and solution pH.", "Check pI and whether the amino acid carries +, 0, or − charge."],
+      faqs: [{ question: "What is pI formula for neutral amino acids?", answer: "pI = (pKₐ₁ + pKₐ₂) / 2." }],
+    },
+    gu: {
+      title: "આઇસોઇલેક્ટ્રિક પોઇન્ટ pI કેવી રીતે ગણવો",
+      steps: ["pKₐ₁, pKₐ₂ અને દ્રાવણનો pH દાખલ કરી pI અને ચાર્જ જુઓ."],
+      faqs: [{ question: "તટસ્થ એમિનો એસિડ માટે pI નું સૂત્ર?", answer: "(pKₐ₁ + pKₐ₂) / 2." }],
+    },
+    hi: {
+      title: "समविभव बिंदु pI कैसे निकालें",
+      steps: ["pKₐ₁, pKₐ₂ और विलयन का pH दर्ज करके pI व आवेश देखें।"],
+      faqs: [{ question: "उदासीन अमीनो अम्ल के लिए pI?", answer: "(pKₐ₁ + pKₐ₂) / 2।" }],
+    },
+  },
+  "faraday-emf-calculator": {
+    en: {
+      title: "How to Compute Induced EMF & Charge",
+      steps: ["Enter turns N, flux change ΔΦ, time Δt, and resistance R.", "Read Induced EMF, Current, and Total Charge Flown."],
+      faqs: [{ question: "Does total charge ΔQ depend on time Δt?", answer: "No, ΔQ = N·ΔΦ / R." }],
+    },
+    gu: {
+      title: "ઇન્ડ્યુસ્ડ EMF અને ચાર્જ કેવી રીતે ગણવો",
+      steps: ["N, ΔΦ, Δt અને R દાખલ કરી EMF, કરંટ અને ΔQ મેળવો."],
+      faqs: [{ question: "શું ΔQ સમય Δt પર આધાર રાખે?", answer: "ના, ΔQ = N·ΔΦ / R." }],
+    },
+    hi: {
+      title: "प्रेरित EMF व आवेश कैसे निकालें",
+      steps: ["N, ΔΦ, Δt और R दर्ज करके EMF, धारा व ΔQ देखें।"],
+      faqs: [{ question: "क्या ΔQ समय Δt पर निर्भर है?", answer: "नहीं, ΔQ = N·ΔΦ / R।" }],
+    },
+  },
+  "geometry-3d-direction-cosines": {
+    en: {
+      title: "How to Compute 3D Distance & Direction Cosines",
+      steps: ["Enter coordinates of P₁ and P₂ plus ratio m:n.", "Read Euclidean distance, section point, and (l, m, n)."],
+      faqs: [{ question: "What is l² + m² + n²?", answer: "Always 1." }],
+    },
+    gu: {
+      title: "3D અંતર અને ડાયરેક્શન કોસાઇન કેવી રીતે ગણવા",
+      steps: ["P₁, P₂ અને ગુણોત્તર m:n દાખલ કરી અંતર અને (l, m, n) મેળવો."],
+      faqs: [{ question: "l² + m² + n² બરાબર કેટલા?", answer: "હંમેશા 1." }],
+    },
+    hi: {
+      title: "3D दूरी व दिक्-कोसाइन कैसे निकालें",
+      steps: ["P₁, P₂ और अनुपात m:n दर्ज करके दूरी व (l, m, n) देखें।"],
+      faqs: [{ question: "l² + m² + n² कितना होता है?", answer: "सदैव 1।" }],
+    },
+  },
+  "word-anagram-circular-perm": {
+    en: {
+      title: "How to Count Word & Circular Permutations",
+      steps: ["Type any word to count unique anagrams.", "Enter n for circular table (n−1)! and necklace (n−1)!/2 counts."],
+      faqs: [{ question: "How many arrangements for MISSISSIPPI?", answer: "34,650." }],
+    },
+    gu: {
+      title: "વર્ડ એનાગ્રામ અને સર્ક્યુલર ક્રમચય કેવી રીતે ગણવા",
+      steps: ["શબ્દ લખી અનન્ય ગોઠવણીઓ અને ગોળાકાર ક્રમચયો જુઓ."],
+      faqs: [{ question: "MISSISSIPPI ની કુલ ગોઠવણીઓ?", answer: "34,650." }],
+    },
+    hi: {
+      title: "शब्द एनाग्राम व वृत्तीय क्रमचय कैसे निकालें",
+      steps: ["कोई शब्द लिखें या n दर्ज करके वृत्तीय व्यवस्था देखें।"],
+      faqs: [{ question: "MISSISSIPPI के कुल क्रमचय?", answer: "34,650।" }],
+    },
+  },
+  "prime-totient-calculator": {
+    en: {
+      title: "How to Factorize & Compute Euler's Totient",
+      steps: ["Enter any integer n ≥ 2.", "Inspect prime power factors, divisor count τ(n), and φ(n)."],
+      faqs: [{ question: "What is φ(n)?", answer: "Count of integers 1..n coprime to n." }],
+    },
+    gu: {
+      title: "પ્રાઇમ ફેક્ટર્સ અને φ(n) કેવી રીતે ગણવા",
+      steps: ["n ≥ 2 પૂર્ણાંક દાખલ કરી અવિભાજ્ય અવયવો અને φ(n) મેળવો."],
+      faqs: [{ question: "φ(n) શું દર્શાવે છે?", answer: "1 થી n માં n સાથે સહ-અવિભાજ્ય સંખ્યાઓની ગણતરી." }],
+    },
+    hi: {
+      title: "अभाज्य गुणनखंड व φ(n) कैसे निकालें",
+      steps: ["कोई पूर्णांक n ≥ 2 दर्ज करके गुणनखंड व φ(n) देखें।"],
+      faqs: [{ question: "φ(n) क्या बताता है?", answer: "1 से n तक n के सह-अभाज्य पूर्णांकों की संख्या।" }],
+    },
+  },
+  "inflation-real-return-calculator": {
+    en: {
+      title: "How to Compute Inflation-Adjusted Real Return",
+      steps: ["Enter principal, nominal return %, inflation %, and years.", "Inspect real rate via Fisher's equation and today's value of corpus."],
+      faqs: [{ question: "What is Fisher's exact formula?", answer: "Real Rate = (1 + r) / (1 + i) − 1." }],
+    },
+    gu: {
+      title: "રિયલ રિટર્ન કેવી રીતે ગણવો",
+      steps: ["નોમિનલ રિટર્ન %, મોંઘવારી % અને વર્ષો દાખલ કરો."],
+      faqs: [{ question: "ફિશરનું ચોક્કસ સૂત્ર શું છે?", answer: "(1 + r) / (1 + i) − 1." }],
+    },
+    hi: {
+      title: "वास्तविक प्रतिफल (Real Return) कैसे निकालें",
+      steps: ["नॉमिनल दर %, मुद्रास्फीति % और वर्ष दर्ज करें।"],
+      faqs: [{ question: "फिशर का सटीक सूत्र?", answer: "(1 + r) / (1 + i) − 1।" }],
+    },
+  },
+  "si-ci-rule72-calculator": {
+    en: {
+      title: "How to Compare SI, CI & Rule of 72",
+      steps: ["Enter Principal, Rate %, and Time (years).", "Compare CI vs SI interest and Rule of 72 doubling years."],
+      faqs: [{ question: "How accurate is Rule of 72?", answer: "Very close to exact doubling time for rates between 5% and 12%." }],
+    },
+    gu: {
+      title: "SI, CI અને રૂલ ઓફ 72 કેવી રીતે સરખાવવા",
+      steps: ["મુદ્દલ, વ્યાજ દર % અને વર્ષો દાખલ કરો."],
+      faqs: [{ question: "રૂલ ઓફ 72 કેટલો સચોટ છે?", answer: "5% થી 12% વ્યાજ દરે ખૂબ જ સચોટ અંદાજ આપે છે." }],
+    },
+    hi: {
+      title: "SI, CI व रूल ऑफ 72 की तुलना कैसे करें",
+      steps: ["मूलधन, दर % और समय (वर्ष) दर्ज करें।"],
+      faqs: [{ question: "रूल ऑफ 72 कितना सटीक है?", answer: "5% से 12% ब्याज दरों के लिए बहुत सटीक अनुमान देता है।" }],
+    },
+  },
+  "composite-breakeven-calculator": {
+    en: {
+      title: "How Composite Break-Even Works",
+      steps: ["Enter Fixed Cost, Selling Price, Variable Cost, and Sales Mix %.", "Inspect Weighted Contribution and Composite Break-Even Units."],
+      faqs: [{ question: "What is Weighted Contribution?", answer: "(Mix₁ × CM₁) + (Mix₂ × CM₂)." }],
+    },
+    gu: {
+      title: "કમ્પોઝિટ બ્રેક-ઇવન કેવી રીતે ગણવું",
+      steps: ["ફિક્સ્ડ કોસ્ટ, બંને પ્રોડક્ટના SP, VC અને મિક્સ % દાખલ કરો."],
+      faqs: [{ question: "વેઇટેડ કન્ટ્રિબ્યુશન એટલે શું?", answer: "(Mix₁ × CM₁) + (Mix₂ × CM₂)." }],
+    },
+    hi: {
+      title: "कम्पोजिट ब्रेक-ईवन कैसे निकालें",
+      steps: ["निश्चित लागत, दोनों उत्पादों के SP, VC और मिक्स % दर्ज करें।"],
+      faqs: [{ question: "भारित अंशदान क्या है?", answer: "(Mix₁ × CM₁) + (Mix₂ × CM₂)।" }],
+    },
+  },
+  "essay-word-budget-planner": {
+    en: {
+      title: "How to Budget Essay Word Counts",
+      steps: ["Enter target word count and number of body paragraphs.", "Follow the 12% Intro / 75% Body / 13% Conclusion split."],
+      faqs: [{ question: "Why budget per paragraph?", answer: "It prevents running out of space or time before the conclusion." }],
+    },
+    gu: {
+      title: "નિબંધ વર્ડ-બજેટ કેવી રીતે બનાવવું",
+      steps: ["કુલ શબ્દ મર્યાદા અને ફકરાની સંખ્યા દાખલ કરો."],
+      faqs: [{ question: "ફકરા મુજબ બજેટ કેમ જરૂરી?", answer: "જેથી સમય કે જગ્યા ખૂટે નહીં અને નિબંધ સંતુલિત રહે." }],
+    },
+    hi: {
+      title: "निबंध वर्ड-बजट कैसे बनाएं",
+      steps: ["लक्ष्य शब्द संख्या और मुख्य अनुच्छेदों की संख्या दर्ज करें।"],
+      faqs: [{ question: "अनुच्छेद बजट क्यों उपयोगी है?", answer: "इससे समय और शब्द सीमा का संतुलन बना रहता है।" }],
+    },
+  },
+  "presentation-time-splitter": {
+    en: {
+      title: "How to Split Group Seminar Time",
+      steps: ["Enter total presentation minutes, Q&A buffer, and team size.", "Read fair speaking time and word budget per member."],
+      faqs: [{ question: "What speaking pace is assumed?", answer: "~130 words per minute." }],
+    },
+    gu: {
+      title: "ગ્રુપ પ્રેઝન્ટેશન ટાઇમ કેવી રીતે વહેંચવો",
+      steps: ["કુલ મિનિટ, Q&A બફર અને સભ્યોની સંખ્યા દાખલ કરો."],
+      faqs: [{ question: "બોલવાની ઝડપ કેટલી ગણાય છે?", answer: "મિનિટ દીઠ આશરે 130 શબ્દો." }],
+    },
+    hi: {
+      title: "ग्रुप प्रेजेंटेशन समय कैसे बांटें",
+      steps: ["कुल मिनट, Q&A बफर और टीम के सदस्यों की संख्या दर्ज करें।"],
+      faqs: [{ question: "बोलने की गति कितनी मानी जाती है?", answer: "लगभग 130 शब्द प्रति मिनट।" }],
+    },
+  },
 };

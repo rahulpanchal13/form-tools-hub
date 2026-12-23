@@ -1534,6 +1534,96 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Offline assignment & lab submission countdown",
         desc: "Track college assignments and practical submissions offline with live countdown badges.",
       },
+      "sql-join-visualizer": {
+        title: "SQL Join Visualizer",
+        hint: "INNER, LEFT, RIGHT & FULL JOIN live table output",
+        desc: "Interactive SQL JOIN visualizer showing matching rows, NULL padding, and SQL queries.",
+      },
+      "jwt-decoder-checker": {
+        title: "Offline JWT Token Decoder",
+        hint: "Decode JWT Header, Payload & expiry locally",
+        desc: "Decode JWT Header and Payload locally in your browser and verify exp timestamps.",
+      },
+      "hamming-code-calculator": {
+        title: "Hamming (7,4) Error-Corrector",
+        hint: "7-bit Hamming codeword & single-bit error locator",
+        desc: "Encode 4 data bits into a 7-bit Hamming (7,4) codeword and locate single-bit errors.",
+      },
+      "uuid-dummy-json-generator": {
+        title: "UUID v4 & Dummy JSON Gen",
+        hint: "Bulk UUID v4 & placeholder JSON mock arrays",
+        desc: "Generate bulk RFC 4122 UUID v4 identifiers and clean placeholder JSON mock arrays.",
+      },
+      "decibel-cutoff-calculator": {
+        title: "Decibel (dB) & RC Cutoff Calc",
+        hint: "Voltage/Power dB gain & −3 dB cutoff frequency",
+        desc: "Convert Voltage/Power ratios to dB and compute RC filter −3 dB cutoff frequency.",
+      },
+      "gear-ratio-torque-calculator": {
+        title: "Gear Ratio, RPM & Torque",
+        hint: "Z₂/Z₁ gear ratio, output RPM & torque",
+        desc: "Calculate Gear Ratio, Output Speed (RPM), and Output Torque from gear teeth & efficiency.",
+      },
+      "surveying-rl-level-calculator": {
+        title: "Surveying HI & RL Level Calc",
+        hint: "Height of Instrument & Reduced Level check",
+        desc: "Compute Height of Instrument (HI = BM + BS) and Reduced Levels (RL) with arithmetic check.",
+      },
+      "compton-scattering-calculator": {
+        title: "Compton Scattering (Δλ) Calc",
+        hint: "Photon wavelength shift Δλ & recoil KE",
+        desc: "Calculate Compton Wavelength Shift Δλ, scattered wavelength λ', and recoil electron energy.",
+      },
+      "isoelectric-point-calculator": {
+        title: "Amino Acid Isoelectric Point (pI)",
+        hint: "Compute pI & net ionic charge at given pH",
+        desc: "Calculate Isoelectric Point pI and predict net ionic charge at any solution pH.",
+      },
+      "faraday-emf-calculator": {
+        title: "Faraday Induction (EMF) Calc",
+        hint: "Induced EMF (N·ΔΦ/Δt), current & charge",
+        desc: "Compute Induced EMF (N·ΔΦ/Δt), Induced Current, and Total Charge Flown (N·ΔΦ/R).",
+      },
+      "geometry-3d-direction-cosines": {
+        title: "3D Distance & Direction Cosines",
+        hint: "Distance, section point & (l, m, n) cosines",
+        desc: "Compute 3D Euclidean Distance, Midpoint, Section Point, and Direction Cosines (l, m, n).",
+      },
+      "word-anagram-circular-perm": {
+        title: "Word Anagram & Circular Perm",
+        hint: "Repeated-letter permutations & circular (n−1)!",
+        desc: "Count distinct permutations with repeated letters and circular table/necklace arrangements.",
+      },
+      "prime-totient-calculator": {
+        title: "Prime Factors & Totient φ(n)",
+        hint: "Prime powers, divisors τ(n) & Euler φ(n)",
+        desc: "Factorize integers into prime powers and compute Divisor Count τ(n) and Euler Totient φ(n).",
+      },
+      "inflation-real-return-calculator": {
+        title: "Real Return & Inflation Calc",
+        hint: "Fisher equation real return & purchasing power",
+        desc: "Calculate inflation-adjusted Real Return using Fisher's Equation and future purchasing power.",
+      },
+      "si-ci-rule72-calculator": {
+        title: "SI vs CI & Rule of 72 Calc",
+        hint: "Compare SI vs CI & doubling time (Rule 72)",
+        desc: "Compare Simple vs Compound Interest gains and compute exact vs Rule of 72 doubling years.",
+      },
+      "composite-breakeven-calculator": {
+        title: "Composite Multi-Product BEP",
+        hint: "Weighted contribution & 2-product break-even",
+        desc: "Compute Weighted Contribution Margin and Composite Break-Even Units for a 2-product mix.",
+      },
+      "essay-word-budget-planner": {
+        title: "Essay Word-Budget Planner",
+        hint: "Allocate Intro, Body & Conclusion word counts",
+        desc: "Split target essay word counts cleanly across Introduction, Body Paragraphs, and Conclusion.",
+      },
+      "presentation-time-splitter": {
+        title: "Group Presentation Time-Split",
+        hint: "Fair per-speaker minutes & Q&A buffer",
+        desc: "Divide presentation slot minutes fairly among team members with a built-in Q&A buffer.",
+      },
     },
   },
   gu: {
@@ -3017,6 +3107,96 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "ઓફલાઇન સબમિશન કાઉન્ટડાઉન ટ્રેકર",
         desc: "કોલેજ અસાઇનમેન્ટ અને લેબ ફાઇલની અંતિમ તારીખો બ્રાઉઝરમાં સાચવો.",
       },
+      "sql-join-visualizer": {
+        title: "SQL જોઇન વિઝ્યુલાઇઝર",
+        hint: "INNER, LEFT, RIGHT, FULL JOIN લાઇવ ટેબલ",
+        desc: "DBMS માટે અલગ-અલગ SQL JOIN પ્રકારો અને તેનું લાઇવ આઉટપુટ જુઓ.",
+      },
+      "jwt-decoder-checker": {
+        title: "ઓફલાઇન JWT ટોકન ડિકોડર",
+        hint: "બ્રાઉઝરમાં JWT Header, Payload અને એક્સપાયરી",
+        desc: "સર્વર વગર બ્રાઉઝરમાં JWT ટોકન ડિકોડ કરી exp ટાઇમ તપાસો.",
+      },
+      "hamming-code-calculator": {
+        title: "હેમિંગ (7,4) એરર-કરેક્ટર",
+        hint: "7-બિટ હેમિંગ કોડ અને સિંગલ-બિટ એરર લોકેટર",
+        desc: "4 ડેટા બિટ્સમાંથી 7-બિટ હેમિંગ કોડ બનાવો અને એરર પોઝિશન શોધો.",
+      },
+      "uuid-dummy-json-generator": {
+        title: "UUID v4 અને ડમી JSON જનરેટર",
+        hint: "પ્રોજેક્ટ માટે બલ્ક UUID અને ડમી JSON ડેટા",
+        desc: "વેબ/API ટેસ્ટિંગ માટે UUID v4 અને પ્લેસહોલ્ડર JSON એરે બનાવો.",
+      },
+      "decibel-cutoff-calculator": {
+        title: "ડેસિબલ (dB) અને RC કટઓફ કેલ્ક",
+        hint: "વોલ્ટેજ/પાવર dB ગેઇન અને −3 dB કટઓફ f_c",
+        desc: "વોલ્ટેજ/પાવર રેશિયોને dB માં ફેરવો અને RC ફિલ્ટર કટઓફ ફ્રિક્વન્સી ગણો.",
+      },
+      "gear-ratio-torque-calculator": {
+        title: "ગિયર રેશિયો, RPM અને ટોર્ક",
+        hint: "Z₂/Z₁ ગિયર રેશિયો, આઉટપુટ RPM અને ટોર્ક",
+        desc: "મિકેનિકલ અને રોબોટિક્સ માટે ગિયર રેશિયો, સ્પીડ અને ટોર્ક ગણો.",
+      },
+      "surveying-rl-level-calculator": {
+        title: "સર્વેઇંગ HI અને RL લેવલ કેલ્ક",
+        hint: "હાઇટ ઓફ ઇન્સ્ટ્રુમેન્ટ અને રિડ્યુસ્ડ લેવલ",
+        desc: "સિવિલ સર્વેઇંગ લેબ માટે HI, RL અને એરિથમેટિક ચેક ગણો.",
+      },
+      "compton-scattering-calculator": {
+        title: "કોમ્પ્ટન સ્કેટરિંગ (Δλ) કેલ્ક",
+        hint: "ફોટોન તરંગલંબાઈ ફેરફાર Δλ અને રિકોઇલ ઊર્જા",
+        desc: "મોડર્ન ફિઝિક્સ માટે કોમ્પ્ટન શિફ્ટ Δλ અને λ' ની ગણતરી કરો.",
+      },
+      "isoelectric-point-calculator": {
+        title: "એમિનો એસિડ આઇસોઇલેક્ટ્રિક પોઇન્ટ (pI)",
+        hint: "pKa1, pKa2 પરથી pI અને pH મુજબ ચાર્જ",
+        desc: "બાયોકેમિસ્ટ્રી માટે pI અને કોઈપણ pH પર એમિનો એસિડનો ચાર્જ જાણો.",
+      },
+      "faraday-emf-calculator": {
+        title: "ફેરાડે ઇન્ડક્શન (EMF) કેલ્ક",
+        hint: "ઇન્ડ્યુસ્ડ EMF, કરંટ અને વહેલો ચાર્જ ΔQ",
+        desc: "ફ્લક્સ ફેરફાર પરથી EMF, કરંટ અને કુલ વિદ્યુતભાર ΔQ ગણો.",
+      },
+      "geometry-3d-direction-cosines": {
+        title: "3D અંતર અને ડાયરેક્શન કોસાઇન",
+        hint: "3D ડિસ્ટન્સ, સેક્શન પોઇન્ટ અને (l, m, n)",
+        desc: "બે 3D બિંદુઓ વચ્ચેનું અંતર, મધ્યબિંદુ અને ડાયરેક્શન કોસાઇન ગણો.",
+      },
+      "word-anagram-circular-perm": {
+        title: "વર્ડ એનાગ્રામ અને સર્ક્યુલર ક્રમચય",
+        hint: "રિપીટ અક્ષરો (MISSISSIPPI) અને ગોળાકાર (n−1)!",
+        desc: "પુનરાવર્તિત અક્ષરોના ક્રમચયો અને ગોળાકાર બેઠક વ્યવસ્થા ગણો.",
+      },
+      "prime-totient-calculator": {
+        title: "પ્રાઇમ ફેક્ટર્સ અને ટોશન્ટ φ(n)",
+        hint: "અવિભાજ્ય અવયવો, ભાજક τ(n) અને યુલર φ(n)",
+        desc: "સંખ્યાના પ્રાઇમ પાવર અવયવો અને યુલર ટોશન્ટ φ(n) ગણો.",
+      },
+      "inflation-real-return-calculator": {
+        title: "રિયલ રિટર્ન અને મોંઘવારી કેલ્ક",
+        hint: "ફિશર સમીકરણથી રિયલ રિટર્ન % અને ખરીદશક્તિ",
+        desc: "મોંઘવારી બાદ વાસ્તવિક વળતર દર અને ભવિષ્યની ખરીદશક્તિ ગણો.",
+      },
+      "si-ci-rule72-calculator": {
+        title: "SI vs CI અને રૂલ ઓફ 72 કેલ્ક",
+        hint: "સાદું vs ચક્રવૃદ્ધિ વ્યાજ અને ડબલિંગ સમય",
+        desc: "સાદા અને ચક્રવૃદ્ધિ વ્યાજનો તફાવત તથા રૂલ ઓફ 72 મુજબ ડબલિંગ વર્ષો ગણો.",
+      },
+      "composite-breakeven-calculator": {
+        title: "કમ્પોઝિટ મલ્ટી-પ્રોડક્ટ BEP",
+        hint: "સેલ્સ મિક્સ પરથી વેઇટેડ કન્ટ્રિબ્યુશન અને BEP",
+        desc: "બે પ્રોડક્ટના સેલ્સ મિક્સ માટે વેઇટેડ કન્ટ્રિબ્યુશન અને બ્રેક-ઇવન યુનિટ્સ ગણો.",
+      },
+      "essay-word-budget-planner": {
+        title: "નિબંધ વર્ડ-બજેટ પ્લાનર",
+        hint: "પ્રસ્તાવના, મુખ્ય ફકરા અને ઉપસંહારમાં શબ્દો વહેંચો",
+        desc: "UPSC અને યુનિવર્સિટી નિબંધ માટે શબ્દ મર્યાદા મુજબ વિભાજન કરો.",
+      },
+      "presentation-time-splitter": {
+        title: "ગ્રુપ પ્રેઝન્ટેશન ટાઇમ-સ્પ્લિટ",
+        hint: "દરેક સભ્યનો બોલવાનો સમય અને Q&A બફર",
+        desc: "કોલેજ સેમિનાર અને વાઇવા માટે ટીમના દરેક સભ્યનો સમય વહેંચો.",
+      },
     },
   },
   hi: {
@@ -4499,6 +4679,96 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "असाइनमेंट डेडलाइन ट्रैकर",
         hint: "ऑफलाइन सबमिशन काउंटडाउन ट्रैकर",
         desc: "कॉलेज असाइनमेंट और लैब जमा करने की अंतिम तिथियां ब्राउज़र में सहेजें।",
+      },
+      "sql-join-visualizer": {
+        title: "SQL जॉइन विज़ुअलाइज़र",
+        hint: "INNER, LEFT, RIGHT, FULL JOIN लाइव टेबल",
+        desc: "DBMS के लिए विभिन्न SQL JOIN प्रकार और उनका लाइव आउटपुट देखें।",
+      },
+      "jwt-decoder-checker": {
+        title: "ऑफलाइन JWT टोकन डिकोडर",
+        hint: "ब्राउज़र में JWT Header, Payload व एक्सपायरी",
+        desc: "बिना सर्वर के ब्राउज़र में JWT डिकोड करें और exp समय जांचें।",
+      },
+      "hamming-code-calculator": {
+        title: "हैमिंग (7,4) एरर-करेक्टर",
+        hint: "7-बिट हैमिंग कोड व सिंगल-बिट एरर लोकेटर",
+        desc: "4 डेटा बिट्स से 7-बिट हैमिंग कोड बनाएं और त्रुटि स्थिति खोजें।",
+      },
+      "uuid-dummy-json-generator": {
+        title: "UUID v4 और डमी JSON जनरेटर",
+        hint: "प्रोजेक्ट के लिए बल्क UUID व डमी JSON डेटा",
+        desc: "वेब/API टेस्टिंग के लिए UUID v4 और प्लेसहोल्डर JSON ऐरे बनाएं।",
+      },
+      "decibel-cutoff-calculator": {
+        title: "डेसिबल (dB) व RC कटऑफ कैल्क",
+        hint: "वोल्टेज/पावर dB गेन और −3 dB कटऑफ f_c",
+        desc: "वोल्टेज/पावर अनुपात को dB में बदलें और RC कटऑफ आवृत्ति निकालें।",
+      },
+      "gear-ratio-torque-calculator": {
+        title: "गियर रेशियो, RPM व टॉर्क",
+        hint: "Z₂/Z₁ गियर अनुपात, आउटपुट RPM व टॉर्क",
+        desc: "मैकेनिकल व रोबोटिक्स के लिए गियर अनुपात, गति और टॉर्क निकालें।",
+      },
+      "surveying-rl-level-calculator": {
+        title: "सर्वेइंग HI और RL लेवल कैल्क",
+        hint: "हाइट ऑफ इंस्ट्रूमेंट व रिड्यूस्ड लेवल जांच",
+        desc: "सिविल सर्वेइंग लैब के लिए HI, RL और अंकगणितीय जांच निकालें।",
+      },
+      "compton-scattering-calculator": {
+        title: "कॉम्पटन प्रकीर्णन (Δλ) कैल्क",
+        hint: "फोटॉन तरंगदैर्ध्य विस्थापन Δλ व ऊर्जा",
+        desc: "आधुनिक भौतिकी के लिए कॉम्पटन शिफ्ट Δλ और प्रकीर्णित λ' निकालें।",
+      },
+      "isoelectric-point-calculator": {
+        title: "अमीनो अम्ल समविभव बिंदु (pI)",
+        hint: "pKa1, pKa2 से pI और pH पर नेट आवेश",
+        desc: "जैव रसायन के लिए pI और किसी भी pH पर अमीनो अम्ल का आवेश जानें।",
+      },
+      "faraday-emf-calculator": {
+        title: "फैराडे प्रेरण (EMF) कैल्क",
+        hint: "प्रेरित EMF, धारा और प्रवाहित आवेश ΔQ",
+        desc: "फ्लक्स परिवर्तन से प्रेरित EMF, धारा और कुल आवेश ΔQ की गणना करें।",
+      },
+      "geometry-3d-direction-cosines": {
+        title: "3D दूरी और दिक्-कोसाइन",
+        hint: "3D दूरी, विभाजन बिंदु और (l, m, n)",
+        desc: "दो 3D बिंदुओं के बीच दूरी, मध्यबिंदु और दिक्-कोसाइन (l, m, n) निकालें।",
+      },
+      "word-anagram-circular-perm": {
+        title: "शब्द एनाग्राम व वृत्तीय क्रमचय",
+        hint: "दोहराए गए अक्षर व वृत्तीय व्यवस्था (n−1)!",
+        desc: "दोहराए गए अक्षरों के क्रमचय और वृत्तीय मेज व्यवस्था की गणना करें।",
+      },
+      "prime-totient-calculator": {
+        title: "अभाज्य गुणनखंड व टोटिएंट φ(n)",
+        hint: "अभाज्य घात, भाजक τ(n) व यूलर φ(n)",
+        desc: "संख्या के अभाज्य गुणनखंड, भाजकों की संख्या और φ(n) निकालें।",
+      },
+      "inflation-real-return-calculator": {
+        title: "रियल रिटर्न व महंगाई कैल्क",
+        hint: "फिशर समीकरण से वास्तविक प्रतिफल व क्रय शक्ति",
+        desc: "मुद्रास्फीति के बाद वास्तविक प्रतिफल दर और भविष्य की क्रय शक्ति निकालें।",
+      },
+      "si-ci-rule72-calculator": {
+        title: "SI बनाम CI व रूल ऑफ 72 कैल्क",
+        hint: "साधारण बनाम चक्रवृद्धि ब्याज व डबलिंग समय",
+        desc: "साधारण व चक्रवृद्धि ब्याज की तुलना और रूल ऑफ 72 से दोगुना समय निकालें।",
+      },
+      "composite-breakeven-calculator": {
+        title: "कम्पोजिट मल्टी-प्रोडक्ट BEP",
+        hint: "सेल्स मिक्स से भारित अंशदान व समग्र BEP",
+        desc: "दो उत्पादों के सेल्स मिक्स के लिए भारित अंशदान और समग्र BEP निकालें।",
+      },
+      "essay-word-budget-planner": {
+        title: "निबंध वर्ड-बजट प्लानर",
+        hint: "भूमिका, मुख्य अनुच्छेद व निष्कर्ष में शब्द बांटें",
+        desc: "UPSC और विश्वविद्यालय निबंधों के लिए शब्द सीमा को अनुभागों में बांटें।",
+      },
+      "presentation-time-splitter": {
+        title: "ग्रुप प्रेजेंटेशन टाइम-स्प्लिट",
+        hint: "प्रति सदस्य बोलने का समय व Q&A बफर",
+        desc: "कॉलेज सेमिनार और वाइवा के लिए टीम के प्रत्येक सदस्य का समय तय करें।",
       },
     },
   },

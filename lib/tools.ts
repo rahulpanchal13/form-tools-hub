@@ -2857,4 +2857,184 @@ export const TOOLS: ToolMeta[] = [
     badge: "Study",
     category: "PDF & Docs",
   },
+  {
+    id: "sql-join-visualizer",
+    href: "/tools/sql-join-visualizer",
+    title: "SQL Join Visualizer",
+    gujaratiHint: "DBMS mate INNER, LEFT, RIGHT ane FULL OUTER Join nu live table output dekho",
+    description:
+      "Interactive SQL JOIN visualizer showing matching rows, NULL padding, and SQL queries.",
+    badge: "Coding",
+    category: "PDF & Docs",
+  },
+  {
+    id: "jwt-decoder-checker",
+    href: "/tools/jwt-decoder-checker",
+    title: "Offline JWT Token Decoder",
+    gujaratiHint: "Web Dev projects mate browser ma j JWT Header, Payload & expiry check karo",
+    description:
+      "Decode JWT Header and Payload locally in your browser and verify exp timestamps.",
+    badge: "Coding",
+    category: "PDF & Docs",
+  },
+  {
+    id: "hamming-code-calculator",
+    href: "/tools/hamming-code-calculator",
+    title: "Hamming (7,4) Error-Corrector",
+    gujaratiHint: "DLD & CN mate 4-bit data parthi 7-bit Hamming Code & single-bit error locator",
+    description:
+      "Encode 4 data bits into a 7-bit Hamming (7,4) codeword and locate single-bit errors.",
+    badge: "Coding",
+    category: "Calculators",
+  },
+  {
+    id: "uuid-dummy-json-generator",
+    href: "/tools/uuid-dummy-json-generator",
+    title: "UUID v4 & Dummy JSON Gen",
+    gujaratiHint: "Coding/API projects mate bulk UUID v4 ane placeholder JSON mock data banavo",
+    description:
+      "Generate bulk RFC 4122 UUID v4 identifiers and clean placeholder JSON mock arrays.",
+    badge: "Coding",
+    category: "PDF & Docs",
+  },
+  {
+    id: "decibel-cutoff-calculator",
+    href: "/tools/decibel-cutoff-calculator",
+    title: "Decibel (dB) & RC Cutoff Calc",
+    gujaratiHint: "ECE/Bode Plot mate Voltage/Power dB Gain ane RC Cutoff Frequency fc gano",
+    description:
+      "Convert Voltage/Power ratios to dB and compute RC filter −3 dB cutoff frequency.",
+    badge: "Engineering",
+    category: "Calculators",
+  },
+  {
+    id: "gear-ratio-torque-calculator",
+    href: "/tools/gear-ratio-torque-calculator",
+    title: "Gear Ratio, RPM & Torque",
+    gujaratiHint: "Mechanical/Robotics mate Z2/Z1 Gear Ratio, Output RPM & Torque gano",
+    description:
+      "Calculate Gear Ratio, Output Speed (RPM), and Output Torque from gear teeth & efficiency.",
+    badge: "Engineering",
+    category: "Calculators",
+  },
+  {
+    id: "surveying-rl-level-calculator",
+    href: "/tools/surveying-rl-level-calculator",
+    title: "Surveying HI & RL Level Calc",
+    gujaratiHint: "Civil Surveying lab mate Height of Instrument (HI) & Reduced Levels (RL) gano",
+    description:
+      "Compute Height of Instrument (HI = BM + BS) and Reduced Levels (RL) with arithmetic check.",
+    badge: "Engineering",
+    category: "Calculators",
+  },
+  {
+    id: "compton-scattering-calculator",
+    href: "/tools/compton-scattering-calculator",
+    title: "Compton Scattering (Δλ) Calc",
+    gujaratiHint: "Modern Physics mate Photon Scattering Wavelength Shift Δλ & Recoil KE gano",
+    description:
+      "Calculate Compton Wavelength Shift Δλ, scattered wavelength λ', and recoil electron energy.",
+    badge: "Science",
+    category: "Calculators",
+  },
+  {
+    id: "isoelectric-point-calculator",
+    href: "/tools/isoelectric-point-calculator",
+    title: "Amino Acid Isoelectric Point (pI)",
+    gujaratiHint: "Biochemistry/NEET mate pKa1 & pKa2 parthi pI ane solution pH par charge jano",
+    description:
+      "Calculate Isoelectric Point pI and predict net ionic charge at any solution pH.",
+    badge: "Chemistry",
+    category: "Calculators",
+  },
+  {
+    id: "faraday-emf-calculator",
+    href: "/tools/faraday-emf-calculator",
+    title: "Faraday Induction (EMF) Calc",
+    gujaratiHint: "EMI Physics mate Turns N, Flux ΔΦ parthi Induced EMF, Current & Charge Flown",
+    description:
+      "Compute Induced EMF (N·ΔΦ/Δt), Induced Current, and Total Charge Flown (N·ΔΦ/R).",
+    badge: "Science",
+    category: "Calculators",
+  },
+  {
+    id: "geometry-3d-direction-cosines",
+    href: "/tools/geometry-3d-direction-cosines",
+    title: "3D Distance & Direction Cosines",
+    gujaratiHint: "Class 12/JEE 3D Geometry mate Distance, Section Formula & Direction Cosines (l,m,n)",
+    description:
+      "Compute 3D Euclidean Distance, Midpoint, Section Point, and Direction Cosines (l, m, n).",
+    badge: "Science",
+    category: "Calculators",
+  },
+  {
+    id: "word-anagram-circular-perm",
+    href: "/tools/word-anagram-circular-perm",
+    title: "Word Anagram & Circular Perm",
+    gujaratiHint: "Combinatorics mate repeat letters (MISSISSIPPI) & circular (n-1)! arrangements",
+    description:
+      "Count distinct permutations with repeated letters and circular table/necklace arrangements.",
+    badge: "Science",
+    category: "Calculators",
+  },
+  {
+    id: "prime-totient-calculator",
+    href: "/tools/prime-totient-calculator",
+    title: "Prime Factors & Totient φ(n)",
+    gujaratiHint: "Discrete Maths mate Prime Factorization, Divisors τ(n) & Euler Totient φ(n) gano",
+    description:
+      "Factorize integers into prime powers and compute Divisor Count τ(n) and Euler Totient φ(n).",
+    badge: "Science",
+    category: "Calculators",
+  },
+  {
+    id: "inflation-real-return-calculator",
+    href: "/tools/inflation-real-return-calculator",
+    title: "Real Return & Inflation Calc",
+    gujaratiHint: "Economics/Finance mate Fisher Equation Real Return % & Purchasing Power gano",
+    description:
+      "Calculate inflation-adjusted Real Return using Fisher's Equation and future purchasing power.",
+    badge: "Finance",
+    category: "Calculators",
+  },
+  {
+    id: "si-ci-rule72-calculator",
+    href: "/tools/si-ci-rule72-calculator",
+    title: "SI vs CI & Rule of 72 Calc",
+    gujaratiHint: "Aptitude/Commerce mate Simple vs Compound Interest & Doubling Time (Rule of 72)",
+    description:
+      "Compare Simple vs Compound Interest gains and compute exact vs Rule of 72 doubling years.",
+    badge: "Finance",
+    category: "Calculators",
+  },
+  {
+    id: "composite-breakeven-calculator",
+    href: "/tools/composite-breakeven-calculator",
+    title: "Composite Multi-Product BEP",
+    gujaratiHint: "Costing/MBA mate 2-product Sales Mix parthi Weighted Contribution & Composite BEP",
+    description:
+      "Compute Weighted Contribution Margin and Composite Break-Even Units for a 2-product mix.",
+    badge: "Finance",
+    category: "Calculators",
+  },
+  {
+    id: "essay-word-budget-planner",
+    href: "/tools/essay-word-budget-planner",
+    title: "Essay Word-Budget Planner",
+    gujaratiHint: "UPSC/University essays mate Intro, Body Paragraphs & Conclusion word split",
+    description:
+      "Split target essay word counts cleanly across Introduction, Body Paragraphs, and Conclusion.",
+    badge: "Study",
+    category: "PDF & Docs",
+  },
+  {
+    id: "presentation-time-splitter",
+    href: "/tools/presentation-time-splitter",
+    title: "Group Presentation Time-Split",
+    gujaratiHint: "College seminar/viva mate per-member speaking time ane Q&A buffer set karo",
+    description:
+      "Divide presentation slot minutes fairly among team members with a built-in Q&A buffer.",
+    badge: "Study",
+    category: "Calculators",
+  },
 ];
