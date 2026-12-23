@@ -1189,4 +1189,44 @@ export const TOOLS: ToolMeta[] = [
     badge: "Notes",
     category: "PDF & Docs",
   },
+  {
+    id: "reading-time-calculator",
+    href: "/tools/reading-time-calculator",
+    title: "Reading Time Estimator",
+    gujaratiHint: "Textbook pages ke words parthi syllabus vanchvano exact time & days gano",
+    description:
+      "Estimate study hours and days needed to finish books or PDFs from your speed.",
+    badge: "Study",
+    category: "Calculators",
+  },
+  {
+    id: "cover-letter-maker",
+    href: "/tools/cover-letter-maker",
+    title: "Internship Cover Letter",
+    gujaratiHint: "Internship, fresher job ke scholarship mate 1-page Cover Letter PDF banavo",
+    description:
+      "Generate a clean 1-page Internship or Scholarship Cover Letter as PDF or text.",
+    badge: "Career",
+    category: "PDF & Docs",
+  },
+  {
+    id: "organic-reactions-guide",
+    href: "/tools/organic-reactions-guide",
+    title: "Organic Reactions & IUPAC",
+    gujaratiHint: "JEE/NEET Organic Name Reactions (Aldol, Wurtz) & IUPAC Priority search",
+    description:
+      "Search JEE/NEET Organic Name Reactions, reagents, products & IUPAC priority.",
+    badge: "Chemistry",
+    category: "Calculators",
+  },
+  {
+    id: "dsa-complexity-guide",
+    href: "/tools/dsa-complexity-guide",
+    title: "DSA Big-O Complexity",
+    gujaratiHint: "Sorting, Searching, Trees & Graphs ni Time/Space Big-O Complexity table",
+    description:
+      "Quick Big-O Time & Space Complexity cheatsheet for CS/IT exams & interviews.",
+    badge: "Coding",
+    category: "Calculators",
+  },
 ];

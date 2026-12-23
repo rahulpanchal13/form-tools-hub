@@ -719,6 +719,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Print A4 Cornell Notes or 2-Column Formula Cheat-Sheets",
         desc: "Create printable A4 Cornell Notes or 2-column formula cheat-sheets as PDF.",
       },
+      "reading-time-calculator": {
+        title: "Reading Time Estimator",
+        hint: "Estimate hours & days to finish textbooks or PDFs",
+        desc: "Estimate study hours and days needed to finish books or PDFs from your speed.",
+      },
+      "cover-letter-maker": {
+        title: "Internship Cover Letter",
+        hint: "Create a 1-page Internship or Scholarship Cover Letter PDF",
+        desc: "Generate a clean 1-page Internship or Scholarship Cover Letter as PDF or text.",
+      },
+      "organic-reactions-guide": {
+        title: "Organic Reactions & IUPAC",
+        hint: "Search JEE/NEET Name Reactions & IUPAC Functional Priority",
+        desc: "Search JEE/NEET Organic Name Reactions, reagents, products & IUPAC priority.",
+      },
+      "dsa-complexity-guide": {
+        title: "DSA Big-O Complexity",
+        hint: "Time & Space Big-O Complexity for Sorting, Trees & Graphs",
+        desc: "Quick Big-O Time & Space Complexity cheatsheet for CS/IT exams & interviews.",
+      },
     },
   },
   gu: {
@@ -1387,6 +1407,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "પરીક્ષા માટે A4 કોર્નેલ નોટ્સ કે ફોર્મ્યુલા શીટ PDF પ્રિન્ટ કરો",
         desc: "પરીક્ષા પહેલાં રિવિઝન માટે સ્વચ્છ A4 કોર્નેલ નોટ્સ અને ફોર્મ્યુલા શીટ બનાવો.",
       },
+      "reading-time-calculator": {
+        title: "બુક રીડિંગ ટાઇમ એસ્ટિમેટર",
+        hint: "પેજ કે શબ્દો પરથી સિલેબસ વાંચવાનો કુલ સમય અને દિવસો ગણો",
+        desc: "તમારી વાંચન ઝડપ મુજબ ચોપડી કે PDF પૂરી કરવાનો અંદાજિત સમય ગણો.",
+      },
+      "cover-letter-maker": {
+        title: "ઇન્ટર્નશિપ કવર લેટર મેકર",
+        hint: "ઇન્ટર્નશિપ કે સ્કોલરશિપ માટે 1-પેજ કવર લેટર PDF બનાવો",
+        desc: "કોલેજ ઇન્ટર્નશિપ, ફ્રેશર જોબ કે સ્કોલરશિપ માટે પ્રોફેશનલ કવર લેટર બનાવો.",
+      },
+      "organic-reactions-guide": {
+        title: "ઓર્ગેનિક નેમ રિએક્શન્સ અને IUPAC",
+        hint: "JEE/NEET માટે Name Reactions અને IUPAC પ્રાયોરિટી ટેબલ",
+        desc: "Aldol, Cannizzaro, Wurtz જેવી ઓર્ગેનિક પ્રક્રિયાઓ અને IUPAC ક્રમ શોધો.",
+      },
+      "dsa-complexity-guide": {
+        title: "DSA Big-O કોમ્પ્લેક્સિટી ગાઇડ",
+        hint: "Sorting, Trees અને Graphs ની Time/Space Complexity ટેબલ",
+        desc: "CS/IT વિદ્યાર્થીઓ અને કોડિંગ ઇન્ટરવ્યુ માટે Big-O કોમ્પ્લેક્સિટી ચીટશીટ.",
+      },
     },
   },
   hi: {
@@ -2054,6 +2094,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "कॉर्नेल नोट्स और रिवीजन शीट",
         hint: "परीक्षा के लिए A4 कॉर्नेल नोट्स या फॉर्मूला शीट PDF प्रिंट करें",
         desc: "परीक्षा रिवीजन के लिए साफ A4 कॉर्नेल नोट्स और 2-कॉलम फॉर्मूला शीट बनाएं।",
+      },
+      "reading-time-calculator": {
+        title: "बुक रीडिंग टाइम एस्टिमेटर",
+        hint: "पेज या शब्दों से सिलेबस पढ़ने का कुल समय और दिन गिनें",
+        desc: "अपनी पढ़ने की गति के अनुसार किताब या PDF पूरा करने का समय जानें।",
+      },
+      "cover-letter-maker": {
+        title: "इंटर्नशिप कवर लेटर मेकर",
+        hint: "इंटर्नशिप या स्कॉलरशिप के लिए 1-पेज कवर लेटर PDF बनाएं",
+        desc: "कॉलेज इंटर्नशिप, फ्रेशर जॉब या स्कॉलरशिप के लिए कवर लेटर तैयार करें।",
+      },
+      "organic-reactions-guide": {
+        title: "ऑर्गेनिक नेम रिएक्शंस और IUPAC",
+        hint: "JEE/NEET के लिए Name Reactions और IUPAC प्राथमिकता तालिका",
+        desc: "Aldol, Cannizzaro, Wurtz जैसी मुख्य अभिक्रियाएं और IUPAC क्रम खोजें।",
+      },
+      "dsa-complexity-guide": {
+        title: "DSA Big-O कॉम्प्लेक्सिटी गाइड",
+        hint: "Sorting, Trees और Graphs की Time/Space Complexity तालिका",
+        desc: "CS/IT परीक्षा और कोडिंग इंटरव्यू के लिए त्वरित Big-O चीटशीट।",
       },
     },
   },

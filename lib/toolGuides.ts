@@ -7154,4 +7154,236 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "reading-time-calculator": {
+    en: {
+      title: "How to Estimate Book & Syllabus Reading Time",
+      steps: [
+        "Select By Pages (for textbooks/PDFs) or By Word Count (for notes/articles).",
+        "Enter your total pages or words and your realistic study pace (e.g. 12–18 pages/hour for technical subjects).",
+        "Set your daily reading hours to see exact total hours and days needed.",
+      ],
+      faqs: [
+        {
+          question: "What is an average textbook reading speed for students?",
+          answer:
+            "For dense Science, Engineering, or Law textbooks with note-taking, 10 to 18 pages per hour is realistic. For general reading, 25 to 35 pages per hour is common.",
+        },
+        {
+          question: "What is a typical study reading speed in WPM?",
+          answer:
+            "Normal comprehension reading is 150 to 220 words per minute (WPM).",
+        },
+      ],
+    },
+    gu: {
+      title: "બુક અને સિલેબસ વાંચવાનો સમય કેવી રીતે ગણવો",
+      steps: [
+        "ચોપડી/PDF માટે By Pages અથવા નોટ્સ માટે By Word Count પસંદ કરો.",
+        "કુલ પેજ કે શબ્દો અને તમારી વાંચવાની ઝડપ (દા.ત. 15 pages/hour) નાખો.",
+        "રોજના વાંચનના કલાકો નાખતા જ કુલ કલાકો અને દિવસો મળી જશે.",
+      ],
+      faqs: [
+        {
+          question: "ટેકનિકલ બુક વાંચવાની સરેરાશ ઝડપ કેટલી હોય છે?",
+          answer: "નોટ્સ સાથે વિજ્ઞાન કે એન્જિનિયરિંગ બુક માટે કલાકના 10 થી 18 પેજ સામાન્ય ગણાય છે.",
+        },
+        {
+          question: "સામાન્ય WPM સ્પીડ કેટલી હોય?",
+          answer: "સમજણ સાથે વાંચવાની સરેરાશ ઝડપ 150 થી 220 WPM હોય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "किताब और सिलेबस पढ़ने का समय कैसे निकालें",
+      steps: [
+        "किताब/PDF के लिए By Pages या नोट्स के लिए By Word Count चुनें।",
+        "कुल पेज या शब्द और अपनी पढ़ने की गति दर्ज करें।",
+        "रोज़ के पढ़ाई के घंटे डालकर कुल घंटे और दिन जानें।",
+      ],
+      faqs: [
+        {
+          question: "छात्रों की औसत टेक्स्टबुक पढ़ने की गति क्या होती है?",
+          answer: "नोट्स बनाने के साथ 10 से 18 पेज प्रति घंटा एक व्यावहारिक गति है।",
+        },
+        {
+          question: "सामान्य अध्ययन की WPM गति कितनी होती है?",
+          answer: "समझकर पढ़ने की सामान्य गति 150 से 220 शब्द प्रति मिनट होती है।",
+        },
+      ],
+    },
+  },
+  "cover-letter-maker": {
+    en: {
+      title: "How to Create an Internship or Scholarship Cover Letter",
+      steps: [
+        "Replace the dummy sample details with your Name, Course/Semester, and Contact Info.",
+        "Enter the Company or Scholarship Committee name, Role, and your top skills.",
+        "Click Copy Text for email applications or Print / Save PDF for formal uploads.",
+      ],
+      faqs: [
+        {
+          question: "How long should a student cover letter be?",
+          answer:
+            "Keep it concise—around 150 to 250 words on a single A4 page, highlighting your degree, key skills, and interest in the role.",
+        },
+        {
+          question: "Is my personal data uploaded anywhere?",
+          answer:
+            "No, the cover letter is generated 100% locally in your browser.",
+        },
+      ],
+    },
+    gu: {
+      title: "ઇન્ટર્નશિપ કે સ્કોલરશિપ કવર લેટર કેવી રીતે બનાવવો",
+      steps: [
+        "ડમી સેમ્પલની જગ્યાએ તમારું નામ, કોર્સ, સેમેસ્ટર અને સંપર્ક વિગતો લખો.",
+        "કંપની કે સ્કોલરશિપ સંસ્થાનું નામ, રોલ અને તમારી સ્કિલ્સ નાખો.",
+        "Copy Text અથવા Print / Save PDF વડે તરત જ ઉપયોગ કરો.",
+      ],
+      faqs: [
+        {
+          question: "સ્ટુડન્ટ કવર લેટર કેટલો લાંબો હોવો જોઈએ?",
+          answer: "150 થી 250 શબ્દોમાં એક A4 પેજ પર પૂરો થાય તેવો ટૂંકો અને સ્પષ્ટ હોવો જોઈએ.",
+        },
+        {
+          question: "શું મારો ડેટા સર્વર પર જાય છે?",
+          answer: "ના, બધું 100% તમારા બ્રાઉઝરમાં ઓફલાઇન બને છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "इंटर्नशिप या स्कॉलरशिप कवर लेटर कैसे बनाएं",
+      steps: [
+        "डमी सैंपल की जगह अपना नाम, कोर्स, सेमेस्टर और संपर्क विवरण भरें।",
+        "कंपनी या संस्था का नाम, पद और अपने मुख्य कौशल लिखें।",
+        "Copy Text से कॉपी करें या Print / Save PDF से PDF डाउनलोड करें।",
+      ],
+      faqs: [
+        {
+          question: "स्टूडेंट कवर लेटर कितना लंबा होना चाहिए?",
+          answer: "लगभग 150 से 250 शब्दों में एक A4 पेज का संक्षिप्त लेटर सबसे बेहतर होता है।",
+        },
+        {
+          question: "क्या मेरा डेटा कहीं अपलोड होता है?",
+          answer: "नहीं, यह 100% आपके ब्राउज़र में लोकली तैयार होता है।",
+        },
+      ],
+    },
+  },
+  "organic-reactions-guide": {
+    en: {
+      title: "How to Revise Organic Name Reactions Quickly",
+      steps: [
+        "Search any reaction by its name (e.g. Cannizzaro), reagent (e.g. AlCl3, Zn-Hg), or product.",
+        "Switch to the IUPAC Priority Order tab to check Prefix and Suffix names for polyfunctional compounds.",
+        "Works 100% offline once loaded for last-minute exam revision.",
+      ],
+      faqs: [
+        {
+          question: "What is the key difference between Aldol and Cannizzaro reactions?",
+          answer:
+            "Aldol condensation occurs in aldehydes/ketones WITH α-hydrogen in dilute base, while Cannizzaro occurs in aldehydes WITHOUT α-hydrogen in concentrated base.",
+        },
+        {
+          question: "Which functional group has highest IUPAC priority?",
+          answer:
+            "Carboxylic Acid (-COOH) holds the highest priority among common organic functional groups.",
+        },
+      ],
+    },
+    gu: {
+      title: "ઓર્ગેનિક નેમ રિએક્શન્સ ઝડપથી કેવી રીતે રિવાઇઝ કરવા",
+      steps: [
+        "પ્રક્રિયાનું નામ (જેમ કે Aldol), રિએજન્ટ (AlCl3) કે પ્રોડક્ટ લખીને સર્ચ કરો.",
+        "IUPAC Priority Order ટેબમાં જઈને Prefix અને Suffix ના નિયમો જુઓ.",
+        "એકવાર લોડ થયા પછી ઓફલાઇન રિવિઝન માટે વાપરો.",
+      ],
+      faqs: [
+        {
+          question: "Aldol અને Cannizzaro વચ્ચે મુખ્ય તફાવત શું છે?",
+          answer: "Aldol માં α-હાઇડ્રોજન જરૂરી છે, જ્યારે Cannizzaro માં α-હાઇડ્રોજન ન હોય તેવા એલ્ડિહાઇડ ભાગ લે છે.",
+        },
+        {
+          question: "IUPAC માં સૌથી વધુ પ્રાયોરિટી કયા ગ્રુપની છે?",
+          answer: "Carboxylic Acid (-COOH) ની પ્રાયોરિટી સૌથી વધુ હોય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "ऑर्गेनिक नेम रिएक्शंस का त्वरित रिवीजन कैसे करें",
+      steps: [
+        "अभिक्रिया का नाम (जैसे Cannizzaro), अभिकर्मक (AlCl3) या उत्पाद लिखकर खोजें।",
+        "IUPAC Priority Order टैब में Prefix और Suffix की प्राथमिकता देखें।",
+        "परीक्षा से पहले ऑफलाइन रिवीजन के लिए उपयोग करें।",
+      ],
+      faqs: [
+        {
+          question: "Aldol और Cannizzaro अभिक्रिया में क्या अंतर है?",
+          answer: "Aldol में α-हाइड्रोजन होना जरूरी है, जबकि Cannizzaro बिना α-हाइड्रोजन वाले एल्डिहाइड में होती है।",
+        },
+        {
+          question: "IUPAC में सबसे अधिक प्राथमिकता किस समूह की होती है?",
+          answer: "Carboxylic Acid (-COOH) की प्राथमिकता सबसे ऊपर होती है।",
+        },
+      ],
+    },
+  },
+  "dsa-complexity-guide": {
+    en: {
+      title: "How to Use the DSA Big-O Complexity Cheatsheet",
+      steps: [
+        "Type an algorithm name (Quick Sort, Dijkstra), category (Graph, Sorting), or Big-O bound.",
+        "Compare Best, Average, Worst time complexity and Auxiliary Space complexity side-by-side.",
+        "Bookmark for semester DSA viva prep and technical interview revision.",
+      ],
+      faqs: [
+        {
+          question: "Why does Merge Sort have O(n) space while Quick Sort has O(log n)?",
+          answer:
+            "Merge Sort allocates temporary arrays during merging, whereas in-place Quick Sort only uses O(log n) recursion stack space on average.",
+        },
+        {
+          question: "When is Hash Table lookup O(n)?",
+          answer:
+            "In the worst case when all keys collide into the same bucket, lookup degrades to O(n), though average-case with good hashing is O(1).",
+        },
+      ],
+    },
+    gu: {
+      title: "DSA Big-O કોમ્પ્લેક્સિટી ચીટશીટ કેવી રીતે વાપરવી",
+      steps: [
+        "અલ્ગોરિધમનું નામ (Quick Sort, Dijkstra) કે કેટેગરી (Graph, Sorting) લખીને સર્ચ કરો.",
+        "Best, Average, Worst ટાઇમ અને Space Complexity સરખાવો.",
+        "સેમેસ્ટર વાઇવા અને કોડિંગ ઇન્ટરવ્યુ રિવિઝન માટે વાપરો.",
+      ],
+      faqs: [
+        {
+          question: "Merge Sort માં O(n) સ્પેસ કેમ લાગે છે?",
+          answer: "મર્જ કરતી વખતે Merge Sort ને ટેમ્પરરી એરેની જરૂર પડે છે.",
+        },
+        {
+          question: "Hash Table માં O(n) ક્યારે થાય?",
+          answer: "જ્યારે બધી કી એક જ બકેટમાં કોલાઇડ થાય ત્યારે Worst case O(n) થાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "DSA Big-O कॉम्प्लेक्सिटी चीटशीट कैसे उपयोग करें",
+      steps: [
+        "एल्गोरिदम का नाम (Quick Sort, Dijkstra) या श्रेणी (Graph, Sorting) लिखकर खोजें।",
+        "Best, Average, Worst समय और Space Complexity की तुलना करें।",
+        "सेमेस्टर वाइवा और कोडिंग इंटरव्यू के रिवीजन के लिए उपयोग करें।",
+      ],
+      faqs: [
+        {
+          question: "Merge Sort को O(n) स्पेस क्यों लगता है?",
+          answer: "मर्ज करने के लिए इसे अस्थायी एरे (temporary array) बनाना पड़ता है।",
+        },
+        {
+          question: "Hash Table में O(n) कब होता है?",
+          answer: "जब सभी कीज़ एक ही बकेट में टकरा जाएं (worst-case collision), तब O(n) लगता है।",
+        },
+      ],
+    },
+  },
 };
