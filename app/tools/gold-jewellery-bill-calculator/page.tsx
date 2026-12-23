@@ -41,25 +41,60 @@ export default function GoldJewelleryBillCalculatorPage() {
   const fetchLiveGoldRate = async () => {
     setLoadingRate(true);
     try {
-      const res = await fetch(
-        "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/xau.json",
-        { cache: "no-store" }
-      );
-      if (!res.ok) throw new Error("Rate fetch failed");
-      const data = await res.json();
-      const inrPerOz = Number(data?.xau?.inr);
-      if (Number.isFinite(inrPerOz) && inrPerOz > 0) {
+      let inrPerOz = 0;
+      let updatedLabel = "";
+
+      try {
+        const [xauRes, fxRes] = await Promise.all([
+          fetch("https://api.gold-api.com/price/XAU", { cache: "no-store" }),
+          fetch("https://open.er-api.com/v6/latest/USD", { cache: "no-store" }),
+        ]);
+        if (xauRes.ok && fxRes.ok) {
+          const xauData = await xauRes.json();
+          const fxData = await fxRes.json();
+          const usdPerOz = Number(xauData?.price);
+          const inrPerUsd = Number(fxData?.rates?.INR);
+          if (usdPerOz > 0 && inrPerUsd > 0) {
+            inrPerOz = usdPerOz * inrPerUsd;
+            const dt = xauData?.updatedAt ? new Date(xauData.updatedAt) : new Date();
+            updatedLabel = `${dt.toLocaleDateString("en-IN")} • ${dt.toLocaleTimeString("en-IN", {
+              hour: "2-digit",
+              minute: "2-digit",
+            })} IST (Live Spot + ~6% est. duty)`;
+          }
+        }
+      } catch {
+        // Fallback to secondary CDN feed below
+      }
+
+      if (inrPerOz <= 0) {
+        const res = await fetch(
+          "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/xau.json",
+          { cache: "no-store" }
+        );
+        if (!res.ok) throw new Error("Rate fetch failed");
+        const data = await res.json();
+        const fallbackOz = Number(data?.xau?.inr);
+        if (Number.isFinite(fallbackOz) && fallbackOz > 0) {
+          inrPerOz = fallbackOz;
+          const apiDate = typeof data?.date === "string" ? data.date : new Date().toISOString().slice(0, 10);
+          const timeStr = new Date().toLocaleTimeString("en-IN", {
+            hour: "2-digit",
+            minute: "2-digit",
+          });
+          updatedLabel = `${apiDate} • ${timeStr} IST (Spot + ~6% est. duty)`;
+        }
+      }
+
+      if (inrPerOz > 0) {
         // 1 troy oz = 31.1034768 g; Indian retail includes customs/import premium (~6%)
         const spotPer10g = (inrPerOz / 31.1034768) * 10;
         const estRetail24kPer10g = Math.round(spotPer10g * 1.06);
         setRate24kPer10g(String(estRetail24kPer10g));
         setRateSource("live");
-        const apiDate = typeof data?.date === "string" ? data.date : new Date().toISOString().slice(0, 10);
-        const timeStr = new Date().toLocaleTimeString("en-IN", {
-          hour: "2-digit",
-          minute: "2-digit",
-        });
-        setLastUpdated(`${apiDate} • ${timeStr} IST (Spot + ~6% est. duty)`);
+        setLastUpdated(updatedLabel);
+      } else {
+        throw new Error("Invalid rate response");
       }
     } catch {
       setRateSource("reference");
