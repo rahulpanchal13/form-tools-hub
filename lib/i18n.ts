@@ -939,6 +939,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Generate OD attendance letter for Hackathons & Sports",
         desc: "Generate a formal On-Duty (OD) attendance exemption letter for college events.",
       },
+      "voltage-divider-calculator": {
+        title: "Voltage & Current Divider",
+        hint: "Solve V_out = V_in·R2/(R1+R2) & Parallel Currents",
+        desc: "Solve Series Voltage Divider & Parallel Current Divider circuits offline.",
+      },
+      "binding-energy-calculator": {
+        title: "Nuclear Binding Energy",
+        hint: "Compute Mass Defect Δm, Total BE (MeV) & BE/A",
+        desc: "Calculate Mass Defect (Δm), Total Binding Energy (MeV) & BE per Nucleon.",
+      },
+      "lab-equipment-log": {
+        title: "Lab Equipment Tracker",
+        hint: "Track issued Arduino, Multimeter & Glassware returns",
+        desc: "Track issued college lab components, kits & glassware return status offline.",
+      },
+      "paper-pattern-planner": {
+        title: "Paper Pattern & Target",
+        hint: "Plan Q1–Q5 section-wise target marks for exams",
+        desc: "Plan section-wise target marks (Q1–Q5) for GTU, Board & University exams.",
+      },
     },
   },
   gu: {
@@ -1827,6 +1847,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "હેકાથોન, NCC, NSS કે સ્પોર્ટ્સ માટે OD હાજરી અરજી PDF",
         desc: "કોલેજ ઇવેન્ટ્સ માટે HOD ને આપવા માટે તૈયાર OD લેટર બનાવો.",
       },
+      "voltage-divider-calculator": {
+        title: "વોલ્ટેજ અને કરંટ ડિવાઇડર",
+        hint: "V_out = V_in·R₂/(R₁+R₂) અને બ્રાન્ચ કરંટ ગણો",
+        desc: "ઇલેક્ટ્રોનિક્સ અને ફિઝિક્સ સર્કિટ માટે વોલ્ટેજ અને કરંટ ડિવાઇડર ગણો.",
+      },
+      "binding-energy-calculator": {
+        title: "ન્યુક્લિયર બાઇન્ડિંગ એનર્જી",
+        hint: "દળ ક્ષતિ Δm, કુલ બંધન ઊર્જા (MeV) અને BE/A ગણો",
+        desc: "JEE/NEET ન્યુક્લિયસ ચેપ્ટર માટે Mass Defect અને Binding Energy ગણો.",
+      },
+      "lab-equipment-log": {
+        title: "લેબ ઇક્વિપમેન્ટ ટ્રેકર",
+        hint: "કોલેજ લેબના Arduino, મલ્ટીમીટર અને કિટ્સ રિટર્ન ટ્રેક કરો",
+        desc: "લેબમાંથી ઇશ્યૂ કરેલા સાધનોનું રિટર્ન સ્ટેટસ ઓફલાઇન સેવ રાખો.",
+      },
+      "paper-pattern-planner": {
+        title: "પેપર પેટર્ન અને ટાર્ગેટ માર્ક્સ",
+        hint: "GTU 70-માર્ક કે બોર્ડ પેપરના Q1–Q5 ટાર્ગેટ માર્ક્સ પ્લાન કરો",
+        desc: "પરીક્ષાના દરેક વિભાગ માટે અંદાજિત ટાર્ગેટ ગુણ અને % પ્લાન કરો.",
+      },
     },
   },
   hi: {
@@ -2714,6 +2754,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "ऑन-ड्यूटी (OD) अवकाश पत्र",
         hint: "हैकथॉन, NCC, NSS या खेलों के लिए OD उपस्थिति पत्र PDF",
         desc: "कॉलेज इवेंट्स के लिए HOD को देने हेतु औपचारिक OD पत्र बनाएं।",
+      },
+      "voltage-divider-calculator": {
+        title: "वोल्टेज और करंट डिवाइडर",
+        hint: "V_out = V_in·R₂/(R₁+R₂) और शाखा धारा गिनें",
+        desc: "इलेक्ट्रॉनिक्स और भौतिकी सर्किट के लिए वोल्टेज व करंट डिवाइडर हल करें।",
+      },
+      "binding-energy-calculator": {
+        title: "नाभिकीय बंधन ऊर्जा (Δmc²)",
+        hint: "द्रव्यमान क्षति Δm, कुल बंधन ऊर्जा (MeV) व BE/A गिनें",
+        desc: "JEE/NEET नाभिक अध्याय के लिए Mass Defect और Binding Energy निकालें।",
+      },
+      "lab-equipment-log": {
+        title: "लैब उपकरण इश्यू ट्रैकर",
+        hint: "कॉलेज लैब से लिए Arduino, मल्टीमीटर व किट रिटर्न ट्रैक करें",
+        desc: "लैब से जारी उपकरणों की वापसी स्थिति ऑफलाइन सेव रखें।",
+      },
+      "paper-pattern-planner": {
+        title: "पेपर पैटर्न और टारगेट मार्क्स",
+        hint: "GTU 70-अंक या बोर्ड पेपर के Q1–Q5 लक्ष्य अंक प्लान करें",
+        desc: "विश्वविद्यालय और बोर्ड परीक्षा के प्रत्येक सेक्शन के लक्ष्य अंक जोड़ें।",
       },
     },
   },

@@ -1629,4 +1629,44 @@ export const TOOLS: ToolMeta[] = [
     badge: "College",
     category: "PDF & Docs",
   },
+  {
+    id: "voltage-divider-calculator",
+    href: "/tools/voltage-divider-calculator",
+    title: "Voltage & Current Divider",
+    gujaratiHint: "Electronics & Physics mate V_out = V_in·R2/(R1+R2) & Branch Current gano",
+    description:
+      "Solve Series Voltage Divider & Parallel Current Divider circuits offline.",
+    badge: "Electronics",
+    category: "Calculators",
+  },
+  {
+    id: "binding-energy-calculator",
+    href: "/tools/binding-energy-calculator",
+    title: "Nuclear Binding Energy",
+    gujaratiHint: "JEE/NEET Nuclei chapter mate Mass Defect Δm, Binding Energy & BE/A gano",
+    description:
+      "Calculate Mass Defect (Δm), Total Binding Energy (MeV) & BE per Nucleon.",
+    badge: "Physics",
+    category: "Calculators",
+  },
+  {
+    id: "lab-equipment-log",
+    href: "/tools/lab-equipment-log",
+    title: "Lab Equipment Tracker",
+    gujaratiHint: "Lab mathi lidhela Arduino, Multimeter ke Glassware return status track karo",
+    description:
+      "Track issued college lab components, kits & glassware return status offline.",
+    badge: "Lab",
+    category: "Calculators",
+  },
+  {
+    id: "paper-pattern-planner",
+    href: "/tools/paper-pattern-planner",
+    title: "Paper Pattern & Target",
+    gujaratiHint: "GTU 70-mark ke Board exam ma Q1–Q5 section-wise target marks plan karo",
+    description:
+      "Plan section-wise target marks (Q1–Q5) for GTU, Board & University exams.",
+    badge: "Exam",
+    category: "Calculators",
+  },
 ];

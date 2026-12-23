@@ -1,4 +1,4 @@
-﻿import { Lang } from "@/lib/i18n";
+import { Lang } from "@/lib/i18n";
 
 export interface ToolGuideContent {
   title: string;
@@ -9657,6 +9657,231 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
         {
           question: "75% उपस्थिति ट्रैक करने के लिए?",
           answer: "हमारा 75% Attendance Tracker टूल उपयोग करें।",
+        },
+      ],
+    },
+  },
+  "voltage-divider-calculator": {
+    en: {
+      title: "How to Use the Voltage & Current Divider Calculator",
+      steps: [
+        "For Voltage Divider, enter V_in, top resistor R₁, and bottom resistor R₂ to get V_out across R₂.",
+        "For Current Divider, enter Total Current and parallel resistors R₁, R₂ to find branch currents I₁ and I₂.",
+        "Great for Arduino/ESP32 sensor interfacing and Basic Electrical Engineering labs.",
+      ],
+      faqs: [
+        {
+          question: "How do I step down 5V to 3.3V using a Voltage Divider?",
+          answer: "Use R₁ = 1 kΩ (1000 Ω) and R₂ = 2 kΩ (2000 Ω) to get V_out ≈ 3.33 V.",
+        },
+        {
+          question: "Which branch gets more current in a Current Divider?",
+          answer: "The branch with the SMALLER resistance receives the larger share of the current.",
+        },
+      ],
+    },
+    gu: {
+      title: "વોલ્ટેજ અને કરંટ ડિવાઇડર કેવી રીતે વાપરવું",
+      steps: [
+        "Voltage Divider માટે V_in, R₁ અને R₂ નાખીને R₂ પરનું V_out મેળવો.",
+        "Current Divider માટે કુલ કરંટ અને સમાંતર અવરોધો R₁, R₂ નાખો.",
+        "Arduino/ESP32 સેન્સર અને ઇલેક્ટ્રિકલ લેબ માટે ખૂબ ઉપયોગી.",
+      ],
+      faqs: [
+        {
+          question: "5V ને 3.3V માં ફેરવવા કયા અવરોધ વાપરવા?",
+          answer: "R₁ = 1 kΩ અને R₂ = 2 kΩ વાપરવાથી લગભગ 3.33 V મળે છે.",
+        },
+        {
+          question: "કરંટ ડિવાઇડરમાં કઈ બ્રાન્ચમાં વધુ કરંટ વહે?",
+          answer: "જે બ્રાન્ચનો અવરોધ ઓછો હોય તેમાં વધુ કરંટ વહે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "वोल्टेज और करंट डिवाइडर कैलकुलेटर कैसे उपयोग करें",
+      steps: [
+        "Voltage Divider के लिए V_in, R₁ और R₂ डालकर V_out निकालें।",
+        "Current Divider के लिए कुल करंट और समानांतर प्रतिरोध R₁, R₂ दर्ज करें।",
+        "Arduino/ESP32 और इलेक्ट्रिकल इंजीनियरिंग लैब के लिए उपयोगी।",
+      ],
+      faqs: [
+        {
+          question: "5V को 3.3V में बदलने के लिए कौन से प्रतिरोध लें?",
+          answer: "R₁ = 1 kΩ और R₂ = 2 kΩ से V_out ≈ 3.33 V मिलता है।",
+        },
+        {
+          question: "करंट डिवाइडर में किस शाखा में अधिक धारा बहती है?",
+          answer: "कम प्रतिरोध वाली शाखा में अधिक धारा बहती है।",
+        },
+      ],
+    },
+  },
+  "binding-energy-calculator": {
+    en: {
+      title: "How to Calculate Nuclear Binding Energy",
+      steps: [
+        "Select Helium-4 or Iron-56 preset, or enter Atomic Number Z, Mass Number A, and Measured Atomic Mass (u).",
+        "Mass Defect Δm is computed as [Z·m(¹H) + (A−Z)·m_n] − M_actual.",
+        "Multiply Δm by 931.5 MeV/u to obtain Total Binding Energy and BE/A.",
+      ],
+      faqs: [
+        {
+          question: "Which nucleus has the highest Binding Energy per Nucleon?",
+          answer: "Iron-56 (⁵⁶Fe) and Nickel-62 have the highest BE/A (~8.8 MeV), making them the most stable nuclei.",
+        },
+        {
+          question: "Why is ¹H mass (1.007825 u) used with Atomic Mass?",
+          answer: "Using ¹H atomic mass automatically includes the Z electron masses so they cancel cleanly with the neutral atom's mass.",
+        },
+      ],
+    },
+    gu: {
+      title: "ન્યુક્લિયર બાઇન્ડિંગ એનર્જી કેવી રીતે ગણવી",
+      steps: [
+        "Helium-4 કે Iron-56 પ્રીસેટ પસંદ કરો અથવા Z, A અને પરમાણુ દળ (u) નાખો.",
+        "દળ ક્ષતિ Δm અને કુલ બંધન ઊર્જા (MeV) તરત ગણાય છે.",
+        "પ્રતિ ન્યુક્લિયોન બંધન ઊર્જા BE/A પણ સાથે મળે છે.",
+      ],
+      faqs: [
+        {
+          question: "સૌથી વધુ BE/A કયા ન્યુક્લિયસની હોય છે?",
+          answer: "Iron-56 (⁵⁶Fe) ની લગભગ 8.8 MeV હોય છે.",
+        },
+        {
+          question: "1 u એટલે કેટલા MeV?",
+          answer: "1 u ≈ 931.5 MeV.",
+        },
+      ],
+    },
+    hi: {
+      title: "नाभिकीय बंधन ऊर्जा कैसे निकालें",
+      steps: [
+        "Helium-4 या Iron-56 प्रीसेट चुनें या Z, A और परमाणु द्रव्यमान (u) दर्ज करें।",
+        "द्रव्यमान क्षति Δm को 931.5 MeV/u से गुणा करके कुल बंधन ऊर्जा निकाली जाती है।",
+        "प्रति न्यूक्लिऑन बंधन ऊर्जा (BE/A) भी तुरंत देखें।",
+      ],
+      faqs: [
+        {
+          question: "सबसे अधिक BE/A किस नाभिक की होती है?",
+          answer: "Iron-56 (⁵⁶Fe) की (~8.8 MeV), जो इसे सबसे स्थिर बनाती है।",
+        },
+        {
+          question: "1 u कितने MeV के बराबर है?",
+          answer: "1 u ≈ 931.5 MeV।",
+        },
+      ],
+    },
+  },
+  "lab-equipment-log": {
+    en: {
+      title: "How to Track Issued Lab Components",
+      steps: [
+        "Enter the Component or Kit name, Lab Name, and Issue Date.",
+        "Click Add to save it locally in your browser.",
+        "Click Mark Returned once you hand it back to the lab assistant.",
+      ],
+      faqs: [
+        {
+          question: "Why keep a personal lab issue log?",
+          answer:
+            "Before end-semester practical exams, colleges require a Lab No-Dues clearance; tracking items avoids lost-component fines.",
+        },
+        {
+          question: "Is my data stored privately?",
+          answer: "Yes, all records stay in your browser's localStorage.",
+        },
+      ],
+    },
+    gu: {
+      title: "લેબ સાધનોનું રિટર્ન સ્ટેટસ કેવી રીતે ટ્રેક કરવું",
+      steps: [
+        "સાધન/કિટનું નામ, લેબનું નામ અને ઇશ્યૂ તારીખ નાખો.",
+        "Add દબાવીને તમારા બ્રાઉઝરમાં સેવ કરો.",
+        "લેબમાં પાછું આપી દો એટલે Mark Returned પર ક્લિક કરો.",
+      ],
+      faqs: [
+        {
+          question: "આ લોગ રાખવાનો ફાયદો શું?",
+          answer: "સેમેસ્ટરના અંતે Lab No-Dues ક્લિયર કરતી વખતે કોઈ વસ્તુ ભુલાય કે ખોવાય નહીં.",
+        },
+        {
+          question: "શું ડેટા સુરક્ષિત રહે છે?",
+          answer: "હા, બધું localStorage માં ઓફલાઇન સેવ રહે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "लैब उपकरणों का रिटर्न लॉग कैसे ट्रैक करें",
+      steps: [
+        "उपकरण/किट का नाम, लैब का नाम और जारी तिथि दर्ज करें।",
+        "Add दबाकर अपने ब्राउज़र में सेव करें।",
+        "लौटाने के बाद Mark Returned पर क्लिक करें।",
+      ],
+      faqs: [
+        {
+          question: "व्यक्तिगत लैब लॉग रखने का क्या फायदा है?",
+          answer: "सेमेस्टर के अंत में Lab No-Dues क्लियर करते समय जुर्माने से बचाव होता है।",
+        },
+        {
+          question: "क्या डेटा निजी रहता है?",
+          answer: "हाँ, सारा डेटा आपके ब्राउज़र के localStorage में रहता है।",
+        },
+      ],
+    },
+  },
+  "paper-pattern-planner": {
+    en: {
+      title: "How to Plan Your Question Paper Target",
+      steps: [
+        "Customize sections Q1–Q5 to match your University or Board paper blueprint.",
+        "Set realistic Target Marks per section based on your strongest units.",
+        "Check your Planned Total Score and Target Percentage before revising.",
+      ],
+      faqs: [
+        {
+          question: "Is the default template based on GTU 70-mark theory papers?",
+          answer: "Yes, the 5-question × 14-mark layout matches standard GTU 70-mark theory papers, and you can edit any row.",
+        },
+        {
+          question: "Can I also plan exam time per question?",
+          answer: "Yes, use our Exam Hall Pacing Planner tool.",
+        },
+      ],
+    },
+    gu: {
+      title: "પરીક્ષા પેપર પેટર્ન અને ટાર્ગેટ માર્ક્સ કેવી રીતે પ્લાન કરવા",
+      steps: [
+        "તમારી યુનિવર્સિટી કે બોર્ડ મુજબ Q1–Q5 વિભાગો સેટ કરો.",
+        "તમારી તૈયારી મુજબ દરેક વિભાગના ટાર્ગેટ ગુણ નાખો.",
+        "રિવિઝન પહેલાં કુલ ટાર્ગેટ સ્કોર અને % જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "શું ડિફોલ્ટ પેટર્ન GTU 70-માર્ક મુજબ છે?",
+          answer: "હા, 5 પ્રશ્નો × 14 ગુણ (70 માર્ક્સ) મુજબ છે, જેને તમે બદલી પણ શકો છો.",
+        },
+        {
+          question: "પ્રશ્ન દીઠ સમય પ્લાન કરવો હોય તો?",
+          answer: "અમારો Exam Hall Pacing Planner વાપરો.",
+        },
+      ],
+    },
+    hi: {
+      title: "प्रश्न पत्र पैटर्न और लक्ष्य अंक कैसे प्लान करें",
+      steps: [
+        "अपने विश्वविद्यालय या बोर्ड ब्लूप्रिंट के अनुसार Q1–Q5 सेक्शन सेट करें।",
+        "अपनी तैयारी के आधार पर प्रत्येक सेक्शन के लक्ष्य अंक दर्ज करें।",
+        "रिवीजन से पहले कुल अनुमानित स्कोर और प्रतिशत देखें।",
+      ],
+      faqs: [
+        {
+          question: "क्या डिफ़ॉल्ट टेम्पलेट GTU 70-अंक पेपर पर आधारित है?",
+          answer: "हाँ, 5 प्रश्न × 14 अंक का पैटर्न है, जिसे आप बदल सकते हैं।",
+        },
+        {
+          question: "परीक्षा समय प्रति प्रश्न प्लान करने के लिए?",
+          answer: "हमारा Exam Hall Pacing Planner उपयोग करें।",
         },
       ],
     },
