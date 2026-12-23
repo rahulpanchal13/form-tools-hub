@@ -859,6 +859,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Create A4 Aim, Apparatus, Formula & Result Lab PDF",
         desc: "Create printable A4 Lab Practical Reports with Aim, Apparatus, Formula & Result.",
       },
+      "fluid-mechanics-calculator": {
+        title: "Fluid Pressure & Continuity",
+        hint: "Solve P = P0 + ρgh, Efflux √2gh & A1v1 = A2v2",
+        desc: "Solve Hydrostatic Pressure, Torricelli Efflux Speed & Pipe Continuity Equation.",
+      },
+      "gravitation-orbit-calculator": {
+        title: "Gravitation & Escape Speed",
+        hint: "Compute g, Altitude g_h, Orbital & Escape Velocity",
+        desc: "Calculate Surface/Altitude Gravity, Orbital Speed & Escape Velocity for planets.",
+      },
+      "exam-pacing-calculator": {
+        title: "Exam Hall Pacing Planner",
+        hint: "Calculate seconds per question & OMR revision buffer",
+        desc: "Plan exact time per question, 30-min checkpoints & OMR buffer for exam day.",
+      },
+      "resume-bullet-builder": {
+        title: "Resume Bullet Builder",
+        hint: "Build ATS Action Verb + Task + Impact resume points",
+        desc: "Craft ATS-friendly student resume bullets with Action Verb + Task + Impact.",
+      },
     },
   },
   gu: {
@@ -1667,6 +1687,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "જર્નલ માટે Aim, Apparatus, Formula અને Result A4 PDF બનાવો",
         desc: "કોલેજ પ્રેક્ટિકલ ફાઇલ માટે સ્વચ્છ A4 રિપોર્ટ પ્રિન્ટ કરો.",
       },
+      "fluid-mechanics-calculator": {
+        title: "ફ્લુઇડ પ્રેશર અને કન્ટિન્યૂઇટી",
+        hint: "દબાણ P = P₀ + ρgh, એફ્લક્સ √2gh અને A₁v₁ = A₂v₂ ગણો",
+        desc: "હાઇડ્રોસ્ટેટિક દબાણ અને પાઇપ ફ્લોના દાખલા તરત ઉકેલો.",
+      },
+      "gravitation-orbit-calculator": {
+        title: "ગુરુત્વાકર્ષણ અને નિષ્ક્રમણ વેગ",
+        hint: "ગ્રહ ગુરુત્વ g, ઊંચાઈ g_h, કક્ષીય અને નિષ્ક્રમણ વેગ ગણો",
+        desc: "JEE/NEET માટે Escape Velocity અને Orbital Speed ગણો.",
+      },
+      "exam-pacing-calculator": {
+        title: "પરીક્ષા હોલ ટાઇમ પેસિંગ",
+        hint: "પ્રશ્ન દીઠ ચોક્કસ સેકન્ડ અને OMR રિવિઝન બફર પ્લાન કરો",
+        desc: "પરીક્ષામાં સમય ખૂટે નહીં તે માટે 30-મિનિટ ચેકપોઇન્ટ ગણો.",
+      },
+      "resume-bullet-builder": {
+        title: "રેઝ્યૂમે બુલેટ પોઇન્ટ બિલ્ડર",
+        hint: "પ્લેસમેન્ટ રેઝ્યૂમે માટે Action Verb + Impact બુલેટ્સ બનાવો",
+        desc: "પ્રોજેક્ટ અને ઇન્ટર્નશિપ માટે ATS-ફ્રેન્ડલી રેઝ્યૂમે લાઇન્સ બનાવો.",
+      },
     },
   },
   hi: {
@@ -2474,6 +2514,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "लैब प्रैक्टिकल रिपोर्ट PDF",
         hint: "जर्नल के लिए Aim, Apparatus, Formula और Result PDF बनाएं",
         desc: "कॉलेज प्रैक्टिकल फाइल के लिए साफ A4 रिपोर्ट प्रिंट करें।",
+      },
+      "fluid-mechanics-calculator": {
+        title: "फ्लूइड प्रेशर और कंटिन्यूटी",
+        hint: "दाब P = P₀ + ρgh, बहिःस्राव √2gh और A₁v₁ = A₂v₂ गिनें",
+        desc: "हाइड्रोस्टैटिक दाब और पाइप प्रवाह के न्यूमेरिकल हल करें।",
+      },
+      "gravitation-orbit-calculator": {
+        title: "गुरुत्वाकर्षण और पलायन वेग",
+        hint: "सतह/ऊंचाई गुरुत्व g, कक्षीय और पलायन वेग (km/s) गिनें",
+        desc: "JEE/NEET के लिए Orbital और Escape Velocity तुरंत निकालें।",
+      },
+      "exam-pacing-calculator": {
+        title: "एग्जाम हॉल टाइम पेसिंग",
+        hint: "प्रति प्रश्न सटीक सेकंड और OMR रिवीजन बफर प्लान करें",
+        desc: "परीक्षा समय प्रबंधन के लिए 30-मिनट चेकपॉइंट गिनें।",
+      },
+      "resume-bullet-builder": {
+        title: "रेज़्यूमे बुलेट पॉइंट बिल्डर",
+        hint: "प्लेसमेंट के लिए Action Verb + Task + Impact लाइन बनाएं",
+        desc: "इंटर्नशिप और जॉब रेज़्यूमे के लिए ATS बुलेट पॉइंट तैयार करें।",
       },
     },
   },

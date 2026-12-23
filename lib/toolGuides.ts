@@ -8752,4 +8752,231 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "fluid-mechanics-calculator": {
+    en: {
+      title: "How to Use the Fluid Mechanics Calculator",
+      steps: [
+        "Enter Fluid Density ρ (1000 kg/m³ for water, 13600 for mercury) and Depth h (m).",
+        "Read Gauge Pressure, Absolute Pressure (including 101.325 kPa atmospheric), and Torricelli Efflux Speed.",
+        "Enter Pipe Areas A₁, A₂ and Speed v₁ to compute Outlet Speed v₂ and Volume Flow Rate.",
+      ],
+      faqs: [
+        {
+          question: "What is Torricelli's Law?",
+          answer:
+            "The speed of fluid flowing out of a small opening at depth h below the surface equals √(2gh), the same as free fall from height h.",
+        },
+        {
+          question: "Why does water speed up in a narrower pipe?",
+          answer: "By continuity A₁v₁ = A₂v₂, smaller cross-section area A₂ gives higher velocity v₂.",
+        },
+      ],
+    },
+    gu: {
+      title: "ફ્લુઇડ પ્રેશર અને કન્ટિન્યૂઇટી કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "પ્રવાહીની ઘનતા ρ (પાણી માટે 1000) અને ઊંડાઈ h (મીટરમાં) નાખો.",
+        "Gauge Pressure, Absolute Pressure અને Efflux ઝડપ (√2gh) જુઓ.",
+        "પાઇપના ક્ષેત્રફળ A₁, A₂ અને ઝડપ v₁ નાખીને v₂ અને ફ્લો રેટ (L/s) મેળવો.",
+      ],
+      faqs: [
+        {
+          question: "ટોરીસેલીનો નિયમ શું છે?",
+          answer: "h ઊંડાઈએ છિદ્રમાંથી બહાર નીકળતા પ્રવાહીની ઝડપ √(2gh) જેટલી હોય છે.",
+        },
+        {
+          question: "પાતળી પાઇપમાં પાણી ઝડપી કેમ વહે છે?",
+          answer: "A₁v₁ = A₂v₂ મુજબ ક્ષેત્રફળ ઘટતા ઝડપ વધે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "फ्लूइड प्रेशर और कंटिन्यूटी कैलकुलेटर कैसे उपयोग करें",
+      steps: [
+        "द्रव का घनत्व ρ (पानी के लिए 1000) और गहराई h (मीटर) दर्ज करें।",
+        "Gauge Pressure, कुल दाब और बहिःस्राव वेग (√2gh) देखें।",
+        "पाइप क्षेत्रफल A₁, A₂ और वेग v₁ डालकर v₂ व प्रवाह दर निकालें।",
+      ],
+      faqs: [
+        {
+          question: "टॉरीसेली का नियम क्या है?",
+          answer: "h गहराई के छिद्र से निकलने वाले द्रव का वेग √(2gh) होता है।",
+        },
+        {
+          question: "संकरी पाइप में वेग क्यों बढ़ता है?",
+          answer: "सातत्य समीकरण A₁v₁ = A₂v₂ के कारण।",
+        },
+      ],
+    },
+  },
+  "gravitation-orbit-calculator": {
+    en: {
+      title: "How to Use the Gravitation & Orbit Calculator",
+      steps: [
+        "Select Preset: Earth or Moon, or enter any planet's Mass (kg) and Radius (km).",
+        "Enter Satellite Altitude h above the surface in kilometers.",
+        "Read Surface Gravity, Altitude Gravity, Orbital Velocity, and Escape Velocity.",
+      ],
+      faqs: [
+        {
+          question: "What is the relationship between Escape Velocity and Orbital Velocity near the surface?",
+          answer: "v_escape = √2 × v_orbital. On Earth, v_orbital ≈ 7.91 km/s and v_escape ≈ 11.19 km/s.",
+        },
+        {
+          question: "Does Escape Velocity depend on the mass of the rocket?",
+          answer: "No, v_e = √(2GM/R) is independent of the escaping object's mass.",
+        },
+      ],
+    },
+    gu: {
+      title: "ગુરુત્વાકર્ષણ અને નિષ્ક્રમણ વેગ કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "Earth કે Moon પ્રીસેટ પસંદ કરો અથવા ગ્રહનું દળ (kg) અને ત્રિજ્યા (km) નાખો.",
+        "સપાટીથી ઉપગ્રહની ઊંચાઈ h (km માં) નાખો.",
+        "તરત જ g, g_h, કક્ષીય વેગ v₀ અને નિષ્ક્રમણ વેગ vₑ મેળવો.",
+      ],
+      faqs: [
+        {
+          question: "નિષ્ક્રમણ વેગ અને કક્ષીય વેગ વચ્ચે શું સંબંધ છે?",
+          answer: "v_escape = √2 × v_orbital (પૃથ્વી પર ~11.19 km/s).",
+        },
+        {
+          question: "શું નિષ્ક્રમણ વેગ રોકેટના દળ પર આધાર રાખે?",
+          answer: "ના, તે ફક્ત ગ્રહના દળ અને ત્રિજ્યા પર આધાર રાખે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "गुरुत्वाकर्षण और पलायन वेग कैलकुलेटर कैसे उपयोग करें",
+      steps: [
+        "Earth या Moon प्रीसेट चुनें या ग्रह का द्रव्यमान (kg) व त्रिज्या (km) डालें।",
+        "सतह से उपग्रह की ऊंचाई h (km) दर्ज करें।",
+        "तुरंत सतह/ऊंचाई गुरुत्व g, कक्षीय वेग और पलायन वेग देखें।",
+      ],
+      faqs: [
+        {
+          question: "पलायन वेग और कक्षीय वेग में क्या संबंध है?",
+          answer: "v_escape = √2 × v_orbital (पृथ्वी पर लगभग 11.19 km/s)।",
+        },
+        {
+          question: "क्या पलायन वेग रॉकेट के द्रव्यमान पर निर्भर करता है?",
+          answer: "नहीं, यह रॉकेट के द्रव्यमान से स्वतंत्र होता है।",
+        },
+      ],
+    },
+  },
+  "exam-pacing-calculator": {
+    en: {
+      title: "How to Plan Your Exam Hall Pacing",
+      steps: [
+        "Select a preset (NEET, JEE Main, SSC, College Descriptive) or enter custom Total Minutes and Questions.",
+        "Reserve 10–20 minutes as an OMR bubbling & final review buffer.",
+        "Use the Target / 30 Mins metric as your watch checkpoint during the exam.",
+      ],
+      faqs: [
+        {
+          question: "Why keep a revision & OMR buffer?",
+          answer:
+            "Bubble-filling and verifying roll number/skipped questions takes 10–15 minutes; without a buffer, last-minute panic causes silly errors.",
+        },
+        {
+          question: "Can I practice with a live stopwatch?",
+          answer: "Yes, use our Mock Test Stopwatch tool.",
+        },
+      ],
+    },
+    gu: {
+      title: "પરીક્ષા હોલમાં સમયનું આયોજન કેવી રીતે કરવું",
+      steps: [
+        "NEET, JEE Main, SSC કે College પ્રીસેટ પસંદ કરો અથવા કુલ મિનિટ અને પ્રશ્નો નાખો.",
+        "OMR અને રિવિઝન માટે 10–20 મિનિટનો બફર સમય રાખો.",
+        "પરીક્ષા દરમિયાન દર 30 મિનિટે કેટલા પ્રશ્નો પૂરા કરવા તે ટાર્ગેટ જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "OMR અને રિવિઝન બફર રાખવો કેમ જરૂરી છે?",
+          answer: "છેલ્લી 15 મિનિટમાં ભૂલો સુધારવા અને OMR ચકાસવા માટે બફર ખૂબ ઉપયોગી છે.",
+        },
+        {
+          question: "લાઇવ સ્ટોપવોચ સાથે પ્રેક્ટિસ કરવી હોય તો?",
+          answer: "અમારો Mock Test Stopwatch ટૂલ વાપરો.",
+        },
+      ],
+    },
+    hi: {
+      title: "एग्जाम हॉल में समय की योजना कैसे बनाएं",
+      steps: [
+        "NEET, JEE Main, SSC या College प्रीसेट चुनें या कुल मिनट व प्रश्न दर्ज करें।",
+        "OMR और रिवीजन के लिए 10–20 मिनट का बफर समय रखें।",
+        "परीक्षा के दौरान हर 30 मिनट का प्रश्न लक्ष्य (Target / 30 Mins) फॉलो करें।",
+      ],
+      faqs: [
+        {
+          question: "रिवीजन और OMR बफर क्यों जरूरी है?",
+          answer: "अंतिम 10–15 मिनट में बबल भरने और उत्तर जांचने से सिली मिस्टेक्स बचती हैं।",
+        },
+        {
+          question: "लाइव स्टॉपवॉच से अभ्यास करने के लिए?",
+          answer: "हमारा Mock Test Stopwatch उपयोग करें।",
+        },
+      ],
+    },
+  },
+  "resume-bullet-builder": {
+    en: {
+      title: "How to Write Impactful Student Resume Bullets",
+      steps: [
+        "Choose a strong Action Verb (Engineered, Optimized, Automated, Led).",
+        "Describe what you built, the tools/tech stack used, and a quantifiable result (e.g. % faster, users helped).",
+        "Click Copy Bullet Point and paste directly into your Resume or Cover Letter.",
+      ],
+      faqs: [
+        {
+          question: "Why do recruiters prefer Action Verb + Metric bullets?",
+          answer:
+            "ATS systems and hiring managers scan resumes in 6 seconds; concrete verbs and numbers prove real impact immediately.",
+        },
+        {
+          question: "Where can I build my full resume PDF?",
+          answer: "Use our Resume / Biodata Builder and Internship Cover Letter Maker.",
+        },
+      ],
+    },
+    gu: {
+      title: "પ્રભાવશાળી સ્ટુડન્ટ રેઝ્યૂમે બુલેટ્સ કેવી રીતે બનાવવા",
+      steps: [
+        "મજબૂત Action Verb (Engineered, Optimized, Designed) પસંદ કરો.",
+        "તમે શું બનાવ્યું, કઈ ટેકનોલોજી વાપરી અને તેનો માપી શકાય તેવો ફાયદો લખો.",
+        "Copy Bullet Point દબાવીને તમારા રેઝ્યૂમે કે કવર લેટરમાં પેસ્ટ કરો.",
+      ],
+      faqs: [
+        {
+          question: "રિક્રુટર્સ Action Verb + Metric કેમ પસંદ કરે છે?",
+          answer: "ATS સિસ્ટમ અને HR મેનેજર થોડી જ સેકન્ડમાં તમારા કામની અસર સમજી શકે છે.",
+        },
+        {
+          question: "પૂરો રેઝ્યૂમે PDF ક્યાં બનાવવો?",
+          answer: "અમારો Resume / Biodata Builder ટૂલ વાપરો.",
+        },
+      ],
+    },
+    hi: {
+      title: "प्रभावशाली स्टूडेंट रेज़्यूमे बुलेट पॉइंट कैसे लिखें",
+      steps: [
+        "एक मजबूत Action Verb (Engineered, Optimized, Led) चुनें।",
+        "आपने क्या बनाया, कौन-सी तकनीक इस्तेमाल की और उसका मापने योग्य परिणाम लिखें।",
+        "Copy Bullet Point से कॉपी करके अपने रेज़्यूमे में पेस्ट करें।",
+      ],
+      faqs: [
+        {
+          question: "रिक्रूटर्स Action Verb + संख्यात्मक प्रभाव क्यों पसंद करते हैं?",
+          answer: "ATS और HR 6 सेकंड में आपका वास्तविक योगदान समझ लेते हैं।",
+        },
+        {
+          question: "पूरा रेज़्यूमे PDF कहाँ बनाएं?",
+          answer: "हमारा Resume / Biodata Builder उपयोग करें।",
+        },
+      ],
+    },
+  },
 };

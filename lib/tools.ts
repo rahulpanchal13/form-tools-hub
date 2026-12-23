@@ -1469,4 +1469,44 @@ export const TOOLS: ToolMeta[] = [
     badge: "Lab",
     category: "PDF & Docs",
   },
+  {
+    id: "fluid-mechanics-calculator",
+    href: "/tools/fluid-mechanics-calculator",
+    title: "Fluid Pressure & Continuity",
+    gujaratiHint: "JEE/NEET mate P = P0 + ρgh, Efflux √2gh & Pipe Continuity A1v1 = A2v2 gano",
+    description:
+      "Solve Hydrostatic Pressure, Torricelli Efflux Speed & Pipe Continuity Equation.",
+    badge: "Physics",
+    category: "Calculators",
+  },
+  {
+    id: "gravitation-orbit-calculator",
+    href: "/tools/gravitation-orbit-calculator",
+    title: "Gravitation & Escape Speed",
+    gujaratiHint: "Planet gravity g, Altitude g_h, Orbital & Escape Velocity (km/s) gano",
+    description:
+      "Calculate Surface/Altitude Gravity, Orbital Speed & Escape Velocity for planets.",
+    badge: "Physics",
+    category: "Calculators",
+  },
+  {
+    id: "exam-pacing-calculator",
+    href: "/tools/exam-pacing-calculator",
+    title: "Exam Hall Pacing Planner",
+    gujaratiHint: "NEET/JEE/GPSC/Board exam ma prashna dith exact seconds & OMR buffer gano",
+    description:
+      "Plan exact time per question, 30-min checkpoints & OMR buffer for exam day.",
+    badge: "Exam",
+    category: "Calculators",
+  },
+  {
+    id: "resume-bullet-builder",
+    href: "/tools/resume-bullet-builder",
+    title: "Resume Bullet Builder",
+    gujaratiHint: "Placement resume mate Action Verb + Tech + Impact ATS bullet point banavo",
+    description:
+      "Craft ATS-friendly student resume bullets with Action Verb + Task + Impact.",
+    badge: "Career",
+    category: "PDF & Docs",
+  },
 ];
