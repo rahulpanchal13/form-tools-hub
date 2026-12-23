@@ -759,6 +759,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Solve P, V, n, or T with automatic atm/kPa/K conversions",
         desc: "Solve Ideal Gas Law (PV = nRT) for P, V, n, or T with automatic unit conversions.",
       },
+      "negative-marking-calculator": {
+        title: "Negative Marking Calc",
+        hint: "Calculate JEE/NEET/GPSC/SSC net score & accuracy %",
+        desc: "Calculate net exam score, negative deduction & accuracy % with exam presets.",
+      },
+      "capacitor-coulomb-calculator": {
+        title: "Capacitor & Coulomb's Law",
+        hint: "Solve Coulomb Force, Series/Parallel Capacitors & Energy",
+        desc: "Solve Coulomb Force (kq1q2/r²), Series/Parallel Capacitors & Stored Energy.",
+      },
+      "thermodynamics-calculator": {
+        title: "Thermodynamics & Carnot",
+        hint: "Solve Specific Heat (Q = mcΔT) & Carnot Engine Efficiency",
+        desc: "Calculate Specific Heat Energy (Q = mcΔT) and Carnot Engine Efficiency & COP.",
+      },
+      "lab-observation-table": {
+        title: "Lab Observation & Slope",
+        hint: "Compute Best-Fit Slope (dy/dx) from X-Y lab readings",
+        desc: "Record X-Y lab readings, compute Best-Fit Linear Slope (dy/dx) & export CSV/PDF.",
+      },
     },
   },
   gu: {
@@ -1467,6 +1487,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Pressure, Volume, Moles અને Temperature ના દાખલા ઉકેલો",
         desc: "PV = nRT સૂત્ર પરથી P, V, n કે T અને તેના યુનિટ કન્વર્ઝન ગણો.",
       },
+      "negative-marking-calculator": {
+        title: "નેગેટિવ માર્કિંગ કેલ્ક્યુલેટર",
+        hint: "JEE, NEET, GPSC અને SSC માટે ચોક્કસ સ્કોર અને એક્યુરસી % ગણો",
+        desc: "સાચા-ખોટા જવાબ અને નેગેટિવ માર્કિંગ મુજબ નેટ સ્કોર ગણો.",
+      },
+      "capacitor-coulomb-calculator": {
+        title: "કેપેસિટર અને કુલંબ નિયમ",
+        hint: "કુલંબ બળ, સીરીઝ/પેરેલલ કેપેસિટર અને સ્ટોર્ડ એનર્જી ગણો",
+        desc: "Class 12 અને JEE/NEET ઇલેક્ટ્રોસ્ટેટિક્સના દાખલા તરત ઉકેલો.",
+      },
+      "thermodynamics-calculator": {
+        title: "થર્મોડાયનેમિક્સ અને કાર્નોટ",
+        hint: "ઉષ્મા ઊર્જા (Q = mcΔT) અને કાર્નોટ એન્જિનની કાર્યક્ષમતા ગણો",
+        desc: "વિશિષ્ટ ઉષ્મા (Joules/kcal) અને Carnot Efficiency ગણો.",
+      },
+      "lab-observation-table": {
+        title: "લેબ ઓબ્ઝર્વેશન અને સ્લોપ",
+        hint: "X-Y પ્રેક્ટિકલ રીડિંગ પરથી Best-Fit Slope અને CSV/PDF મેળવો",
+        desc: "પ્રેક્ટિકલ જર્નલ માટે X-Y રીડિંગ, ઢાળ (dy/dx) અને CSV/PDF બનાવો.",
+      },
     },
   },
   hi: {
@@ -2174,6 +2214,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "आदर्श गैस नियम (PV = nRT)",
         hint: "दाब, आयतन, मोल और तापमान के न्यूमेरिकल हल करें",
         desc: "PV = nRT से P, V, n या T की गणना और यूनिट कन्वर्ज़न करें।",
+      },
+      "negative-marking-calculator": {
+        title: "नेगेटिव मार्किंग कैलकुलेटर",
+        hint: "JEE, NEET, GPSC और SSC के लिए नेट स्कोर व सटीकता % गिनें",
+        desc: "सही, गलत और नेगेटिव मार्किंग के साथ सटीक परीक्षा स्कोर निकालें।",
+      },
+      "capacitor-coulomb-calculator": {
+        title: "कैपेसिटर और कूलॉम नियम",
+        hint: "कूलॉम बल, सीरीज/पैरेलल कैपेसिटर और ऊर्जा (½CV²) निकालें",
+        desc: "कक्षा 12 और JEE/NEET इलेक्ट्रोस्टैटिक्स के सवाल तुरंत हल करें।",
+      },
+      "thermodynamics-calculator": {
+        title: "थर्मोडायनामिक्स और कार्नोट",
+        hint: "विशिष्ट ऊष्मा (Q = mcΔT) और कार्नोट दक्षता (η) निकालें",
+        desc: "ऊष्मा ऊर्जा (Joules/kcal) और कार्नोट इंजन की दक्षता गिनें।",
+      },
+      "lab-observation-table": {
+        title: "लैब ऑब्जर्वेशन और स्लोप",
+        hint: "X-Y प्रैक्टिकल रीडिंग से Best-Fit Slope (dy/dx) व CSV/PDF बनाएं",
+        desc: "प्रैक्टिकल जर्नल के लिए X-Y रीडिंग, स्लोप और CSV/PDF निर्यात करें।",
       },
     },
   },

@@ -1269,4 +1269,44 @@ export const TOOLS: ToolMeta[] = [
     badge: "Chemistry",
     category: "Calculators",
   },
+  {
+    id: "negative-marking-calculator",
+    href: "/tools/negative-marking-calculator",
+    title: "Negative Marking Calc",
+    gujaratiHint: "JEE/NEET/GPSC/SSC mate Right, Wrong & -Negative score & accuracy % gano",
+    description:
+      "Calculate net exam score, negative deduction & accuracy % with exam presets.",
+    badge: "Exam",
+    category: "Calculators",
+  },
+  {
+    id: "capacitor-coulomb-calculator",
+    href: "/tools/capacitor-coulomb-calculator",
+    title: "Capacitor & Coulomb's Law",
+    gujaratiHint: "Class 12/JEE/NEET mate Coulomb Force, Series/Parallel Capacitor & Energy",
+    description:
+      "Solve Coulomb Force (kq1q2/r²), Series/Parallel Capacitors & Stored Energy.",
+    badge: "Physics",
+    category: "Calculators",
+  },
+  {
+    id: "thermodynamics-calculator",
+    href: "/tools/thermodynamics-calculator",
+    title: "Thermodynamics & Carnot",
+    gujaratiHint: "Heat Energy (Q = mcΔT) ane Carnot Engine Efficiency (1 - Tc/Th) gano",
+    description:
+      "Calculate Specific Heat Energy (Q = mcΔT) and Carnot Engine Efficiency & COP.",
+    badge: "Physics",
+    category: "Calculators",
+  },
+  {
+    id: "lab-observation-table",
+    href: "/tools/lab-observation-table",
+    title: "Lab Observation & Slope",
+    gujaratiHint: "Practical journal mate X-Y readings nakhi Best-Fit Slope (dy/dx) & CSV kadho",
+    description:
+      "Record X-Y lab readings, compute Best-Fit Linear Slope (dy/dx) & export CSV/PDF.",
+    badge: "Lab",
+    category: "Calculators",
+  },
 ];

@@ -7615,4 +7615,232 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "negative-marking-calculator": {
+    en: {
+      title: "How to Use the Negative Marking Calculator",
+      steps: [
+        "Click an exam preset (JEE/NEET, SSC, UPSC, GPSC) or enter custom +Marks and -Marks.",
+        "Enter your Correct, Wrong, and Unattempted question counts.",
+        "Review your Net Score, Negative Marks Lost, and Accuracy % immediately.",
+      ],
+      faqs: [
+        {
+          question: "How is Accuracy % calculated?",
+          answer: "Accuracy % = (Correct Answers / Total Attempted Questions) × 100.",
+        },
+        {
+          question: "Does this support 1/3rd and 1/4th negative marking?",
+          answer: "Yes, you can use 0.33, 0.25, 0.66, or any custom decimal deduction.",
+        },
+      ],
+    },
+    gu: {
+      title: "નેગેટિવ માર્કિંગ કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "પરીક્ષા પ્રીસેટ (JEE/NEET, SSC, UPSC, GPSC) પસંદ કરો અથવા કસ્ટમ માર્કિંગ નાખો.",
+        "સાચા, ખોટા અને છોડેલા પ્રશ્નોની સંખ્યા નાખો.",
+        "તરત જ નેટ સ્કોર, કપાયેલા ગુણ અને એક્યુરસી % જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "Accuracy % કેવી રીતે ગણાય છે?",
+          answer: "Accuracy % = (સાચા જવાબ / કુલ એટેમ્પ્ટ કરેલા પ્રશ્નો) × 100.",
+        },
+        {
+          question: "શું 1/3 અને 1/4 નેગેટિવ માર્કિંગ સપોર્ટ કરે છે?",
+          answer: "હા, 0.33, 0.25 કે 0.66 જેવી કોઈપણ કિંમત વાપરી શકાય.",
+        },
+      ],
+    },
+    hi: {
+      title: "नेगेटिव मार्किंग कैलकुलेटर कैसे उपयोग करें",
+      steps: [
+        "परीक्षा प्रीसेट (JEE/NEET, SSC, UPSC, GPSC) चुनें या कस्टम + और - अंक डालें।",
+        "सही, गलत और छोड़े गए प्रश्नों की संख्या दर्ज करें।",
+        "तुरंत नेट स्कोर, कटे हुए अंक और सटीकता % देखें।",
+      ],
+      faqs: [
+        {
+          question: "Accuracy % कैसे निकाला जाता है?",
+          answer: "Accuracy % = (सही उत्तर / कुल हल किए गए प्रश्न) × 100.",
+        },
+        {
+          question: "क्या 1/3 और 1/4 नेगेटिव मार्किंग काम करती है?",
+          answer: "हाँ, 0.33, 0.25 या 0.66 जैसे कोई भी दशमलव मान डाल सकते हैं।",
+        },
+      ],
+    },
+  },
+  "capacitor-coulomb-calculator": {
+    en: {
+      title: "How to Use the Capacitor & Coulomb's Law Calculator",
+      steps: [
+        "Enter charges q₁ and q₂ in microcoulombs (µC) and separation distance r in meters to find Coulomb Force.",
+        "Enter capacitor values in µF separated by commas and supply voltage V.",
+        "Read both Parallel and Series equivalent capacitance along with stored energy in millijoules (mJ).",
+      ],
+      faqs: [
+        {
+          question: "How do capacitors combine in series vs parallel?",
+          answer:
+            "In Parallel, C_eq = C1 + C2 + ... In Series, 1/C_eq = 1/C1 + 1/C2 + ... (opposite of resistors).",
+        },
+        {
+          question: "What value of Coulomb constant k is used?",
+          answer: "Vacuum constant k = 8.98755 × 10⁹ N·m²/C² is used.",
+        },
+      ],
+    },
+    gu: {
+      title: "કેપેસિટર અને કુલંબ નિયમ કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "વિદ્યુતભાર q₁, q₂ (µC માં) અને અંતર r (મીટરમાં) નાખીને કુલંબ બળ મેળવો.",
+        "કેપેસિટરની કિંમતો µF માં કોમાથી અલગ કરીને અને વોલ્ટેજ V નાખો.",
+        "Parallel અને Series સમતુલ્ય કેપેસિટન્સ તથા ઊર્જા (mJ માં) જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "સીરીઝ અને પેરેલલમાં કેપેસિટર કેવી રીતે જોડાય?",
+          answer: "Parallel માં સીધો સરવાળો (C1+C2) અને Series માં વ્યસ્ત સરવાળો (1/C1+1/C2) થાય છે.",
+        },
+        {
+          question: "કુલંબ અચળાંક k ની કિંમત શું લેવાઈ છે?",
+          answer: "શૂન્યાવકાશ માટે k = 8.98755 × 10⁹ N·m²/C².",
+        },
+      ],
+    },
+    hi: {
+      title: "कैपेसिटर और कूलॉम नियम कैलकुलेटर कैसे उपयोग करें",
+      steps: [
+        "आवेश q₁, q₂ (µC में) और दूरी r (मीटर में) डालकर कूलॉम बल निकालें।",
+        "कैपेसिटर के मान µF में कॉमा से अलग करके और वोल्टेज V दर्ज करें।",
+        "Parallel व Series समतुल्य धारिता और संचित ऊर्जा (mJ) देखें।",
+      ],
+      faqs: [
+        {
+          question: "सीरीज और पैरेलल में कैपेसिटर कैसे जुड़ते हैं?",
+          answer: "Parallel में C_eq = C1 + C2, और Series में 1/C_eq = 1/C1 + 1/C2 होता है।",
+        },
+        {
+          question: "कूलॉम स्थिरांक k का मान क्या है?",
+          answer: "निर्वात के लिए k = 8.98755 × 10⁹ N·m²/C² उपयोग किया गया है।",
+        },
+      ],
+    },
+  },
+  "thermodynamics-calculator": {
+    en: {
+      title: "How to Use the Thermodynamics & Carnot Calculator",
+      steps: [
+        "Enter Mass (kg), Specific Heat Capacity (e.g. 4184 J/kg·K for water), and Temperature Change ΔT to compute Heat Q.",
+        "Enter Source (Th) and Sink (Tc) temperatures in Kelvin to compute maximum Carnot Efficiency.",
+        "Note: Always convert °C to Kelvin (K = °C + 273.15) before computing Carnot efficiency.",
+      ],
+      faqs: [
+        {
+          question: "What is the specific heat of water?",
+          answer: "Water has a specific heat capacity of approximately 4184 J/(kg·K) or 1 cal/(g·°C).",
+        },
+        {
+          question: "Can a Carnot engine reach 100% efficiency?",
+          answer:
+            "No, 100% efficiency would require a sink at absolute zero (0 K), which is physically impossible.",
+        },
+      ],
+    },
+    gu: {
+      title: "થર્મોડાયનેમિક્સ અને કાર્નોટ કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "દળ (kg), વિશિષ્ટ ઉષ્મા (c) અને તાપમાનનો ફેરફાર ΔT નાખીને ઉષ્મા Q ગણો.",
+        "કાર્નોટ એન્જિન માટે Source (Th) અને Sink (Tc) તાપમાન Kelvin માં નાખો.",
+        "કાર્નોટ ગણતરી પહેલાં °C ને Kelvin (K = °C + 273.15) માં ફેરવવું જરૂરી છે.",
+      ],
+      faqs: [
+        {
+          question: "પાણીની વિશિષ્ટ ઉષ્મા કેટલી હોય છે?",
+          answer: "લગભગ 4184 J/(kg·K).",
+        },
+        {
+          question: "શું કાર્નોટ એન્જિનની કાર્યક્ષમતા 100% હોઈ શકે?",
+          answer: "ના, કારણ કે 0 K (નિરપેક્ષ શૂન્ય) તાપમાન શક્ય નથી.",
+        },
+      ],
+    },
+    hi: {
+      title: "थर्मोडायनामिक्स और कार्नोट कैलकुलेटर कैसे उपयोग करें",
+      steps: [
+        "द्रव्यमान (kg), विशिष्ट ऊष्मा (c) और तापमान परिवर्तन ΔT डालकर ऊष्मा Q निकालें।",
+        "कार्नोट इंजन के लिए Source (Th) और Sink (Tc) तापमान केल्विन में दर्ज करें।",
+        "कार्नोट दक्षता से पहले °C को केल्विन (K = °C + 273.15) में अवश्य बदलें।",
+      ],
+      faqs: [
+        {
+          question: "पानी की विशिष्ट ऊष्मा कितनी होती है?",
+          answer: "लगभग 4184 J/(kg·K)।",
+        },
+        {
+          question: "क्या कार्नोट इंजन की दक्षता 100% हो सकती है?",
+          answer: "नहीं, क्योंकि सिंक का तापमान 0 K होना व्यावहारिक रूप से असंभव है।",
+        },
+      ],
+    },
+  },
+  "lab-observation-table": {
+    en: {
+      title: "How to Calculate Best-Fit Slope from Lab Readings",
+      steps: [
+        "Enter your Experiment Title and X/Y axis labels (e.g. Voltage V and Current I).",
+        "Type your observed X and Y values in the table; add rows as needed.",
+        "Read the Least-Squares Best-Fit Slope (dy/dx), Inverse Slope (dx/dy), and Export CSV or Print PDF.",
+      ],
+      faqs: [
+        {
+          question: "How is Best-Fit Slope calculated?",
+          answer:
+            "It uses Ordinary Least Squares linear regression: m = Σ((x - x̄)(y - ȳ)) / Σ((x - x̄)²).",
+        },
+        {
+          question: "Why is Inverse Slope (dx/dy) also shown?",
+          answer:
+            "In experiments like Ohm's Law (I on Y-axis, V on X-axis), Resistance R = dV/dI = 1 / Slope.",
+        },
+      ],
+    },
+    gu: {
+      title: "લેબ ઓબ્ઝર્વેશન ટેબલ અને સ્લોપ કેવી રીતે ગણવો",
+      steps: [
+        "પ્રયોગનું નામ અને X/Y અક્ષના નામ (જેમ કે Voltage V અને Current I) લખો.",
+        "તમારા પ્રેક્ટિકલ રીડિંગ ટેબલમાં નાખો.",
+        "તરત જ Best-Fit Slope (dy/dx), Inverse Slope (dx/dy) જુઓ અને CSV કે PDF સેવ કરો.",
+      ],
+      faqs: [
+        {
+          question: "Best-Fit Slope કેવી રીતે ગણાય છે?",
+          answer: "Least Squares લિનિયર રિગ્રેશન પદ્ધતિ વડે ચોક્કસ ઢાળ ગણવામાં આવે છે.",
+        },
+        {
+          question: "Inverse Slope (dx/dy) શા માટે આપેલ છે?",
+          answer: "ઓહમના નિયમ જેવા પ્રયોગમાં અવરોધ R = dV/dI = 1/Slope સીધો મળી જાય તે માટે.",
+        },
+      ],
+    },
+    hi: {
+      title: "लैब ऑब्जर्वेशन टेबल से बेस्ट-फिट स्लोप कैसे निकालें",
+      steps: [
+        "प्रयोग का शीर्षक और X/Y अक्ष के नाम दर्ज करें।",
+        "तालिका में अपनी प्रयोग की रीडिंग डालें और जरूरत अनुसार नई पंक्ति जोड़ें।",
+        "Best-Fit Slope (dy/dx), Inverse Slope देखें और CSV या PDF प्रिंट करें।",
+      ],
+      faqs: [
+        {
+          question: "Best-Fit Slope कैसे निकाला जाता है?",
+          answer: "Least Squares लीनियर रिग्रेशन सूत्र से सटीक स्लोप निकाला जाता है।",
+        },
+        {
+          question: "Inverse Slope (dx/dy) क्यों दिखाया गया है?",
+          answer: "ओम के नियम जैसे प्रयोगों में प्रतिरोध R = dV/dI = 1/Slope सीधे मिल जाता है।",
+        },
+      ],
+    },
+  },
 };
