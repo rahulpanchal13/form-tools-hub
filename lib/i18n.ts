@@ -1334,6 +1334,106 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Tera-to-Femto unit prefixes & SI dimensions",
         desc: "Convert between SI metric prefixes (Tera to Femto) and verify Physics SI dimensions.",
       },
+      "dbms-closure-finder": {
+        title: "DBMS Attribute Closure (X⁺)",
+        hint: "Functional dependencies closure & superkey check",
+        desc: "Compute Attribute Closure X⁺ from Functional Dependencies and check Superkey status.",
+      },
+      "cache-mapping-calculator": {
+        title: "Cache Memory Mapping Bits",
+        hint: "Tag, Index & Block Offset bits for COA/GATE",
+        desc: "Calculate Tag, Index, and Block Offset bits for Direct-Mapped and Set-Associative caches.",
+      },
+      "crc-frame-calculator": {
+        title: "CRC Frame & Remainder Calc",
+        hint: "Modulo-2 polynomial division CRC generator",
+        desc: "Compute CRC Remainder and Transmitted Binary Frame using Modulo-2 polynomial division.",
+      },
+      "bigo-tle-estimator": {
+        title: "CP Big-O TLE Estimator",
+        hint: "Estimate operations vs 1-second 10⁸ ops limit",
+        desc: "Estimate operation counts across Big-O complexities against a 1-second TLE limit.",
+      },
+      "x86-address-calculator": {
+        title: "8086 Physical Address Calc",
+        hint: "20-bit Segment × 10H + Offset hex address",
+        desc: "Calculate 20-bit Physical Memory Address (Segment × 10H + Offset) for 8086.",
+      },
+      "rlc-resonance-calculator": {
+        title: "RLC Resonance & Q-Factor",
+        hint: "Resonant frequency f₀, Bandwidth & Q-Factor",
+        desc: "Compute Resonant Frequency, Quality Factor, Bandwidth, and Half-Power Frequencies for RLC.",
+      },
+      "three-phase-power-calculator": {
+        title: "3-Phase Power & Star-Delta",
+        hint: "kW, kVAR, kVA & Star-Delta resistance",
+        desc: "Calculate Three-Phase Active, Reactive & Apparent Power plus Star-Delta conversion.",
+      },
+      "beam-bending-calculator": {
+        title: "Beam Bending & Shear Force",
+        hint: "SOM Reactions, Max Shear Vmax & Moment Mmax",
+        desc: "Compute Support Reactions, Max Shear Force, and Max Bending Moment for standard beams.",
+      },
+      "rydberg-spectrum-calculator": {
+        title: "Hydrogen Spectrum (Rydberg)",
+        hint: "Lyman/Balmer wavelength (nm) & energy (eV)",
+        desc: "Calculate spectral wavelength, wavenumber, and transition energy using the Rydberg formula.",
+      },
+      "nernst-equation-calculator": {
+        title: "Nernst Equation (E_cell) Calc",
+        hint: "Non-standard cell potential E_cell & ΔG",
+        desc: "Compute Non-Standard Cell Potential E_cell and Gibbs Free Energy ΔG at 298 K.",
+      },
+      "lens-maker-calculator": {
+        title: "Lens Maker's Formula & Power",
+        hint: "Focal length f & Dioptre power P = 100/f",
+        desc: "Calculate Focal Length and Optical Power in Dioptres using Lens Maker's Formula.",
+      },
+      "enzyme-kinetics-calculator": {
+        title: "Enzyme Kinetics (Vmax / Km)",
+        hint: "Michaelis-Menten velocity & Lineweaver-Burk",
+        desc: "Compute Michaelis-Menten reaction velocity and Lineweaver-Burk intercepts.",
+      },
+      "eigenvalue-matrix-calculator": {
+        title: "2×2 Matrix Eigenvalues Calc",
+        hint: "Trace, Determinant & Characteristic Equation",
+        desc: "Compute Trace, Determinant, Characteristic Equation, and Eigenvalues of a 2×2 matrix.",
+      },
+      "de-moivre-roots-calculator": {
+        title: "De Moivre's Complex Roots",
+        hint: "Polar Form r∠θ, zⁿ & all n-th roots",
+        desc: "Convert complex numbers to Polar Form, compute zⁿ, and list all n-th complex roots.",
+      },
+      "taylor-series-calculator": {
+        title: "Taylor & Maclaurin Error Calc",
+        hint: "N-term Maclaurin polynomial vs exact value",
+        desc: "Compare N-term Maclaurin polynomial approximations against exact function values.",
+      },
+      "annuity-pv-fv-calculator": {
+        title: "Annuity PV & FV Calculator",
+        hint: "Ordinary Annuity vs Annuity Due PV & FV",
+        desc: "Calculate Present Value and Future Value for Ordinary Annuities and Annuities Due.",
+      },
+      "cost-sheet-builder": {
+        title: "Cost Sheet & COGS Builder",
+        hint: "Prime Cost, Works Cost, COGS & Selling Price",
+        desc: "Build a Cost Accounting statement from Prime Cost to Works Cost, COGS, and Sales.",
+      },
+      "market-surplus-calculator": {
+        title: "Equilibrium & Surplus Calc",
+        hint: "Market (P*, Q*), Consumer & Producer Surplus",
+        desc: "Find Market Equilibrium, Consumer Surplus, and Producer Surplus from linear curves.",
+      },
+      "weekly-study-goal-tracker": {
+        title: "Weekly Study Goal Tracker",
+        hint: "Subject-wise weekly study hours offline tracker",
+        desc: "Set weekly study hour targets per subject and log completed hours offline.",
+      },
+      "attempt-accuracy-simulator": {
+        title: "Attempt vs Accuracy Simulator",
+        hint: "Simulate negative-marked exam score scenarios",
+        desc: "Simulate expected exam scores under negative marking across Attempt and Accuracy rates.",
+      },
     },
   },
   gu: {
@@ -2617,6 +2717,106 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Tera થી Femto યુનિટ અને SI પારિમાણિક સૂત્રો",
         desc: "SI મેટ્રિક પ્રિફિક્સ કન્વર્ટ કરો અને ફિઝિક્સ ડાયમેન્શન ચકાસો.",
       },
+      "dbms-closure-finder": {
+        title: "DBMS એટ્રિબ્યુટ ક્લોઝર (X⁺)",
+        hint: "ફંક્શનલ ડિપેન્ડન્સી પરથી ક્લોઝર અને સુપરકી",
+        desc: "DBMS માટે FD પરથી X⁺ ક્લોઝર અને સુપરકી સ્ટેટસ ગણો.",
+      },
+      "cache-mapping-calculator": {
+        title: "કેશ મેમરી મેપિંગ બિટ્સ",
+        hint: "ડાયરેક્ટ/સેટ-એસોસિયેટિવ Tag, Index, Offset",
+        desc: "COA અને GATE માટે મેમરી એડ્રેસના Tag, Index અને Offset બિટ્સ ગણો.",
+      },
+      "crc-frame-calculator": {
+        title: "CRC ફ્રેમ અને રિમેઇન્ડર કેલ્ક",
+        hint: "મોડ્યુલો-2 ડિવિઝનથી CRC અને ટ્રાન્સમિટેડ ફ્રેમ",
+        desc: "કમ્પ્યુટર નેટવર્ક્સ માટે CRC રિમેઇન્ડર અને કોડવર્ડ ગણો.",
+      },
+      "bigo-tle-estimator": {
+        title: "CP Big-O TLE અંદાજ",
+        hint: "ઇનપુટ N મુજબ 1-સેકન્ડ TLE (10⁸ ops) ચેક",
+        desc: "કોમ્પિટિટિવ પ્રોગ્રામિંગ માટે Big-O ઓપરેશન્સ અને TLE ચેક કરો.",
+      },
+      "x86-address-calculator": {
+        title: "8086 ફિઝિકલ એડ્રેસ કેલ્ક",
+        hint: "Segment × 10H + Offset (20-bit હેક્સ એડ્રેસ)",
+        desc: "8086 માઇક્રોપ્રોસેસર માટે Segment:Offset પરથી 20-બિટ એડ્રેસ ગણો.",
+      },
+      "rlc-resonance-calculator": {
+        title: "RLC રેઝોનન્સ અને Q-ફેક્ટર",
+        hint: "રેઝોનન્ટ ફ્રિક્વન્સી f₀, બેન્ડવિડ્થ અને Q",
+        desc: "સિરીઝ RLC સર્કિટ માટે f₀, Q-ફેક્ટર અને હાફ-પાવર ફ્રિક્વન્સી ગણો.",
+      },
+      "three-phase-power-calculator": {
+        title: "3-ફેઝ પાવર અને સ્ટાર-ડેલ્ટા",
+        hint: "kW, kVAR, kVA અને સ્ટાર-ડેલ્ટા રેઝિસ્ટન્સ",
+        desc: "થ્રી-ફેઝ એસી પાવર અને બેલેન્સ્ડ સ્ટાર-ડેલ્ટા રૂપાંતર ગણો.",
+      },
+      "beam-bending-calculator": {
+        title: "બીમ બેન્ડિંગ અને શીયર ફોર્સ",
+        hint: "SOM રિએક્શન્સ, Vmax અને Mmax કેલ્ક",
+        desc: "સિમ્પલી સપોર્ટેડ અને કેન્ટીલીવર બીમ માટે શીયર ફોર્સ અને બેન્ડિંગ મોમેન્ટ ગણો.",
+      },
+      "rydberg-spectrum-calculator": {
+        title: "હાઇડ્રોજન સ્પેક્ટ્રમ (રાઇડબર્ગ)",
+        hint: "લાઇમન/બામર વેવલેન્થ (nm) અને એનર્જી (eV)",
+        desc: "રાઇડબર્ગ સૂત્રથી સ્પેક્ટ્રલ તરંગલંબાઈ અને ફોટોન ઊર્જા ગણો.",
+      },
+      "nernst-equation-calculator": {
+        title: "નેર્ન્સ્ટ સમીકરણ (E_cell) કેલ્ક",
+        hint: "298K પર નોન-સ્ટાન્ડર્ડ સેલ પોટેન્શિયલ E_cell",
+        desc: "ઇલેક્ટ્રોકેમિસ્ટ્રી માટે E_cell અને ગિબ્સ ફ્રી એનર્જી ΔG ગણો.",
+      },
+      "lens-maker-calculator": {
+        title: "લેન્સ મેકર્સ ફોર્મ્યુલા અને પાવર",
+        hint: "ફોકલ લેન્થ f અને ડાયોપ્ટર પાવર P",
+        desc: "લેન્સ મેકર્સ સૂત્રથી કેન્દ્રલંબાઈ અને લેન્સનો પાવર ગણો.",
+      },
+      "enzyme-kinetics-calculator": {
+        title: "એન્ઝાઇમ કાઇનેટિક્સ (Vmax / Km)",
+        hint: "માઇકેલિસ-મેન્ટેન વેગ અને લાઇનવીવર-બર્ક",
+        desc: "બાયોકેમિસ્ટ્રી માટે એન્ઝાઇમ પ્રક્રિયા વેગ અને ઇન્ટરસેપ્ટ્સ ગણો.",
+      },
+      "eigenvalue-matrix-calculator": {
+        title: "2×2 મેટ્રિક્સ આઇગનવેલ્યુ કેલ્ક",
+        hint: "ટ્રેસ, ડિટર્મિનન્ટ અને આઇગનવેલ્યુ λ₁, λ₂",
+        desc: "2×2 મેટ્રિક્સનું કેરેક્ટરિસ્ટિક સમીકરણ અને આઇગનવેલ્યુ ગણો.",
+      },
+      "de-moivre-roots-calculator": {
+        title: "ડી મોઇવર કોમ્પ્લેક્સ રૂટ્સ",
+        hint: "પોલર ફોર્મ r∠θ, zⁿ અને n-th મૂળ",
+        desc: "કોમ્પ્લેક્સ નંબરને પોલર ફોર્મમાં બદલો અને n-th મૂળ મેળવો.",
+      },
+      "taylor-series-calculator": {
+        title: "ટેલર અને મેક્લોરિન સિરીઝ એરર",
+        hint: "N ટર્મ્સ અંદાજ અને સાચી કિંમત વચ્ચેની એરર",
+        desc: "e^x, sin(x), cos(x) માટે મેક્લોરિન બહુપદીની ચોકસાઈ તપાસો.",
+      },
+      "annuity-pv-fv-calculator": {
+        title: "એન્યુઇટી PV અને FV કેલ્ક્યુલેટર",
+        hint: "ઓર્ડિનરી એન્યુઇટી vs એન્યુઇટી ડ્યુ PV/FV",
+        desc: "ફાઇનાન્સ માટે એન્યુઇટીનું પ્રેઝન્ટ અને ફ્યુચર વેલ્યુ ગણો.",
+      },
+      "cost-sheet-builder": {
+        title: "કોસ્ટ શીટ અને COGS બિલ્ડર",
+        hint: "પ્રાઇમ કોસ્ટ, વર્ક્સ કોસ્ટ અને વેચાણ કિંમત",
+        desc: "મટીરિયલ, લેબર અને ઓવરહેડ્સ પરથી સંપૂર્ણ કોસ્ટ શીટ બનાવો.",
+      },
+      "market-surplus-calculator": {
+        title: "માર્કેટ ઇક્વિલિબ્રિયમ અને સરપ્લસ",
+        hint: "માંગ/પુરવઠા સંતુલન (P*, Q*) અને કન્ઝ્યુમર સરપ્લસ",
+        desc: "માર્કેટ સંતુલન કિંમત, કન્ઝ્યુમર અને પ્રોડ્યુસર સરપ્લસ ગણો.",
+      },
+      "weekly-study-goal-tracker": {
+        title: "વીકલી સ્ટડી ગોલ ટ્રેકર",
+        hint: "વિષય-વાઇઝ અઠવાડિયાના અભ્યાસ કલાકો ટ્રેક કરો",
+        desc: "દરેક વિષયના સાપ્તાહિક કલાકો નક્કી કરી ઓફલાઇન પ્રગતિ નોંધો.",
+      },
+      "attempt-accuracy-simulator": {
+        title: "એટેમ્પ્ટ vs એક્યુરસી સિમ્યુલેટર",
+        hint: "નેગેટિવ માર્કિંગમાં અંદાજિત સ્કોર સિમ્યુલેટ કરો",
+        desc: "અલગ-અલગ એટેમ્પ્ટ % અને એક્યુરસી % પરથી પરીક્ષાનો સ્કોર તપાસો.",
+      },
     },
   },
   hi: {
@@ -3899,6 +4099,106 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "SI प्रीफिक्स और विमा (Dimension) चेकर",
         hint: "Tera से Femto उपसर्ग और भौतिकी विमीय सूत्र",
         desc: "SI मीट्रिक उपसर्ग बदलें और भौतिकी के विमीय सूत्र जांचें।",
+      },
+      "dbms-closure-finder": {
+        title: "DBMS एट्रिब्यूट क्लोजर (X⁺)",
+        hint: "फंक्शनल डिपेंडेंसी क्लोजर व सुपरकी जांच",
+        desc: "DBMS के लिए FD से एट्रिब्यूट क्लोजर X⁺ और सुपरकी स्थिति निकालें।",
+      },
+      "cache-mapping-calculator": {
+        title: "कैश मेमोरी मैपिंग बिट्स",
+        hint: "डायरेक्ट/सेट-एसोसिएटिव Tag, Index, Offset",
+        desc: "COA और GATE के लिए Tag, Index और ब्लॉक ऑफसेट बिट्स की गणना करें।",
+      },
+      "crc-frame-calculator": {
+        title: "CRC फ्रेम और रिमाइंडर कैल्क",
+        hint: "मॉड्यूलो-2 विभाजन से CRC व ट्रांसमिटेड फ्रेम",
+        desc: "कंप्यूटर नेटवर्क के लिए CRC शेषफल और कोडवर्ड निकालें।",
+      },
+      "bigo-tle-estimator": {
+        title: "CP Big-O TLE एस्टिमेटर",
+        hint: "इनपुट N के लिए 1-सेकंड TLE (10⁸ ops) जांच",
+        desc: "कॉम्पिटिटिव प्रोग्रामिंग के लिए Big-O ऑपरेशंस और TLE सीमा जांचें।",
+      },
+      "x86-address-calculator": {
+        title: "8086 फिजिकल एड्रेस कैल्क",
+        hint: "Segment × 10H + Offset (20-बिट हेक्स एड्रेस)",
+        desc: "8086 माइक्रोप्रोसेसर के लिए 20-बिट फिजिकल मेमोरी एड्रेस निकालें।",
+      },
+      "rlc-resonance-calculator": {
+        title: "RLC रेजोनेंस और Q-फैक्टर",
+        hint: "अनुनाद आवृत्ति f₀, बैंडविड्थ और Q-फैक्टर",
+        desc: "सीरीज RLC परिपथ के लिए f₀, Q-फैक्टर और हाफ-पावर आवृत्तियां निकालें।",
+      },
+      "three-phase-power-calculator": {
+        title: "3-फेज पावर और स्टार-डेल्टा",
+        hint: "kW, kVAR, kVA और स्टार-डेल्टा प्रतिरोध",
+        desc: "थ्री-फेज AC पावर और संतुलित स्टार-डेल्टा रूपांतरण निकालें।",
+      },
+      "beam-bending-calculator": {
+        title: "बीम बेंडिंग और शियर फोर्स",
+        hint: "SOM रिएक्शन, अधिकतम शियर Vmax व मोमेंट Mmax",
+        desc: "सिम्पली सपोर्टेड व कैंटीलीवर बीम के लिए शियर व बेंडिंग मोमेंट निकालें।",
+      },
+      "rydberg-spectrum-calculator": {
+        title: "हाइड्रोजन स्पेक्ट्रम (राइडबर्ग)",
+        hint: "लाइमन/बामर तरंगदैर्ध्य (nm) व ऊर्जा (eV)",
+        desc: "राइडबर्ग सूत्र से स्पेक्ट्रल तरंगदैर्ध्य और फोटॉन ऊर्जा की गणना करें।",
+      },
+      "nernst-equation-calculator": {
+        title: "नेर्न्स्ट समीकरण (E_cell) कैल्क",
+        hint: "298K पर गैर-मानक सेल विभव E_cell व ΔG",
+        desc: "विद्युत रसायन के लिए E_cell और गिब्स मुक्त ऊर्जा ΔG निकालें।",
+      },
+      "lens-maker-calculator": {
+        title: "लेंस मेकर सूत्र और क्षमता",
+        hint: "फोकस दूरी f और डायोप्टर क्षमता P = 100/f",
+        desc: "लेंस मेकर सूत्र से फोकस दूरी और लेंस की क्षमता ज्ञात करें।",
+      },
+      "enzyme-kinetics-calculator": {
+        title: "एंजाइम काइनेटिक्स (Vmax / Km)",
+        hint: "माइकलिस-मेंटेन वेग व लाइनवीवर-बर्क मान",
+        desc: "जैव रसायन के लिए एंजाइम अभिक्रिया वेग और इंटरसेप्ट निकालें।",
+      },
+      "eigenvalue-matrix-calculator": {
+        title: "2×2 मैट्रिक्स आइगेनवैल्यू कैल्क",
+        hint: "ट्रेस, सारणिक और अभिलक्षणिक समीकरण",
+        desc: "2×2 आव्यूह का ट्रेस, सारणिक और आइगेनमान (λ₁, λ₂) ज्ञात करें।",
+      },
+      "de-moivre-roots-calculator": {
+        title: "डी मॉइवर कॉम्प्लेक्स रूट्स",
+        hint: "ध्रुवीय रूप r∠θ, zⁿ और सभी n-वें मूल",
+        desc: "सम्मिश्र संख्या को ध्रुवीय रूप में बदलें और n-वें मूल निकालें।",
+      },
+      "taylor-series-calculator": {
+        title: "टेलर व मैकलॉरिन श्रेणी त्रुटि",
+        hint: "N पदों का सन्निकटन बनाम सटीक मान",
+        desc: "e^x, sin(x), cos(x) के लिए मैकलॉरिन बहुपद त्रुटि की तुलना करें।",
+      },
+      "annuity-pv-fv-calculator": {
+        title: "एन्युइटी PV और FV कैलकुलेटर",
+        hint: "ऑर्डिनरी एन्युइटी बनाम एन्युइटी ड्यू PV/FV",
+        desc: "वित्त के लिए वार्षिकी का वर्तमान और भविष्य मूल्य निकालें।",
+      },
+      "cost-sheet-builder": {
+        title: "कॉस्ट शीट और COGS बिल्डर",
+        hint: "प्राइम कॉस्ट, वर्क्स कॉस्ट व विक्रय मूल्य",
+        desc: "सामग्री, श्रम और उपरिव्यय से संपूर्ण कॉस्ट शीट तैयार करें।",
+      },
+      "market-surplus-calculator": {
+        title: "बाजार संतुलन और अधिशेष कैल्क",
+        hint: "संतुलन (P*, Q*), उपभोक्ता व उत्पादक अधिशेष",
+        desc: "मांग और आपूर्ति वक्रों से बाजार संतुलन और अधिशेष निकालें।",
+      },
+      "weekly-study-goal-tracker": {
+        title: "साप्ताहिक अध्ययन लक्ष्य ट्रैकर",
+        hint: "विषय-वार साप्ताहिक अध्ययन घंटे ट्रैक करें",
+        desc: "प्रत्येक विषय के साप्ताहिक घंटे तय करें और ब्राउज़र में ऑफलाइन लॉग करें।",
+      },
+      "attempt-accuracy-simulator": {
+        title: "अटेम्प्ट बनाम एक्यूरेसी सिम्युलेटर",
+        hint: "नेगेटिव मार्किंग में संभावित स्कोर सिम्युलेट करें",
+        desc: "अटेम्प्ट % और एक्यूरेसी % के आधार पर परीक्षा स्कोर का अनुमान लगाएं।",
       },
     },
   },

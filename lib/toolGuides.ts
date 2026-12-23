@@ -11791,4 +11791,404 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       faqs: [{ question: "1 माइक्रो कितना होता है?", answer: "10⁻⁶।" }],
     },
   },
+  "dbms-closure-finder": {
+    en: {
+      title: "How to Compute Attribute Closure X⁺",
+      steps: [
+        "Enter relation attributes and Functional Dependencies (e.g. AB->C).",
+        "Enter target set X to see X⁺ and check if X is a Superkey.",
+      ],
+      faqs: [{ question: "When is X a Superkey?", answer: "When X⁺ contains every attribute of R." }],
+    },
+    gu: {
+      title: "એટ્રિબ્યુટ ક્લોઝર X⁺ કેવી રીતે ગણવું",
+      steps: ["રિલેશન એટ્રિબ્યુટ્સ અને FD (જેમ કે AB->C) દાખલ કરી X⁺ મેળવો."],
+      faqs: [{ question: "X સુપરકી ક્યારે કહેવાય?", answer: "જ્યારે X⁺ માં રિલેશનના બધા એટ્રિબ્યુટ્સ આવી જાય." }],
+    },
+    hi: {
+      title: "एट्रिब्यूट क्लोजर X⁺ कैसे निकालें",
+      steps: ["रिलेशन एट्रिब्यूट्स और FD (जैसे AB->C) दर्ज करके X⁺ व सुपरकी जांचें।"],
+      faqs: [{ question: "X सुपरकी कब होता है?", answer: "जब X⁺ में R के सभी एट्रिब्यूट्स शामिल हों।" }],
+    },
+  },
+  "cache-mapping-calculator": {
+    en: {
+      title: "How Cache Address Bits Are Split",
+      steps: [
+        "Enter Main Memory (MB), Cache Size (KB), Block Size (Bytes), and Associativity.",
+        "Read Tag, Index, and Block Offset bit counts.",
+      ],
+      faqs: [{ question: "What is Offset bit formula?", answer: "log₂(Block Size in Bytes)." }],
+    },
+    gu: {
+      title: "કેશ એડ્રેસ બિટ્સ કેવી રીતે ગણવા",
+      steps: ["મેમરી, કેશ સાઇઝ, બ્લોક સાઇઝ અને એસોસિએટિવિટી દાખલ કરી Tag, Index, Offset મેળવો."],
+      faqs: [{ question: "ઓફસેટ બિટ્સનું સૂત્ર શું છે?", answer: "log₂(બ્લોક સાઇઝ)." }],
+    },
+    hi: {
+      title: "कैश एड्रेस बिट्स कैसे निकालें",
+      steps: ["मेमोरी, कैश साइज, ब्लॉक साइज व एसोसिएटिविटी दर्ज करके Tag, Index, Offset देखें।"],
+      faqs: [{ question: "ऑफसेट बिट्स का सूत्र क्या है?", answer: "log₂(ब्लॉक साइज)।" }],
+    },
+  },
+  "crc-frame-calculator": {
+    en: {
+      title: "How to Generate a CRC Frame",
+      steps: [
+        "Enter binary Data Bits and Generator Polynomial bits.",
+        "The tool performs Modulo-2 XOR division and appends the CRC remainder.",
+      ],
+      faqs: [{ question: "What operation does Modulo-2 division use?", answer: "Bitwise XOR without carries or borrows." }],
+    },
+    gu: {
+      title: "CRC ફ્રેમ કેવી રીતે બનાવવી",
+      steps: ["ડેટા બિટ્સ અને જનરેટર પોલિનોમિયલ બિટ્સ દાખલ કરી CRC રિમેઇન્ડર મેળવો."],
+      faqs: [{ question: "મોડ્યુલો-2 ભાગાકારમાં શું વપરાય?", answer: "XOR ઓપરેશન." }],
+    },
+    hi: {
+      title: "CRC फ्रेम कैसे बनाएं",
+      steps: ["डेटा बिट्स और जनरेटर पॉलीनोमियल बिट्स दर्ज करके CRC रिमाइंडर देखें।"],
+      faqs: [{ question: "मॉड्यूलो-2 विभाजन में क्या उपयोग होता है?", answer: "XOR ऑपरेशन।" }],
+    },
+  },
+  "bigo-tle-estimator": {
+    en: {
+      title: "How to Estimate TLE from Constraints",
+      steps: [
+        "Enter the maximum input size N from your coding problem.",
+        "Pick a time complexity whose operation count stays well below 10⁸.",
+      ],
+      faqs: [{ question: "What is the standard 1-second limit?", answer: "Roughly 10⁸ simple operations in C++/Java." }],
+    },
+    gu: {
+      title: "TLE અંદાજ કેવી રીતે લગાવવો",
+      steps: ["પ્રોબ્લેમની મહત્તમ N કિંમત દાખલ કરી કઈ Big-O કોમ્પ્લેક્સિટી ચાલશે તે જુઓ."],
+      faqs: [{ question: "1 સેકન્ડમાં કેટલા ઓપરેશન્સ થાય?", answer: "લગભગ 10⁸ ઓપરેશન્સ." }],
+    },
+    hi: {
+      title: "TLE का अनुमान कैसे लगाएं",
+      steps: ["समस्या की अधिकतम N सीमा दर्ज करें और 10⁸ ops सीमा के भीतर जटिलता चुनें।"],
+      faqs: [{ question: "1 सेकंड की मानक सीमा क्या है?", answer: "लगभग 10⁸ सरल ऑपरेशंस।" }],
+    },
+  },
+  "x86-address-calculator": {
+    en: {
+      title: "How 8086 Calculates Physical Address",
+      steps: [
+        "Enter 16-bit Segment and Offset registers in Hexadecimal.",
+        "Physical Address = (Segment × 16) + Offset.",
+      ],
+      faqs: [{ question: "How wide is the 8086 address bus?", answer: "20 bits (1 MB address space)." }],
+    },
+    gu: {
+      title: "8086 ફિઝિકલ એડ્રેસ કેવી રીતે ગણે છે",
+      steps: ["16-બિટ Segment અને Offset હેક્સમાં દાખલ કરી 20-બિટ એડ્રેસ મેળવો."],
+      faqs: [{ question: "8086 એડ્રેસ બસ કેટલા બિટની છે?", answer: "20 બિટ (1 MB)." }],
+    },
+    hi: {
+      title: "8086 फिजिकल एड्रेस कैसे निकालता है",
+      steps: ["16-बिट Segment और Offset हेक्स में दर्ज करके 20-बिट एड्रेस पाएं।"],
+      faqs: [{ question: "8086 एड्रेस बस कितने बिट की होती है?", answer: "20 बिट (1 MB)।" }],
+    },
+  },
+  "rlc-resonance-calculator": {
+    en: {
+      title: "How to Solve Series RLC Resonance",
+      steps: [
+        "Enter R (Ω), L (mH), and C (μF).",
+        "View Resonant Frequency f₀, Quality Factor Q, and Bandwidth.",
+      ],
+      faqs: [{ question: "What is Q-Factor?", answer: "Q = (1/R)√(L/C), measuring selectivity." }],
+    },
+    gu: {
+      title: "RLC રેઝોનન્સ કેવી રીતે ગણવું",
+      steps: ["R, L અને C ની કિંમત દાખલ કરી f₀, Q-ફેક્ટર અને બેન્ડવિડ્થ મેળવો."],
+      faqs: [{ question: "Q-ફેક્ટરનું સૂત્ર શું છે?", answer: "Q = (1/R)√(L/C)." }],
+    },
+    hi: {
+      title: "RLC रेजोनेंस कैसे हल करें",
+      steps: ["R, L और C मान दर्ज करके f₀, Q-फैक्टर और बैंडविड्थ निकालें।"],
+      faqs: [{ question: "Q-फैक्टर क्या है?", answer: "Q = (1/R)√(L/C)।" }],
+    },
+  },
+  "three-phase-power-calculator": {
+    en: {
+      title: "How to Compute 3-Phase Power & Star-Delta",
+      steps: [
+        "Enter Line Voltage, Line Current, and Power Factor cos φ.",
+        "Use the Delta-to-Star converter for balanced 3-phase networks.",
+      ],
+      faqs: [{ question: "What is R_Y from R_Δ?", answer: "R_Y = R_Δ / 3 for balanced impedances." }],
+    },
+    gu: {
+      title: "3-ફેઝ પાવર અને સ્ટાર-ડેલ્ટા કેવી રીતે ગણવું",
+      steps: ["લાઇન વોલ્ટેજ, કરંટ અને પાવર ફેક્ટર દાખલ કરી kW, kVA, kVAR મેળવો."],
+      faqs: [{ question: "R_Δ પરથી R_Y કેવી રીતે મળે?", answer: "R_Y = R_Δ / 3." }],
+    },
+    hi: {
+      title: "3-फेज पावर व स्टार-डेल्टा कैसे निकालें",
+      steps: ["लाइन वोल्टेज, करंट और पावर फैक्टर दर्ज करके kW, kVA, kVAR देखें।"],
+      faqs: [{ question: "R_Δ से R_Y कैसे निकलता है?", answer: "R_Y = R_Δ / 3।" }],
+    },
+  },
+  "beam-bending-calculator": {
+    en: {
+      title: "How to Find Max Shear & Bending Moment",
+      steps: [
+        "Select Simply Supported or Cantilever beam with Point Load or UDL.",
+        "Enter span L and load to read Reactions, V_max, and M_max.",
+      ],
+      faqs: [{ question: "What is M_max for Cantilever with end load W?", answer: "M_max = W · L at the fixed support." }],
+    },
+    gu: {
+      title: "બીમ બેન્ડિંગ મોમેન્ટ અને શીયર ફોર્સ કેવી રીતે ગણવો",
+      steps: ["બીમનો પ્રકાર, લંબાઈ L અને લોડ દાખલ કરી V_max તથા M_max મેળવો."],
+      faqs: [{ question: "કેન્ટીલીવર એન્ડ લોડમાં M_max કેટલું?", answer: "M_max = W · L." }],
+    },
+    hi: {
+      title: "बीम शियर व बेंडिंग मोमेंट कैसे निकालें",
+      steps: ["बीम प्रकार, लंबाई L और भार दर्ज करके V_max व M_max प्राप्त करें।"],
+      faqs: [{ question: "कैंटीलीवर एंड लोड में M_max क्या है?", answer: "M_max = W · L।" }],
+    },
+  },
+  "rydberg-spectrum-calculator": {
+    en: {
+      title: "How to Use the Rydberg Formula",
+      steps: [
+        "Enter lower shell n₁, upper shell n₂, and atomic number Z.",
+        "Read the spectral series, wavelength (nm), and energy (eV).",
+      ],
+      faqs: [{ question: "Which series is UV?", answer: "Lyman series (n₁ = 1)." }],
+    },
+    gu: {
+      title: "રાઇડબર્ગ સૂત્ર કેવી રીતે વાપરવું",
+      steps: ["n₁, n₂ અને પરમાણુ ક્રમાંક Z દાખલ કરી તરંગલંબાઈ અને ઊર્જા મેળવો."],
+      faqs: [{ question: "UV વિસ્તારમાં કઈ શ્રેણી આવે?", answer: "લાઇમન શ્રેણી (n₁ = 1)." }],
+    },
+    hi: {
+      title: "राइडबर्ग सूत्र का उपयोग कैसे करें",
+      steps: ["n₁, n₂ और परमाणु क्रमांक Z दर्ज करके तरंगदैर्ध्य व ऊर्जा देखें।"],
+      faqs: [{ question: "UV क्षेत्र में कौन सी श्रेणी आती है?", answer: "लाइमन श्रेणी (n₁ = 1)।" }],
+    },
+  },
+  "nernst-equation-calculator": {
+    en: {
+      title: "How to Use the Nernst Equation Calculator",
+      steps: [
+        "Enter Standard Potential E°, electron count n, and quotient Q.",
+        "View E_cell at 298 K and ΔG in kJ/mol.",
+      ],
+      faqs: [{ question: "What is 2.303RT/F at 298 K?", answer: "Approximately 0.0591 V." }],
+    },
+    gu: {
+      title: "નેર્ન્સ્ટ સમીકરણ કેવી રીતે વાપરવું",
+      steps: ["E°, ઇલેક્ટ્રોન n અને Q દાખલ કરી E_cell અને ΔG મેળવો."],
+      faqs: [{ question: "298 K પર 2.303RT/F કેટલા થાય?", answer: "લગભગ 0.0591 V." }],
+    },
+    hi: {
+      title: "नेर्न्स्ट समीकरण कैसे उपयोग करें",
+      steps: ["E°, इलेक्ट्रॉन n और Q दर्ज करके E_cell व ΔG निकालें।"],
+      faqs: [{ question: "298 K पर 2.303RT/F क्या होता है?", answer: "लगभग 0.0591 V।" }],
+    },
+  },
+  "lens-maker-calculator": {
+    en: {
+      title: "How to Use Lens Maker's Formula",
+      steps: [
+        "Enter refractive index n and signed radii R₁, R₂ in cm.",
+        "Inspect Focal Length (cm) and Optical Power (Dioptres).",
+      ],
+      faqs: [{ question: "How is Dioptre Power calculated?", answer: "P = 100 / f(cm)." }],
+    },
+    gu: {
+      title: "લેન્સ મેકર્સ ફોર્મ્યુલા કેવી રીતે વાપરવું",
+      steps: ["વક્રીભવનાંક n અને R₁, R₂ (cm) દાખલ કરી ફોકલ લેન્થ અને પાવર મેળવો."],
+      faqs: [{ question: "ડાયોપ્ટર પાવરનું સૂત્ર શું છે?", answer: "P = 100 / f(cm)." }],
+    },
+    hi: {
+      title: "लेंस मेकर सूत्र का उपयोग कैसे करें",
+      steps: ["अपवर्तनांक n और R₁, R₂ (cm) दर्ज करके फोकस दूरी व क्षमता देखें।"],
+      faqs: [{ question: "डायोप्टर क्षमता कैसे निकलती है?", answer: "P = 100 / f(cm)।" }],
+    },
+  },
+  "enzyme-kinetics-calculator": {
+    en: {
+      title: "How to Calculate Enzyme Velocity",
+      steps: [
+        "Enter V_max, K_m, and substrate concentration [S].",
+        "Inspect velocity v and Lineweaver-Burk x/y intercepts.",
+      ],
+      faqs: [{ question: "When does v = V_max / 2?", answer: "When [S] = K_m." }],
+    },
+    gu: {
+      title: "એન્ઝાઇમ વેગ કેવી રીતે ગણવો",
+      steps: ["V_max, K_m અને [S] દાખલ કરી પ્રક્રિયા વેગ v મેળવો."],
+      faqs: [{ question: "v = V_max/2 ક્યારે થાય?", answer: "જ્યારે [S] = K_m હોય." }],
+    },
+    hi: {
+      title: "एंजाइम वेग कैसे निकालें",
+      steps: ["V_max, K_m और [S] दर्ज करके वेग v और इंटरसेप्ट देखें।"],
+      faqs: [{ question: "v = V_max/2 कब होता है?", answer: "जब [S] = K_m हो।" }],
+    },
+  },
+  "eigenvalue-matrix-calculator": {
+    en: {
+      title: "How to Find 2×2 Eigenvalues",
+      steps: [
+        "Enter the four matrix entries a, b, c, d.",
+        "Read Trace, Determinant, Characteristic Equation, and Eigenvalues.",
+      ],
+      faqs: [{ question: "Can eigenvalues be complex?", answer: "Yes, when Trace² − 4·Det < 0." }],
+    },
+    gu: {
+      title: "2×2 મેટ્રિક્સની આઇગનવેલ્યુ કેવી રીતે શોધવી",
+      steps: ["મેટ્રિક્સના 4 અંકો દાખલ કરી ટ્રેસ, ડિટર્મિનન્ટ અને λ₁, λ₂ મેળવો."],
+      faqs: [{ question: "શું આઇગનવેલ્યુ કોમ્પ્લેક્સ હોઈ શકે?", answer: "હા, જ્યારે Trace² − 4·Det < 0 હોય." }],
+    },
+    hi: {
+      title: "2×2 आव्यूह के आइगेनमान कैसे निकालें",
+      steps: ["आव्यूह के चारों मान दर्ज करें और ट्रेस, सारणिक व λ₁, λ₂ देखें।"],
+      faqs: [{ question: "क्या आइगेनमान सम्मिश्र हो सकते हैं?", answer: "हाँ, जब Trace² − 4·Det < 0 हो।" }],
+    },
+  },
+  "de-moivre-roots-calculator": {
+    en: {
+      title: "How to Use De Moivre's Theorem",
+      steps: [
+        "Enter Real part a, Imaginary part b, and order n.",
+        "View Polar Form, zⁿ, and all n-th roots.",
+      ],
+      faqs: [{ question: "How are n-th roots spaced?", answer: "Uniformly by 360° / n around the origin." }],
+    },
+    gu: {
+      title: "ડી મોઇવર પ્રમેય કેવી રીતે વાપરવો",
+      steps: ["a, b અને n દાખલ કરી પોલર ફોર્મ, zⁿ અને n-th મૂળ મેળવો."],
+      faqs: [{ question: "બધા n-th મૂળ વચ્ચે કેટલો ખૂણો હોય?", answer: "360° / n." }],
+    },
+    hi: {
+      title: "डी मॉइवर प्रमेय कैसे उपयोग करें",
+      steps: ["a, b और n दर्ज करके ध्रुवीय रूप, zⁿ और सभी n-वें मूल देखें।"],
+      faqs: [{ question: "n-वें मूलों के बीच कोण कितना होता है?", answer: "360° / n।" }],
+    },
+  },
+  "taylor-series-calculator": {
+    en: {
+      title: "How to Check Maclaurin Truncation Error",
+      steps: [
+        "Choose e^x, sin(x), cos(x), or ln(1+x), enter x, and set terms N.",
+        "Compare the polynomial approximation against the exact value.",
+      ],
+      faqs: [{ question: "Where is Maclaurin series most accurate?", answer: "Near x = 0." }],
+    },
+    gu: {
+      title: "મેક્લોરિન સિરીઝ એરર કેવી રીતે તપાસવી",
+      steps: ["ફંક્શન, x અને ટર્મ્સ N પસંદ કરી અંદાજિત અને સાચી કિંમત સરખાવો."],
+      faqs: [{ question: "મેક્લોરિન સિરીઝ ક્યાં સૌથી સચોટ હોય?", answer: "x = 0 ની નજીક." }],
+    },
+    hi: {
+      title: "मैकलॉरिन श्रेणी त्रुटि कैसे जांचें",
+      steps: ["फलन, x और पदों की संख्या N चुनकर सन्निकटन व सटीक मान तुलना करें।"],
+      faqs: [{ question: "मैकलॉरिन श्रेणी कहाँ सबसे सटीक होती है?", answer: "x = 0 के पास।" }],
+    },
+  },
+  "annuity-pv-fv-calculator": {
+    en: {
+      title: "How to Compute Annuity PV & FV",
+      steps: [
+        "Enter periodic payment PMT, rate per period %, and periods n.",
+        "Compare Ordinary Annuity vs Annuity Due PV and FV.",
+      ],
+      faqs: [{ question: "How do Ordinary and Due differ?", answer: "Annuity Due payments occur at the start of each period." }],
+    },
+    gu: {
+      title: "એન્યુઇટી PV અને FV કેવી રીતે ગણવું",
+      steps: ["PMT, વ્યાજ દર % અને સમયગાળો n દાખલ કરી PV અને FV મેળવો."],
+      faqs: [{ question: "ઓર્ડિનરી અને ડ્યુ વચ્ચે શું ફેર?", answer: "એન્યુઇટી ડ્યુમાં ચુકવણી સમયગાળાની શરૂઆતમાં થાય છે." }],
+    },
+    hi: {
+      title: "एन्युइटी PV और FV कैसे निकालें",
+      steps: ["PMT, ब्याज दर % और अवधि n दर्ज करके दोनों प्रकार के PV व FV देखें।"],
+      faqs: [{ question: "ऑर्डिनरी और ड्यू में क्या अंतर है?", answer: "एन्युइटी ड्यू में भुगतान अवधि के आरंभ में होता है।" }],
+    },
+  },
+  "cost-sheet-builder": {
+    en: {
+      title: "How to Build a Cost Sheet",
+      steps: [
+        "Enter Direct Materials, Direct Labor, and Factory/Admin/Selling Overheads.",
+        "Inspect Prime Cost, Works Cost, Cost of Production, and Selling Price.",
+      ],
+      faqs: [{ question: "What equals Works Cost?", answer: "Prime Cost + Factory Overheads." }],
+    },
+    gu: {
+      title: "કોસ્ટ શીટ કેવી રીતે બનાવવી",
+      steps: ["ડાયરેક્ટ મટીરિયલ, લેબર અને ઓવરહેડ્સ દાખલ કરી પ્રાઇમ/વર્ક્સ કોસ્ટ મેળવો."],
+      faqs: [{ question: "વર્ક્સ કોસ્ટ એટલે શું?", answer: "પ્રાઇમ કોસ્ટ + ફેક્ટરી ઓવરહેડ્સ." }],
+    },
+    hi: {
+      title: "कॉस्ट शीट कैसे बनाएं",
+      steps: ["प्रत्यक्ष सामग्री, श्रम और उपरिव्यय दर्ज करके प्राइम व वर्क्स कॉस्ट देखें।"],
+      faqs: [{ question: "वर्क्स कॉस्ट क्या होती है?", answer: "प्राइम कॉस्ट + फैक्ट्री उपरिव्यय।" }],
+    },
+  },
+  "market-surplus-calculator": {
+    en: {
+      title: "How to Compute Consumer & Producer Surplus",
+      steps: [
+        "Enter linear Demand (P = a − bQ) and Supply (P = c + dQ) constants.",
+        "Read Equilibrium (P*, Q*), Consumer Surplus, and Producer Surplus.",
+      ],
+      faqs: [{ question: "What is Consumer Surplus?", answer: "Area between the Demand curve and Equilibrium price P*." }],
+    },
+    gu: {
+      title: "કન્ઝ્યુમર અને પ્રોડ્યુસર સરપ્લસ કેવી રીતે ગણવો",
+      steps: ["ડિમાન્ડ અને સપ્લાય સમીકરણના અચળાંકો દાખલ કરી સંતુલન અને સરપ્લસ મેળવો."],
+      faqs: [{ question: "કન્ઝ્યુમર સરપ્લસ એટલે શું?", answer: "ડિમાન્ડ કર્વ અને સંતુલન કિંમત P* વચ્ચેનો વિસ્તાર." }],
+    },
+    hi: {
+      title: "उपभोक्ता व उत्पादक अधिशेष कैसे निकालें",
+      steps: ["मांग व आपूर्ति समीकरणों के मान दर्ज करके संतुलन व अधिशेष देखें।"],
+      faqs: [{ question: "उपभोक्ता अधिशेष क्या है?", answer: "मांग वक्र और संतुलन मूल्य P* के बीच का क्षेत्रफल।" }],
+    },
+  },
+  "weekly-study-goal-tracker": {
+    en: {
+      title: "How to Use Weekly Study Goal Tracker",
+      steps: [
+        "Add subjects with target weekly hours and tap +1h as you finish sessions.",
+        "Progress saves locally in your browser.",
+      ],
+      faqs: [{ question: "Is my study log saved?", answer: "Yes, in browser localStorage." }],
+    },
+    gu: {
+      title: "વીકલી સ્ટડી ગોલ ટ્રેકર કેવી રીતે વાપરવું",
+      steps: ["વિષય અને ટાર્ગેટ કલાકો ઉમેરી સેશન પૂર્ણ થયે +1h દબાવો."],
+      faqs: [{ question: "શું ડેટા સેવ રહેશે?", answer: "હા, બ્રાઉઝરમાં ઓફલાઇન સેવ રહેશે." }],
+    },
+    hi: {
+      title: "साप्ताहिक अध्ययन लक्ष्य ट्रैकर कैसे उपयोग करें",
+      steps: ["विषय व लक्ष्य घंटे जोड़ें और पढ़ाई पूरी होने पर +1h दबाएं।"],
+      faqs: [{ question: "क्या डेटा सेव रहेगा?", answer: "हाँ, ब्राउज़र में स्थानीय रूप से सेव रहेगा।" }],
+    },
+  },
+  "attempt-accuracy-simulator": {
+    en: {
+      title: "How to Simulate Exam Score Scenarios",
+      steps: [
+        "Enter total questions and +/− marking scheme.",
+        "Adjust Attempt % and Accuracy % to inspect net score.",
+      ],
+      faqs: [{ question: "How is net score computed?", answer: "(Correct × Plus) − (Wrong × Penalty)." }],
+    },
+    gu: {
+      title: "એટેમ્પ્ટ vs એક્યુરસી સિમ્યુલેટર કેવી રીતે વાપરવું",
+      steps: ["કુલ પ્રશ્નો અને માર્કિંગ સ્કીમ દાખલ કરી એટેમ્પ્ટ % અને એક્યુરસી % સેટ કરો."],
+      faqs: [{ question: "નેટ સ્કોર કેવી રીતે ગણાય?", answer: "(સાચા × પ્લસ) − (ખોટા × માઇનસ)." }],
+    },
+    hi: {
+      title: "अटेम्प्ट बनाम एक्यूरेसी सिम्युलेटर कैसे उपयोग करें",
+      steps: ["कुल प्रश्न और अंकन योजना दर्ज करके अटेम्प्ट % व एक्यूरेसी % बदलें।"],
+      faqs: [{ question: "शुद्ध स्कोर कैसे निकलता है?", answer: "(सही × प्लस) − (गलत × माइनस)।" }],
+    },
+  },
 };

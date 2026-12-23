@@ -2457,4 +2457,204 @@ export const TOOLS: ToolMeta[] = [
     badge: "Science",
     category: "Calculators",
   },
+  {
+    id: "dbms-closure-finder",
+    href: "/tools/dbms-closure-finder",
+    title: "DBMS Attribute Closure (X⁺)",
+    gujaratiHint: "DBMS & GATE mate Functional Dependencies parthi Attribute Closure & Superkey gano",
+    description:
+      "Compute Attribute Closure X⁺ from Functional Dependencies and check Superkey status.",
+    badge: "Coding",
+    category: "Calculators",
+  },
+  {
+    id: "cache-mapping-calculator",
+    href: "/tools/cache-mapping-calculator",
+    title: "Cache Memory Mapping Bits",
+    gujaratiHint: "COA/GATE mate Direct & Set-Associative Cache na Tag, Index & Offset bits gano",
+    description:
+      "Calculate Tag, Index, and Block Offset bits for Direct-Mapped and Set-Associative caches.",
+    badge: "Coding",
+    category: "Calculators",
+  },
+  {
+    id: "crc-frame-calculator",
+    href: "/tools/crc-frame-calculator",
+    title: "CRC Frame & Remainder Calc",
+    gujaratiHint: "Computer Networks lab mate Modulo-2 division thi CRC Remainder & Frame gano",
+    description:
+      "Compute CRC Remainder and Transmitted Binary Frame using Modulo-2 polynomial division.",
+    badge: "Coding",
+    category: "Calculators",
+  },
+  {
+    id: "bigo-tle-estimator",
+    href: "/tools/bigo-tle-estimator",
+    title: "CP Big-O TLE Estimator",
+    gujaratiHint: "DSA/CP mate input N parthi 1-sec TLE (10^8 ops) pass thase ke nahi te check karo",
+    description:
+      "Estimate operation counts across Big-O complexities against a 1-second TLE limit.",
+    badge: "Coding",
+    category: "Calculators",
+  },
+  {
+    id: "x86-address-calculator",
+    href: "/tools/x86-address-calculator",
+    title: "8086 Physical Address Calc",
+    gujaratiHint: "Microprocessor lab mate 16-bit Segment:Offset mathi 20-bit Physical Address gano",
+    description:
+      "Calculate 20-bit Physical Memory Address (Segment × 10H + Offset) for 8086.",
+    badge: "Coding",
+    category: "Calculators",
+  },
+  {
+    id: "rlc-resonance-calculator",
+    href: "/tools/rlc-resonance-calculator",
+    title: "RLC Resonance & Q-Factor",
+    gujaratiHint: "Electrical Engineering mate Resonant Frequency f0, Bandwidth & Q-Factor gano",
+    description:
+      "Compute Resonant Frequency, Quality Factor, Bandwidth, and Half-Power Frequencies for RLC.",
+    badge: "Engineering",
+    category: "Calculators",
+  },
+  {
+    id: "three-phase-power-calculator",
+    href: "/tools/three-phase-power-calculator",
+    title: "3-Phase Power & Star-Delta",
+    gujaratiHint: "EEE mate 3-Phase kW/kVA/kVAR ane Balanced Star-Delta resistor conversion",
+    description:
+      "Calculate Three-Phase Active, Reactive & Apparent Power plus Star-Delta conversion.",
+    badge: "Engineering",
+    category: "Calculators",
+  },
+  {
+    id: "beam-bending-calculator",
+    href: "/tools/beam-bending-calculator",
+    title: "Beam Bending & Shear Force",
+    gujaratiHint: "Civil/Mech SOM mate Simply Supported & Cantilever Beam Reactions, Vmax & Mmax",
+    description:
+      "Compute Support Reactions, Max Shear Force, and Max Bending Moment for standard beams.",
+    badge: "Engineering",
+    category: "Calculators",
+  },
+  {
+    id: "rydberg-spectrum-calculator",
+    href: "/tools/rydberg-spectrum-calculator",
+    title: "Hydrogen Spectrum (Rydberg)",
+    gujaratiHint: "Atomic Structure mate Lyman/Balmer Wavelength (nm) ane Photon Energy (eV) gano",
+    description:
+      "Calculate spectral wavelength, wavenumber, and transition energy using the Rydberg formula.",
+    badge: "Science",
+    category: "Calculators",
+  },
+  {
+    id: "nernst-equation-calculator",
+    href: "/tools/nernst-equation-calculator",
+    title: "Nernst Equation (E_cell) Calc",
+    gujaratiHint: "Electrochemistry mate 298K par Non-Standard Cell Potential E_cell & ΔG gano",
+    description:
+      "Compute Non-Standard Cell Potential E_cell and Gibbs Free Energy ΔG at 298 K.",
+    badge: "Chemistry",
+    category: "Calculators",
+  },
+  {
+    id: "lens-maker-calculator",
+    href: "/tools/lens-maker-calculator",
+    title: "Lens Maker's Formula & Power",
+    gujaratiHint: "Ray Optics mate Focal Length f ane Dioptre Power P = 100/f gano",
+    description:
+      "Calculate Focal Length and Optical Power in Dioptres using Lens Maker's Formula.",
+    badge: "Science",
+    category: "Calculators",
+  },
+  {
+    id: "enzyme-kinetics-calculator",
+    href: "/tools/enzyme-kinetics-calculator",
+    title: "Enzyme Kinetics (Vmax / Km)",
+    gujaratiHint: "Biochemistry/Biotech mate Michaelis-Menten velocity & Lineweaver-Burk intercepts",
+    description:
+      "Compute Michaelis-Menten reaction velocity and Lineweaver-Burk intercepts.",
+    badge: "Science",
+    category: "Calculators",
+  },
+  {
+    id: "eigenvalue-matrix-calculator",
+    href: "/tools/eigenvalue-matrix-calculator",
+    title: "2×2 Matrix Eigenvalues Calc",
+    gujaratiHint: "Linear Algebra mate Trace, Determinant, Characteristic Eq & Eigenvalues λ1, λ2",
+    description:
+      "Compute Trace, Determinant, Characteristic Equation, and Eigenvalues of a 2×2 matrix.",
+    badge: "Engineering",
+    category: "Calculators",
+  },
+  {
+    id: "de-moivre-roots-calculator",
+    href: "/tools/de-moivre-roots-calculator",
+    title: "De Moivre's Complex Roots",
+    gujaratiHint: "Engineering Maths mate Polar Form (r∠θ), z^n ane badha n-th complex roots gano",
+    description:
+      "Convert complex numbers to Polar Form, compute zⁿ, and list all n-th complex roots.",
+    badge: "Engineering",
+    category: "Calculators",
+  },
+  {
+    id: "taylor-series-calculator",
+    href: "/tools/taylor-series-calculator",
+    title: "Taylor & Maclaurin Error Calc",
+    gujaratiHint: "Calculus mate e^x, sin(x), cos(x), ln(1+x) nu N-term approximation & error gano",
+    description:
+      "Compare N-term Maclaurin polynomial approximations against exact function values.",
+    badge: "Engineering",
+    category: "Calculators",
+  },
+  {
+    id: "annuity-pv-fv-calculator",
+    href: "/tools/annuity-pv-fv-calculator",
+    title: "Annuity PV & FV Calculator",
+    gujaratiHint: "Finance/BBA mate Ordinary Annuity vs Annuity Due Present & Future Value gano",
+    description:
+      "Calculate Present Value and Future Value for Ordinary Annuities and Annuities Due.",
+    badge: "Finance",
+    category: "Calculators",
+  },
+  {
+    id: "cost-sheet-builder",
+    href: "/tools/cost-sheet-builder",
+    title: "Cost Sheet & COGS Builder",
+    gujaratiHint: "B.Com/CA Costing mate Prime Cost, Works Cost, COGS & Selling Price gano",
+    description:
+      "Build a Cost Accounting statement from Prime Cost to Works Cost, COGS, and Sales.",
+    badge: "Finance",
+    category: "Calculators",
+  },
+  {
+    id: "market-surplus-calculator",
+    href: "/tools/market-surplus-calculator",
+    title: "Equilibrium & Surplus Calc",
+    gujaratiHint: "Microeconomics mate Demand/Supply Equilibrium (P*, Q*) & Consumer Surplus gano",
+    description:
+      "Find Market Equilibrium, Consumer Surplus, and Producer Surplus from linear curves.",
+    badge: "Finance",
+    category: "Calculators",
+  },
+  {
+    id: "weekly-study-goal-tracker",
+    href: "/tools/weekly-study-goal-tracker",
+    title: "Weekly Study Goal Tracker",
+    gujaratiHint: "Subject-wise weekly study hours target set kari offline progress track karo",
+    description:
+      "Set weekly study hour targets per subject and log completed hours offline.",
+    badge: "Study",
+    category: "PDF & Docs",
+  },
+  {
+    id: "attempt-accuracy-simulator",
+    href: "/tools/attempt-accuracy-simulator",
+    title: "Attempt vs Accuracy Simulator",
+    gujaratiHint: "Negative marking exam ma Attempt % ane Accuracy % parthi expected score gano",
+    description:
+      "Simulate expected exam scores under negative marking across Attempt and Accuracy rates.",
+    badge: "Study",
+    category: "Calculators",
+  },
 ];
