@@ -1034,6 +1034,76 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Save book page numbers & key quotes locally",
         desc: "Save textbook page numbers, quotes & paper references locally and copy all.",
       },
+      "interference-diffraction-calculator": {
+        title: "YDSE & Diffraction Grating",
+        hint: "Solve Fringe Width β = λD/d & Grating Angle θ",
+        desc: "Solve Young's Double Slit fringe width & Diffraction Grating maxima offline.",
+      },
+      "rc-rl-time-constant": {
+        title: "RC & RL Time Constant (τ)",
+        hint: "Calculate τ = RC, L/R & Charging Voltage V(t)",
+        desc: "Calculate RC/RL Time Constants and Capacitor Charging/Discharging Voltage.",
+      },
+      "thermal-expansion-calculator": {
+        title: "Thermal Expansion Calc",
+        hint: "Compute Linear ΔL, Area & Volume Expansion %",
+        desc: "Compute Linear, Area & Volumetric thermal expansion for solids and metals.",
+      },
+      "stokes-reynolds-calculator": {
+        title: "Stokes & Reynolds Flow",
+        hint: "Check Laminar/Turbulent Re & Stokes Drag 6πηrv",
+        desc: "Calculate Reynolds Number, Flow Regime & Stokes Viscous Drag Force.",
+      },
+      "channel-capacity-calculator": {
+        title: "Shannon & Nyquist Bitrate",
+        hint: "Calculate Channel Capacity B log2(1+SNR) & Nyquist",
+        desc: "Compute Shannon Channel Capacity, Nyquist Bitrate & Linear SNR from dB.",
+      },
+      "hardy-weinberg-calculator": {
+        title: "Hardy-Weinberg (NEET Bio)",
+        hint: "Solve p + q = 1 & p² + 2pq + q² = 1 genotypes",
+        desc: "Calculate allele (p, q) & genotype (AA, Aa, aa) frequencies for Biology.",
+      },
+      "serial-dilution-calculator": {
+        title: "Serial Dilution (C1V1=C2V2)",
+        hint: "Find Stock Volume V1 & 5-tube dilution table",
+        desc: "Compute Stock Volume with C1V1 = C2V2 and view a 5-step Serial Dilution table.",
+      },
+      "raoults-law-calculator": {
+        title: "Raoult's Law & Vapor Press.",
+        hint: "Solve P_total = P°A·XA + P°B·XB & Vapor Y_A",
+        desc: "Solve Raoult's Law Partial Pressures, Total Pressure & Vapor Mole Fraction.",
+      },
+      "set-theory-calculator": {
+        title: "Set Operations (A ∪ B, A ∩ B)",
+        hint: "Compute Union, Intersection, Difference & Power Set",
+        desc: "Compute Set Union, Intersection, Symmetric Difference & Power Set size 2^n.",
+      },
+      "zscore-calculator": {
+        title: "Z-Score & Normal Percentile",
+        hint: "Calculate Z-Score & Normal Percentile % offline",
+        desc: "Calculate Z-Score and Cumulative Normal Distribution Percentile % offline.",
+      },
+      "elasticity-demand-calculator": {
+        title: "Price Elasticity of Demand",
+        hint: "Solve Arc Elasticity %ΔQ/%ΔP & Revenue change",
+        desc: "Calculate Midpoint Price Elasticity of Demand & Elastic/Inelastic status.",
+      },
+      "cagr-roi-calculator": {
+        title: "CAGR, ROI & Rule of 72",
+        hint: "Calculate Annualized CAGR %, ROI % & Doubling Time",
+        desc: "Calculate CAGR %, Absolute ROI % & Rule-of-72 Doubling Time for Finance.",
+      },
+      "sleep-cycle-calculator": {
+        title: "Student Sleep Cycle Planner",
+        hint: "Plan 90-minute REM sleep bedtimes for exam prep",
+        desc: "Find optimal student bedtimes aligned with 90-minute REM sleep cycles.",
+      },
+      "offer-compare-calculator": {
+        title: "Job Offer A vs B Compare",
+        hint: "Compare 2 job offers after rent & commute costs",
+        desc: "Compare two job offers side-by-side after city rent & commute expenses.",
+      },
     },
   },
   gu: {
@@ -2017,6 +2087,76 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "ચોપડીના પેજ નંબર અને મહત્વના ક્વોટ્સ ઓફલાઇન સેવ કરો",
         desc: "અસાઇનમેન્ટ અને રિસર્ચ માટે પેજ રેફરન્સ સેવ કરી કોપી કરો.",
       },
+      "interference-diffraction-calculator": {
+        title: "YDSE અને ડિફ્રેક્શન ગ્રેટિંગ",
+        hint: "ફ્રિન્જ પહોળાઈ β = λD/d અને ડિફ્રેક્શન ખૂણો θ ગણો",
+        desc: "Wave Optics માટે YDSE અને Grating ના દાખલા તરત ઉકેલો.",
+      },
+      "rc-rl-time-constant": {
+        title: "RC અને RL ટાઇમ કોન્સ્ટન્ટ (τ)",
+        hint: "કેપેસિટર ચાર્જિંગ V(t), τ = RC અને L/R ગણો",
+        desc: "ઇલેક્ટ્રિકલ સર્કિટ માટે RC/RL ટાઇમ કોન્સ્ટન્ટ અને વોલ્ટેજ ગણો.",
+      },
+      "thermal-expansion-calculator": {
+        title: "થર્મલ એક્સપાન્શન કેલ્ક્યુલેટર",
+        hint: "રેખીય ΔL = αLΔT, ક્ષેત્રફળ અને કદ પ્રસરણ % ગણો",
+        desc: "ઘન પદાર્થો અને ધાતુઓનું ઉષ્મીય પ્રસરણ તરત ગણો.",
+      },
+      "stokes-reynolds-calculator": {
+        title: "સ્ટોક્સ અને રેનોલ્ડ્સ નંબર",
+        hint: "Laminar/Turbulent Re અને સ્ટોક્સ બળ 6πηrv ગણો",
+        desc: "પ્રવાહી વહનનો પ્રકાર અને સ્નિગ્ધતા બળ તરત ચકાસો.",
+      },
+      "channel-capacity-calculator": {
+        title: "શેનોન અને નાઇક્વિસ્ટ બિટરેટ",
+        hint: "નેટવર્કિંગ માટે Shannon Capacity અને Nyquist Bitrate ગણો",
+        desc: "CS/EC માટે ચેનલ કેપેસિટી B log₂(1+SNR) તરત ગણો.",
+      },
+      "hardy-weinberg-calculator": {
+        title: "હાર્ડી-વેઇનબર્ગ (NEET બાયો)",
+        hint: "p + q = 1 અને p² + 2pq + q² = 1 જીનોટાઇપ ટકાવારી ગણો",
+        desc: "ધોરણ 12 બાયોલોજી અને NEET ઇવોલ્યુશનના દાખલા ઉકેલો.",
+      },
+      "serial-dilution-calculator": {
+        title: "સીરિયલ ડાયલ્યુશન (C₁V₁=C₂V₂)",
+        hint: "સ્ટોક વોલ્યુમ V₁ અને 5-ટ્યુબ ડાયલ્યુશન ટેબલ મેળવો",
+        desc: "બાયોલોજી અને ફાર્મસી લેબ માટે ચોક્કસ ડાયલ્યુશન કેલ્ક્યુલેટર.",
+      },
+      "raoults-law-calculator": {
+        title: "રાઉલ્ટનો નિયમ અને બાષ્પદબાણ",
+        hint: "P_total = P°A·XA + P°B·XB અને બાષ્પ મોલ અંશ ગણો",
+        desc: "આદર્શ દ્રાવણના આંશિક અને કુલ બાષ્પદબાણના દાખલા ઉકેલો.",
+      },
+      "set-theory-calculator": {
+        title: "ગણ ક્રિયાઓ (A ∪ B, A ∩ B)",
+        hint: "યોગ, છેદ, તફાવત અને ઘાત ગણ (2^n) તરત ગણો",
+        desc: "ડિસ્ક્રીટ મેથ્સ માટે Set Union, Intersection અને Difference.",
+      },
+      "zscore-calculator": {
+        title: "Z-Score અને નોર્મલ પર્સેન્ટાઇલ",
+        hint: "z = (x − μ)/σ અને નોર્મલ ડિસ્ટ્રિબ્યુશન % ગણો",
+        desc: "આંકડાશાસ્ત્ર અને ડેટા સાયન્સ માટે Z-Score કેલ્ક્યુલેટર.",
+      },
+      "elasticity-demand-calculator": {
+        title: "માંગની મૂલ્ય સાપેક્ષતા",
+        hint: "ઇકોનોમિક્સ માટે Arc Elasticity %ΔQ/%ΔP અને રેવન્યુ ગણો",
+        desc: "માંગ સ્થિતિસ્થાપક છે કે અસ્થિતિસ્થાપક તે તરત તપાસો.",
+      },
+      "cagr-roi-calculator": {
+        title: "CAGR, ROI અને Rule of 72",
+        hint: "વાર્ષિક વૃદ્ધિ દર CAGR %, ROI % અને પૈસા ડબલ થવાના વર્ષ ગણો",
+        desc: "ફાઇનાન્સ, BBA અને MBA માટે CAGR અને ROI કેલ્ક્યુલેટર.",
+      },
+      "sleep-cycle-calculator": {
+        title: "સ્ટુડન્ટ સ્લીપ સાયકલ પ્લાનર",
+        hint: "પરીક્ષાના દિવસે તાજગીથી જાગવા 90-મિનિટ REM ઊંઘનો સમય ગણો",
+        desc: "ઉઠવાના સમય મુજબ સૂવાનો શ્રેષ્ઠ સમય (6h / 7.5h) મેળવો.",
+      },
+      "offer-compare-calculator": {
+        title: "જોબ ઓફર A vs B કમ્પેર",
+        hint: "પ્લેસમેન્ટમાં 2 ઓફર (પગાર, બોનસ, ભાડું) ની નેટ બચત સરખાવો",
+        desc: "મેટ્રો vs હોમટાઉન જોબ ઓફરની વાસ્તવિક બચત સરખાવો.",
+      },
     },
   },
   hi: {
@@ -2999,6 +3139,76 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "थीसिस और बुक बुकमार्क्स",
         hint: "किताब के पेज नंबर और मुख्य कोट्स ऑफलाइन सेव करें",
         desc: "असाइनमेंट व शोध के लिए पेज रेफरेंस सेव करके कॉपी करें।",
+      },
+      "interference-diffraction-calculator": {
+        title: "YDSE और विवर्तन ग्रेटिंग",
+        hint: "फ्रिंज चौड़ाई β = λD/d और विवर्तन कोण θ गिनें",
+        desc: "तरंग प्रकाशिकी के YDSE और ग्रेटिंग न्यूमेरिकल हल करें।",
+      },
+      "rc-rl-time-constant": {
+        title: "RC और RL समय स्थिरांक (τ)",
+        hint: "संधारित्र चार्जिंग V(t), τ = RC और L/R गिनें",
+        desc: "इलेक्ट्रिकल सर्किट के लिए RC/RL समय स्थिरांक निकालें।",
+      },
+      "thermal-expansion-calculator": {
+        title: "ऊष्मीय प्रसार कैलकुलेटर",
+        hint: "रेखीय ΔL = αLΔT, क्षेत्रफल और आयतन प्रसार % गिनें",
+        desc: "ठोस पदार्थों और धातुओं का ऊष्मीय प्रसार तुरंत गिनें।",
+      },
+      "stokes-reynolds-calculator": {
+        title: "स्टोक्स और रेनॉल्ड्स संख्या",
+        hint: "Laminar/Turbulent Re और स्टोक्स बल 6πηrv निकालें",
+        desc: "द्रव प्रवाह की प्रकृति और श्यान बल तुरंत जांचें।",
+      },
+      "channel-capacity-calculator": {
+        title: "शैनन और नाइक्विस्ट बिटरेट",
+        hint: "नेटवर्किंग के लिए Shannon Capacity और Nyquist Bitrate गिनें",
+        desc: "CS/EC के लिए चैनल क्षमता B log₂(1+SNR) हल करें।",
+      },
+      "hardy-weinberg-calculator": {
+        title: "हार्डी-वेनबर्ग (NEET जीवविज्ञान)",
+        hint: "p + q = 1 और p² + 2pq + q² = 1 जीनोटाइप % गिनें",
+        desc: "कक्षा 12 बायोलॉजी और NEET विकासवाद के सवाल हल करें।",
+      },
+      "serial-dilution-calculator": {
+        title: "सीरियल डाइल्यूशन (C₁V₁=C₂V₂)",
+        hint: "स्टॉक आयतन V₁ और 5-ट्यूब डाइल्यूशन तालिका पाएं",
+        desc: "जीवविज्ञान व फार्मेसी लैब के लिए सटीक डाइल्यूशन कैलकुलेटर।",
+      },
+      "raoults-law-calculator": {
+        title: "राउल्ट का नियम और वाष्प दाब",
+        hint: "P_total = P°A·XA + P°B·XB और वाष्प मोल अंश गिनें",
+        desc: "आदर्श विलयन के आंशिक व कुल वाष्प दाब के न्यूमेरिकल हल करें।",
+      },
+      "set-theory-calculator": {
+        title: "समुच्चय संक्रियाएं (A ∪ B, A ∩ B)",
+        hint: "सम्मिलन, सर्वनिष्ठ, अंतर और घात समुच्चय (2^n) गिनें",
+        desc: "डिस्क्रीट मैथ्स के लिए Set Union, Intersection व Difference।",
+      },
+      "zscore-calculator": {
+        title: "Z-Score और नॉर्मल पर्सेंटाइल",
+        hint: "z = (x − μ)/σ और नॉर्मल डिस्ट्रीब्यूशन % गिनें",
+        desc: "सांख्यिकी और डेटा साइंस के लिए Z-Score कैलकुलेटर।",
+      },
+      "elasticity-demand-calculator": {
+        title: "मांग की कीमत लोच",
+        hint: "अर्थशास्त्र के लिए Arc Elasticity %ΔQ/%ΔP व राजस्व गिनें",
+        desc: "मांग लोचदार है या बेलोचदार, तुरंत जांचें।",
+      },
+      "cagr-roi-calculator": {
+        title: "CAGR, ROI और Rule of 72",
+        hint: "वार्षिक वृद्धि दर CAGR %, ROI % और दोगुना होने के वर्ष गिनें",
+        desc: "फाइनेंस, BBA और MBA के लिए CAGR व ROI कैलकुलेटर।",
+      },
+      "sleep-cycle-calculator": {
+        title: "स्टूडेंट स्लीप साइकिल प्लानर",
+        hint: "परीक्षा के दिन तरोताजा उठने के लिए 90-मिनट REM नींद गिनें",
+        desc: "जागने के समय के अनुसार सोने का सही समय (6h / 7.5h) जानें।",
+      },
+      "offer-compare-calculator": {
+        title: "जॉब ऑफर A vs B तुलना",
+        hint: "प्लेसमेंट में 2 ऑफर (वेतन, बोनस, किराया) की शुद्ध बचत तुलना",
+        desc: "मेट्रो बनाम होमटाउन जॉब ऑफर की वास्तविक बचत जांचें।",
       },
     },
   },

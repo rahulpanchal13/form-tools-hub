@@ -21,9 +21,9 @@ interface ProjectTask {
 const STORAGE_KEY = "formseva_group_project_v1";
 
 const DEFAULT_TASKS: ProjectTask[] = [
-  { id: "t1", moduleName: "Database Schema & ER Diagram", assignee: "Aarav", dueDate: "2027-01-10", status: "Done" },
-  { id: "t2", moduleName: "Frontend Dashboard & Forms", assignee: "Rohan", dueDate: "2027-01-18", status: "In Progress" },
-  { id: "t3", moduleName: "Testing & Project Report PDF", assignee: "Kabir", dueDate: "2027-01-25", status: "Pending" },
+  { id: "t1", moduleName: "Database Schema & ER Diagram", assignee: "Student 1", dueDate: "2027-01-10", status: "Done" },
+  { id: "t2", moduleName: "Frontend Dashboard & Forms", assignee: "Student 2", dueDate: "2027-01-18", status: "In Progress" },
+  { id: "t3", moduleName: "Testing & Project Report PDF", assignee: "Student 3", dueDate: "2027-01-25", status: "Pending" },
 ];
 
 export default function GroupProjectTrackerPage() {

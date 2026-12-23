@@ -9,7 +9,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 
 export default function EventDutyLeaveMakerPage() {
-  const [studentName, setStudentName] = useState("Aarav Patel");
+  const [studentName, setStudentName] = useState("Sample Student");
   const [rollNo, setRollNo] = useState("230280107045");
   const [course, setCourse] = useState("B.E. Computer Engineering, Sem 5");
   const [hodName, setHodName] = useState("Head of Department / Class Coordinator");

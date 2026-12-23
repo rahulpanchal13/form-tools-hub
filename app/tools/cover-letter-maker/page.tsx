@@ -9,8 +9,8 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 
 export default function CoverLetterMakerPage() {
-  const [senderName, setSenderName] = useState("Aarav Patel");
-  const [senderEmail, setSenderEmail] = useState("aarav.patel@example.com");
+  const [senderName, setSenderName] = useState("Sample Student");
+  const [senderEmail, setSenderEmail] = useState("student@example.com");
   const [senderPhone, setSenderPhone] = useState("+91 98765 43210");
   const [college, setCollege] = useState("B.E. Computer Engineering, Semester 6");
   const [recipient, setRecipient] = useState("Hiring Manager");

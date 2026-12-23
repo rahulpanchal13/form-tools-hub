@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, History, Lock, Search, Star, X, Zap } from "lucide-react";
-import { TOOLS, ToolMeta } from "@/lib/tools";
+import { getToolStream, TOOL_STREAMS, TOOLS, ToolMeta, ToolStream } from "@/lib/tools";
 import { EXAM_PRESETS } from "@/lib/presets";
 import { AdSlot } from "@/components/AdSlot";
 import { SeoContentSection } from "@/components/SeoContentSection";
@@ -33,6 +33,7 @@ export function HomeContent() {
   const { t } = useLanguage();
   const [query, setQuery] = useState("");
   const [selectedCategory, setSelectedCategory] = useState<"All" | ToolMeta["category"]>("All");
+  const [selectedStream, setSelectedStream] = useState<"All Streams" | ToolStream>("All Streams");
   const [favorites, setFavorites] = useState<string[]>([]);
   const [recentIds, setRecentIds] = useState<string[]>([]);
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
@@ -100,6 +101,9 @@ export function HomeContent() {
       if (selectedCategory !== "All" && tool.category !== selectedCategory) {
         return false;
       }
+      if (selectedStream !== "All Streams" && getToolStream(tool) !== selectedStream) {
+        return false;
+      }
       if (!q) return true;
       const tr = t.tools[tool.id];
       const haystack = [
@@ -115,7 +119,7 @@ export function HomeContent() {
         .toLowerCase();
       return haystack.includes(q);
     });
-  }, [query, selectedCategory, t.tools]);
+  }, [query, selectedCategory, selectedStream, t.tools]);
 
   useEffect(() => {
     setVisibleCount(PAGE_SIZE);
@@ -275,7 +279,7 @@ export function HomeContent() {
         </div>
 
         {/* Category Filter Tabs */}
-        <div className="mb-5 flex flex-wrap gap-2">
+        <div className="mb-3 flex flex-wrap gap-2">
           {CATEGORIES.map((cat) => {
             const count =
               cat === "All"
@@ -295,6 +299,29 @@ export function HomeContent() {
           })}
         </div>
 
+        {/* Stream-wise Filter Tabs */}
+        <div className="mb-5 flex flex-wrap items-center gap-1.5">
+          <span className="mr-1 text-xs font-semibold text-muted-foreground">Stream:</span>
+          {TOOL_STREAMS.map((st) => {
+            const count =
+              st === "All Streams"
+                ? TOOLS.length
+                : TOOLS.filter((item) => getToolStream(item) === st).length;
+            return (
+              <Button
+                key={st}
+                type="button"
+                size="sm"
+                variant={selectedStream === st ? "secondary" : "ghost"}
+                className="h-7 px-2.5 text-xs"
+                onClick={() => setSelectedStream(st)}
+              >
+                {st} ({count})
+              </Button>
+            );
+          })}
+        </div>
+
         {filteredTools.length === 0 ? (
           <Card className="p-8 text-center">
             <p className="text-sm text-muted-foreground">
@@ -308,6 +335,7 @@ export function HomeContent() {
               onClick={() => {
                 setQuery("");
                 setSelectedCategory("All");
+                setSelectedStream("All Streams");
               }}
             >
               Show All Tools

@@ -1,3 +1,19 @@
+export type ToolStream =
+  | "Science (JEE/NEET)"
+  | "Engineering & CS"
+  | "Commerce & Finance"
+  | "Govt & Board Exams"
+  | "Hostel & College";
+
+export const TOOL_STREAMS: ("All Streams" | ToolStream)[] = [
+  "All Streams",
+  "Science (JEE/NEET)",
+  "Engineering & CS",
+  "Commerce & Finance",
+  "Govt & Board Exams",
+  "Hostel & College",
+];
+
 export interface ToolMeta {
   id: string;
   href: string;
@@ -6,6 +22,28 @@ export interface ToolMeta {
   description: string;
   badge: string;
   category: "Image & Photo" | "PDF & Docs" | "Calculators";
+  stream?: ToolStream;
+}
+
+export function getToolStream(tool: ToolMeta): ToolStream {
+  if (tool.stream) return tool.stream;
+  const b = tool.badge.toLowerCase();
+  if (b === "physics" || b === "chemistry" || b === "science" || b === "biology") {
+    return "Science (JEE/NEET)";
+  }
+  if (b === "coding" || b === "electronics" || b === "lab") {
+    return "Engineering & CS";
+  }
+  if (b === "commerce" || b === "finance" || b === "intern") {
+    return "Commerce & Finance";
+  }
+  if (b === "hostel" || b === "study" || b === "viva" || b === "college" || b === "notes" || b === "career" || b === "writing") {
+    return "Hostel & College";
+  }
+  if (tool.category === "Image & Photo" || tool.category === "PDF & Docs" || b === "exam" || b === "security") {
+    return "Govt & Board Exams";
+  }
+  return "Hostel & College";
 }
 
 export const TOOLS: ToolMeta[] = [
@@ -1818,5 +1856,145 @@ export const TOOLS: ToolMeta[] = [
       "Save textbook page numbers, quotes & paper references locally and copy all.",
     badge: "Study",
     category: "PDF & Docs",
+  },
+  {
+    id: "interference-diffraction-calculator",
+    href: "/tools/interference-diffraction-calculator",
+    title: "YDSE & Diffraction Grating",
+    gujaratiHint: "Wave Optics mate Fringe Width β = λD/d & Grating Angle θ gano",
+    description:
+      "Solve Young's Double Slit fringe width & Diffraction Grating maxima offline.",
+    badge: "Physics",
+    category: "Calculators",
+  },
+  {
+    id: "rc-rl-time-constant",
+    href: "/tools/rc-rl-time-constant",
+    title: "RC & RL Time Constant (τ)",
+    gujaratiHint: "Capacitor charging V(t), τ = RC & RL time constant L/R gano",
+    description:
+      "Calculate RC/RL Time Constants and Capacitor Charging/Discharging Voltage.",
+    badge: "Electronics",
+    category: "Calculators",
+  },
+  {
+    id: "thermal-expansion-calculator",
+    href: "/tools/thermal-expansion-calculator",
+    title: "Thermal Expansion Calc",
+    gujaratiHint: "Linear ΔL = αLΔT, Area & Volume thermal expansion % gano",
+    description:
+      "Compute Linear, Area & Volumetric thermal expansion for solids and metals.",
+    badge: "Physics",
+    category: "Calculators",
+  },
+  {
+    id: "stokes-reynolds-calculator",
+    href: "/tools/stokes-reynolds-calculator",
+    title: "Stokes & Reynolds Flow",
+    gujaratiHint: "Fluid Flow Laminar vs Turbulent Re = ρvD/η & Stokes Drag 6πηrv gano",
+    description:
+      "Calculate Reynolds Number, Flow Regime & Stokes Viscous Drag Force.",
+    badge: "Physics",
+    category: "Calculators",
+  },
+  {
+    id: "channel-capacity-calculator",
+    href: "/tools/channel-capacity-calculator",
+    title: "Shannon & Nyquist Bitrate",
+    gujaratiHint: "Networking mate Shannon Capacity B log2(1+SNR) & Nyquist Bitrate gano",
+    description:
+      "Compute Shannon Channel Capacity, Nyquist Bitrate & Linear SNR from dB.",
+    badge: "Coding",
+    category: "Calculators",
+  },
+  {
+    id: "hardy-weinberg-calculator",
+    href: "/tools/hardy-weinberg-calculator",
+    title: "Hardy-Weinberg (NEET Bio)",
+    gujaratiHint: "Evolution chapter mate p+q=1 & p² + 2pq + q² = 1 allele counts gano",
+    description:
+      "Calculate allele (p, q) & genotype (AA, Aa, aa) frequencies for Biology.",
+    badge: "Biology",
+    category: "Calculators",
+  },
+  {
+    id: "serial-dilution-calculator",
+    href: "/tools/serial-dilution-calculator",
+    title: "Serial Dilution (C1V1=C2V2)",
+    gujaratiHint: "Biology & Pharmacy lab mate Stock Volume V1 & 5-tube dilution table",
+    description:
+      "Compute Stock Volume with C1V1 = C2V2 and view a 5-step Serial Dilution table.",
+    badge: "Chemistry",
+    category: "Calculators",
+  },
+  {
+    id: "raoults-law-calculator",
+    href: "/tools/raoults-law-calculator",
+    title: "Raoult's Law & Vapor Press.",
+    gujaratiHint: "Binary solution P_total = P°A·XA + P°B·XB & Vapor Mole Fraction gano",
+    description:
+      "Solve Raoult's Law Partial Pressures, Total Pressure & Vapor Mole Fraction.",
+    badge: "Chemistry",
+    category: "Calculators",
+  },
+  {
+    id: "set-theory-calculator",
+    href: "/tools/set-theory-calculator",
+    title: "Set Operations (A ∪ B, A ∩ B)",
+    gujaratiHint: "Discrete Maths mate Union, Intersection, Difference & Power Set gano",
+    description:
+      "Compute Set Union, Intersection, Symmetric Difference & Power Set size 2^n.",
+    badge: "Coding",
+    category: "Calculators",
+  },
+  {
+    id: "zscore-calculator",
+    href: "/tools/zscore-calculator",
+    title: "Z-Score & Normal Percentile",
+    gujaratiHint: "Statistics mate z = (x - μ)/σ ane Normal Distribution Percentile % gano",
+    description:
+      "Calculate Z-Score and Cumulative Normal Distribution Percentile % offline.",
+    badge: "Science",
+    category: "Calculators",
+  },
+  {
+    id: "elasticity-demand-calculator",
+    href: "/tools/elasticity-demand-calculator",
+    title: "Price Elasticity of Demand",
+    gujaratiHint: "Economics mate Midpoint Elasticity %ΔQ/%ΔP & Revenue change gano",
+    description:
+      "Calculate Midpoint Price Elasticity of Demand & Elastic/Inelastic status.",
+    badge: "Commerce",
+    category: "Calculators",
+  },
+  {
+    id: "cagr-roi-calculator",
+    href: "/tools/cagr-roi-calculator",
+    title: "CAGR, ROI & Rule of 72",
+    gujaratiHint: "Finance & MBA mate Annualized CAGR %, ROI % ane Doubling Years gano",
+    description:
+      "Calculate CAGR %, Absolute ROI % & Rule-of-72 Doubling Time for Finance.",
+    badge: "Finance",
+    category: "Calculators",
+  },
+  {
+    id: "sleep-cycle-calculator",
+    href: "/tools/sleep-cycle-calculator",
+    title: "Student Sleep Cycle Planner",
+    gujaratiHint: "Exam mate fresh uthva 90-min REM sleep cycles (6h/7.5h) bedtime gano",
+    description:
+      "Find optimal student bedtimes aligned with 90-minute REM sleep cycles.",
+    badge: "Hostel",
+    category: "Calculators",
+  },
+  {
+    id: "offer-compare-calculator",
+    href: "/tools/offer-compare-calculator",
+    title: "Job Offer A vs B Compare",
+    gujaratiHint: "Placement ma 2 offers (Base, Bonus, Rent/Commute) net savings compare",
+    description:
+      "Compare two job offers side-by-side after city rent & commute expenses.",
+    badge: "Career",
+    category: "Calculators",
   },
 ];

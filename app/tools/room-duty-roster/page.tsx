@@ -10,7 +10,7 @@ import { Input } from "@/components/ui/input";
 
 export default function RoomDutyRosterPage() {
   const [roomTitle, setRoomTitle] = useState("Hostel Room 204 — Weekly Duty Chart");
-  const [membersRaw, setMembersRaw] = useState("Aarav, Rohan, Kabir, Dev");
+  const [membersRaw, setMembersRaw] = useState("Member 1, Member 2, Member 3, Member 4");
   const [dutiesRaw, setDutiesRaw] = useState(
     "Room Sweeping, Drinking Water Refill, Dustbin & Trash, Desk & Washbasin"
   );

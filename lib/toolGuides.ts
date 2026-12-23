@@ -10593,4 +10593,282 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "interference-diffraction-calculator": {
+    en: {
+      title: "How to Use the Wave Optics Calculator",
+      steps: [
+        "Enter Wavelength λ (nm), Screen Distance D (m), and Slit Separation d (mm) for YDSE.",
+        "Enter Grating Lines per mm and Diffraction Order n for Grating Angle θ.",
+        "Read Fringe Width β, Angular Width, and Diffraction Angle instantly.",
+      ],
+      faqs: [
+        {
+          question: "How does Fringe Width change if the apparatus is dipped in water?",
+          answer: "Wavelength decreases by refractive index n (λ' = λ/n), so Fringe Width β also decreases.",
+        },
+      ],
+    },
+    gu: {
+      title: "YDSE અને ડિફ્રેક્શન કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: ["તરંગલંબાઈ λ (nm), અંતર D (m) અને સ્લિટ અંતર d (mm) નાખીને ફ્રિન્જ પહોળાઈ β મેળવો."],
+      faqs: [{ question: "β નો એકમ શું છે?", answer: "મિલીમીટર (mm)." }],
+    },
+    hi: {
+      title: "YDSE और विवर्तन कैलकुलेटर कैसे उपयोग करें",
+      steps: ["तरंगदैर्घ्य λ (nm), दूरी D (m) और स्लिट अंतराल d (mm) डालकर फ्रिंज चौड़ाई β निकालें।"],
+      faqs: [{ question: "β की इकाई क्या है?", answer: "मिलीमीटर (mm)।" }],
+    },
+  },
+  "rc-rl-time-constant": {
+    en: {
+      title: "How to Use the RC & RL Time Constant Calculator",
+      steps: [
+        "Enter Resistance R (Ω), Capacitance C (µF), and Inductance L (mH).",
+        "Enter Supply Voltage V₀ and Elapsed Time t (seconds).",
+        "Read τ_RC, τ_RL, Charging Voltage, and Discharging Voltage.",
+      ],
+      faqs: [
+        {
+          question: "How much does a capacitor charge in 1 time constant (t = τ)?",
+          answer: "In 1τ, a capacitor charges to 63.2% of V₀; in 5τ, it is > 99.3% charged.",
+        },
+      ],
+    },
+    gu: {
+      title: "RC અને RL ટાઇમ કોન્સ્ટન્ટ કેવી રીતે ગણવો",
+      steps: ["R (Ω), C (µF) અને L (mH) નાખીને τ_RC, τ_RL અને V(t) મેળવો."],
+      faqs: [{ question: "1τ સમયમાં કેપેસિટર કેટલું ચાર્જ થાય?", answer: "લગભગ 63.2%." }],
+    },
+    hi: {
+      title: "RC और RL समय स्थिरांक कैसे निकालें",
+      steps: ["R (Ω), C (µF) और L (mH) दर्ज करके τ_RC, τ_RL और V(t) देखें।"],
+      faqs: [{ question: "1τ में संधारित्र कितना चार्ज होता है?", answer: "लगभग 63.2%।" }],
+    },
+  },
+  "thermal-expansion-calculator": {
+    en: {
+      title: "How to Use the Thermal Expansion Calculator",
+      steps: [
+        "Select a metal preset (Steel, Aluminium, Copper) or enter custom α (/°C).",
+        "Enter Initial Length L (m) and Temperature Change ΔT (°C).",
+        "Read ΔL (mm), Final Length, and % Area & Volume expansion.",
+      ],
+      faqs: [{ question: "How are α, β, and γ related?", answer: "α : β : γ = 1 : 2 : 3." }],
+    },
+    gu: {
+      title: "થર્મલ એક્સપાન્શન કેવી રીતે ગણવું",
+      steps: ["ધાતુનો પ્રકાર, મૂળ લંબાઈ L અને તાપમાન ફેરફાર ΔT નાખી ΔL મેળવો."],
+      faqs: [{ question: "α, β અને γ નો ગુણોત્તર શું છે?", answer: "1 : 2 : 3." }],
+    },
+    hi: {
+      title: "ऊष्मीय प्रसार कैसे निकालें",
+      steps: ["धातु चुनें, लंबाई L और तापमान परिवर्तन ΔT डालकर ΔL देखें।"],
+      faqs: [{ question: "α, β और γ का अनुपात क्या है?", answer: "1 : 2 : 3।" }],
+    },
+  },
+  "stokes-reynolds-calculator": {
+    en: {
+      title: "How to Use the Stokes' Law & Reynolds Number Calculator",
+      steps: [
+        "Enter Dynamic Viscosity η (0.001 Pa·s for water), Density ρ, Diameter D (m), and Speed v (m/s).",
+        "Read Reynolds Number Re, Flow Regime, and Stokes Drag Force.",
+      ],
+      faqs: [{ question: "When is pipe flow Laminar?", answer: "When Reynolds Number Re < 2000." }],
+    },
+    gu: {
+      title: "સ્ટોક્સ અને રેનોલ્ડ્સ નંબર કેવી રીતે ગણવો",
+      steps: ["સ્નિગ્ધતા η, ઘનતા ρ, વ્યાસ D અને ઝડપ v નાખીને Re અને વહન પ્રકાર જુઓ."],
+      faqs: [{ question: "Laminar વહન ક્યારે ગણાય?", answer: "Re < 2000 હોય ત્યારે." }],
+    },
+    hi: {
+      title: "स्टोक्स और रेनॉल्ड्स संख्या कैसे निकालें",
+      steps: ["श्यानता η, घनत्व ρ, व्यास D और गति v डालकर Re और प्रवाह प्रकार देखें।"],
+      faqs: [{ question: "Laminar प्रवाह कब होता है?", answer: "जब Re < 2000 हो।" }],
+    },
+  },
+  "channel-capacity-calculator": {
+    en: {
+      title: "How to Use the Shannon & Nyquist Bitrate Calculator",
+      steps: [
+        "Enter Channel Bandwidth in kHz and Signal-to-Noise Ratio in dB.",
+        "Enter Signal Levels M (e.g. 2, 4, 8) for Nyquist rate.",
+      ],
+      faqs: [{ question: "How is SNR in dB converted to linear?", answer: "SNR_linear = 10^(SNR_dB / 10)." }],
+    },
+    gu: {
+      title: "શેનોન અને નાઇક્વિસ્ટ બિટરેટ કેવી રીતે ગણવો",
+      steps: ["બેન્ડવિડ્થ (kHz), SNR (dB) અને લેવલ M નાખીને ચેનલ કેપેસિટી મેળવો."],
+      faqs: [{ question: "30 dB SNR એટલે કેટલો રેશિયો?", answer: "10^(30/10) = 1000." }],
+    },
+    hi: {
+      title: "शैनन और नाइक्विस्ट बिटरेट कैसे निकालें",
+      steps: ["बैंडविड्थ (kHz), SNR (dB) और स्तर M डालकर चैनल क्षमता देखें।"],
+      faqs: [{ question: "30 dB SNR का रेखीय मान क्या है?", answer: "1000।" }],
+    },
+  },
+  "hardy-weinberg-calculator": {
+    en: {
+      title: "How to Use the Hardy-Weinberg Calculator",
+      steps: [
+        "Enter Dominant Allele Frequency p (between 0 and 1) and Population Size N.",
+        "Read Recessive Allele q and exact percentages/counts for AA (p²), Aa (2pq), and aa (q²).",
+      ],
+      faqs: [{ question: "What does 2pq represent?", answer: "Heterozygous carrier frequency." }],
+    },
+    gu: {
+      title: "હાર્ડી-વેઇનબર્ગ કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: ["પ્રભાવી એલિલ p અને વસ્તી N નાખીને AA, Aa અને aa ની સંખ્યા મેળવો."],
+      faqs: [{ question: "2pq શું દર્શાવે છે?", answer: "વિષમયુગ્મી (Heterozygous) વાહકોની આવૃત્તિ." }],
+    },
+    hi: {
+      title: "हार्डी-वेनबर्ग कैलकुलेटर कैसे उपयोग करें",
+      steps: ["प्रभावी एलील p और जनसंख्या N डालकर AA, Aa और aa की संख्या देखें।"],
+      faqs: [{ question: "2pq क्या दर्शाता है?", answer: "विषमयुग्मजी (Carrier) आवृत्ति।" }],
+    },
+  },
+  "serial-dilution-calculator": {
+    en: {
+      title: "How to Use the Serial Dilution Calculator",
+      steps: [
+        "Enter Stock Concentration C₁, desired Target Concentration C₂, and Final Volume V₂ (mL).",
+        "Read Stock Volume V₁ and the 5-tube Serial Dilution table.",
+      ],
+      faqs: [{ question: "How is 1:10 serial dilution done?", answer: "Mix 1 mL of previous tube into 9 mL diluent." }],
+    },
+    gu: {
+      title: "સીરિયલ ડાયલ્યુશન કેવી રીતે ગણવું",
+      steps: ["C₁, C₂ અને V₂ નાખીને જરૂરી સ્ટોક વોલ્યુમ V₁ અને 5-ટ્યુબ ટેબલ જુઓ."],
+      faqs: [{ question: "1:10 ડાયલ્યુશન કેવી રીતે બને?", answer: "1 mL સેમ્પલમાં 9 mL દ્રાવક ઉમેરીને." }],
+    },
+    hi: {
+      title: "सीरियल डाइल्यूशन कैसे निकालें",
+      steps: ["C₁, C₂ और V₂ डालकर आवश्यक स्टॉक आयतन V₁ व 5-ट्यूब तालिका देखें।"],
+      faqs: [{ question: "1:10 डाइल्यूशन कैसे बनता है?", answer: "1 mL में 9 mL विलायक मिलाकर।" }],
+    },
+  },
+  "raoults-law-calculator": {
+    en: {
+      title: "How to Use the Raoult's Law Calculator",
+      steps: [
+        "Enter Pure Vapor Pressures P°_A and P°_B and Liquid Mole Fraction X_A.",
+        "Read Total Pressure, Partial Pressures, and Vapor-Phase Mole Fraction Y_A.",
+      ],
+      faqs: [{ question: "How is Y_A calculated?", answer: "By Dalton's Law, Y_A = P_A / P_total." }],
+    },
+    gu: {
+      title: "રાઉલ્ટનો નિયમ કેવી રીતે ગણવો",
+      steps: ["શુદ્ધ બાષ્પદબાણ P°_A, P°_B અને મોલ અંશ X_A નાખી કુલ દબાણ મેળવો."],
+      faqs: [{ question: "Y_A કેવી રીતે મળે?", answer: "Y_A = P_A / P_total." }],
+    },
+    hi: {
+      title: "राउल्ट का नियम कैलकुलेटर कैसे उपयोग करें",
+      steps: ["शुद्ध वाष्प दाब P°_A, P°_B और मोल अंश X_A डालकर कुल दाब देखें।"],
+      faqs: [{ question: "Y_A कैसे निकाला जाता है?", answer: "Y_A = P_A / P_total।" }],
+    },
+  },
+  "set-theory-calculator": {
+    en: {
+      title: "How to Use the Set Operations Calculator",
+      steps: [
+        "Enter elements for Set A and Set B separated by commas.",
+        "Read Union, Intersection, Difference, Symmetric Difference, and Power Set size.",
+      ],
+      faqs: [{ question: "How many subsets are in a Power Set?", answer: "2ⁿ subsets for n elements." }],
+    },
+    gu: {
+      title: "ગણ ક્રિયાઓ કેવી રીતે ગણવી",
+      steps: ["ગણ A અને B ના ઘટકો કોમાથી અલગ કરીને નાખો અને યોગ/છેદ/તફાવત જુઓ."],
+      faqs: [{ question: "ઘાત ગણમાં કેટલા ઉપગણ હોય?", answer: "n ઘટકો માટે 2ⁿ ઉપગણ." }],
+    },
+    hi: {
+      title: "समुच्चय संक्रियाएं कैसे निकालें",
+      steps: ["समुच्चय A और B के अवयव कॉमा से अलग करके डालें और परिणाम देखें।"],
+      faqs: [{ question: "घात समुच्चय में कितने उपसमुच्चय होते हैं?", answer: "2ⁿ।" }],
+    },
+  },
+  "zscore-calculator": {
+    en: {
+      title: "How to Use the Z-Score & Percentile Calculator",
+      steps: ["Enter raw score x, Population Mean μ, and Standard Deviation σ to get Z-Score and Percentile."],
+      faqs: [{ question: "What does Z = 0 mean?", answer: "The value equals the Mean (50th percentile)." }],
+    },
+    gu: {
+      title: "Z-Score અને પર્સેન્ટાઇલ કેવી રીતે ગણવો",
+      steps: ["x, સરેરાશ μ અને પ્રમાણિત વિચલન σ નાખીને Z-Score અને પર્સેન્ટાઇલ મેળવો."],
+      faqs: [{ question: "Z = 0 નો અર્થ શું?", answer: "મૂલ્ય સરેરાશ બરાબર (50th પર્સેન્ટાઇલ) છે." }],
+    },
+    hi: {
+      title: "Z-Score और पर्सेंटाइल कैसे निकालें",
+      steps: ["x, माध्य μ और मानक विचलन σ डालकर Z-Score और पर्सेंटाइल देखें।"],
+      faqs: [{ question: "Z = 0 का क्या अर्थ है?", answer: "मान माध्य के बराबर (50वां पर्सेंटाइल) है।" }],
+    },
+  },
+  "elasticity-demand-calculator": {
+    en: {
+      title: "How to Calculate Price Elasticity of Demand",
+      steps: ["Enter P₁, Q₁, P₂, and Q₂ to compute Midpoint Arc Elasticity and Revenue change."],
+      faqs: [{ question: "What does |Ed| > 1 mean?", answer: "Elastic demand." }],
+    },
+    gu: {
+      title: "માંગની મૂલ્ય સાપેક્ષતા કેવી રીતે ગણવી",
+      steps: ["P₁, Q₁, P₂ અને Q₂ નાખીને સ્થિતિસ્થાપકતા અંક અને કુલ આવક જુઓ."],
+      faqs: [{ question: "|Ed| > 1 નો અર્થ શું?", answer: "માંગ મૂલ્ય સાપેક્ષ (Elastic) છે." }],
+    },
+    hi: {
+      title: "मांग की कीमत लोच कैसे निकालें",
+      steps: ["P₁, Q₁, P₂ और Q₂ डालकर लोच और कुल राजस्व परिवर्तन देखें।"],
+      faqs: [{ question: "|Ed| > 1 का क्या अर्थ है?", answer: "लोचदार मांग।" }],
+    },
+  },
+  "cagr-roi-calculator": {
+    en: {
+      title: "How to Calculate CAGR & ROI",
+      steps: ["Enter Initial Value, Final Value, and Years to get CAGR %, ROI %, and Rule-of-72 doubling time."],
+      faqs: [{ question: "What is the Rule of 72?", answer: "72 / CAGR% ≈ years to double money." }],
+    },
+    gu: {
+      title: "CAGR અને ROI કેવી રીતે ગણવું",
+      steps: ["શરૂઆતની રકમ, અંતિમ રકમ અને વર્ષ નાખી CAGR % અને Rule of 72 જુઓ."],
+      faqs: [{ question: "Rule of 72 શું છે?", answer: "72 / CAGR% = પૈસા ડબલ થવાના અંદાજિત વર્ષ." }],
+    },
+    hi: {
+      title: "CAGR और ROI कैसे निकालें",
+      steps: ["प्रारंभिक मूल्य, अंतिम मूल्य और वर्ष डालकर CAGR % व Rule of 72 देखें।"],
+      faqs: [{ question: "Rule of 72 क्या है?", answer: "72 / CAGR% = पैसा दोगुना होने के वर्ष।" }],
+    },
+  },
+  "sleep-cycle-calculator": {
+    en: {
+      title: "How 90-Minute Sleep Cycles Work",
+      steps: ["Set your target wake-up time to see recommended bedtimes (5 cycles = 7.5 hours)."],
+      faqs: [{ question: "Why add 15 minutes?", answer: "Average time taken to fall asleep." }],
+    },
+    gu: {
+      title: "સ્લીપ સાયકલ પ્લાનર કેવી રીતે વાપરવું",
+      steps: ["તમારો જાગવાનો સમય સેટ કરો અને 7.5 કલાક (5 સાયકલ) મુજબ સૂવાનો સમય જુઓ."],
+      faqs: [{ question: "15 મિનિટ કેમ ઉમેરાય છે?", answer: "ઊંઘ આવવામાં લાગતો સરેરાશ સમય." }],
+    },
+    hi: {
+      title: "स्लीप साइकिल प्लानर कैसे उपयोग करें",
+      steps: ["जागने का समय सेट करें और 5 साइकिल (7.5 घंटे) के अनुसार सोने का समय देखें।"],
+      faqs: [{ question: "15 मिनट क्यों जोड़े जाते हैं?", answer: "नींद आने में लगने वाला औसत समय।" }],
+    },
+  },
+  "offer-compare-calculator": {
+    en: {
+      title: "How to Compare Two Placement Offers",
+      steps: ["Enter Base Pay, Bonus, and Monthly Rent/Commute for Offer A and Offer B."],
+      faqs: [{ question: "Why subtract monthly rent?", answer: "Metro cities have higher rent, reducing real savings." }],
+    },
+    gu: {
+      title: "બે જોબ ઓફર કેવી રીતે સરખાવવી",
+      steps: ["Offer A અને Offer B નો પગાર, બોનસ અને માસિક ભાડું નાખી નેટ બચત સરખાવો."],
+      faqs: [{ question: "માસિક ભાડું કેમ બાદ કરવું?", answer: "મોટા શહેરોમાં વધુ ભાડાને કારણે વાસ્તવિક બચત ઘટી શકે છે." }],
+    },
+    hi: {
+      title: "दो जॉब ऑफर की तुलना कैसे करें",
+      steps: ["Offer A और B का वेतन, बोनस व मासिक किराया डालकर शुद्ध बचत तुलना करें।"],
+      faqs: [{ question: "मासिक किराया क्यों घटाएं?", answer: "महानगरों में अधिक किराये से वास्तविक बचत कम हो सकती है।" }],
+    },
+  },
 };

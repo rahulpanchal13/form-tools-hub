@@ -12,7 +12,7 @@ type TemplateId = "internship" | "lor" | "extension" | "receipt";
 
 export default function StudentEmailMakerPage() {
   const [template, setTemplate] = useState<TemplateId>("internship");
-  const [studentName, setStudentName] = useState("Aarav Patel");
+  const [studentName, setStudentName] = useState("Sample Student");
   const [rollNo, setRollNo] = useState("230280107045");
   const [course, setCourse] = useState("B.E. Computer Engineering, Sem 6");
   const [recipientName, setRecipientName] = useState("Prof. R. K. Sharma");

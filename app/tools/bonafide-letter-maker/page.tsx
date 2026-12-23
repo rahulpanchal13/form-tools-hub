@@ -12,7 +12,7 @@ type CertificateType = "Bonafide Certificate" | "Fee Structure Certificate" | "T
 
 export default function BonafideLetterMakerPage() {
   const [certType, setCertType] = useState<CertificateType>("Bonafide Certificate");
-  const [studentName, setStudentName] = useState("Aarav Patel");
+  const [studentName, setStudentName] = useState("Sample Student");
   const [rollNo, setRollNo] = useState("230280107045");
   const [course, setCourse] = useState("B.E. Computer Engineering, Semester 5");
   const [institute, setInstitute] = useState("L.D. College of Engineering");
