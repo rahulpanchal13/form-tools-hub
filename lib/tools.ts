@@ -1229,4 +1229,44 @@ export const TOOLS: ToolMeta[] = [
     badge: "Coding",
     category: "Calculators",
   },
+  {
+    id: "bonafide-letter-maker",
+    href: "/tools/bonafide-letter-maker",
+    title: "Bonafide & TC Letter Maker",
+    gujaratiHint: "Scholarship, Bus Pass ke Loan mate Bonafide/TC arji PDF banavo",
+    description:
+      "Generate a ready-to-print college application for Bonafide, Fee Structure, or TC.",
+    badge: "College",
+    category: "PDF & Docs",
+  },
+  {
+    id: "room-duty-roster",
+    href: "/tools/room-duty-roster",
+    title: "Hostel Duty Roster Maker",
+    gujaratiHint: "Hostel/PG roommates mate weekly cleaning & water duty chart banavo",
+    description:
+      "Rotate weekly hostel/PG chores fairly among roommates and print or copy.",
+    badge: "Hostel",
+    category: "PDF & Docs",
+  },
+  {
+    id: "optics-lens-calculator",
+    href: "/tools/optics-lens-calculator",
+    title: "Optics Lens & Mirror Calc",
+    gujaratiHint: "JEE/NEET Physics mate Lens/Mirror formula, Magnification & Power gano",
+    description:
+      "Solve Thin Lens & Mirror formulas, Magnification, Diopter Power & Image nature.",
+    badge: "Physics",
+    category: "Calculators",
+  },
+  {
+    id: "ideal-gas-calculator",
+    href: "/tools/ideal-gas-calculator",
+    title: "Ideal Gas Law (PV = nRT)",
+    gujaratiHint: "Chemistry & Physics numericals mate Pressure, Volume, Moles & Temp gano",
+    description:
+      "Solve Ideal Gas Law (PV = nRT) for P, V, n, or T with automatic unit conversions.",
+    badge: "Chemistry",
+    category: "Calculators",
+  },
 ];

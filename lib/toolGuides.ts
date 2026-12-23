@@ -7386,4 +7386,233 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "bonafide-letter-maker": {
+    en: {
+      title: "How to Write a Bonafide or TC Application Letter",
+      steps: [
+        "Select the certificate type: Bonafide Certificate, Fee Structure Certificate, or Transfer Certificate (TC).",
+        "Enter your Name, Enrollment/Roll Number, Course, Institute, and Purpose (Scholarship, Bus Pass, Education Loan, etc.).",
+        "Click Print / Save PDF to print a clean A4 application for your college office.",
+      ],
+      faqs: [
+        {
+          question: "Where is a Bonafide Certificate required?",
+          answer:
+            "It is commonly required for MYSY / Digital Gujarat scholarships, student bus/train passes, education loans, and passport applications.",
+        },
+        {
+          question: "Is any student information stored on a server?",
+          answer:
+            "No, everything runs locally in your browser with zero server upload.",
+        },
+      ],
+    },
+    gu: {
+      title: "બોનાફાઇડ કે TC અરજી પત્ર કેવી રીતે બનાવવો",
+      steps: [
+        "Bonafide Certificate, Fee Structure કે Transfer Certificate (TC) પસંદ કરો.",
+        "તમારું નામ, એનરોલમેન્ટ નંબર, કોર્સ, કોલેજ અને કારણ (સ્કોલરશિપ/લોન/બસ પાસ) લખો.",
+        "Print / Save PDF દબાવીને કોલેજ ઓફિસ માટે તૈયાર અરજી પ્રિન્ટ કરો.",
+      ],
+      faqs: [
+        {
+          question: "બોનાફાઇડ સર્ટિફિકેટ ક્યાં જરૂરી પડે છે?",
+          answer: "MYSY / Digital Gujarat સ્કોલરશિપ, બસ/ટ્રેન પાસ, એજ્યુકેશન લોન અને પાસપોર્ટ માટે.",
+        },
+        {
+          question: "શું મારી વિગતો સર્વર પર સેવ થાય છે?",
+          answer: "ના, બધું 100% તમારા બ્રાઉઝરમાં ઓફલાઇન બને છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "बोनाफाइड या TC आवेदन पत्र कैसे लिखें",
+      steps: [
+        "Bonafide Certificate, Fee Structure या Transfer Certificate (TC) चुनें।",
+        "अपना नाम, एनरोलमेंट नंबर, कोर्स, कॉलेज और उद्देश्य (स्कॉलरशिप/लोन/बस पास) भरें।",
+        "Print / Save PDF क्लिक करके कॉलेज ऑफिस के लिए साफ A4 आवेदन प्रिंट करें।",
+      ],
+      faqs: [
+        {
+          question: "बोनाफाइड सर्टिफिकेट कहाँ जरूरी होता है?",
+          answer: "छात्रवृत्ति (स्कॉलरशिप), बस/ट्रेन पास, एजुकेशन लोन और पासपोर्ट के लिए।",
+        },
+        {
+          question: "क्या मेरी जानकारी सर्वर पर जाती है?",
+          answer: "नहीं, यह 100% आपके ब्राउज़र में ऑफलाइन बनता है।",
+        },
+      ],
+    },
+  },
+  "room-duty-roster": {
+    en: {
+      title: "How to Create a Fair Roommate Duty Roster",
+      steps: [
+        "Enter all roommate names separated by commas.",
+        "Enter weekly chores such as Room Sweeping, Water Refill, and Dustbin.",
+        "Print the auto-rotated schedule for your hostel door or click Copy for WhatsApp.",
+      ],
+      faqs: [
+        {
+          question: "How does the rotation ensure fairness?",
+          answer:
+            "Each week shifts every duty by one roommate in round-robin order so everyone shares every chore equally.",
+        },
+        {
+          question: "Can we also split hostel electricity and mess bills?",
+          answer:
+            "Yes, use our Hostel Light Bill Splitter and Group Expense Splitter tools.",
+        },
+      ],
+    },
+    gu: {
+      title: "હોસ્ટેલ રૂમમેટ ડ્યુટી રોસ્ટર કેવી રીતે બનાવવું",
+      steps: [
+        "બધા રૂમમેટ્સના નામ કોમાથી અલગ કરીને લખો.",
+        "સાપ્તાહિક કામો જેવા કે સફાઈ, પાણી ભરવું, ડસ્ટબિન વગેરે લખો.",
+        "ઓટો-રોટેટ થયેલું ટેબલ પ્રિન્ટ કરો અથવા WhatsApp માટે કોપી કરો.",
+      ],
+      faqs: [
+        {
+          question: "રોટેશન કેવી રીતે સરખું કામ વહેંચે છે?",
+          answer: "દરેક અઠવાડિયે દરેક કામ એક-એક વ્યક્તિ આગળ ખસે છે જેથી બધાને સરખું કામ આવે.",
+        },
+        {
+          question: "હોસ્ટેલનું લાઇટ બિલ વહેંચવું હોય તો?",
+          answer: "અમારો Hostel Light Bill Splitter ટૂલ વાપરો.",
+        },
+      ],
+    },
+    hi: {
+      title: "हॉस्टल रूममेट ड्यूटी रोस्टर कैसे बनाएं",
+      steps: [
+        "सभी रूममेट्स के नाम कॉमा से अलग करके लिखें।",
+        "साप्ताहिक काम जैसे सफाई, पानी भरना, डस्टबिन आदि दर्ज करें।",
+        "ऑटो-रोटेट शेड्यूल प्रिंट करें या व्हाट्सएप के लिए कॉपी करें।",
+      ],
+      faqs: [
+        {
+          question: "रोटेशन से काम बराबर कैसे बंटता है?",
+          answer: "हर हफ्ते हर ड्यूटी अगले रूममेट को शिफ्ट हो जाती है।",
+        },
+        {
+          question: "बिजली बिल और मेस खर्च बांटने के लिए?",
+          answer: "हमारा Hostel Light Bill Splitter और Group Expense Splitter उपयोग करें।",
+        },
+      ],
+    },
+  },
+  "optics-lens-calculator": {
+    en: {
+      title: "How to Use the Lens & Mirror Formula Calculator",
+      steps: [
+        "Choose Thin Lens or Spherical Mirror formula.",
+        "Enter Focal Length f (cm) and Object Distance u (cm) using Cartesian sign convention (object in front is negative, e.g. -30).",
+        "Instantly read Image Distance v, Magnification m, Diopter Power P, and Image Nature.",
+      ],
+      faqs: [
+        {
+          question: "What sign is used for Convex vs Concave Lens focal length?",
+          answer:
+            "A Convex (converging) lens has a positive focal length (+f), while a Concave (diverging) lens has a negative focal length (-f).",
+        },
+        {
+          question: "How is Diopter Power calculated?",
+          answer: "Power P (in Diopters) = 1 / f(meters) = 100 / f(cm).",
+        },
+      ],
+    },
+    gu: {
+      title: "લેન્સ અને મિરર ફોર્મ્યુલા કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "Thin Lens અથવા Spherical Mirror પસંદ કરો.",
+        "Focal Length f (cm) અને Object Distance u (cm) સાઇન કન્વેન્શન મુજબ નાખો.",
+        "તરત જ Image Distance v, Magnification m, Power P અને પ્રતિબિંબનો પ્રકાર જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "બહિર્ગોળ અને અંતર્ગોળ લેન્સ માટે f ની નિશાની શું હોય?",
+          answer: "બહિર્ગોળ (Convex) લેન્સ માટે +f અને અંતર્ગોળ (Concave) લેન્સ માટે -f હોય છે.",
+        },
+        {
+          question: "લેન્સનો પાવર (Diopter) કેવી રીતે ગણાય?",
+          answer: "Power P = 100 / f (cm માં).",
+        },
+      ],
+    },
+    hi: {
+      title: "लेंस और मिरर फॉर्मूला कैलकुलेटर कैसे उपयोग करें",
+      steps: [
+        "Thin Lens या Spherical Mirror चुनें।",
+        "चिन्ह परिपाटी के अनुसार फोकस दूरी f (cm) और वस्तु दूरी u (cm) दर्ज करें।",
+        "तुरंत प्रतिबिंब दूरी v, आवर्धन m, डायोप्टर पावर P और प्रकृति देखें।",
+      ],
+      faqs: [
+        {
+          question: "उत्तल और अवतल लेंस की फोकस दूरी का चिन्ह क्या होता है?",
+          answer: "उत्तल (Convex) लेंस के लिए +f और अवतल (Concave) लेंस के लिए -f होता है।",
+        },
+        {
+          question: "लेंस की क्षमता (Diopter) कैसे निकाली जाती है?",
+          answer: "Power P = 100 / f (सेमी में)।",
+        },
+      ],
+    },
+  },
+  "ideal-gas-calculator": {
+    en: {
+      title: "How to Use the Ideal Gas Law (PV = nRT) Calculator",
+      steps: [
+        "Select the unknown variable you want to solve for: P, V, n, or T.",
+        "Enter the other three known values in atm, Liters, moles, and Kelvin.",
+        "Read the exact answer along with automatic kPa, mmHg, mL, or °C conversions.",
+      ],
+      faqs: [
+        {
+          question: "How do I convert °C to Kelvin?",
+          answer: "Add 273.15 to the Celsius temperature (K = °C + 273.15).",
+        },
+        {
+          question: "What is the volume of 1 mole of ideal gas at STP (273.15 K, 1 atm)?",
+          answer: "At 1 atm and 273.15 K, 1 mole occupies approximately 22.41 Liters.",
+        },
+      ],
+    },
+    gu: {
+      title: "આદર્શ વાયુ સમીકરણ (PV = nRT) કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "જે શોધવું હોય તે પસંદ કરો: Pressure (P), Volume (V), Moles (n), કે Temperature (T).",
+        "બાકીની ત્રણ જાણીતી કિંમતો atm, Liters, moles અને Kelvin માં નાખો.",
+        "તરત જ ચોક્કસ જવાબ અને kPa, mmHg, mL કે °C કન્વર્ઝન મેળવો.",
+      ],
+      faqs: [
+        {
+          question: "°C ને Kelvin માં કેવી રીતે ફેરવવું?",
+          answer: "સેલ્સિયસમાં 273.15 ઉમેરો (K = °C + 273.15).",
+        },
+        {
+          question: "STP પર 1 મોલ વાયુનું કદ કેટલું હોય છે?",
+          answer: "1 atm અને 273.15 K પર લગભગ 22.41 લિટર.",
+        },
+      ],
+    },
+    hi: {
+      title: "आदर्श गैस नियम (PV = nRT) कैलकुलेटर कैसे उपयोग करें",
+      steps: [
+        "जिसे निकालना है उसे चुनें: P, V, n, या T।",
+        "अन्य तीन ज्ञात मान atm, लीटर, मोल और केल्विन में दर्ज करें।",
+        "तुरंत सटीक उत्तर और kPa, mmHg, mL या °C रूपांतरण देखें।",
+      ],
+      faqs: [
+        {
+          question: "°C को केल्विन में कैसे बदलें?",
+          answer: "सेल्सियस तापमान में 273.15 जोड़ें (K = °C + 273.15)।",
+        },
+        {
+          question: "STP पर 1 मोल आदर्श गैस का आयतन कितना होता है?",
+          answer: "1 atm और 273.15 K पर लगभग 22.41 लीटर।",
+        },
+      ],
+    },
+  },
 };

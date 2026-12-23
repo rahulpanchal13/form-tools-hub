@@ -739,6 +739,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Time & Space Big-O Complexity for Sorting, Trees & Graphs",
         desc: "Quick Big-O Time & Space Complexity cheatsheet for CS/IT exams & interviews.",
       },
+      "bonafide-letter-maker": {
+        title: "Bonafide & TC Letter Maker",
+        hint: "Create Bonafide, Fee Structure, or TC application PDF",
+        desc: "Generate a ready-to-print college application for Bonafide, Fee Structure, or TC.",
+      },
+      "room-duty-roster": {
+        title: "Hostel Duty Roster Maker",
+        hint: "Weekly roommate chores rotation chart for Hostel & PG",
+        desc: "Rotate weekly hostel/PG chores fairly among roommates and print or copy.",
+      },
+      "optics-lens-calculator": {
+        title: "Optics Lens & Mirror Calc",
+        hint: "Solve Lens/Mirror formula, Magnification & Diopter Power",
+        desc: "Solve Thin Lens & Mirror formulas, Magnification, Diopter Power & Image nature.",
+      },
+      "ideal-gas-calculator": {
+        title: "Ideal Gas Law (PV = nRT)",
+        hint: "Solve P, V, n, or T with automatic atm/kPa/K conversions",
+        desc: "Solve Ideal Gas Law (PV = nRT) for P, V, n, or T with automatic unit conversions.",
+      },
     },
   },
   gu: {
@@ -1427,6 +1447,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Sorting, Trees અને Graphs ની Time/Space Complexity ટેબલ",
         desc: "CS/IT વિદ્યાર્થીઓ અને કોડિંગ ઇન્ટરવ્યુ માટે Big-O કોમ્પ્લેક્સિટી ચીટશીટ.",
       },
+      "bonafide-letter-maker": {
+        title: "બોનાફાઇડ અને TC અરજી મેકર",
+        hint: "સ્કોલરશિપ, બસ પાસ કે લોન માટે બોનાફાઇડ/TC અરજી PDF બનાવો",
+        desc: "કોલેજ/શાળામાંથી Bonafide, Fee Structure કે TC માટે તૈયાર અરજી બનાવો.",
+      },
+      "room-duty-roster": {
+        title: "હોસ્ટેલ ડ્યુટી રોસ્ટર મેકર",
+        hint: "હોસ્ટેલ/PG રૂમમેટ્સ માટે સાપ્તાહિક સફાઈ અને પાણી ડ્યુટી ચાર્ટ",
+        desc: "રૂમમેટ્સ વચ્ચે સાપ્તાહિક કામની સરખી વહેંચણી કરી પ્રિન્ટ કે કોપી કરો.",
+      },
+      "optics-lens-calculator": {
+        title: "ઓપ્ટિક્સ લેન્સ અને મિરર કેલ્ક્યુલેટર",
+        hint: "JEE/NEET માટે લેન્સ/મિરર સૂત્ર, મેગ્નિફિકેશન અને પાવર ગણો",
+        desc: "પ્રતિબિંબનું અંતર, મેગ્નિફિકેશન, ડાયોપ્ટર પાવર અને પ્રકાર તરત જાણો.",
+      },
+      "ideal-gas-calculator": {
+        title: "આદર્શ વાયુ સમીકરણ (PV = nRT)",
+        hint: "Pressure, Volume, Moles અને Temperature ના દાખલા ઉકેલો",
+        desc: "PV = nRT સૂત્ર પરથી P, V, n કે T અને તેના યુનિટ કન્વર્ઝન ગણો.",
+      },
     },
   },
   hi: {
@@ -2114,6 +2154,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "DSA Big-O कॉम्प्लेक्सिटी गाइड",
         hint: "Sorting, Trees और Graphs की Time/Space Complexity तालिका",
         desc: "CS/IT परीक्षा और कोडिंग इंटरव्यू के लिए त्वरित Big-O चीटशीट।",
+      },
+      "bonafide-letter-maker": {
+        title: "बोनाफाइड और TC आवेदन मेकर",
+        hint: "स्कॉलरशिप, बस पास या लोन के लिए बोनाफाइड/TC आवेदन PDF बनाएं",
+        desc: "कॉलेज/स्कूल से Bonafide, Fee Structure या TC के लिए तैयार आवेदन बनाएं।",
+      },
+      "room-duty-roster": {
+        title: "हॉस्टल ड्यूटी रोस्टर मेकर",
+        hint: "हॉस्टल/PG रूममेट्स के लिए साप्ताहिक काम रोटेशन चार्ट",
+        desc: "रूममेट्स के बीच साप्ताहिक काम बराबर बांटकर प्रिंट या व्हाट्सएप कॉपी करें।",
+      },
+      "optics-lens-calculator": {
+        title: "ऑप्टिक्स लेंस और मिरर कैलकुलेटर",
+        hint: "JEE/NEET के लिए लेंस/दर्पण सूत्र, आवर्धन और पावर निकालें",
+        desc: "प्रतिबिंब की दूरी, आवर्धन, डायोप्टर पावर और प्रकृति तुरंत जानें।",
+      },
+      "ideal-gas-calculator": {
+        title: "आदर्श गैस नियम (PV = nRT)",
+        hint: "दाब, आयतन, मोल और तापमान के न्यूमेरिकल हल करें",
+        desc: "PV = nRT से P, V, n या T की गणना और यूनिट कन्वर्ज़न करें।",
       },
     },
   },
