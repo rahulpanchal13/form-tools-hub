@@ -1,4 +1,4 @@
-import { Lang } from "@/lib/i18n";
+﻿import { Lang } from "@/lib/i18n";
 
 export interface ToolGuideContent {
   title: string;
@@ -9434,101 +9434,231 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
-  "colligative-calculator": {
+  "wheatstone-bridge-calculator": {
     en: {
-      title: "How to Use the Colligative Properties Calculator",
+      title: "How to Use the Wheatstone & Meter Bridge Calculator",
       steps: [
-        "Enter the van't Hoff factor i (1 for Urea/Glucose, 2 for NaCl, 3 for CaCl₂).",
-        "Enter Molality m (mol/kg) for ΔT_b / ΔT_f and Molarity M (mol/L) for Osmotic Pressure π.",
-        "Adjust Kb, Kf, and Temperature T if using a non-aqueous solvent.",
+        "Choose Wheatstone Bridge (enter R₁, R₂, R₃) or Meter Bridge (enter Known R and Null Length l in cm).",
+        "Read the exact Unknown Resistance required for zero galvanometer deflection.",
+        "Ideal for Class 12 Physics Board practical verification.",
       ],
       faqs: [
         {
-          question: "Why does NaCl have i ≈ 2 while Glucose has i = 1?",
+          question: "When is a Wheatstone Bridge balanced?",
           answer:
-            "NaCl dissociates completely into Na⁺ and Cl⁻ (2 particles per formula unit), whereas Glucose does not dissociate.",
+            "When no current flows through the center galvanometer, i.e., R₁/R₂ = R₃/R₄ (or R₁·R₄ = R₂·R₃).",
         },
         {
-          question: "What are Kb and Kf for pure water?",
-          answer: "For water, Kb = 0.52 K·kg/mol and Kf = 1.86 K·kg/mol.",
+          question: "Why is null point kept near 40–60 cm in a Meter Bridge?",
+          answer: "Keeping l near 50 cm minimizes percentage end-error in the measurement.",
         },
       ],
     },
     gu: {
-      title: "કોલિગેટિવ પ્રોપર્ટીઝ કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      title: "વ્હીટસ્ટોન અને મીટર બ્રિજ કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
       steps: [
-        "van't Hoff અવયવ i નાખો (Glucose = 1, NaCl = 2, CaCl₂ = 3).",
-        "મોલાલિટી m (mol/kg) અને મોલારિટી M (mol/L) નાખો.",
-        "તરત જ ΔT_b, ΔT_f અને ઓસ્મોટિક પ્રેશર π (atm) મેળવો.",
+        "Wheatstone Bridge (R₁, R₂, R₃) અથવા Meter Bridge (Known R, l cm) પસંદ કરો.",
+        "ગેલ્વેનોમીટરમાં શૂન્ય આવર્તન માટે અજ્ઞાત અવરોધની કિંમત મેળવો.",
+        "ધોરણ 12 ફિઝિક્સ પ્રેક્ટિકલ ચકાસણી માટે ખૂબ ઉપયોગી.",
       ],
       faqs: [
         {
-          question: "NaCl માટે i = 2 કેમ હોય છે?",
-          answer: "કારણ કે NaCl પાણીમાં Na⁺ અને Cl⁻ એમ 2 આયનોમાં વિભાજિત થાય છે.",
+          question: "વ્હીટસ્ટોન બ્રિજ સંતુલિત ક્યારે કહેવાય?",
+          answer: "જ્યારે ગેલ્વેનોમીટરમાંથી કોઈ પ્રવાહ પસાર ન થાય (R₁/R₂ = R₃/R₄).",
         },
         {
-          question: "શુદ્ધ પાણી માટે Kb અને Kf કેટલા હોય?",
-          answer: "Kb = 0.52 અને Kf = 1.86 K·kg/mol.",
+          question: "મીટર બ્રિજમાં નલ પોઇન્ટ 50 cm ની આસપાસ કેમ રખાય છે?",
+          answer: "માપનમાં પ્રતિશત ભૂલ ઘટાડવા માટે.",
         },
       ],
     },
     hi: {
-      title: "अणुसंख्यक गुणधर्म कैलकुलेटर कैसे उपयोग करें",
+      title: "व्हीटस्टोन और मीटर ब्रिज कैलकुलेटर कैसे उपयोग करें",
       steps: [
-        "वॉन्ट हॉफ गुणांक i दर्ज करें (ग्लूकोज़ = 1, NaCl = 2, CaCl₂ = 3)।",
-        "मोललता m (mol/kg) और मोलरता M (mol/L) डालें।",
-        "तुरंत ΔT_b, ΔT_f और परासरण दाब π (atm) देखें।",
+        "Wheatstone Bridge या Meter Bridge विकल्प चुनें।",
+        "ज्ञात प्रतिरोध और शून्य विक्षेप लंबाई l (cm) दर्ज करें।",
+        "तुरंत अज्ञात प्रतिरोध का सटीक मान देखें।",
       ],
       faqs: [
         {
-          question: "NaCl के लिए i = 2 क्यों होता है?",
-          answer: "क्योंकि NaCl जल में Na⁺ और Cl⁻ दो आयनों में टूटता है।",
+          question: "व्हीटस्टोन ब्रिज संतुलित कब होता है?",
+          answer: "जब गैल्वेनोमीटर में धारा शून्य हो (R₁/R₂ = R₃/R₄)।",
         },
         {
-          question: "शुद्ध जल के लिए Kb और Kf कितने हैं?",
-          answer: "Kb = 0.52 और Kf = 1.86 K·kg/mol।",
+          question: "मीटर ब्रिज में संतुलन बिंदु 50 cm के पास क्यों रखते हैं?",
+          answer: "प्रतिशत त्रुटि को न्यूनतम रखने के लिए।",
         },
       ],
     },
   },
-  "elasticity-modulus-calculator": {
+  "photoelectric-calculator": {
     en: {
-      title: "How to Use the Stress, Strain & Young's Modulus Calculator",
+      title: "How to Use the Photoelectric & de Broglie Calculator",
       steps: [
-        "Enter the Tensile Force F in Newtons and Cross-Sectional Area A in mm².",
-        "Enter Original Length L (m) and measured Elongation ΔL (mm).",
-        "Read Stress (MPa), dimensionless Strain, Young's Modulus (GPa), and Elastic Energy Density.",
+        "Enter Incident Wavelength λ (nm) and Metal Work Function φ (eV) to find K_max, Stopping Potential V₀, and Threshold Wavelength λ₀.",
+        "Enter Particle Mass (kg) and Speed (m/s) to compute de Broglie Wavelength λ = h/(mv).",
+        "Uses hc ≈ 1240 eV·nm for fast exam-style verification.",
       ],
       faqs: [
         {
-          question: "What is the Young's Modulus of Steel?",
-          answer: "Structural steel typically has Young's Modulus Y ≈ 200 GPa (2 × 10¹¹ N/m²).",
+          question: "When does photoelectric emission occur?",
+          answer:
+            "Photoelectric emission occurs only when the incident photon energy E exceeds the metal's work function φ (i.e. λ < λ₀).",
         },
         {
-          question: "Does Strain have any unit?",
-          answer: "No, Strain (ΔL / L) is a dimensionless ratio.",
+          question: "How is Stopping Potential V₀ related to K_max?",
+          answer: "K_max (in eV) numerically equals Stopping Potential V₀ (in Volts).",
         },
       ],
     },
     gu: {
-      title: "સ્ટ્રેસ, સ્ટ્રેન અને યંગ મોડ્યુલસ કેવી રીતે ગણવો",
+      title: "ફોટોઇલેક્ટ્રિક અને ડી-બ્રોગ્લી કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
       steps: [
-        "લાગુ કરેલ બળ F (N માં) અને ક્ષેત્રફળ A (mm² માં) નાખો.",
-        "મૂળ લંબાઈ L (m) અને લંબાઈમાં વધારો ΔL (mm) નાખો.",
-        "તરત જ Stress (MPa), Strain, Young's Modulus (GPa) અને Energy Density જુઓ.",
+        "આપાત તરંગલંબાઈ λ (nm) અને ધાતુનું વર્ક ફંક્શન φ (eV) નાખીને K_max અને V₀ ગણો.",
+        "કણનું દળ m (kg) અને ઝડપ v (m/s) નાખીને ડી-બ્રોગ્લી તરંગલંબાઈ λ મેળવો.",
+        "પરીક્ષા માટે hc ≈ 1240 eV·nm નો ઉપયોગ થાય છે.",
       ],
       faqs: [
         {
-          question: "સ્ટીલનો યંગ મોડ્યુલસ કેટલો હોય છે?",
-          answer: "લગભગ 200 GPa.",
+          question: "ફોટોઇલેક્ટ્રિક ઉત્સર્જન ક્યારે થાય?",
+          answer: "જ્યારે ફોટોનની ઊર્જા ધાતુના વર્ક ફંક્શન φ કરતાં વધુ હોય (λ < λ₀).",
         },
         {
-          question: "શું Strain ને કોઈ એકમ હોય છે?",
-          answer: "ના, Strain (ΔL/L) એકમરહિત છે.",
+          question: "V₀ અને K_max વચ્ચે શું સંબંધ છે?",
+          answer: "eV માં K_max ની સંખ્યાત્મક કિંમત વોલ્ટમાં V₀ જેટલી જ હોય છે.",
         },
       ],
     },
     hi: {
-      title: "प्रतिबल, विकृति और यंग मापांक कैलकुलेटर कैसे उपयोग करें",
+      title: "फोटोइलेक्ट्रिक और डी-ब्रॉग्ली कैलकुलेटर कैसे उपयोग करें",
       steps: [
-... [truncated for diff preview]
+        "आपतित तरंगदैर्घ्य λ (nm) और कार्यफलन φ (eV) डालकर K_max और निरोधी विभव V₀ निकालें।",
+        "कण का द्रव्यमान (kg) और वेग (m/s) डालकर डी-ब्रॉग्ली तरंगदैर्घ्य λ = h/mv गिनें।",
+        "त्वरित गणना के लिए hc ≈ 1240 eV·nm का उपयोग किया गया है।",
+      ],
+      faqs: [
+        {
+          question: "प्रकाश-विद्युत उत्सर्जन कब होता है?",
+          answer: "जब फोटॉन की ऊर्जा धातु के कार्यफलन φ से अधिक हो (λ < λ₀)।",
+        },
+        {
+          question: "निरोधी विभव V₀ और K_max में क्या संबंध है?",
+          answer: "eV में K_max का मान वोल्ट में V₀ के बराबर होता है।",
+        },
+      ],
+    },
+  },
+  "rubric-score-calculator": {
+    en: {
+      title: "How to Estimate Practical & Project Rubric Marks",
+      steps: [
+        "List your college's internal assessment components (Performance, Journal, Viva, Attendance).",
+        "Enter your expected or scored marks out of the maximum marks for each component.",
+        "View your combined score, percentage, and estimated grade instantly.",
+      ],
+      faqs: [
+        {
+          question: "Can I add custom rubric rows like Presentation or Team Peer Review?",
+          answer: "Yes, click Add Component to add as many rows as needed.",
+        },
+        {
+          question: "Can I also check how many marks I need in the final theory exam?",
+          answer: "Yes, use our Internal & Final Marks Calculator.",
+        },
+      ],
+    },
+    gu: {
+      title: "વાઇવા અને પ્રોજેક્ટ રુબ્રિક ગુણ કેવી રીતે ગણવા",
+      steps: [
+        "તમારી કોલેજના ઇન્ટરનલ મૂલ્યાંકન ઘટકો (Performance, Journal, Viva, Attendance) લખો.",
+        "દરેક ઘટકના મેળવેલા અને કુલ ગુણ નાખો.",
+        "તરત જ કુલ ગુણ, ટકાવારી અને અંદાજિત ગ્રેડ જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "શું નવા ઘટકો (જેમ કે Presentation) ઉમેરી શકાય?",
+          answer: "હા, Add Component બટનથી ગમે તેટલા ઘટકો ઉમેરી શકાય.",
+        },
+        {
+          question: "ફાઇનલ થીયરી પરીક્ષાના ટાર્ગેટ ગુણ ગણવા હોય તો?",
+          answer: "અમારો Internal & Final Marks Calculator વાપરો.",
+        },
+      ],
+    },
+    hi: {
+      title: "वाइवा और प्रोजेक्ट रुब्रिक अंक कैसे निकालें",
+      steps: [
+        "अपने कॉलेज के आंतरिक मूल्यांकन घटक (Performance, Journal, Viva, Attendance) दर्ज करें।",
+        "प्रत्येक घटक के प्राप्त और अधिकतम अंक डालें।",
+        "तुरंत कुल अंक, प्रतिशत और अनुमानित ग्रेड देखें।",
+      ],
+      faqs: [
+        {
+          question: "क्या मैं Presentation जैसे कस्टम घटक जोड़ सकता हूँ?",
+          answer: "हाँ, Add Component से कितने भी घटक जोड़ सकते हैं।",
+        },
+        {
+          question: "अंतिम थ्योरी परीक्षा के अंक गिनने के लिए?",
+          answer: "हमारा Internal & Final Marks Calculator उपयोग करें।",
+        },
+      ],
+    },
+  },
+  "event-duty-leave-maker": {
+    en: {
+      title: "How to Write an On-Duty (OD) Attendance Letter",
+      steps: [
+        "Enter your Name, Enrollment Number, Course, and HOD / Coordinator title.",
+        "Fill in the Event Name (Hackathon, NCC, NSS, Sports), Dates, and Organizing Body.",
+        "Click Print / Save PDF to submit a clean hardcopy with your event invite.",
+      ],
+      faqs: [
+        {
+          question: "When should I submit an OD letter?",
+          answer:
+            "Always submit your OD request at least 2–3 days before the event with the official invitation or registration proof attached.",
+        },
+        {
+          question: "Can I also track my 75% attendance?",
+          answer: "Yes, use our 75% Attendance Tracker tool.",
+        },
+      ],
+    },
+    gu: {
+      title: "ઓન-ડ્યુટી (OD) હાજરી અરજી કેવી રીતે બનાવવી",
+      steps: [
+        "તમારું નામ, એનરોલમેન્ટ નંબર, કોર્સ અને HOD નું નામ લખો.",
+        "ઇવેન્ટનું નામ (Hackathon, NCC, NSS, Sports), તારીખ અને આયોજકનું નામ લખો.",
+        "Print / Save PDF દબાવીને ઇવેન્ટ પ્રૂફ સાથે કોલેજમાં જમા કરાવો.",
+      ],
+      faqs: [
+        {
+          question: "OD અરજી ક્યારે જમા કરાવવી જોઈએ?",
+          answer: "ઇવેન્ટના ઓછામાં ઓછા 2–3 દિવસ પહેલાં સત્તાવાર આમંત્રણ કે રજિસ્ટ્રેશન પ્રૂફ સાથે.",
+        },
+        {
+          question: "75% હાજરી ટ્રેક કરવી હોય તો?",
+          answer: "અમારો 75% Attendance Tracker ટૂલ વાપરો.",
+        },
+      ],
+    },
+    hi: {
+      title: "ऑन-ड्यूटी (OD) अवकाश पत्र कैसे लिखें",
+      steps: [
+        "अपना नाम, एनरोलमेंट नंबर, कोर्स और HOD का पद दर्ज करें।",
+        "इवेंट का नाम (Hackathon, NCC, NSS, Sports), तारीख और आयोजक लिखें।",
+        "Print / Save PDF क्लिक करके आधिकारिक प्रूफ के साथ जमा करें।",
+      ],
+      faqs: [
+        {
+          question: "OD पत्र कब जमा करना चाहिए?",
+          answer: "इवेंट से कम से कम 2–3 दिन पहले आमंत्रण या रजिस्ट्रेशन प्रमाण के साथ।",
+        },
+        {
+          question: "75% उपस्थिति ट्रैक करने के लिए?",
+          answer: "हमारा 75% Attendance Tracker टूल उपयोग करें।",
+        },
+      ],
+    },
+  },
+};

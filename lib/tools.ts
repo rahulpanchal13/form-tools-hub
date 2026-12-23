@@ -1589,4 +1589,44 @@ export const TOOLS: ToolMeta[] = [
     badge: "Exam",
     category: "Calculators",
   },
+  {
+    id: "wheatstone-bridge-calculator",
+    href: "/tools/wheatstone-bridge-calculator",
+    title: "Wheatstone & Meter Bridge",
+    gujaratiHint: "Class 12 Physics Lab mate Balanced Bridge R4 & Meter Bridge X gano",
+    description:
+      "Solve Balanced Wheatstone Bridge & Meter Bridge unknown resistance offline.",
+    badge: "Physics",
+    category: "Calculators",
+  },
+  {
+    id: "photoelectric-calculator",
+    href: "/tools/photoelectric-calculator",
+    title: "Photoelectric & de Broglie",
+    gujaratiHint: "JEE/NEET Modern Physics mate K_max, Stopping Potential V0 & λ = h/mv gano",
+    description:
+      "Solve Einstein Photoelectric Equation, Stopping Potential & de Broglie λ.",
+    badge: "Physics",
+    category: "Calculators",
+  },
+  {
+    id: "rubric-score-calculator",
+    href: "/tools/rubric-score-calculator",
+    title: "Viva & Project Rubric Calc",
+    gujaratiHint: "College practicals, journal, viva & attendance internal marks total gano",
+    description:
+      "Estimate internal practical, viva & project marks across weighted components.",
+    badge: "College",
+    category: "Calculators",
+  },
+  {
+    id: "event-duty-leave-maker",
+    href: "/tools/event-duty-leave-maker",
+    title: "On-Duty (OD) Leave Letter",
+    gujaratiHint: "Hackathon, NCC, NSS ke Sports mate HOD ne On-Duty attendance arji PDF",
+    description:
+      "Generate a formal On-Duty (OD) attendance exemption letter for college events.",
+    badge: "College",
+    category: "PDF & Docs",
+  },
 ];

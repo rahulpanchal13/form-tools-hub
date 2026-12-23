@@ -919,6 +919,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Interactive checklist for Exam Day & Hostel Packing",
         desc: "Interactive Exam Day Bag & Hostel Shifting packing checklist saved offline.",
       },
+      "wheatstone-bridge-calculator": {
+        title: "Wheatstone & Meter Bridge",
+        hint: "Solve Balanced Bridge R4 & Meter Bridge Unknown X",
+        desc: "Solve Balanced Wheatstone Bridge & Meter Bridge unknown resistance offline.",
+      },
+      "photoelectric-calculator": {
+        title: "Photoelectric & de Broglie",
+        hint: "Compute K_max, Stopping Potential V0 & λ = h/mv",
+        desc: "Solve Einstein Photoelectric Equation, Stopping Potential & de Broglie λ.",
+      },
+      "rubric-score-calculator": {
+        title: "Viva & Project Rubric Calc",
+        hint: "Estimate internal Journal, Viva & Attendance marks",
+        desc: "Estimate internal practical, viva & project marks across weighted components.",
+      },
+      "event-duty-leave-maker": {
+        title: "On-Duty (OD) Leave Letter",
+        hint: "Generate OD attendance letter for Hackathons & Sports",
+        desc: "Generate a formal On-Duty (OD) attendance exemption letter for college events.",
+      },
     },
   },
   gu: {
@@ -1787,6 +1807,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "હોલ ટિકિટ, ID, પેન અને હોસ્ટેલ સામાનની ઇન્ટરેક્ટિવ યાદી",
         desc: "પરીક્ષાના દિવસે કોઈ વસ્તુ ભુલાય નહીં તે માટે ઓફલાઇન ચેકલિસ્ટ.",
       },
+      "wheatstone-bridge-calculator": {
+        title: "વ્હીટસ્ટોન અને મીટર બ્રિજ",
+        hint: "સંતુલિત બ્રિજ અજ્ઞાત અવરોધ R₄ અને મીટર બ્રિજ X ગણો",
+        desc: "Class 12 ફિઝિક્સ લેબ અને JEE/NEET માટે બ્રિજ અવરોધ ગણો.",
+      },
+      "photoelectric-calculator": {
+        title: "ફોટોઇલેક્ટ્રિક અને ડી-બ્રોગ્લી",
+        hint: "K_max, સ્ટોપિંગ પોટેન્શિયલ V₀ અને તરંગલંબાઈ λ = h/mv ગણો",
+        desc: "આઇન્સ્ટાઇન ફોટોઇલેક્ટ્રિક સમીકરણ અને દ્રવ્ય તરંગ લંબાઈ ગણો.",
+      },
+      "rubric-score-calculator": {
+        title: "વાઇવા અને પ્રોજેક્ટ રુબ્રિક",
+        hint: "જર્નલ, વાઇવા, પરફોર્મન્સ અને હાજરીના ઇન્ટરનલ ગુણ ગણો",
+        desc: "કોલેજ પ્રેક્ટિકલ અને પ્રોજેક્ટ ઇન્ટરનલ મૂલ્યાંકનના કુલ ગુણ ગણો.",
+      },
+      "event-duty-leave-maker": {
+        title: "ઓન-ડ્યુટી (OD) રજા અરજી",
+        hint: "હેકાથોન, NCC, NSS કે સ્પોર્ટ્સ માટે OD હાજરી અરજી PDF",
+        desc: "કોલેજ ઇવેન્ટ્સ માટે HOD ને આપવા માટે તૈયાર OD લેટર બનાવો.",
+      },
     },
   },
   hi: {
@@ -2654,6 +2694,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "परीक्षा बैग और हॉस्टल चेकलिस्ट",
         hint: "एडमिट कार्ड, ID, पेन और हॉस्टल पैकिंग की इंटरैक्टिव सूची",
         desc: "परीक्षा और हॉस्टल शिफ्टिंग के लिए ऑफलाइन पैकिंग चेकलिस्ट।",
+      },
+      "wheatstone-bridge-calculator": {
+        title: "व्हीटस्टोन और मीटर ब्रिज",
+        hint: "संतुलित ब्रिज अज्ञात प्रतिरोध R₄ और मीटर ब्रिज X गिनें",
+        desc: "कक्षा 12 भौतिकी लैब और JEE/NEET के लिए ब्रिज प्रतिरोध निकालें।",
+      },
+      "photoelectric-calculator": {
+        title: "फोटोइलेक्ट्रिक और डी-ब्रॉग्ली",
+        hint: "K_max, निरोधी विभव V₀ और तरंगदैर्घ्य λ = h/mv गिनें",
+        desc: "आइंस्टीन प्रकाश-विद्युत समीकरण और डी-ब्रॉग्ली तरंगदैर्घ्य हल करें।",
+      },
+      "rubric-score-calculator": {
+        title: "वाइवा और प्रोजेक्ट रुब्रिक",
+        hint: "जर्नल, वाइवा, प्रदर्शन और उपस्थिति के आंतरिक अंक गिनें",
+        desc: "कॉलेज प्रैक्टिकल और प्रोजेक्ट मूल्यांकन के कुल अंक व ग्रेड जानें।",
+      },
+      "event-duty-leave-maker": {
+        title: "ऑन-ड्यूटी (OD) अवकाश पत्र",
+        hint: "हैकथॉन, NCC, NSS या खेलों के लिए OD उपस्थिति पत्र PDF",
+        desc: "कॉलेज इवेंट्स के लिए HOD को देने हेतु औपचारिक OD पत्र बनाएं।",
       },
     },
   },
