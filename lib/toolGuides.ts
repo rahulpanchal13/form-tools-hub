@@ -6922,4 +6922,236 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "exam-countdown": {
+    en: {
+      title: "How to Use the Exam Countdown & Syllabus Tracker",
+      steps: [
+        "Enter your upcoming Exam Name, Target Date, and Total Syllabus Chapters.",
+        "Click Add to pin the exam card with a live days-left countdown.",
+        "Tap +1 Ch whenever you finish a chapter to update your completion percentage and required daily pace.",
+      ],
+      faqs: [
+        {
+          question: "Is my exam schedule saved if I close the browser?",
+          answer:
+            "Yes, all your exam targets and chapter counts are automatically saved in your browser's localStorage without any login or server upload.",
+        },
+        {
+          question: "How is the daily study pace calculated?",
+          answer:
+            "Remaining Chapters divided by Days Left gives the exact average chapters per day needed to finish before exam day.",
+        },
+      ],
+    },
+    gu: {
+      title: "પરીક્ષા કાઉન્ટડાઉન અને સિલેબસ ટ્રેકર કેવી રીતે વાપરવું",
+      steps: [
+        "તમારી આગામી પરીક્ષાનું નામ, તારીખ અને કુલ ચેપ્ટરની સંખ્યા લખો.",
+        "Add પર ક્લિક કરીને લાઇવ કાઉન્ટડાઉન કાર્ડ ઉમેરો.",
+        "દરેક ચેપ્ટર પૂરું થાય એટલે +1 Ch દબાવીને % પ્રોગ્રેસ અને રોજની ઝડપ જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "શું બ્રાઉઝર બંધ કર્યા પછી મારો ડેટા સેવ રહેશે?",
+          answer: "હા, બધો ડેટા તમારા બ્રાઉઝરના localStorage માં સુરક્ષિત રીતે સેવ રહે છે.",
+        },
+        {
+          question: "રોજની જરૂરી ઝડપ કેવી રીતે ગણાય છે?",
+          answer: "બાકી રહેલા ચેપ્ટરને બાકી દિવસો વડે ભાગીને રોજના સરેરાશ ચેપ્ટર ગણવામાં આવે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "परीक्षा काउंटडाउन और सिलेबस ट्रैकर कैसे उपयोग करें",
+      steps: [
+        "अपनी आगामी परीक्षा का नाम, तारीख और कुल चैप्टर्स की संख्या दर्ज करें।",
+        "Add पर क्लिक करके लाइव काउंटडाउन कार्ड जोड़ें।",
+        "जैसे-जैसे चैप्टर पूरे हों, +1 Ch दबाकर % प्रगति और जरूरी दैनिक गति देखें।",
+      ],
+      faqs: [
+        {
+          question: "क्या ब्राउज़र बंद करने पर मेरा डेटा सुरक्षित रहेगा?",
+          answer: "हाँ, सारा डेटा आपके ब्राउज़र के localStorage में लोकली सेव रहता है।",
+        },
+        {
+          question: "रोज की जरूरी गति कैसे निकाली जाती है?",
+          answer: "बचे हुए चैप्टर्स को बचे हुए दिनों से भाग देकर औसत प्रतिदिन चैप्टर गिने जाते हैं।",
+        },
+      ],
+    },
+  },
+  "physics-motion-calculator": {
+    en: {
+      title: "How to Use the Kinematics & Projectile Motion Calculator",
+      steps: [
+        "Select Projectile Motion (2D) or SUVAT Linear Motion (1D).",
+        "Enter Initial Speed, Launch Angle (degrees), and Gravity (9.81 or 10 m/s²).",
+        "Read Time of Flight, Maximum Height, Range, and velocity components immediately.",
+      ],
+      faqs: [
+        {
+          question: "At what launch angle is Projectile Range maximum?",
+          answer:
+            "On level ground without air resistance, Horizontal Range R is maximum at 45 degrees because sin(2 × 45°) = sin(90°) = 1.",
+        },
+        {
+          question: "Can I use g = 10 m/s² like in JEE/NEET exams?",
+          answer:
+            "Yes, click the quick toggle button next to the Gravity field to switch between 9.81 and 10 m/s².",
+        },
+      ],
+    },
+    gu: {
+      title: "ફિઝિક્સ મોશન અને પ્રોજેક્ટાઇલ કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "Projectile Motion (2D) અથવા SUVAT Linear Motion (1D) પસંદ કરો.",
+        "Initial Speed, Launch Angle અને Gravity (9.81 અથવા 10) નાખો.",
+        "તરત જ Time of Flight, Max Height, Range અને વેગના ઘટકો મેળવો.",
+      ],
+      faqs: [
+        {
+          question: "કયા ખૂણે Projectile Range મહત્તમ હોય છે?",
+          answer: "45 ડિગ્રીના ખૂણે Horizontal Range મહત્તમ મળે છે.",
+        },
+        {
+          question: "શું JEE/NEET મુજબ g = 10 લઈ શકાય?",
+          answer: "હા, Gravity બોક્સ પાસેના બટનથી 9.81 અને 10 વચ્ચે સ્વિચ કરી શકાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "फिजिक्स मोशन और प्रोजेक्टाइल कैलकुलेटर कैसे उपयोग करें",
+      steps: [
+        "Projectile Motion (2D) या SUVAT Linear Motion (1D) चुनें।",
+        "प्रारंभिक गति, कोण (डिग्री) और गुरुत्वाकर्षण (9.81 या 10 m/s²) दर्ज करें।",
+        "तुरंत Time of Flight, Max Height, Range और वेग के घटक देखें।",
+      ],
+      faqs: [
+        {
+          question: "किस कोण पर प्रोजेक्टाइल रेंज अधिकतम होती है?",
+          answer: "45 डिग्री के कोण पर क्षैतिज रेंज (Range) अधिकतम होती है।",
+        },
+        {
+          question: "क्या JEE/NEET की तरह g = 10 उपयोग कर सकते हैं?",
+          answer: "हाँ, Gravity बॉक्स के पास दिए टॉगल बटन से 9.81 और 10 बदल सकते हैं।",
+        },
+      ],
+    },
+  },
+  "lab-error-calculator": {
+    en: {
+      title: "How to Calculate Lab Percentage Error & Significant Figures",
+      steps: [
+        "Enter your Experimental reading and the standard Accepted value to find Percentage Error.",
+        "Paste multiple trial readings separated by commas to compute Mean Value and ± Mean Absolute Error.",
+        "Type any decimal or scientific number to count its Significant Figures and round it cleanly.",
+      ],
+      faqs: [
+        {
+          question: "What is the formula for Percentage Error?",
+          answer:
+            "Percentage Error = (|Experimental Value − Theoretical Value| / |Theoretical Value|) × 100%.",
+        },
+        {
+          question: "Do leading zeros count as significant figures?",
+          answer:
+            "No. For example, in 0.004520, the leading zeros do not count, while the trailing zero after the decimal does count (4 significant figures).",
+        },
+      ],
+    },
+    gu: {
+      title: "લેબ એરર અને સિગ્નિફિકન્ટ ફિગર્સ કેવી રીતે ગણવા",
+      steps: [
+        "તમારી Experimental અને Theoretical કિંમત નાખીને % Error મેળવો.",
+        "એકથી વધુ રીડિંગ કોમાથી અલગ કરીને નાખો એટલે Mean અને ± Mean Absolute Error મળશે.",
+        "કોઈપણ સંખ્યા નાખીને તેના Significant Figures ગણો અને રાઉન્ડ ઓફ કરો.",
+      ],
+      faqs: [
+        {
+          question: "Percentage Error નું સૂત્ર શું છે?",
+          answer: "Percentage Error = (|Experimental − Theoretical| / |Theoretical|) × 100%.",
+        },
+        {
+          question: "શું આગળના શૂન્ય (leading zeros) ગણાય?",
+          answer: "ના, દશાંશ પહેલાં કે તરત પછીના આગળના શૂન્ય Significant Figures માં ગણાતા નથી.",
+        },
+      ],
+    },
+    hi: {
+      title: "लैब प्रतिशत त्रुटि और सार्थक अंक कैसे निकालें",
+      steps: [
+        "अपनी प्रायोगिक (Experimental) और सैद्धांतिक (Accepted) मान डालकर % त्रुटि निकालें।",
+        "एक से अधिक रीडिंग कॉमा से अलग करके डालें और औसत व ± त्रुटि पाएं।",
+        "कोई भी संख्या डालकर उसके सार्थक अंक (Significant Figures) गिनें और राउंड करें।",
+      ],
+      faqs: [
+        {
+          question: "Percentage Error का सूत्र क्या है?",
+          answer: "Percentage Error = (|Experimental − Theoretical| / |Theoretical|) × 100%.",
+        },
+        {
+          question: "क्या शुरुआती शून्य (leading zeros) गिने जाते हैं?",
+          answer: "नहीं, शुरुआती शून्य सार्थक अंकों में नहीं गिने जाते हैं।",
+        },
+      ],
+    },
+  },
+  "revision-sheet-maker": {
+    en: {
+      title: "How to Make Printable Cornell Notes & Revision Sheets",
+      steps: [
+        "Choose between Cornell Notes (30/70 split) or 2-Column Cheat Sheet layout.",
+        "Fill in your Subject, Topic, Key Cues/Formulas, Detailed Notes, and Bottom Summary.",
+        "Click Print / Save as PDF to export a crisp A4 revision page for offline study.",
+      ],
+      faqs: [
+        {
+          question: "What is the Cornell Notes method?",
+          answer:
+            "Cornell Notes divide a page into a narrow left Cues column for keywords/questions, a wide right Notes column, and a bottom Summary box to boost active recall.",
+        },
+        {
+          question: "Does it save cleanly as a PDF without page clutter?",
+          answer:
+            "Yes, navigation, buttons, and editors are automatically hidden during printing so only your formatted A4 sheet is exported.",
+        },
+      ],
+    },
+    gu: {
+      title: "પ્રિન્ટેબલ કોર્નેલ નોટ્સ અને રિવિઝન શીટ કેવી રીતે બનાવવી",
+      steps: [
+        "Cornell Notes અથવા 2-Column Cheat Sheet લેઆઉટ પસંદ કરો.",
+        "Subject, Topic, મુખ્ય સૂત્રો/કીવર્ડ્સ, વિગતવાર નોટ્સ અને Summary લખો.",
+        "Print / Save as PDF બટન દબાવીને સીધી A4 PDF સેવ કરો.",
+      ],
+      faqs: [
+        {
+          question: "કોર્નેલ નોટ્સ પદ્ધતિ શું છે?",
+          answer: "તેમાં ડાબી બાજુ કીવર્ડ્સ/પ્રશ્નો, જમણી બાજુ વિગતવાર નોટ્સ અને નીચે ટૂંકો સારાંશ હોય છે જે ઝડપી રિવિઝનમાં મદદ કરે છે.",
+        },
+        {
+          question: "શું પ્રિન્ટ કરતી વખતે બટનો છુપાઈ જશે?",
+          answer: "હા, પ્રિન્ટ અને PDF સેવ કરતી વખતે ફક્ત તમારી A4 શીટ જ પ્રિન્ટ થાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "प्रिंटेबल कॉर्नेल नोट्स और रिवीजन शीट कैसे बनाएं",
+      steps: [
+        "Cornell Notes या 2-Column Cheat Sheet लेआउट चुनें।",
+        "Subject, Topic, मुख्य सूत्र/कीवर्ड, विस्तृत नोट्स और Summary भरें।",
+        "Print / Save as PDF दबाकर साफ A4 रिवीजन शीट सेव करें।",
+      ],
+      faqs: [
+        {
+          question: "कॉर्नेल नोट्स मेथड क्या है?",
+          answer: "इसमें बाईं ओर कीवर्ड/प्रश्न, दाईं ओर मुख्य नोट्स और नीचे सारांश होता है, जो परीक्षा रिवीजन में बहुत मददगार है।",
+        },
+        {
+          question: "क्या प्रिंट करते समय केवल नोट्स शीट ही दिखेगी?",
+          answer: "हाँ, प्रिंट या PDF सेव करते समय एडिटर और बटन अपने आप छिप जाते हैं।",
+        },
+      ],
+    },
+  },
 };

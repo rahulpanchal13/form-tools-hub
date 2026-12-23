@@ -1149,4 +1149,44 @@ export const TOOLS: ToolMeta[] = [
     badge: "Utility",
     category: "Calculators",
   },
+  {
+    id: "exam-countdown",
+    href: "/tools/exam-countdown",
+    title: "Exam Countdown & Syllabus",
+    gujaratiHint: "Exam na baki divaso ane chapter-wise syllabus % progress track karo",
+    description:
+      "Track live days left for upcoming exams along with chapter completion & pace.",
+    badge: "Exam",
+    category: "Calculators",
+  },
+  {
+    id: "physics-motion-calculator",
+    href: "/tools/physics-motion-calculator",
+    title: "Physics Motion & Projectile",
+    gujaratiHint: "JEE/NEET Physics mate Projectile Range, Height & SUVAT equations solve karo",
+    description:
+      "Calculate Projectile Range, Max Height, Time of Flight, and 1D SUVAT equations.",
+    badge: "Physics",
+    category: "Calculators",
+  },
+  {
+    id: "lab-error-calculator",
+    href: "/tools/lab-error-calculator",
+    title: "Lab Error & Sig-Fig Calc",
+    gujaratiHint: "Practical journal mate % Error, Mean Uncertainty & Significant Figures gano",
+    description:
+      "Compute experimental % error, mean lab uncertainty, and significant figures.",
+    badge: "Lab",
+    category: "Calculators",
+  },
+  {
+    id: "revision-sheet-maker",
+    href: "/tools/revision-sheet-maker",
+    title: "Cornell Notes & Sheet Maker",
+    gujaratiHint: "Exam mate A4 Cornell Notes ke 2-Column Formula Sheet PDF print karo",
+    description:
+      "Create printable A4 Cornell Notes or 2-column formula cheat-sheets as PDF.",
+    badge: "Notes",
+    category: "PDF & Docs",
+  },
 ];

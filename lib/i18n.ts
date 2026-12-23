@@ -699,6 +699,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Find time to download MB/GB files at your Mbps speed",
         desc: "Estimate download duration and MB/s speed from file size (MB/GB) and Mbps.",
       },
+      "exam-countdown": {
+        title: "Exam Countdown & Syllabus",
+        hint: "Track days left & chapter-wise syllabus completion",
+        desc: "Track live days left for upcoming exams along with chapter completion & pace.",
+      },
+      "physics-motion-calculator": {
+        title: "Physics Motion & Projectile",
+        hint: "Solve Projectile Range, Height, Time & SUVAT equations",
+        desc: "Calculate Projectile Range, Max Height, Time of Flight, and 1D SUVAT equations.",
+      },
+      "lab-error-calculator": {
+        title: "Lab Error & Sig-Fig Calc",
+        hint: "Find % Error, Mean Uncertainty & Significant Figures",
+        desc: "Compute experimental % error, mean lab uncertainty, and significant figures.",
+      },
+      "revision-sheet-maker": {
+        title: "Cornell Notes & Sheet Maker",
+        hint: "Print A4 Cornell Notes or 2-Column Formula Cheat-Sheets",
+        desc: "Create printable A4 Cornell Notes or 2-column formula cheat-sheets as PDF.",
+      },
     },
   },
   gu: {
@@ -1347,6 +1367,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "MB/GB ફાઇલ Mbps સ્પીડ પર કેટલા સમયમાં ડાઉનલોડ થશે",
         desc: "ફાઇલ સાઇઝ અને ઇન્ટરનેટ સ્પીડ પરથી ચોક્કસ ડાઉનલોડ સમય ગણો.",
       },
+      "exam-countdown": {
+        title: "પરીક્ષા કાઉન્ટડાઉન અને સિલેબસ ટ્રેકર",
+        hint: "પરીક્ષાના બાકી દિવસો અને ચેપ્ટર મુજબ સિલેબસ % ટ્રેક કરો",
+        desc: "આગામી પરીક્ષા માટે બાકી દિવસો અને રોજની વાંચન ઝડપ ટ્રેક કરો.",
+      },
+      "physics-motion-calculator": {
+        title: "ફિઝિક્સ મોશન અને પ્રોજેક્ટાઇલ",
+        hint: "પ્રોજેક્ટાઇલ રેન્જ, મહત્તમ ઊંચાઈ અને SUVAT દાખલા ઉકેલો",
+        desc: "JEE/NEET માટે Projectile Motion અને SUVAT સમીકરણો તરત ગણો.",
+      },
+      "lab-error-calculator": {
+        title: "લેબ એરર અને સિગ-ફિગ કેલ્ક્યુલેટર",
+        hint: "પ્રેક્ટિકલ જર્નલ માટે % Error અને Significant Figures ગણો",
+        desc: "પ્રાયોગિક % ભૂલ, સરેરાશ અનિશ્ચિતતા અને સિગ્નિફિકન્ટ ફિગર્સ ગણો.",
+      },
+      "revision-sheet-maker": {
+        title: "કોર્નેલ નોટ્સ અને રિવિઝન શીટ",
+        hint: "પરીક્ષા માટે A4 કોર્નેલ નોટ્સ કે ફોર્મ્યુલા શીટ PDF પ્રિન્ટ કરો",
+        desc: "પરીક્ષા પહેલાં રિવિઝન માટે સ્વચ્છ A4 કોર્નેલ નોટ્સ અને ફોર્મ્યુલા શીટ બનાવો.",
+      },
     },
   },
   hi: {
@@ -1994,6 +2034,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "डाउनलोड टाइम कैलकुलेटर",
         hint: "MB/GB फाइल Mbps स्पीड पर कितने समय में डाउनलोड होगी",
         desc: "फाइल साइज और इंटरनेट स्पीड से सटीक डाउनलोड समय और MB/s गिनें।",
+      },
+      "exam-countdown": {
+        title: "परीक्षा काउंटडाउन और सिलेबस ट्रैकर",
+        hint: "परीक्षा के बचे दिन और चैप्टर-वार सिलेबस % ट्रैक करें",
+        desc: "आगामी परीक्षा के बचे दिन, सिलेबस प्रतिशत और रोज की गति ट्रैक करें।",
+      },
+      "physics-motion-calculator": {
+        title: "फिजिक्स मोशन और प्रोजेक्टाइल",
+        hint: "प्रोजेक्टाइल रेंज, अधिकतम ऊंचाई और SUVAT समीकरण हल करें",
+        desc: "JEE/NEET के लिए Projectile Motion और 1D SUVAT समीकरण तुरंत गिनें।",
+      },
+      "lab-error-calculator": {
+        title: "लैब एरर और सिग-फिग कैलकुलेटर",
+        hint: "प्रैक्टिकल जर्नल के लिए % Error और Significant Figures गिनें",
+        desc: "प्रायोगिक % त्रुटि, औसत अनिश्चितता और सार्थक अंक (Sig Figs) निकालें।",
+      },
+      "revision-sheet-maker": {
+        title: "कॉर्नेल नोट्स और रिवीजन शीट",
+        hint: "परीक्षा के लिए A4 कॉर्नेल नोट्स या फॉर्मूला शीट PDF प्रिंट करें",
+        desc: "परीक्षा रिवीजन के लिए साफ A4 कॉर्नेल नोट्स और 2-कॉलम फॉर्मूला शीट बनाएं।",
       },
     },
   },
