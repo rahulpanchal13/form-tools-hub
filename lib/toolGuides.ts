@@ -8524,4 +8524,232 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "shm-pendulum-calculator": {
+    en: {
+      title: "How to Use the SHM & Pendulum Calculator",
+      steps: [
+        "Select Simple Pendulum (T = 2π√(L/g)) or Spring-Mass System (T = 2π√(m/k)).",
+        "Enter Length/Gravity or Mass/Spring Constant along with Amplitude A (meters).",
+        "Read Time Period, Frequency, Angular Frequency ω, v_max, and a_max immediately.",
+      ],
+      faqs: [
+        {
+          question: "What is a Seconds Pendulum?",
+          answer:
+            "A Seconds Pendulum has a Time Period of exactly 2 seconds (length ≈ 0.994 m at g = 9.81 m/s²).",
+        },
+        {
+          question: "Does pendulum time period depend on bob mass?",
+          answer: "No, for small oscillations, T depends only on length L and gravity g.",
+        },
+      ],
+    },
+    gu: {
+      title: "SHM અને લોલક કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "Simple Pendulum (L, g) અથવા Spring-Mass (m, k) પસંદ કરો.",
+        "લંબાઈ/ગુરુત્વપ્રવેગ અથવા દળ/સ્પ્રિંગ અચળાંક અને કંપવિસ્તાર A નાખો.",
+        "તરત જ આવર્તકાળ T, આવૃત્તિ f, v_max અને a_max મેળવો.",
+      ],
+      faqs: [
+        {
+          question: "સેકન્ડ લોલક (Seconds Pendulum) શું છે?",
+          answer: "જે લોલકનો આવર્તકાળ બરાબર 2 સેકન્ડ હોય (લંબાઈ ~0.994 m).",
+        },
+        {
+          question: "શું લોલકનો આવર્તકાળ દળ પર આધાર રાખે છે?",
+          answer: "ના, તે ફક્ત લંબાઈ L અને ગુરુત્વપ્રવેગ g પર આધાર રાખે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "SHM और लोलक कैलकुलेटर कैसे उपयोग करें",
+      steps: [
+        "Simple Pendulum या Spring-Mass सिस्टम चुनें।",
+        "लंबाई/गुरुत्वाकर्षण या द्रव्यमान/स्प्रिंग नियतांक और आयाम A दर्ज करें।",
+        "तुरंत आवर्तकाल T, आवृत्ति f, v_max और a_max देखें।",
+      ],
+      faqs: [
+        {
+          question: "सेकंड लोलक क्या होता है?",
+          answer: "जिसका आवर्तकाल ठीक 2 सेकंड होता है (लंबाई ≈ 0.994 m)।",
+        },
+        {
+          question: "क्या लोलक का आवर्तकाल द्रव्यमान पर निर्भर करता है?",
+          answer: "नहीं, यह केवल लंबाई L और g पर निर्भर करता है।",
+        },
+      ],
+    },
+  },
+  "magnetic-force-calculator": {
+    en: {
+      title: "How to Use the Magnetic Force & Cyclotron Calculator",
+      steps: [
+        "Select Preset: Proton or Electron, or enter custom Charge q (C) and Mass m (kg) in scientific notation (e.g. 1.602e-19).",
+        "Enter Particle Speed v (m/s), Magnetic Field B (Tesla), and Angle θ (degrees).",
+        "Read Magnetic Force (N), Circular Path Radius (m), and Cyclotron Frequency (MHz).",
+      ],
+      faqs: [
+        {
+          question: "What path does a charge follow when θ = 90°?",
+          answer:
+            "When velocity is perpendicular to a uniform magnetic field (θ = 90°), the particle moves in a circular path of radius r = mv / (qB).",
+        },
+        {
+          question: "Does Cyclotron Frequency depend on particle speed?",
+          answer: "No, non-relativistic cyclotron frequency f = qB / (2πm) is independent of speed and radius.",
+        },
+      ],
+    },
+    gu: {
+      title: "ચુંબકીય બળ અને સાયક્લોટ્રોન કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "Proton કે Electron પ્રીસેટ પસંદ કરો અથવા કસ્ટમ q અને m નાખો.",
+        "કણની ઝડપ v (m/s), ચુંબકીય ક્ષેત્ર B (Tesla) અને ખૂણો θ નાખો.",
+        "તરત જ ચુંબકીય બળ (N), ત્રિજ્યા (m) અને સાયક્લોટ્રોન ફ્રીક્વન્સી (MHz) મેળવો.",
+      ],
+      faqs: [
+        {
+          question: "θ = 90° હોય ત્યારે કણનો માર્ગ કેવો હોય?",
+          answer: "કણ r = mv/(qB) ત્રિજ્યાના વર્તુળાકાર માર્ગે ગતિ કરે છે.",
+        },
+        {
+          question: "શું સાયક્લોટ્રોન ફ્રીક્વન્સી ઝડપ પર આધાર રાખે?",
+          answer: "ના, f = qB/(2πm) ઝડપથી સ્વતંત્ર હોય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "चुंबकीय बल और साइक्लोट्रॉन कैलकुलेटर कैसे उपयोग करें",
+      steps: [
+        "प्रोटॉन या इलेक्ट्रॉन प्रीसेट चुनें या आवेश q और द्रव्यमान m दर्ज करें।",
+        "गति v (m/s), चुंबकीय क्षेत्र B (Tesla) और कोण θ डालें।",
+        "तुरंत बल (N), त्रिज्या (m) और साइक्लोट्रॉन आवृत्ति (MHz) देखें।",
+      ],
+      faqs: [
+        {
+          question: "θ = 90° पर आवेशित कण का पथ कैसा होता है?",
+          answer: "कण r = mv/(qB) त्रिज्या के वृत्ताकार पथ पर घूमता है।",
+        },
+        {
+          question: "क्या साइक्लोट्रॉन आवृत्ति गति पर निर्भर करती है?",
+          answer: "नहीं, f = qB/(2πm) गति और त्रिज्या से स्वतंत्र होती है।",
+        },
+      ],
+    },
+  },
+  "atkt-credit-calculator": {
+    en: {
+      title: "How to Check Semester Credit & ATKT Eligibility",
+      steps: [
+        "Set your university's Minimum Earned Credit % and Max Allowed Backlogs.",
+        "Enter your subjects and credits, and toggle any failed subject to Backlog / FF.",
+        "Check your Earned Credits, Credit %, and Promotion Status immediately.",
+      ],
+      faqs: [
+        {
+          question: "Does this replace official university detention rules?",
+          answer:
+            "No, it is a quick planner—always verify the latest academic circular from your university (e.g. GTU, Mumbai University, SPPU).",
+        },
+        {
+          question: "Can I also calculate my SGPA or CGPA?",
+          answer: "Yes, use our Subject-wise SGPA and Target CGPA calculators.",
+        },
+      ],
+    },
+    gu: {
+      title: "સેમેસ્ટર ક્રેડિટ અને ATKT પાત્રતા કેવી રીતે ચેક કરવી",
+      steps: [
+        "તમારી યુનિવર્સિટીના લઘુત્તમ ક્રેડિટ % અને મહત્તમ ATKT નિયમ નાખો.",
+        "દરેક વિષય અને તેના ક્રેડિટ નાખી Passed અથવા Backlog / FF પસંદ કરો.",
+        "તરત જ કુલ ક્રેડિટ %, બેકલોગ સંખ્યા અને પ્રમોશન સ્ટેટસ જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "શું આ સત્તાવાર યુનિવર્સિટી નિયમ છે?",
+          answer: "ના, આ અંદાજ માટે છે; હંમેશા તમારી યુનિવર્સિટી (જેમ કે GTU) નો પરિપત્ર તપાસો.",
+        },
+        {
+          question: "SGPA અને CGPA ગણવું હોય તો?",
+          answer: "Subject-wise SGPA અને Target CGPA ટૂલ્સ વાપરો.",
+        },
+      ],
+    },
+    hi: {
+      title: "सेमेस्टर क्रेडिट और ATKT पात्रता कैसे जांचें",
+      steps: [
+        "विश्वविद्यालय के न्यूनतम क्रेडिट % और अधिकतम बैकलॉग नियम दर्ज करें।",
+        "सभी विषय और उनके क्रेडिट डालकर Passed या Backlog / FF चुनें।",
+        "तुरंत अर्जित क्रेडिट %, बैकलॉग संख्या और प्रमोशन स्थिति देखें।",
+      ],
+      faqs: [
+        {
+          question: "क्या यह आधिकारिक विश्वविद्यालय नियम की जगह लेता है?",
+          answer: "नहीं, सटीक नियम के लिए हमेशा अपने विश्वविद्यालय का नवीनतम सर्कुलर देखें।",
+        },
+        {
+          question: "SGPA और CGPA गिनने के लिए?",
+          answer: "हमारा Subject-wise SGPA और Target CGPA कैलकुलेटर उपयोग करें।",
+        },
+      ],
+    },
+  },
+  "lab-report-maker": {
+    en: {
+      title: "How to Create a Clean Lab Practical Report PDF",
+      steps: [
+        "Enter your Experiment Number, Subject, and Date.",
+        "Fill in Aim, Apparatus, Formula, Observation Summary, and Result.",
+        "Click Print / Save PDF to export a neat A4 sheet for your lab file.",
+      ],
+      faqs: [
+        {
+          question: "Can I pair this with an Observation Table?",
+          answer:
+            "Yes, use our Lab Observation Table & Slope Calculator for X-Y readings and slope calculations.",
+        },
+        {
+          question: "Does it hide the editor buttons when printing?",
+          answer: "Yes, only the formatted A4 lab sheet is printed or saved as PDF.",
+        },
+      ],
+    },
+    gu: {
+      title: "લેબ પ્રેક્ટિકલ રિપોર્ટ PDF કેવી રીતે બનાવવો",
+      steps: [
+        "પ્રયોગ નંબર, વિષય અને તારીખ લખો.",
+        "Aim, Apparatus, Formula, Observation Summary અને Result લખો.",
+        "Print / Save PDF દબાવીને જર્નલ માટે સ્વચ્છ A4 PDF સેવ કરો.",
+      ],
+      faqs: [
+        {
+          question: "ઓબ્ઝર્વેશન ટેબલ અને સ્લોપ ગણવા હોય તો?",
+          answer: "અમારો Lab Observation Table & Slope ટૂલ વાપરો.",
+        },
+        {
+          question: "શું પ્રિન્ટ કરતી વખતે એડિટર બટનો છુપાઈ જશે?",
+          answer: "હા, ફક્ત તમારું A4 રિપોર્ટ પેજ જ પ્રિન્ટ થશે.",
+        },
+      ],
+    },
+    hi: {
+      title: "लैब प्रैक्टिकल रिपोर्ट PDF कैसे बनाएं",
+      steps: [
+        "प्रयोग संख्या, विषय और तारीख दर्ज करें।",
+        "Aim, Apparatus, Formula, Observation Summary और Result भरें।",
+        "Print / Save PDF दबाकर लैब फाइल के लिए साफ A4 शीट सेव करें।",
+      ],
+      faqs: [
+        {
+          question: "ऑब्जर्वेशन टेबल और स्लोप के लिए?",
+          answer: "हमारा Lab Observation Table & Slope कैलकुलेटर उपयोग करें।",
+        },
+        {
+          question: "क्या प्रिंट करते समय एडिटर बटन छिप जाएंगे?",
+          answer: "हाँ, केवल फॉर्मेटेड A4 लैब रिपोर्ट ही प्रिंट होगी।",
+        },
+      ],
+    },
+  },
 };

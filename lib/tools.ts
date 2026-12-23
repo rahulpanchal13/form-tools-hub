@@ -1429,4 +1429,44 @@ export const TOOLS: ToolMeta[] = [
     badge: "Viva",
     category: "Calculators",
   },
+  {
+    id: "shm-pendulum-calculator",
+    href: "/tools/shm-pendulum-calculator",
+    title: "SHM & Pendulum Calc",
+    gujaratiHint: "Simple Pendulum T = 2π√(L/g), Spring-Mass & Max Velocity/Accel gano",
+    description:
+      "Calculate Simple Pendulum, Spring-Mass oscillation period, v_max & a_max.",
+    badge: "Physics",
+    category: "Calculators",
+  },
+  {
+    id: "magnetic-force-calculator",
+    href: "/tools/magnetic-force-calculator",
+    title: "Magnetic Force & Cyclotron",
+    gujaratiHint: "JEE/NEET mate Lorentz Force F = qvB sinθ, Cyclotron Radius & Freq gano",
+    description:
+      "Solve Lorentz Magnetic Force, Cyclotron Radius (mv/qB) & Frequency offline.",
+    badge: "Physics",
+    category: "Calculators",
+  },
+  {
+    id: "atkt-credit-calculator",
+    href: "/tools/atkt-credit-calculator",
+    title: "Semester Credit & ATKT",
+    gujaratiHint: "Earned vs Backlog/ATKT credits & promotion eligibility % check karo",
+    description:
+      "Check earned credits, active backlogs & semester promotion eligibility.",
+    badge: "College",
+    category: "Calculators",
+  },
+  {
+    id: "lab-report-maker",
+    href: "/tools/lab-report-maker",
+    title: "Lab Practical Report PDF",
+    gujaratiHint: "Journal mate Aim, Apparatus, Formula & Result A4 PDF format banavo",
+    description:
+      "Create printable A4 Lab Practical Reports with Aim, Apparatus, Formula & Result.",
+    badge: "Lab",
+    category: "PDF & Docs",
+  },
 ];

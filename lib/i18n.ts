@@ -839,6 +839,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Practice random viva questions with a 30s timer",
         desc: "Pick random practical viva questions with a 30-second countdown timer offline.",
       },
+      "shm-pendulum-calculator": {
+        title: "SHM & Pendulum Calc",
+        hint: "Solve Pendulum, Spring-Mass Period, v_max & a_max",
+        desc: "Calculate Simple Pendulum, Spring-Mass oscillation period, v_max & a_max.",
+      },
+      "magnetic-force-calculator": {
+        title: "Magnetic Force & Cyclotron",
+        hint: "Calculate Lorentz Force (qvB sinθ) & Cyclotron Radius",
+        desc: "Solve Lorentz Magnetic Force, Cyclotron Radius (mv/qB) & Frequency offline.",
+      },
+      "atkt-credit-calculator": {
+        title: "Semester Credit & ATKT",
+        hint: "Check earned credits, backlogs & promotion eligibility",
+        desc: "Check earned credits, active backlogs & semester promotion eligibility.",
+      },
+      "lab-report-maker": {
+        title: "Lab Practical Report PDF",
+        hint: "Create A4 Aim, Apparatus, Formula & Result Lab PDF",
+        desc: "Create printable A4 Lab Practical Reports with Aim, Apparatus, Formula & Result.",
+      },
     },
   },
   gu: {
@@ -1627,6 +1647,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "વાઇવા પ્રશ્નો નાખીને 30 સેકન્ડ ટાઇમર સાથે ઓરલ પ્રેક્ટિસ કરો",
         desc: "પ્રેક્ટિકલ વાઇવા અને ઇન્ટરવ્યુ માટે રેન્ડમ પ્રશ્નોની ઝડપી પ્રેક્ટિસ.",
       },
+      "shm-pendulum-calculator": {
+        title: "SHM અને લોલક કેલ્ક્યુલેટર",
+        hint: "સાદું લોલક T = 2π√(L/g), સ્પ્રિંગ-માસ અને મહત્તમ વેગ ગણો",
+        desc: "દોલન આવર્તકાળ T, આવૃત્તિ f, v_max અને a_max તરત ગણો.",
+      },
+      "magnetic-force-calculator": {
+        title: "ચુંબકીય બળ અને સાયક્લોટ્રોન",
+        hint: "લોરેન્ટ્ઝ બળ F = qvB sinθ અને સાયક્લોટ્રોન ત્રિજ્યા ગણો",
+        desc: "Class 12 અને JEE/NEET ચુંબકત્વના દાખલા તરત ઉકેલો.",
+      },
+      "atkt-credit-calculator": {
+        title: "સેમેસ્ટર ક્રેડિટ અને ATKT ચેકર",
+        hint: "પાસ થયેલા ક્રેડિટ, બેકલોગ અને પ્રમોશન પાત્રતા % ચેક કરો",
+        desc: "યુનિવર્સિટી નિયમો મુજબ ક્રેડિટ ટકાવારી અને ATKT ગણો.",
+      },
+      "lab-report-maker": {
+        title: "લેબ પ્રેક્ટિકલ રિપોર્ટ PDF",
+        hint: "જર્નલ માટે Aim, Apparatus, Formula અને Result A4 PDF બનાવો",
+        desc: "કોલેજ પ્રેક્ટિકલ ફાઇલ માટે સ્વચ્છ A4 રિપોર્ટ પ્રિન્ટ કરો.",
+      },
     },
   },
   hi: {
@@ -2414,6 +2454,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "लैब वाइवा क्वेश्चन पिकर",
         hint: "वाइवा प्रश्न डालकर 30 सेकंड टाइमर के साथ अभ्यास करें",
         desc: "प्रैक्टिकल वाइवा और सेमिनार के लिए रैंडम प्रश्नों का त्वरित अभ्यास।",
+      },
+      "shm-pendulum-calculator": {
+        title: "SHM और लोलक कैलकुलेटर",
+        hint: "सरल लोलक T = 2π√(L/g), स्प्रिंग-मास और v_max गिनें",
+        desc: "दोलन आवर्तकाल, आवृत्ति, अधिकतम वेग व त्वरण तुरंत निकालें।",
+      },
+      "magnetic-force-calculator": {
+        title: "चुंबकीय बल और साइक्लोट्रॉन",
+        hint: "लॉरेंट्ज़ बल F = qvB sinθ और साइक्लोट्रॉन त्रिज्या निकालें",
+        desc: "कक्षा 12 और JEE/NEET चुंबकत्व के सवाल तुरंत हल करें।",
+      },
+      "atkt-credit-calculator": {
+        title: "सेमेस्टर क्रेडिट और ATKT चेकर",
+        hint: "अर्जित क्रेडिट, बैकलॉग और प्रमोशन पात्रता % जांचें",
+        desc: "विश्वविद्यालय क्रेडिट नियमों के अनुसार बैकलॉग और पात्रता गिनें।",
+      },
+      "lab-report-maker": {
+        title: "लैब प्रैक्टिकल रिपोर्ट PDF",
+        hint: "जर्नल के लिए Aim, Apparatus, Formula और Result PDF बनाएं",
+        desc: "कॉलेज प्रैक्टिकल फाइल के लिए साफ A4 रिपोर्ट प्रिंट करें।",
       },
     },
   },
