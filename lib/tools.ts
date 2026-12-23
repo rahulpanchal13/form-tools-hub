@@ -1509,4 +1509,44 @@ export const TOOLS: ToolMeta[] = [
     badge: "Career",
     category: "PDF & Docs",
   },
+  {
+    id: "work-energy-calculator",
+    href: "/tools/work-energy-calculator",
+    title: "Work, Power & Energy Calc",
+    gujaratiHint: "JEE/NEET mate Work (Fd cosθ), Kinetic Energy ½mv², PE mgh & Power gano",
+    description:
+      "Solve Work Done, Average Power (W/hp), Kinetic Energy & Potential Energy.",
+    badge: "Physics",
+    category: "Calculators",
+  },
+  {
+    id: "torque-inertia-calculator",
+    href: "/tools/torque-inertia-calculator",
+    title: "Torque & Moment of Inertia",
+    gujaratiHint: "Sphere/Disc/Rod Moment of Inertia, Angular Momentum & Torque rF sinθ gano",
+    description:
+      "Calculate Moment of Inertia, Angular Momentum, Rotational KE & Torque.",
+    badge: "Physics",
+    category: "Calculators",
+  },
+  {
+    id: "buffer-ph-calculator",
+    href: "/tools/buffer-ph-calculator",
+    title: "Buffer Solution pH Calc",
+    gujaratiHint: "Chemistry & Pharmacy mate Henderson-Hasselbalch Buffer pH & pKa/Ka gano",
+    description:
+      "Compute Acidic & Basic Buffer pH, pOH & Ka/Kb using Henderson-Hasselbalch.",
+    badge: "Chemistry",
+    category: "Calculators",
+  },
+  {
+    id: "student-email-maker",
+    href: "/tools/student-email-maker",
+    title: "Student Email Templates",
+    gujaratiHint: "Professor ke HR ne Internship, LOR, Extension ke Fee Receipt email banavo",
+    description:
+      "Generate ready-to-send formal emails for Internship, LOR & Faculty requests.",
+    badge: "Career",
+    category: "PDF & Docs",
+  },
 ];

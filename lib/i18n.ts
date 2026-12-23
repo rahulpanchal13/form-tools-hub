@@ -879,6 +879,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Build ATS Action Verb + Task + Impact resume points",
         desc: "Craft ATS-friendly student resume bullets with Action Verb + Task + Impact.",
       },
+      "work-energy-calculator": {
+        title: "Work, Power & Energy Calc",
+        hint: "Solve Work Done, Power (W/hp), KE ½mv² & PE mgh",
+        desc: "Solve Work Done, Average Power (W/hp), Kinetic Energy & Potential Energy.",
+      },
+      "torque-inertia-calculator": {
+        title: "Torque & Moment of Inertia",
+        hint: "Compute Inertia (Sphere/Disc/Rod), Torque & L = Iω",
+        desc: "Calculate Moment of Inertia, Angular Momentum, Rotational KE & Torque.",
+      },
+      "buffer-ph-calculator": {
+        title: "Buffer Solution pH Calc",
+        hint: "Solve Henderson-Hasselbalch Buffer pH, pOH & Ka",
+        desc: "Compute Acidic & Basic Buffer pH, pOH & Ka/Kb using Henderson-Hasselbalch.",
+      },
+      "student-email-maker": {
+        title: "Student Email Templates",
+        hint: "Formal emails for Internship, LOR & Extension",
+        desc: "Generate ready-to-send formal emails for Internship, LOR & Faculty requests.",
+      },
     },
   },
   gu: {
@@ -1707,6 +1727,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "પ્લેસમેન્ટ રેઝ્યૂમે માટે Action Verb + Impact બુલેટ્સ બનાવો",
         desc: "પ્રોજેક્ટ અને ઇન્ટર્નશિપ માટે ATS-ફ્રેન્ડલી રેઝ્યૂમે લાઇન્સ બનાવો.",
       },
+      "work-energy-calculator": {
+        title: "કાર્ય, પાવર અને ઊર્જા કેલ્ક્યુલેટર",
+        hint: "કાર્ય W = Fd cosθ, ગતિ ઊર્જા ½mv², સ્થિતિ ઊર્જા mgh ગણો",
+        desc: "JEE/NEET માટે Work, Power (W/hp), KE અને PE તરત ગણો.",
+      },
+      "torque-inertia-calculator": {
+        title: "ટોર્ક અને જડત્વની ચાકમાત્રા",
+        hint: "ગોળો/તકતી/સળિયો Moment of Inertia, કોણીય વેગમાન અને ટોર્ક ગણો",
+        desc: "રોટેશનલ મોશન માટે I, L = Iω, ½Iω² અને τ = rF sinθ ગણો.",
+      },
+      "buffer-ph-calculator": {
+        title: "બફર સોલ્યુશન pH કેલ્ક્યુલેટર",
+        hint: "એસિડિક/બેઝિક બફર pH, pOH અને Ka/Kb ગણો",
+        desc: "હેન્ડરસન-હેસલબાલ્ચ સમીકરણથી બફર pH અને રેશિયો ગણો.",
+      },
+      "student-email-maker": {
+        title: "સ્ટુડન્ટ ફોર્મલ ઈમેલ મેકર",
+        hint: "પ્રોફેસર કે HR ને ઇન્ટર્નશિપ, LOR કે એક્સટેન્શન ઈમેલ બનાવો",
+        desc: "કોલેજ અને પ્લેસમેન્ટ માટે તૈયાર સબ્જેક્ટ અને બોડી ઈમેલ કોપી કરો.",
+      },
     },
   },
   hi: {
@@ -2534,6 +2574,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "रेज़्यूमे बुलेट पॉइंट बिल्डर",
         hint: "प्लेसमेंट के लिए Action Verb + Task + Impact लाइन बनाएं",
         desc: "इंटर्नशिप और जॉब रेज़्यूमे के लिए ATS बुलेट पॉइंट तैयार करें।",
+      },
+      "work-energy-calculator": {
+        title: "कार्य, शक्ति और ऊर्जा कैलकुलेटर",
+        hint: "कार्य W = Fd cosθ, गतिज ऊर्जा ½mv² और स्थितिज ऊर्जा mgh गिनें",
+        desc: "JEE/NEET के लिए Work, Power (W/hp), KE और PE तुरंत निकालें।",
+      },
+      "torque-inertia-calculator": {
+        title: "टॉर्क और जड़त्व आघूर्ण",
+        hint: "गोला/डिस्क/छड़ जड़त्व आघूर्ण, कोणीय संवेग और टॉर्क निकालें",
+        desc: "घूर्णन गति के लिए I, L = Iω, ½Iω² और τ = rF sinθ हल करें।",
+      },
+      "buffer-ph-calculator": {
+        title: "बफर विलयन pH कैलकुलेटर",
+        hint: "हेंडरसन-हैसेलबाल्च से बफर pH, pOH और Ka गिनें",
+        desc: "रसायन विज्ञान व फार्मेसी लैब के लिए अम्लीय/क्षारीय बफर pH निकालें।",
+      },
+      "student-email-maker": {
+        title: "स्टूडेंट फॉर्मल ईमेल मेकर",
+        hint: "प्रोफेसर या HR को इंटर्नशिप, LOR व एक्सटेंशन ईमेल बनाएं",
+        desc: "कॉलेज और प्लेसमेंट के लिए तैयार औपचारिक ईमेल एक क्लिक में कॉपी करें।",
       },
     },
   },

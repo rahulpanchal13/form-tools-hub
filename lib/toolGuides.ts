@@ -8979,4 +8979,232 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "work-energy-calculator": {
+    en: {
+      title: "How to Use the Work, Power & Energy Calculator",
+      steps: [
+        "Enter Force (N), Displacement (m), Angle (degrees), and Time (s) to compute Work and Power.",
+        "Enter Mass (kg), Speed (m/s), and Height (m) to compute Kinetic, Potential, and Total Mechanical Energy.",
+        "Includes automatic Watts-to-Horsepower (1 hp = 745.7 W) conversion.",
+      ],
+      faqs: [
+        {
+          question: "When is Mechanical Work Done zero even with non-zero Force?",
+          answer:
+            "When Force is perpendicular to Displacement (θ = 90°), cos(90°) = 0, so Work Done W = 0.",
+        },
+        {
+          question: "What value of g is used for Potential Energy?",
+          answer: "Standard Earth gravity g = 9.81 m/s² is used.",
+        },
+      ],
+    },
+    gu: {
+      title: "કાર્ય, પાવર અને ઊર્જા કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "બળ (N), સ્થાનાંતર (m), ખૂણો (deg) અને સમય (s) નાખીને કાર્ય અને પાવર ગણો.",
+        "દળ (kg), ઝડપ (m/s) અને ઊંચાઈ (m) નાખીને ગતિ ઊર્જા અને સ્થિતિ ઊર્જા મેળવો.",
+        "વોટ્સમાંથી હોર્સપાવર (hp) કન્વર્ઝન પણ સાથે મળે છે.",
+      ],
+      faqs: [
+        {
+          question: "ક્યારે બળ હોવા છતાં કાર્ય શૂન્ય થાય છે?",
+          answer: "જ્યારે બળ અને સ્થાનાંતર વચ્ચેનો ખૂણો 90° હોય ત્યારે W = Fd cos90° = 0 થાય.",
+        },
+        {
+          question: "સ્થિતિ ઊર્જા માટે g ની કિંમત શું લેવાઈ છે?",
+          answer: "g = 9.81 m/s².",
+        },
+      ],
+    },
+    hi: {
+      title: "कार्य, शक्ति और ऊर्जा कैलकुलेटर कैसे उपयोग करें",
+      steps: [
+        "बल (N), विस्थापन (m), कोण (deg) और समय (s) डालकर कार्य व शक्ति निकालें।",
+        "द्रव्यमान (kg), गति (m/s) और ऊंचाई (m) डालकर गतिज व स्थितिज ऊर्जा गिनें।",
+        "वाट से हॉर्सपावर (hp) रूपांतरण भी स्वतः दिखता है।",
+      ],
+      faqs: [
+        {
+          question: "बल लगने पर भी कार्य शून्य कब होता है?",
+          answer: "जब बल विस्थापन के लंबवत (θ = 90°) हो, तब W = 0 होता है।",
+        },
+        {
+          question: "स्थितिज ऊर्जा के लिए g का मान क्या है?",
+          answer: "मानक g = 9.81 m/s² उपयोग किया गया है।",
+        },
+      ],
+    },
+  },
+  "torque-inertia-calculator": {
+    en: {
+      title: "How to Use the Torque & Moment of Inertia Calculator",
+      steps: [
+        "Choose a standard rigid body shape (Solid Sphere, Hollow Sphere, Disc/Cylinder, or Thin Rod).",
+        "Enter Mass M (kg), Radius R or Length L (m), and Angular Speed ω (rad/s).",
+        "Optionally enter Force F and Angle θ to compute Torque τ.",
+      ],
+      faqs: [
+        {
+          question: "Which has greater Moment of Inertia for the same Mass & Radius: Solid or Hollow Sphere?",
+          answer:
+            "A Hollow Sphere (2/3 MR² ≈ 0.667 MR²) has greater Moment of Inertia than a Solid Sphere (2/5 MR² = 0.4 MR²).",
+        },
+        {
+          question: "What is the SI unit of Moment of Inertia?",
+          answer: "kg·m² (kilogram-meter squared).",
+        },
+      ],
+    },
+    gu: {
+      title: "ટોર્ક અને જડત્વની ચાકમાત્રા કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "આકાર પસંદ કરો (Solid Sphere, Hollow Sphere, Disc/Cylinder, કે Thin Rod).",
+        "દળ M (kg), ત્રિજ્યા R (m) અને કોણીય ઝડપ ω (rad/s) નાખો.",
+        "બળ F અને ખૂણો θ નાખીને ટોર્ક τ પણ મેળવો.",
+      ],
+      faqs: [
+        {
+          question: "નક્કર અને પોલા ગોળામાંથી કોની જડત્વની ચાકમાત્રા વધુ હોય?",
+          answer: "પોલા ગોળા (2/3 MR²) ની જડત્વની ચાકમાત્રા નક્કર ગોળા (2/5 MR²) કરતાં વધુ હોય છે.",
+        },
+        {
+          question: "જડત્વની ચાકમાત્રાનો SI એકમ શું છે?",
+          answer: "kg·m².",
+        },
+      ],
+    },
+    hi: {
+      title: "टॉर्क और जड़त्व आघूर्ण कैलकुलेटर कैसे उपयोग करें",
+      steps: [
+        "आकृति चुनें (Solid Sphere, Hollow Sphere, Disc/Cylinder, या Thin Rod)।",
+        "द्रव्यमान M (kg), त्रिज्या R या लंबाई L (m) और कोणीय वेग ω दर्ज करें।",
+        "बल F और कोण θ डालकर टॉर्क τ भी निकालें।",
+      ],
+      faqs: [
+        {
+          question: "ठोस और खोखले गोले में किसका जड़त्व आघूर्ण अधिक होता है?",
+          answer: "खोखले गोले (2/3 MR²) का जड़त्व आघूर्ण ठोस गोले (2/5 MR²) से अधिक होता है।",
+        },
+        {
+          question: "जड़त्व आघूर्ण का SI मात्रक क्या है?",
+          answer: "kg·m²।",
+        },
+      ],
+    },
+  },
+  "buffer-ph-calculator": {
+    en: {
+      title: "How to Calculate Buffer pH with Henderson-Hasselbalch",
+      steps: [
+        "Choose Acidic Buffer (weak acid + conjugate salt) or Basic Buffer (weak base + conjugate salt).",
+        "Enter pKa (or pKb) and molar concentrations of Salt and Acid/Base.",
+        "Read exact pH, pOH, and Ka/Kb value immediately.",
+      ],
+      faqs: [
+        {
+          question: "When does a buffer have maximum buffer capacity?",
+          answer:
+            "Maximum buffer capacity occurs when [Salt] equals [Acid] (or [Base]), so pH = pKa (or pOH = pKb).",
+        },
+        {
+          question: "What is the pKa of Acetic Acid (CH₃COOH)?",
+          answer: "Acetic acid has pKa ≈ 4.76 (Ka ≈ 1.74 × 10⁻⁵) at 25°C.",
+        },
+      ],
+    },
+    gu: {
+      title: "બફર સોલ્યુશન pH કેવી રીતે ગણવો",
+      steps: [
+        "Acidic Buffer અથવા Basic Buffer પસંદ કરો.",
+        "pKa (કે pKb) અને Salt તથા Acid/Base ની મોલારિટી (M) નાખો.",
+        "તરત જ pH, pOH અને Ka/Kb ની કિંમત જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "મહત્તમ બફર ક્ષમતા ક્યારે મળે?",
+          answer: "જ્યારે [Salt] = [Acid] હોય ત્યારે pH = pKa મળે અને બફર ક્ષમતા મહત્તમ હોય.",
+        },
+        {
+          question: "એસિટિક એસિડનો pKa કેટલો હોય છે?",
+          answer: "25°C પર લગભગ 4.76.",
+        },
+      ],
+    },
+    hi: {
+      title: "बफर विलयन का pH कैसे निकालें",
+      steps: [
+        "Acidic Buffer या Basic Buffer चुनें।",
+        "pKa (या pKb) और Salt व Acid/Base की सांद्रता (M) दर्ज करें।",
+        "तुरंत सटीक pH, pOH और Ka/Kb मान देखें।",
+      ],
+      faqs: [
+        {
+          question: "अधिकतम बफर क्षमता कब होती है?",
+          answer: "जब [Salt] = [Acid] हो, तब pH = pKa और बफर क्षमता अधिकतम होती है।",
+        },
+        {
+          question: "एसिटिक अम्ल का pKa कितना होता है?",
+          answer: "25°C पर लगभग 4.76।",
+        },
+      ],
+    },
+  },
+  "student-email-maker": {
+    en: {
+      title: "How to Write a Formal Student Email",
+      steps: [
+        "Choose the scenario: Internship Inquiry, LOR Request, Assignment Extension, or Office Request.",
+        "Replace the dummy sample fields with your Name, Enrollment Number, Recipient, and Subject.",
+        "Click Copy Subject & Body and paste directly into Gmail or Outlook.",
+      ],
+      faqs: [
+        {
+          question: "Should I include my Enrollment / Roll Number when emailing faculty?",
+          answer:
+            "Yes, professors teach hundreds of students—including your Roll Number and Semester helps them respond much faster.",
+        },
+        {
+          question: "Is any personal data stored?",
+          answer: "No, everything runs 100% locally in your browser.",
+        },
+      ],
+    },
+    gu: {
+      title: "ફોર્મલ સ્ટુડન્ટ ઈમેલ કેવી રીતે લખવો",
+      steps: [
+        "Internship Inquiry, LOR Request, Assignment Extension કે Office Request પસંદ કરો.",
+        "તમારું નામ, એનરોલમેન્ટ નંબર અને વિષય નાખો.",
+        "Copy Subject & Body દબાવીને સીધો Gmail માં પેસ્ટ કરો.",
+      ],
+      faqs: [
+        {
+          question: "ફેકલ્ટીને ઈમેલ કરતી વખતે રોલ નંબર લખવો જોઈએ?",
+          answer: "હા, તેનાથી પ્રોફેસરને તમારી વિગત ઓળખવામાં અને ઝડપથી જવાબ આપવામાં સરળતા રહે છે.",
+        },
+        {
+          question: "શું મારો ડેટા સેવ થાય છે?",
+          answer: "ના, બધું 100% તમારા બ્રાઉઝરમાં ઓફલાઇન બને છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "औपचारिक स्टूडेंट ईमेल कैसे लिखें",
+      steps: [
+        "Internship Inquiry, LOR Request, Assignment Extension या Office Request चुनें।",
+        "अपना नाम, एनरोलमेंट नंबर और प्राप्तकर्ता का विवरण भरें।",
+        "Copy Subject & Body दबाकर सीधे Gmail या Outlook में पेस्ट करें।",
+      ],
+      faqs: [
+        {
+          question: "प्रोफेसर को ईमेल करते समय रोल नंबर लिखना चाहिए?",
+          answer: "हाँ, इससे शिक्षक को आपकी पहचान करने और जल्दी जवाब देने में आसानी होती है।",
+        },
+        {
+          question: "क्या कोई डेटा सर्वर पर जाता है?",
+          answer: "नहीं, यह 100% आपके ब्राउज़र में ऑफलाइन बनता है।",
+        },
+      ],
+    },
+  },
 };
