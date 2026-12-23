@@ -1174,6 +1174,76 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Auto-saving offline rough work & formula pad",
         desc: "Distraction-free offline scratchpad for rough work & formulas saved locally.",
       },
+      "vernier-screw-calculator": {
+        title: "Vernier Calipers & Screw Gauge",
+        hint: "Least count, zero error & corrected reading",
+        desc: "Calculate Least Count, Zero Error correction, and final Vernier or Screw Gauge readings.",
+      },
+      "collision-momentum-calculator": {
+        title: "Momentum & 1D Collision Calc",
+        hint: "Final velocities, impulse & KE loss via restitution e",
+        desc: "Compute final velocities, impulse, and kinetic energy loss in 1D collisions.",
+      },
+      "gas-work-calculator": {
+        title: "Thermodynamic Gas Work Calc",
+        hint: "Isobaric & Isothermal W, ΔU & Heat Q",
+        desc: "Calculate Thermodynamic Work (W), Internal Energy change (ΔU), and Heat (Q) for ideal gases.",
+      },
+      "ksp-solubility-calculator": {
+        title: "Solubility Product (Ksp) Calc",
+        hint: "Ksp & molar solubility for AB, AB2, A2B3 salts",
+        desc: "Convert between Solubility Product (Ksp) and Molar Solubility (s) for common salt types.",
+      },
+      "bond-order-calculator": {
+        title: "MOT Bond Order & Formal Charge",
+        hint: "Bond Order (Nb-Na)/2 & Lewis Formal Charge",
+        desc: "Calculate Molecular Orbital Bond Order and Lewis Formal Charge instantly.",
+      },
+      "inductor-coupling-calculator": {
+        title: "Inductor Coupling & ½LI² Calc",
+        hint: "Mutual inductance M, series/parallel & energy",
+        desc: "Compute Mutual Inductance, coupled series/parallel inductance, and stored magnetic energy.",
+      },
+      "cpu-scheduling-calculator": {
+        title: "OS CPU Scheduling (FCFS/SJF)",
+        hint: "Gantt chart, TAT & Waiting Time calculator",
+        desc: "Generate Gantt charts and compute Completion, Turnaround, and Waiting Times for FCFS & SJF.",
+      },
+      "page-replacement-calculator": {
+        title: "OS Page Replacement (FIFO/LRU)",
+        hint: "Step-by-step page faults, hits & hit ratio",
+        desc: "Simulate FIFO and LRU Page Replacement step-by-step to count Page Faults and Hit Ratio.",
+      },
+      "network-delay-calculator": {
+        title: "Network Delay & BDP Calc",
+        hint: "Transmission (L/R), Propagation (d/s) & BDP",
+        desc: "Calculate Packet Transmission Delay, Propagation Delay, and Bandwidth-Delay Product.",
+      },
+      "binomial-probability-calculator": {
+        title: "Binomial Probability P(X = k)",
+        hint: "Exact & cumulative P(X=k), Mean & Variance",
+        desc: "Compute exact & cumulative Binomial probabilities along with Mean and Variance.",
+      },
+      "numerical-integration-calculator": {
+        title: "Trapezoidal & Simpson's 1/3",
+        hint: "Approximate integrals from tabulated y-values",
+        desc: "Approximate definite integrals from tabulated ordinates using Trapezoidal & Simpson's 1/3 rules.",
+      },
+      "working-capital-calculator": {
+        title: "Working Capital & CCC Calc",
+        hint: "Net Working Capital, ratios & Cash Conversion Cycle",
+        desc: "Calculate Net Working Capital, Current & Quick Ratios, and Cash Conversion Cycle.",
+      },
+      "income-tax-estimator": {
+        title: "New-Regime Income Tax Estimator",
+        hint: "FY 2025-26 slabs, ₹75k Std Ded, 87A & 4% Cess",
+        desc: "Estimate Indian New-Regime Income Tax with Standard Deduction, 87A Rebate & 4% Cess.",
+      },
+      "topic-confidence-tracker": {
+        title: "Topic Confidence Matrix",
+        hint: "Tag chapters Weak, Medium, or Strong offline",
+        desc: "Track chapter-wise syllabus confidence (Weak, Medium, Strong) offline in your browser.",
+      },
     },
   },
   gu: {
@@ -2297,6 +2367,76 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "રફ ગણતરી અને ફોર્મ્યુલા નોંધવા ઓટો-સેવ નોટપેડ",
         desc: "બ્રાઉઝરમાં ઓફલાઇન સેવ રહેતું સરળ રફ-વર્ક પેડ.",
       },
+      "vernier-screw-calculator": {
+        title: "વર્નિયર કેલિપર્સ અને સ્ક્રૂ ગેજ",
+        hint: "લીસ્ટ કાઉન્ટ, ઝીરો એરર અને સાચું રીડિંગ",
+        desc: "ફિઝિક્સ પ્રેક્ટિકલ માટે વર્નિયર અને સ્ક્રૂ ગેજનું અંતિમ રીડિંગ ગણો.",
+      },
+      "collision-momentum-calculator": {
+        title: "મોમેન્ટમ અને 1D કોલિઝન કેલ્ક",
+        hint: "ટક્કર પછીનો વેગ અને ગતિ ઊર્જામાં ઘટાડો",
+        desc: "રિસ્ટિટ્યુશન e પરથી 1D ટક્કરમાં અંતિમ વેગ, ઇમ્પલ્સ અને KE નુકસાન ગણો.",
+      },
+      "gas-work-calculator": {
+        title: "થર્મોડાયનેમિક ગેસ વર્ક કેલ્ક",
+        hint: "આઇસોબેરિક અને આઇસોથર્મલ કાર્ય W, ΔU અને Q",
+        desc: "આદર્શ વાયુ માટે કાર્ય (W), આંતરિક ઊર્જા (ΔU) અને ઉષ્મા (Q) ગણો.",
+      },
+      "ksp-solubility-calculator": {
+        title: "સોલ્યુબિલિટી પ્રોડક્ટ (Ksp) કેલ્ક",
+        hint: "AB, AB2, A2B3 ક્ષાર માટે Ksp અને દ્રાવ્યતા",
+        desc: "આયોનિક ઇક્વિલિબ્રિયમ માટે Ksp અને મોલર સોલ્યુબિલિટી (s) ની ગણતરી કરો.",
+      },
+      "bond-order-calculator": {
+        title: "MOT બોન્ડ ઓર્ડર અને ફોર્મલ ચાર્જ",
+        hint: "બોન્ડ ઓર્ડર (Nb-Na)/2 અને લુઇસ ફોર્મલ ચાર્જ",
+        desc: "મોલેક્યુલર ઓર્બિટલ બોન્ડ ઓર્ડર અને એટમ ફોર્મલ ચાર્જ ગણો.",
+      },
+      "inductor-coupling-calculator": {
+        title: "ઇન્ડક્ટર કપલિંગ અને ½LI² કેલ્ક",
+        hint: "મ્યુચ્યુઅલ ઇન્ડક્ટન્સ M અને મેગ્નેટિક એનર્જી",
+        desc: "કોઇલ કપલિંગ M, સિરીઝ/પેરેલલ ઇન્ડક્ટન્સ અને સંગ્રહિત ઊર્જા ગણો.",
+      },
+      "cpu-scheduling-calculator": {
+        title: "OS CPU શેડ્યુલિંગ (FCFS/SJF)",
+        hint: "ગેન્ટ ચાર્ટ, TAT અને વેઇટિંગ ટાઇમ કેલ્ક",
+        desc: "FCFS અને SJF માટે ગેન્ટ ચાર્ટ, ટર્નઅરાઉન્ડ અને વેઇટિંગ ટાઇમ ગણો.",
+      },
+      "page-replacement-calculator": {
+        title: "OS પેજ રિપ્લેસમેન્ટ (FIFO/LRU)",
+        hint: "પેજ ફોલ્ટ્સ, હિટ્સ અને હિટ રેશિયો કેલ્ક",
+        desc: "FIFO અને LRU અલ્ગોરિધમથી દરેક સ્ટેપમાં પેજ ફોલ્ટ્સ અને હિટ રેશિયો જુઓ.",
+      },
+      "network-delay-calculator": {
+        title: "નેટવર્ક ડિલે અને BDP કેલ્ક",
+        hint: "ટ્રાન્સમિશન (L/R), પ્રોપેગેશન (d/s) અને BDP",
+        desc: "પેકેટ ટ્રાન્સમિશન ડિલે, પ્રોપેગેશન ડિલે અને બેન્ડવિડ્થ-ડિલે પ્રોડક્ટ ગણો.",
+      },
+      "binomial-probability-calculator": {
+        title: "બાયનોમિયલ પ્રોબેબિલિટી P(X = k)",
+        hint: "સંભાવના P(X=k), ક્યુમ્યુલેટિવ અને મીન",
+        desc: "બાયનોમિયલ વિતરણ માટે ચોક્કસ અને સંચિત સંભાવના તથા મધ્યક ગણો.",
+      },
+      "numerical-integration-calculator": {
+        title: "ટ્રેપેઝોઇડલ અને સિમ્પસન 1/3",
+        hint: "ટેબલ વેલ્યુ પરથી ન્યુમેરિકલ ઇન્ટિગ્રેશન",
+        desc: "ટ્રેપેઝોઇડલ અને સિમ્પસન 1/3 નિયમથી નિશ્ચિત સંકલનનું મૂલ્ય મેળવો.",
+      },
+      "working-capital-calculator": {
+        title: "વર્કિંગ કેપિટલ અને CCC કેલ્ક",
+        hint: "નેટ વર્કિંગ કેપિટલ, રેશિયો અને CCC દિવસ",
+        desc: "નેટ વર્કિંગ કેપિટલ, કરંટ/ક્વિક રેશિયો અને કેશ કન્વર્ઝન સાયકલ ગણો.",
+      },
+      "income-tax-estimator": {
+        title: "ન્યુ-રિજીમ ઇન્કમ ટેક્સ અંદાજ",
+        hint: "FY 2025-26 સ્લેબ, ₹75k ડિડક્શન, 87A અને સેસ",
+        desc: "નવી ટેક્સ સિસ્ટમ મુજબ સ્લેબ ટેક્સ, 87A રિબેટ અને 4% સેસની ગણતરી કરો.",
+      },
+      "topic-confidence-tracker": {
+        title: "ટોપિક કોન્ફિડન્સ મેટ્રિક્સ",
+        hint: "ચેપ્ટરને Weak, Medium કે Strong ટેગ કરો",
+        desc: "પરીક્ષાના રિવિઝન માટે બ્રાઉઝરમાં ઓફલાઇન ચેપ્ટર-વાઇઝ કોન્ફિડન્સ ટ્રેક કરો.",
+      },
     },
   },
   hi: {
@@ -3419,6 +3559,76 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "ऑफलाइन स्टडी स्क्रैचपैड",
         hint: "रफ गणना और सूत्र लिखने के लिए ऑटो-सेव नोटपैड",
         desc: "ब्राउज़र में ऑफलाइन सेव रहने वाला आसान रफ-वर्क पैड।",
+      },
+      "vernier-screw-calculator": {
+        title: "वर्नियर कैलिपर्स और स्क्रू गेज",
+        hint: "लीस्ट काउंट, शून्य त्रुटि और सही रीडिंग",
+        desc: "फिजिक्स प्रैक्टिकल के लिए वर्नियर कैलिपर्स और स्क्रू गेज की सही रीडिंग निकालें।",
+      },
+      "collision-momentum-calculator": {
+        title: "मोमेंटम और 1D कोलिजन कैल्क",
+        hint: "टक्कर के बाद वेग और गतिज ऊर्जा हानि",
+        desc: "प्रत्यास्थता गुणांक e के आधार पर 1D टक्कर में अंतिम वेग और KE हानि निकालें।",
+      },
+      "gas-work-calculator": {
+        title: "थर्मोडायनामिक गैस वर्क कैल्क",
+        hint: "समदाबी व समतापी कार्य W, ΔU और ऊष्मा Q",
+        desc: "आदर्श गैस के लिए कार्य (W), आंतरिक ऊर्जा परिवर्तन (ΔU) और ऊष्मा (Q) निकालें।",
+      },
+      "ksp-solubility-calculator": {
+        title: "विलेयता गुणनफल (Ksp) कैल्क",
+        hint: "AB, AB2, A2B3 लवणों के लिए Ksp और विलेयता",
+        desc: "आयनिक साम्य के लिए Ksp और मोलर विलेयता (s) की गणना करें।",
+      },
+      "bond-order-calculator": {
+        title: "MOT बॉन्ड ऑर्डर और फॉर्मल चार्ज",
+        hint: "बॉन्ड ऑर्डर (Nb-Na)/2 और लुईस फॉर्मल चार्ज",
+        desc: "आण्विक कक्षक बॉन्ड ऑर्डर और परमाणु फॉर्मल चार्ज की गणना करें।",
+      },
+      "inductor-coupling-calculator": {
+        title: "इंडक्टर कपलिंग और ½LI² कैल्क",
+        hint: "म्यूचुअल इंडक्टेंस M, सीरीज/पैरेलल व ऊर्जा",
+        desc: "कपलिंग गुणांक से म्यूचुअल इंडक्टेंस M और संचित चुंबकीय ऊर्जा निकालें।",
+      },
+      "cpu-scheduling-calculator": {
+        title: "OS CPU शेड्यूलिंग (FCFS/SJF)",
+        hint: "गैंट चार्ट, TAT और वेटिंग टाइम कैलकुलेटर",
+        desc: "FCFS और SJF एल्गोरिदम के लिए गैंट चार्ट, TAT और वेटिंग टाइम निकालें।",
+      },
+      "page-replacement-calculator": {
+        title: "OS पेज रिप्लेसमेंट (FIFO/LRU)",
+        hint: "स्टेप-बाय-स्टेप पेज फॉल्ट, हिट और हिट रेशियो",
+        desc: "FIFO और LRU एल्गोरिदम से पेज फॉल्ट्स और हिट रेशियो की गणना करें।",
+      },
+      "network-delay-calculator": {
+        title: "नेटवर्क डिले और BDP कैल्क",
+        hint: "ट्रांसमिशन (L/R), प्रोपेगेशन (d/s) व BDP",
+        desc: "पैकेट ट्रांसमिशन डिले, प्रोपेगेशन डिले और बैंडविड्थ-डिले प्रोडक्ट निकालें।",
+      },
+      "binomial-probability-calculator": {
+        title: "द्विपद प्रायिकता P(X = k)",
+        hint: "सटीक व संचयी प्रायिकता, माध्य और प्रसरण",
+        desc: "द्विपद बंटन के लिए P(X=k), संचयी P(X≤k), माध्य और मानक विचलन निकालें।",
+      },
+      "numerical-integration-calculator": {
+        title: "ट्रैपेज़ॉइडल व सिम्पसन 1/3 नियम",
+        hint: "सारणीबद्ध मानों से संख्यात्मक समाकलन",
+        desc: "ट्रैपेज़ॉइडल और सिम्पसन 1/3 नियम से निश्चित समाकलन का मान निकालें।",
+      },
+      "working-capital-calculator": {
+        title: "वर्किंग कैपिटल व CCC कैल्क",
+        hint: "नेट वर्किंग कैपिटल, अनुपात और CCC दिन",
+        desc: "नेट वर्किंग कैपिटल, करंट/क्विक रेशियो और कैश कन्वर्जन साइकिल निकालें।",
+      },
+      "income-tax-estimator": {
+        title: "न्यू-रिजीम इनकम टैक्स एस्टिमेटर",
+        hint: "FY 2025-26 स्लैब, ₹75k डिडक्शन, 87A व सेस",
+        desc: "नई कर व्यवस्था के तहत स्लैब टैक्स, 87A रिबेट और 4% सेस का अनुमान लगाएं।",
+      },
+      "topic-confidence-tracker": {
+        title: "टॉपिक कॉन्फिडेंस मैट्रिक्स",
+        hint: "अध्यायों को Weak, Medium या Strong टैग करें",
+        desc: "परीक्षा रिवीजन के लिए ब्राउज़र में ऑफलाइन टॉपिक-वार आत्मविश्वास ट्रैक करें।",
       },
     },
   },

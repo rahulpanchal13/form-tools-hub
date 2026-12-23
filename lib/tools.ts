@@ -2137,4 +2137,144 @@ export const TOOLS: ToolMeta[] = [
     badge: "Study",
     category: "PDF & Docs",
   },
+  {
+    id: "vernier-screw-calculator",
+    href: "/tools/vernier-screw-calculator",
+    title: "Vernier Calipers & Screw Gauge",
+    gujaratiHint: "Physics practical mate Vernier Least Count, Zero Error & Reading gano",
+    description:
+      "Calculate Least Count, Zero Error correction, and final Vernier or Screw Gauge readings.",
+    badge: "Science",
+    category: "Calculators",
+  },
+  {
+    id: "collision-momentum-calculator",
+    href: "/tools/collision-momentum-calculator",
+    title: "Momentum & 1D Collision Calc",
+    gujaratiHint: "JEE/NEET Physics mate Elastic/Inelastic Collision velocities & KE loss gano",
+    description:
+      "Compute final velocities, impulse, and kinetic energy loss in 1D collisions using restitution e.",
+    badge: "Science",
+    category: "Calculators",
+  },
+  {
+    id: "gas-work-calculator",
+    href: "/tools/gas-work-calculator",
+    title: "Thermodynamic Gas Work Calc",
+    gujaratiHint: "Physics/Chem mate Isobaric & Isothermal Work W, ΔU & Heat Q gano",
+    description:
+      "Calculate Thermodynamic Work (W), Internal Energy change (ΔU), and Heat (Q) for ideal gases.",
+    badge: "Science",
+    category: "Calculators",
+  },
+  {
+    id: "ksp-solubility-calculator",
+    href: "/tools/ksp-solubility-calculator",
+    title: "Solubility Product (Ksp) Calc",
+    gujaratiHint: "Ionic Equilibrium mate AB, AB2, A2B3 salt ni Molar Solubility & Ksp gano",
+    description:
+      "Convert between Solubility Product (Ksp) and Molar Solubility (s) for common salt types.",
+    badge: "Chemistry",
+    category: "Calculators",
+  },
+  {
+    id: "bond-order-calculator",
+    href: "/tools/bond-order-calculator",
+    title: "MOT Bond Order & Formal Charge",
+    gujaratiHint: "Chemical Bonding mate MOT Bond Order (Nb-Na)/2 & Formal Charge gano",
+    description:
+      "Calculate Molecular Orbital Bond Order and Lewis Formal Charge (V - N - B/2) instantly.",
+    badge: "Chemistry",
+    category: "Calculators",
+  },
+  {
+    id: "inductor-coupling-calculator",
+    href: "/tools/inductor-coupling-calculator",
+    title: "Inductor Coupling & ½LI² Calc",
+    gujaratiHint: "Electrical Engineering mate Mutual Inductance M, Series/Parallel & Energy gano",
+    description:
+      "Compute Mutual Inductance M = k√(L1·L2), Series/Parallel coupled inductance, and stored energy.",
+    badge: "Engineering",
+    category: "Calculators",
+  },
+  {
+    id: "cpu-scheduling-calculator",
+    href: "/tools/cpu-scheduling-calculator",
+    title: "OS CPU Scheduling (FCFS/SJF)",
+    gujaratiHint: "Operating Systems mate Gantt Chart, TAT & Waiting Time gano",
+    description:
+      "Generate Gantt charts and calculate Completion, Turnaround, and Waiting Times for FCFS & SJF.",
+    badge: "Coding",
+    category: "Calculators",
+  },
+  {
+    id: "page-replacement-calculator",
+    href: "/tools/page-replacement-calculator",
+    title: "OS Page Replacement (FIFO/LRU)",
+    gujaratiHint: "OS Memory Management mate Page Faults, Hits & Hit Ratio gano",
+    description:
+      "Simulate FIFO and LRU Page Replacement step-by-step to count Page Faults and Hit Ratio.",
+    badge: "Coding",
+    category: "Calculators",
+  },
+  {
+    id: "network-delay-calculator",
+    href: "/tools/network-delay-calculator",
+    title: "Network Delay & BDP Calc",
+    gujaratiHint: "CN/GATE mate Transmission Delay (L/R), Propagation (d/s) & BDP gano",
+    description:
+      "Calculate Packet Transmission Delay, Propagation Delay, and Bandwidth-Delay Product.",
+    badge: "Coding",
+    category: "Calculators",
+  },
+  {
+    id: "binomial-probability-calculator",
+    href: "/tools/binomial-probability-calculator",
+    title: "Binomial Probability P(X = k)",
+    gujaratiHint: "Class 12/JEE Maths mate Binomial P(X=k), Cumulative P(X≤k), Mean & SD gano",
+    description:
+      "Compute exact & cumulative Binomial probabilities along with Mean (np) and Variance.",
+    badge: "Science",
+    category: "Calculators",
+  },
+  {
+    id: "numerical-integration-calculator",
+    href: "/tools/numerical-integration-calculator",
+    title: "Trapezoidal & Simpson's 1/3",
+    gujaratiHint: "Engineering Maths mate Numerical Integration Trapezoidal & Simpson 1/3 rule gano",
+    description:
+      "Approximate definite integrals from tabulated ordinates using Trapezoidal & Simpson's 1/3 rules.",
+    badge: "Engineering",
+    category: "Calculators",
+  },
+  {
+    id: "working-capital-calculator",
+    href: "/tools/working-capital-calculator",
+    title: "Working Capital & CCC Calc",
+    gujaratiHint: "B.Com/BBA/CA mate Net Working Capital, Current Ratio & Cash Conversion Cycle",
+    description:
+      "Calculate Net Working Capital, Current & Quick Ratios, and Cash Conversion Cycle (DIO+DSO-DPO).",
+    badge: "Finance",
+    category: "Calculators",
+  },
+  {
+    id: "income-tax-estimator",
+    href: "/tools/income-tax-estimator",
+    title: "New-Regime Income Tax Estimator",
+    gujaratiHint: "Commerce/CA students mate FY 2025-26 New Regime slab tax, 87A & 4% Cess",
+    description:
+      "Estimate Indian New-Regime Income Tax with ₹75,000 Standard Deduction, 87A Rebate & 4% Cess.",
+    badge: "Finance",
+    category: "Calculators",
+  },
+  {
+    id: "topic-confidence-tracker",
+    href: "/tools/topic-confidence-tracker",
+    title: "Topic Confidence Matrix",
+    gujaratiHint: "Syllabus chapters ne Weak / Medium / Strong tag kari revision priority nakki karo",
+    description:
+      "Track chapter-wise syllabus confidence (Weak, Medium, Strong) offline in your browser.",
+    badge: "Study",
+    category: "PDF & Docs",
+  },
 ];

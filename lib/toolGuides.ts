@@ -11152,4 +11152,284 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       faqs: [{ question: "टैब बंद करने पर नोट्स रहेंगे?", answer: "हाँ, Clear करने तक सुरक्षित रहेंगे।" }],
     },
   },
+  "vernier-screw-calculator": {
+    en: {
+      title: "How to Use the Vernier & Screw Gauge Calculator",
+      steps: [
+        "Enter Main Scale Reading (MSR), Vernier/Circular Coincidence, and Least Count.",
+        "Include positive or negative Zero Error to obtain the corrected measurement.",
+      ],
+      faqs: [{ question: "How is Zero Error applied?", answer: "Corrected Reading = Observed Reading − Zero Error (with sign)." }],
+    },
+    gu: {
+      title: "વર્નિયર અને સ્ક્રૂ ગેજ કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: ["મેઇન સ્કેલ રીડિંગ (MSR), કોઈન્સિડન્સ અને લીસ્ટ કાઉન્ટ દાખલ કરો; ઝીરો એરર મુજબ સાચું માપ મળશે."],
+      faqs: [{ question: "ઝીરો એરર કેવી રીતે બાદ થાય?", answer: "સાચું રીડિંગ = મળેલું રીડિંગ − ઝીરો એરર." }],
+    },
+    hi: {
+      title: "वर्नियर और स्क्रू गेज कैलकुलेटर का उपयोग कैसे करें",
+      steps: ["मुख्य स्केल रीडिंग (MSR), संपाती भाग और अल्पतमांक दर्ज करें; शून्य त्रुटि के साथ शुद्ध माप मिलेगा।"],
+      faqs: [{ question: "शून्य त्रुटि कैसे घटाई जाती है?", answer: "शुद्ध रीडिंग = प्रेक्षित रीडिंग − शून्य त्रुटि।" }],
+    },
+  },
+  "collision-momentum-calculator": {
+    en: {
+      title: "How to Calculate 1D Collision Velocities",
+      steps: [
+        "Enter masses m₁, m₂, initial velocities u₁, u₂, and restitution coefficient e (0 to 1).",
+        "View final velocities v₁, v₂ and kinetic energy lost during impact.",
+      ],
+      faqs: [{ question: "What is e for elastic vs inelastic collision?", answer: "e = 1 for perfectly elastic (zero KE loss); e = 0 for perfectly inelastic." }],
+    },
+    gu: {
+      title: "1D કોલિઝન કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: ["બંને પદાર્થોના દળ, પ્રારંભિક વેગ અને રિસ્ટિટ્યુશન e (0 થી 1) દાખલ કરો."],
+      faqs: [{ question: "ઇલાસ્ટિક ટક્કર માટે e કેટલો હોય?", answer: "સંપૂર્ણ ઇલાસ્ટિક ટક્કર માટે e = 1 અને ઇન-ઇલાસ્ટિક માટે e = 0." }],
+    },
+    hi: {
+      title: "1D कोलिजन कैलकुलेटर का उपयोग कैसे करें",
+      steps: ["दोनों पिंडों के द्रव्यमान, प्रारंभिक वेग और प्रत्यास्थता गुणांक e (0 से 1) दर्ज करें।"],
+      faqs: [{ question: "पूर्णतः प्रत्यास्थ टक्कर के लिए e क्या होता है?", answer: "पूर्णतः प्रत्यास्थ टक्कर के लिए e = 1 और अप्रत्यास्थ के लिए e = 0 होता है।" }],
+    },
+  },
+  "gas-work-calculator": {
+    en: {
+      title: "How to Calculate Thermodynamic Gas Work",
+      steps: [
+        "Choose Isobaric or Isothermal process and enter moles n, temperatures, or volume ratio.",
+        "Inspect Work Done (W), Internal Energy change (ΔU), and Heat (Q) in Joules.",
+      ],
+      faqs: [{ question: "What sign convention is used?", answer: "Physics convention: W > 0 means expansion work done by the gas, and Q = ΔU + W." }],
+    },
+    gu: {
+      title: "થર્મોડાયનેમિક ગેસ વર્ક કેવી રીતે ગણવું",
+      steps: ["આઇસોબેરિક કે આઇસોથર્મલ પ્રક્રિયા પસંદ કરી મોલ n અને તાપમાન/કદ દાખલ કરો."],
+      faqs: [{ question: "Q, ΔU અને W વચ્ચે શું સંબંધ છે?", answer: "ફિઝિક્સ મુજબ Q = ΔU + W." }],
+    },
+    hi: {
+      title: "थर्मोडायनामिक गैस वर्क कैसे निकालें",
+      steps: ["प्रक्रिया चुनें और मोल n, तापमान व आयतन दर्ज करें; W, ΔU और Q जूल में मिलेंगे।"],
+      faqs: [{ question: "प्रथम नियम का सूत्र क्या है?", answer: "भौतिकी परंपरा के अनुसार Q = ΔU + W।" }],
+    },
+  },
+  "ksp-solubility-calculator": {
+    en: {
+      title: "How to Calculate Ksp & Molar Solubility",
+      steps: [
+        "Select the salt formula type (AB, AB₂/A₂B, AB₃, or A₂B₃).",
+        "Enter Molar Solubility s to get Ksp, or enter Ksp to solve for s.",
+      ],
+      faqs: [{ question: "What is Ksp for AB₂ type salt?", answer: "For AB₂, Ksp = 4s³, where s is molar solubility in mol/L." }],
+    },
+    gu: {
+      title: "Ksp અને મોલર સોલ્યુબિલિટી કેવી રીતે ગણવી",
+      steps: ["ક્ષારનો પ્રકાર (AB, AB₂, A₂B₃) પસંદ કરી Ksp અથવા દ્રાવ્યતા s દાખલ કરો."],
+      faqs: [{ question: "AB₂ ક્ષાર માટે Ksp નું સૂત્ર શું છે?", answer: "AB₂ માટે Ksp = 4s³." }],
+    },
+    hi: {
+      title: "Ksp और मोलर विलेयता की गणना कैसे करें",
+      steps: ["लवण का प्रकार (AB, AB₂, A₂B₃) चुनें और Ksp या विलेयता s दर्ज करें।"],
+      faqs: [{ question: "AB₂ प्रकार के लवण के लिए Ksp क्या है?", answer: "AB₂ के लिए Ksp = 4s³ होता है।" }],
+    },
+  },
+  "bond-order-calculator": {
+    en: {
+      title: "How to Calculate Bond Order & Formal Charge",
+      steps: [
+        "Enter Bonding (Nb) and Antibonding (Na) electrons to find MOT Bond Order.",
+        "Enter Valence, Lone-Pair, and Bonding electrons for Lewis Formal Charge.",
+      ],
+      faqs: [{ question: "What is the Bond Order of N₂?", answer: "N₂ has Nb=10, Na=4, giving Bond Order = (10−4)/2 = 3.0." }],
+    },
+    gu: {
+      title: "બોન્ડ ઓર્ડર અને ફોર્મલ ચાર્જ કેવી રીતે ગણવો",
+      steps: ["બોન્ડિંગ (Nb) અને એન્ટિબોન્ડિંગ (Na) ઇલેક્ટ્રોન દાખલ કરી બોન્ડ ઓર્ડર મેળવો."],
+      faqs: [{ question: "N₂ નો બોન્ડ ઓર્ડર કેટલો છે?", answer: "N₂ નો બોન્ડ ઓર્ડર 3.0 છે." }],
+    },
+    hi: {
+      title: "बॉन्ड ऑर्डर और फॉर्मल चार्ज कैसे निकालें",
+      steps: ["बॉन्डिंग (Nb) और एंटीबॉन्डिंग (Na) इलेक्ट्रॉन दर्ज करके बॉन्ड ऑर्डर निकालें।"],
+      faqs: [{ question: "N₂ का बॉन्ड ऑर्डर कितना है?", answer: "N₂ का बॉन्ड ऑर्डर 3.0 होता है।" }],
+    },
+  },
+  "inductor-coupling-calculator": {
+    en: {
+      title: "How to Calculate Coupled Inductance",
+      steps: [
+        "Enter L₁, L₂ in mH, coupling factor k (0 to 1), and current I in Amperes.",
+        "Compare Series/Parallel Aiding vs Opposing inductance and magnetic energy ½LI².",
+      ],
+      faqs: [{ question: "What is Mutual Inductance M?", answer: "M = k√(L₁·L₂), where k is the magnetic coupling coefficient." }],
+    },
+    gu: {
+      title: "મ્યુચ્યુઅલ ઇન્ડક્ટન્સ અને ઊર્જા કેવી રીતે ગણવી",
+      steps: ["L₁, L₂, કપલિંગ k અને કરંટ I દાખલ કરી સિરીઝ/પેરેલલ ઇન્ડક્ટન્સ મેળવો."],
+      faqs: [{ question: "M નું સૂત્ર શું છે?", answer: "M = k√(L₁·L₂)." }],
+    },
+    hi: {
+      title: "म्यूचुअल इंडक्टेंस और ऊर्जा कैसे निकालें",
+      steps: ["L₁, L₂, कपलिंग k और करंट I दर्ज करके सीरीज/पैरेलल मान निकालें।"],
+      faqs: [{ question: "M का सूत्र क्या है?", answer: "M = k√(L₁·L₂)।" }],
+    },
+  },
+  "cpu-scheduling-calculator": {
+    en: {
+      title: "How to Solve FCFS & SJF CPU Scheduling",
+      steps: [
+        "Enter Process ID, Arrival Time, and Burst Time for each process.",
+        "Switch between FCFS and Non-Preemptive SJF to inspect Gantt order and average WT.",
+      ],
+      faqs: [{ question: "How are TAT and WT calculated?", answer: "TAT = Completion − Arrival; WT = TAT − Burst." }],
+    },
+    gu: {
+      title: "FCFS અને SJF CPU શેડ્યુલિંગ કેવી રીતે ગણવું",
+      steps: ["દરેક પ્રોસેસનો Arrival અને Burst Time દાખલ કરી ગેન્ટ ચાર્ટ અને એવરેજ WT જુઓ."],
+      faqs: [{ question: "TAT અને WT ના સૂત્રો શું છે?", answer: "TAT = CT − AT અને WT = TAT − BT." }],
+    },
+    hi: {
+      title: "FCFS और SJF CPU शेड्यूलिंग कैसे हल करें",
+      steps: ["प्रत्येक प्रोसेस का Arrival और Burst Time दर्ज करके गैंट चार्ट व औसत WT देखें।"],
+      faqs: [{ question: "TAT और WT के सूत्र क्या हैं?", answer: "TAT = CT − AT और WT = TAT − BT।" }],
+    },
+  },
+  "page-replacement-calculator": {
+    en: {
+      title: "How to Simulate FIFO & LRU Page Replacement",
+      steps: [
+        "Enter the space-separated page reference string and number of frames.",
+        "Toggle FIFO or LRU to inspect every Hit, Miss, and Hit Ratio.",
+      ],
+      faqs: [{ question: "Does LRU suffer from Belady's Anomaly?", answer: "No, LRU is a stack algorithm and never exhibits Belady's Anomaly." }],
+    },
+    gu: {
+      title: "FIFO અને LRU પેજ રિપ્લેસમેન્ટ કેવી રીતે ગણવું",
+      steps: ["પેજ રેફરન્સ સ્ટ્રિંગ અને ફ્રેમ સંખ્યા દાખલ કરી પેજ ફોલ્ટ્સ અને હિટ રેશિયો જુઓ."],
+      faqs: [{ question: "Belady's Anomaly શેમાં જોવા મળે?", answer: "FIFO માં ફ્રેમ વધારતા ક્યારેક પેજ ફોલ્ટ વધી શકે છે, LRU માં નહીં." }],
+    },
+    hi: {
+      title: "FIFO और LRU पेज रिप्लेसमेंट कैसे हल करें",
+      steps: ["पेज रेफरेंस स्ट्रिंग और फ्रेम संख्या दर्ज करके पेज फॉल्ट और हिट रेशियो देखें।"],
+      faqs: [{ question: "Belady's Anomaly किसमें होती है?", answer: "यह FIFO में हो सकती है, LRU में नहीं।" }],
+    },
+  },
+  "network-delay-calculator": {
+    en: {
+      title: "How to Calculate Network Delay & BDP",
+      steps: [
+        "Enter Packet Size in Bytes, Bandwidth in Mbps, Distance in km, and Signal Speed.",
+        "Inspect Transmission Delay (L/R), Propagation Delay (d/s), and BDP.",
+      ],
+      faqs: [{ question: "What is typical fiber signal speed?", answer: "Approximately 2 × 10⁸ m/s (200,000 km/s)." }],
+    },
+    gu: {
+      title: "નેટવર્ક ડિલે અને BDP કેવી રીતે ગણવો",
+      steps: ["પેકેટ સાઇઝ, બેન્ડવિડ્થ, અંતર અને સ્પીડ દાખલ કરી કુલ ડિલે અને BDP મેળવો."],
+      faqs: [{ question: "ફાઇબર કેબલમાં સિગ્નલની ઝડપ કેટલી હોય?", answer: "લગભગ 2,00,000 km/s." }],
+    },
+    hi: {
+      title: "नेटवर्क डिले और BDP की गणना कैसे करें",
+      steps: ["पैकेट साइज, बैंडविड्थ, दूरी और सिग्नल गति दर्ज करके कुल डिले और BDP निकालें।"],
+      faqs: [{ question: "फाइबर में सिग्नल की गति कितनी होती है?", answer: "लगभग 2,00,000 km/s।" }],
+    },
+  },
+  "binomial-probability-calculator": {
+    en: {
+      title: "How to Use the Binomial Probability Calculator",
+      steps: [
+        "Enter trials n, successes k, and single-trial probability p (0 to 1).",
+        "View exact P(X = k), cumulative P(X ≤ k), Mean (np), and Standard Deviation.",
+      ],
+      faqs: [{ question: "What is the Variance of Binomial Distribution?", answer: "Variance = n · p · (1 − p)." }],
+    },
+    gu: {
+      title: "બાયનોમિયલ પ્રોબેબિલિટી કેવી રીતે ગણવી",
+      steps: ["ટ્રાયલ n, સફળતા k અને સંભાવના p દાખલ કરી P(X=k) તથા મીન મેળવો."],
+      faqs: [{ question: "વેરિયન્સનું સૂત્ર શું છે?", answer: "Variance = np(1 − p)." }],
+    },
+    hi: {
+      title: "द्विपद प्रायिकता कैसे निकालें",
+      steps: ["प्रयास n, सफलता k और प्रायिकता p दर्ज करके P(X=k) और माध्य निकालें।"],
+      faqs: [{ question: "प्रसरण (Variance) का सूत्र क्या है?", answer: "Variance = np(1 − p)।" }],
+    },
+  },
+  "numerical-integration-calculator": {
+    en: {
+      title: "How to Apply Trapezoidal & Simpson's 1/3 Rule",
+      steps: [
+        "Enter step size h and comma-separated y-values.",
+        "Simpson's 1/3 requires an even number of sub-intervals (odd count of y-values).",
+      ],
+      faqs: [{ question: "When is Simpson's 1/3 unavailable?", answer: "When the number of sub-intervals n is odd." }],
+    },
+    gu: {
+      title: "ટ્રેપેઝોઇડલ અને સિમ્પસન 1/3 નિયમ કેવી રીતે વાપરવો",
+      steps: ["સ્ટેપ સાઇઝ h અને y ની કિંમતો દાખલ કરો; સિમ્પસન 1/3 માટે n બેકી હોવો જરૂરી છે."],
+      faqs: [{ question: "સિમ્પસન 1/3 ક્યારે લાગુ પડે?", answer: "જ્યારે સબ-ઇન્ટરવલ n બેકી સંખ્યામાં હોય." }],
+    },
+    hi: {
+      title: "ट्रैपेज़ॉइडल व सिम्पसन 1/3 नियम कैसे उपयोग करें",
+      steps: ["स्टेप साइज h और y के मान दर्ज करें; सिम्पसन 1/3 के लिए अंतराल n सम होना चाहिए।"],
+      faqs: [{ question: "सिम्पसन 1/3 कब लागू होता है?", answer: "जब उप-अंतरालों की संख्या n सम हो।" }],
+    },
+  },
+  "working-capital-calculator": {
+    en: {
+      title: "How to Calculate Working Capital & CCC",
+      steps: [
+        "Enter Current Assets, Inventory, and Current Liabilities for Net Working Capital and ratios.",
+        "Enter DIO, DSO, and DPO in days to find the Cash Conversion Cycle.",
+      ],
+      faqs: [{ question: "What is the CCC formula?", answer: "CCC = DIO + DSO − DPO." }],
+    },
+    gu: {
+      title: "વર્કિંગ કેપિટલ અને CCC કેવી રીતે ગણવું",
+      steps: ["કરંટ એસેટ્સ, ઇન્વેન્ટરી અને કરંટ લાયાબિલિટી તથા DIO, DSO, DPO દાખલ કરો."],
+      faqs: [{ question: "CCC નું સૂત્ર શું છે?", answer: "CCC = DIO + DSO − DPO." }],
+    },
+    hi: {
+      title: "वर्किंग कैपिटल और CCC कैसे निकालें",
+      steps: ["चालू संपत्ति, इन्वेंटरी, चालू देनदारियां और DIO, DSO, DPO दर्ज करें।"],
+      faqs: [{ question: "CCC का सूत्र क्या है?", answer: "CCC = DIO + DSO − DPO।" }],
+    },
+  },
+  "income-tax-estimator": {
+    en: {
+      title: "How to Estimate India New-Regime Income Tax",
+      steps: [
+        "Enter Gross Annual Income in INR and toggle ₹75,000 Standard Deduction if salaried.",
+        "View slab tax after Section 87A rebate and 4% Health & Education Cess.",
+      ],
+      faqs: [{ question: "Up to what taxable income does 87A apply?", answer: "Under FY 2025–26 New Regime slabs, Section 87A rebate reduces tax to zero up to ₹12,00,000 taxable income." }],
+    },
+    gu: {
+      title: "ન્યુ-રિજીમ ઇન્કમ ટેક્સ કેવી રીતે ગણવો",
+      steps: ["વાર્ષિક આવક દાખલ કરો અને પગારદાર હોવ તો ₹75,000 સ્ટાન્ડર્ડ ડિડક્શન પસંદ કરો."],
+      faqs: [{ question: "87A રિબેટ ક્યાં સુધી મળે?", answer: "FY 2025-26 ન્યુ રિજીમમાં ₹12 લાખ સુધીની કરપાત્ર આવક પર 87A રિબેટ મળે છે." }],
+    },
+    hi: {
+      title: "न्यू-रिजीम इनकम टैक्स कैसे अनुमानित करें",
+      steps: ["वार्षिक आय दर्ज करें और वेतनभोगी होने पर ₹75,000 स्टैंडर्ड डिडक्शन चुनें।"],
+      faqs: [{ question: "87A रिबेट किस सीमा तक लागू है?", answer: "FY 2025-26 न्यू रिजीम में ₹12 लाख करयोग्य आय तक 87A रिबेट लागू है।" }],
+    },
+  },
+  "topic-confidence-tracker": {
+    en: {
+      title: "How to Use the Topic Confidence Matrix",
+      steps: [
+        "Add syllabus chapters with subject names and tag them Weak, Medium, or Strong.",
+        "Filter by Weak before exams to focus on high-yield gaps. Data stays in your browser.",
+      ],
+      faqs: [{ question: "Is my progress saved automatically?", answer: "Yes, all topics and confidence tags are saved locally in localStorage." }],
+    },
+    gu: {
+      title: "ટોપિક કોન્ફિડન્સ મેટ્રિક્સ કેવી રીતે વાપરવું",
+      steps: ["વિષય અને ચેપ્ટર ઉમેરી Weak, Medium કે Strong ટેગ કરો અને Weak પર વધુ ધ્યાન આપો."],
+      faqs: [{ question: "શું મારો ડેટા સેવ રહેશે?", answer: "હા, તમારા બ્રાઉઝરમાં ઓફલાઇન ઓટો-સેવ રહેશે." }],
+    },
+    hi: {
+      title: "टॉपिक कॉन्फिडेंस मैट्रिक्स का उपयोग कैसे करें",
+      steps: ["विषय व अध्याय जोड़कर Weak, Medium या Strong टैग करें और Weak विषयों को पहले दोहराएं।"],
+      faqs: [{ question: "क्या डेटा अपने आप सेव रहता है?", answer: "हाँ, यह आपके ब्राउज़र में स्थानीय रूप से सेव रहता है।" }],
+    },
+  },
 };
