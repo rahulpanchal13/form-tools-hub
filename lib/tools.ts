@@ -1669,4 +1669,154 @@ export const TOOLS: ToolMeta[] = [
     badge: "Exam",
     category: "Calculators",
   },
+  {
+    id: "faraday-electrolysis-calculator",
+    href: "/tools/faraday-electrolysis-calculator",
+    title: "Faraday's Electrolysis",
+    gujaratiHint: "w = (E·I·t)/96500 parthi deposited mass, Faradays & STP volume gano",
+    description:
+      "Calculate deposited mass, charge in Faradays & STP gas volume for Chemistry.",
+    badge: "Chemistry",
+    category: "Calculators",
+  },
+  {
+    id: "beer-lambert-calculator",
+    href: "/tools/beer-lambert-calculator",
+    title: "Beer-Lambert & Absorbance",
+    gujaratiHint: "Chemistry & Pharmacy lab mate A = ε·c·l ane % Transmittance gano",
+    description:
+      "Solve Beer-Lambert Law (A = ε·c·l) and convert Absorbance to % Transmittance.",
+    badge: "Chemistry",
+    category: "Calculators",
+  },
+  {
+    id: "transformer-calculator",
+    href: "/tools/transformer-calculator",
+    title: "Transformer Turns & Eff.",
+    gujaratiHint: "Step-Up/Down Transformer V2, I2, Turns Ratio & Efficiency % gano",
+    description:
+      "Calculate Transformer Secondary Voltage V2, Current I2 & Efficiency %.",
+    badge: "Physics",
+    category: "Calculators",
+  },
+  {
+    id: "circular-motion-calculator",
+    href: "/tools/circular-motion-calculator",
+    title: "Circular Motion & Banking",
+    gujaratiHint: "Centripetal Force mv²/r, Safe Speed √μrg & Road Banking Angle θ gano",
+    description:
+      "Solve Centripetal Force, Safe Turning Speed & Ideal Road Banking Angle.",
+    badge: "Physics",
+    category: "Calculators",
+  },
+  {
+    id: "blackbody-radiation-calculator",
+    href: "/tools/blackbody-radiation-calculator",
+    title: "Stefan & Wien's Radiation",
+    gujaratiHint: "Wien Peak Wavelength λ_m & Stefan-Boltzmann Radiated Power eσAT⁴ gano",
+    description:
+      "Compute Wien Peak Wavelength (λ_m·T = b) & Stefan-Boltzmann Power (eσAT⁴).",
+    badge: "Physics",
+    category: "Calculators",
+  },
+  {
+    id: "arrhenius-kinetics-calculator",
+    href: "/tools/arrhenius-kinetics-calculator",
+    title: "Arrhenius Activation Ea",
+    gujaratiHint: "Chemical Kinetics mate ln(k2/k1) = (Ea/R)(1/T1 - 1/T2) solve karo",
+    description:
+      "Calculate Activation Energy Ea (kJ/mol) from two-temperature rate constants.",
+    badge: "Chemistry",
+    category: "Calculators",
+  },
+  {
+    id: "timer-555-calculator",
+    href: "/tools/timer-555-calculator",
+    title: "555 Timer IC Calculator",
+    gujaratiHint: "Electronics lab mate Astable Frequency, Duty Cycle % & Monostable Pulse",
+    description:
+      "Calculate 555 Timer Astable Frequency, Duty Cycle % & Monostable Pulse Width.",
+    badge: "Electronics",
+    category: "Calculators",
+  },
+  {
+    id: "opamp-gain-calculator",
+    href: "/tools/opamp-gain-calculator",
+    title: "Op-Amp Gain Calculator",
+    gujaratiHint: "Inverting (-Rf/Rin) & Non-Inverting (1+Rf/R1) Op-Amp Gain & Vout gano",
+    description:
+      "Compute Inverting & Non-Inverting Op-Amp Voltage Gain Av, Vout & dB.",
+    badge: "Electronics",
+    category: "Calculators",
+  },
+  {
+    id: "minterm-helper",
+    href: "/tools/minterm-helper",
+    title: "DLD Minterm (Σm) Helper",
+    gujaratiHint: "2/3/4-variable Minterms mathi Binary & SOP Boolean expression banavo",
+    description:
+      "Convert Digital Logic Minterms (Σm) into binary rows & Canonical SOP terms.",
+    badge: "Coding",
+    category: "Calculators",
+  },
+  {
+    id: "ieee754-converter",
+    href: "/tools/ieee754-converter",
+    title: "IEEE-754 Float Converter",
+    gujaratiHint: "COA exam mate Decimal mathi 32-bit Sign, Exponent, Mantissa & Hex",
+    description:
+      "Convert any decimal into 32-bit IEEE-754 Sign, Exponent, Mantissa & Hex.",
+    badge: "Coding",
+    category: "Calculators",
+  },
+  {
+    id: "breakeven-calculator",
+    href: "/tools/breakeven-calculator",
+    title: "Break-Even & Profit Calc",
+    gujaratiHint: "B.Com/BBA/MBA mate Break-Even Units, Revenue & Contribution Margin",
+    description:
+      "Calculate Break-Even Units, Sales Revenue, Contribution Margin & Net Profit.",
+    badge: "Commerce",
+    category: "Calculators",
+  },
+  {
+    id: "depreciation-calculator",
+    href: "/tools/depreciation-calculator",
+    title: "Depreciation (SLM & WDV)",
+    gujaratiHint: "Accountancy mate Straight-Line (SLM) & WDV year-by-year table banavo",
+    description:
+      "Build year-by-year Asset Depreciation Schedules using SLM or WDV methods.",
+    badge: "Commerce",
+    category: "Calculators",
+  },
+  {
+    id: "gst-calculator",
+    href: "/tools/gst-calculator",
+    title: "GST & CGST/SGST Splitter",
+    gujaratiHint: "5%, 12%, 18%, 28% Exclusive/Inclusive GST & CGST+SGST split gano",
+    description:
+      "Calculate Exclusive or Inclusive GST with 50/50 CGST + SGST & IGST split.",
+    badge: "Commerce",
+    category: "Calculators",
+  },
+  {
+    id: "reimbursement-log",
+    href: "/tools/reimbursement-log",
+    title: "Event Expense Claim Log",
+    gujaratiHint: "Hackathon, NCC ke Industrial Visit bills save kari claim CSV/PDF kadho",
+    description:
+      "Log college event travel & prototype bills and export a Claim CSV or PDF.",
+    badge: "College",
+    category: "PDF & Docs",
+  },
+  {
+    id: "reading-bookmarks",
+    href: "/tools/reading-bookmarks",
+    title: "Thesis & Book Bookmarks",
+    gujaratiHint: "Assignment & Thesis mate book page numbers ane key quotes save karo",
+    description:
+      "Save textbook page numbers, quotes & paper references locally and copy all.",
+    badge: "Study",
+    category: "PDF & Docs",
+  },
 ];

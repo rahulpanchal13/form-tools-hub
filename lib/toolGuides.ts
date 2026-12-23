@@ -9886,4 +9886,711 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "faraday-electrolysis-calculator": {
+    en: {
+      title: "How to Use the Faraday's Electrolysis Calculator",
+      steps: [
+        "Enter the Molar Mass (e.g. 63.546 for Cu, 107.87 for Ag) and n-factor (electrons per ion).",
+        "Enter Current (Amperes) and Time (seconds; 1 min = 60 s).",
+        "Read Deposited Mass (g), Charge (Coulombs & Faradays), and STP Gas Volume.",
+      ],
+      faqs: [
+        {
+          question: "What is 1 Faraday?",
+          answer: "1 Faraday equals the charge of 1 mole of electrons, approximately 96,485 C/mol (often rounded to 96,500 C).",
+        },
+        {
+          question: "How does Faraday's Second Law work?",
+          answer: "For the same charge passed, deposited masses are proportional to their Equivalent Weights (M / n).",
+        },
+      ],
+    },
+    gu: {
+      title: "ફેરાડે ઇલેક્ટ્રોલિસિસ કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "મોલર દળ (દા.ત. Cu = 63.546) અને સંયોજકતા n નાખો.",
+        "વિદ્યુતપ્રવાહ I (Ampere) અને સમય t (સેકન્ડ) નાખો.",
+        "તરત જ જમા થયેલ દળ (g), ફેરાડે ચાર્જ અને STP ગેસ કદ મેળવો.",
+      ],
+      faqs: [
+        {
+          question: "1 ફેરાડે એટલે કેટલો ચાર્જ?",
+          answer: "લગભગ 96,485 કુલંબ (96,500 C/mol).",
+        },
+        {
+          question: "ફેરાડેનો બીજો નિયમ શું છે?",
+          answer: "સમાન વિદ્યુતપ્રવાહ માટે જમા થતું દળ તેના તુલ્યભાર (M/n) ના સમપ્રમાણમાં હોય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "फैराडे विद्युत-अपघटन कैलकुलेटर कैसे उपयोग करें",
+      steps: [
+        "मोलर द्रव्यमान M और संयोजकता n दर्ज करें।",
+        "धारा I (एम्पीयर) और समय t (सेकंड) डालें।",
+        "तुरंत जमा द्रव्यमान (g), फैराडे आवेश और STP आयतन देखें।",
+      ],
+      faqs: [
+        {
+          question: "1 फैराडे कितना आवेश होता है?",
+          answer: "लगभग 96,485 कूलॉम (96,500 C/mol)।",
+        },
+        {
+          question: "फैराडे का दूसरा नियम क्या है?",
+          answer: "समान आवेश पर जमा द्रव्यमान तुल्यांकी भार (M/n) के समानुपाती होता है।",
+        },
+      ],
+    },
+  },
+  "beer-lambert-calculator": {
+    en: {
+      title: "How to Use the Beer-Lambert Law Calculator",
+      steps: [
+        "Enter Molar Absorptivity ε (L/(mol·cm)), Concentration c (M), and Cuvette Path Length l (typically 1 cm).",
+        "Read Absorbance A and % Transmittance immediately.",
+        "Useful for UV-Vis spectroscopy experiments in Chemistry, Biochemistry, and Pharmacy.",
+      ],
+      faqs: [
+        {
+          question: "What is the relationship between Absorbance and Transmittance?",
+          answer: "A = −log₁₀(T) = 2 − log₁₀(%T).",
+        },
+        {
+          question: "What is the standard cuvette path length?",
+          answer: "Most laboratory UV-Vis cuvettes have a standard path length of 1.0 cm.",
+        },
+      ],
+    },
+    gu: {
+      title: "બીયર-લેમ્બર્ટ કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "મોલર એબ્સોર્પ્ટિવિટી ε, સાંદ્રતા c (M) અને પાથ લંબાઈ l (1 cm) નાખો.",
+        "તરત જ Absorbance A અને % Transmittance જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "Absorbance અને Transmittance વચ્ચે શું સંબંધ છે?",
+          answer: "A = 2 − log₁₀(%T).",
+        },
+      ],
+    },
+    hi: {
+      title: "बीयर-लैम्बर्ट कैलकुलेटर कैसे उपयोग करें",
+      steps: [
+        "मोलर अवशोषकता ε, सांद्रता c (M) और पथ लंबाई l (1 cm) दर्ज करें।",
+        "तुरंत Absorbance A और % Transmittance देखें।",
+      ],
+      faqs: [
+        {
+          question: "Absorbance और Transmittance में क्या संबंध है?",
+          answer: "A = 2 − log₁₀(%T)।",
+        },
+      ],
+    },
+  },
+  "transformer-calculator": {
+    en: {
+      title: "How to Use the Transformer Turns Ratio Calculator",
+      steps: [
+        "Enter Primary Voltage V₁, Primary Turns N₁, and Secondary Turns N₂.",
+        "Enter Primary Current I₁ and Efficiency % (100% for an ideal transformer).",
+        "Read Secondary Voltage V₂, Current I₂, and Power output immediately.",
+      ],
+      faqs: [
+        {
+          question: "Does a transformer work on DC supply?",
+          answer:
+            "No, transformers require alternating current (AC) to produce changing magnetic flux and mutual induction.",
+        },
+        {
+          question: "What is a Step-Down transformer?",
+          answer: "When N₂ < N₁, Secondary Voltage V₂ is lower than V₁ and Secondary Current I₂ is higher.",
+        },
+      ],
+    },
+    gu: {
+      title: "ટ્રાન્સફોર્મર કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "પ્રાઇમરી વોલ્ટેજ V₁, ટર્ન્સ N₁ અને સેકન્ડરી ટર્ન્સ N₂ નાખો.",
+        "પ્રાઇમરી કરંટ I₁ અને એફિશિયન્સી % નાખો.",
+        "તરત જ V₂, I₂ અને પાવર આઉટપુટ જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "શું ટ્રાન્સફોર્મર DC પર ચાલે?",
+          answer: "ના, ટ્રાન્સફોર્મર ફક્ત AC સપ્લાય પર જ કામ કરે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "ट्रांसफार्मर कैलकुलेटर कैसे उपयोग करें",
+      steps: [
+        "प्राथमिक वोल्टेज V₁, फेरे N₁ और द्वितीयक फेरे N₂ दर्ज करें।",
+        "धारा I₁ और दक्षता % डालकर V₂, I₂ व शक्ति देखें।",
+      ],
+      faqs: [
+        {
+          question: "क्या ट्रांसफार्मर DC पर काम करता है?",
+          answer: "नहीं, यह केवल AC पर काम करता है।",
+        },
+      ],
+    },
+  },
+  "circular-motion-calculator": {
+    en: {
+      title: "How to Use the Circular Motion & Banking Calculator",
+      steps: [
+        "Enter Mass (kg), Speed (m/s), Turn Radius (m), and Friction Coefficient μ.",
+        "Read Centripetal Force, Acceleration, Maximum Safe Speed on a flat road, and Ideal Banking Angle.",
+        "Useful for Class 11 Physics Laws of Motion and Civil/Highway Engineering.",
+      ],
+      faqs: [
+        {
+          question: "Does the ideal banking angle depend on vehicle mass?",
+          answer: "No, tan(θ) = v²/(rg) is independent of the vehicle's mass.",
+        },
+        {
+          question: "How do I convert km/h to m/s?",
+          answer: "Divide km/h by 3.6 (e.g. 72 km/h = 20 m/s).",
+        },
+      ],
+    },
+    gu: {
+      title: "વર્તુળાકાર ગતિ અને રોડ બેન્કિંગ કેવી રીતે ગણવું",
+      steps: [
+        "દળ (kg), ઝડપ (m/s), વળાંકની ત્રિજ્યા (m) અને ઘર્ષણાંક μ નાખો.",
+        "તરત જ કેન્દ્રગામી બળ, સેફ સ્પીડ અને બેન્કિંગ ખૂણો θ મેળવો.",
+      ],
+      faqs: [
+        {
+          question: "શું બેન્કિંગ ખૂણો વાહનના દળ પર આધાર રાખે?",
+          answer: "ના, tan(θ) = v²/(rg) દળથી સ્વતંત્ર છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "वृत्तीय गति और रोड बैंकिंग कैलकुलेटर कैसे उपयोग करें",
+      steps: [
+        "द्रव्यमान (kg), गति (m/s), त्रिज्या (m) और घर्षण गुणांक μ दर्ज करें।",
+        "तुरंत अभिकेंद्रीय बल, सुरक्षित गति और आदर्श बैंकिंग कोण देखें।",
+      ],
+      faqs: [
+        {
+          question: "क्या बैंकिंग कोण वाहन के द्रव्यमान पर निर्भर करता है?",
+          answer: "नहीं, tan(θ) = v²/(rg) द्रव्यमान से स्वतंत्र है।",
+        },
+      ],
+    },
+  },
+  "blackbody-radiation-calculator": {
+    en: {
+      title: "How to Use the Stefan & Wien's Law Calculator",
+      steps: [
+        "Enter Absolute Temperature T in Kelvin (K = °C + 273.15).",
+        "Enter Surface Area A (m²) and Emissivity e (1 for ideal blackbody).",
+        "Read Peak Emission Wavelength (nm) and Total Radiated Power (Watts).",
+      ],
+      faqs: [
+        {
+          question: "What is Stefan-Boltzmann constant σ?",
+          answer: "σ ≈ 5.67037 × 10⁻⁸ W/(m²·K⁴).",
+        },
+        {
+          question: "What happens to λ_m as temperature increases?",
+          answer: "By Wien's Law (λ_m ∝ 1/T), hotter objects emit peak radiation at shorter wavelengths (bluer).",
+        },
+      ],
+    },
+    gu: {
+      title: "સ્ટીફન અને વિન રેડિયેશન કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "તાપમાન T (Kelvin માં), ક્ષેત્રફળ A (m²) અને ઉત્સર્જકતા e (0 થી 1) નાખો.",
+        "તરત જ પીક તરંગલંબાઈ λ_m (nm) અને પાવર (Watts) મેળવો.",
+      ],
+      faqs: [
+        {
+          question: "સ્ટીફન અચળાંક σ ની કિંમત શું છે?",
+          answer: "5.67037 × 10⁻⁸ W/(m²·K⁴).",
+        },
+      ],
+    },
+    hi: {
+      title: "स्टीफन और वीन विकिरण कैलकुलेटर कैसे उपयोग करें",
+      steps: [
+        "तापमान T (केल्विन), क्षेत्रफल A (m²) और उत्सर्जकता e दर्ज करें।",
+        "तुरंत पीक तरंगदैर्घ्य λ_m (nm) और विकिरित शक्ति देखें।",
+      ],
+      faqs: [
+        {
+          question: "स्टीफन नियतांक σ का मान क्या है?",
+          answer: "5.67037 × 10⁻⁸ W/(m²·K⁴)।",
+        },
+      ],
+    },
+  },
+  "arrhenius-kinetics-calculator": {
+    en: {
+      title: "How to Use the Arrhenius Activation Energy Calculator",
+      steps: [
+        "Enter Rate Constant k₁ at Temperature T₁ (in Kelvin) and k₂ at Temperature T₂ (in Kelvin).",
+        "Both k₁ and k₂ must be in the same units.",
+        "Read Activation Energy Eₐ in kJ/mol and kcal/mol immediately.",
+      ],
+      faqs: [
+        {
+          question: "Why does reaction rate roughly double for every 10°C rise?",
+          answer: "Higher temperature increases the fraction of molecules possessing energy ≥ Eₐ exponentially.",
+        },
+        {
+          question: "What value of Gas Constant R is used?",
+          answer: "R = 8.31446 J/(mol·K) is used.",
+        },
+      ],
+    },
+    gu: {
+      title: "આર્હેનિયસ એક્ટિવેશન એનર્જી કેવી રીતે ગણવી",
+      steps: [
+        "તાપમાન T₁ (Kelvin) પર વેગ અચળાંક k₁ અને T₂ પર k₂ નાખો.",
+        "તરત જ સક્રિયકરણ ઊર્જા Eₐ (kJ/mol અને kcal/mol માં) મેળવો.",
+      ],
+      faqs: [
+        {
+          question: "ગેસ અચળાંક R ની કિંમત શું વપરાઈ છે?",
+          answer: "R = 8.31446 J/(mol·K).",
+        },
+      ],
+    },
+    hi: {
+      title: "आर्हेनियस सक्रियण ऊर्जा कैलकुलेटर कैसे उपयोग करें",
+      steps: [
+        "तापमान T₁ (केल्विन) पर वेग स्थिरांक k₁ और T₂ पर k₂ दर्ज करें।",
+        "तुरंत सक्रियण ऊर्जा Eₐ (kJ/mol और kcal/mol में) देखें।",
+      ],
+      faqs: [
+        {
+          question: "गैस स्थिरांक R का मान क्या है?",
+          answer: "R = 8.31446 J/(mol·K)।",
+        },
+      ],
+    },
+  },
+  "timer-555-calculator": {
+    en: {
+      title: "How to Use the 555 Timer IC Calculator",
+      steps: [
+        "Enter R₁ (kΩ), R₂ (kΩ), and Capacitor C (µF).",
+        "Read Astable Frequency (Hz), Duty Cycle %, T_high, and T_low immediately.",
+        "Monostable output pulse width (1.1 · R₁ · C) is also computed automatically.",
+      ],
+      faqs: [
+        {
+          question: "Why is standard 555 astable duty cycle always > 50%?",
+          answer: "Because the capacitor charges through (R₁ + R₂) and discharges only through R₂.",
+        },
+        {
+          question: "What formula gives Astable Frequency?",
+          answer: "f = 1.44 / ((R₁ + 2R₂) · C).",
+        },
+      ],
+    },
+    gu: {
+      title: "555 ટાઇમર IC કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "R₁ (kΩ), R₂ (kΩ) અને કેપેસિટર C (µF) નાખો.",
+        "તરત જ Astable ફ્રીક્વન્સી, ડ્યુટી સાયકલ % અને Monostable પલ્સ સમય જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "Astable ફ્રીક્વન્સીનું સૂત્ર શું છે?",
+          answer: "f = 1.44 / ((R₁ + 2R₂) · C).",
+        },
+      ],
+    },
+    hi: {
+      title: "555 टाइमर IC कैलकुलेटर कैसे उपयोग करें",
+      steps: [
+        "R₁ (kΩ), R₂ (kΩ) और संधारित्र C (µF) दर्ज करें।",
+        "तुरंत Astable आवृत्ति, ड्यूटी साइकिल % और Monostable पल्स देखें।",
+      ],
+      faqs: [
+        {
+          question: "Astable आवृत्ति का सूत्र क्या है?",
+          answer: "f = 1.44 / ((R₁ + 2R₂) · C)।",
+        },
+      ],
+    },
+  },
+  "opamp-gain-calculator": {
+    en: {
+      title: "How to Use the Op-Amp Gain Calculator",
+      steps: [
+        "Select Inverting (−Rf/Rin) or Non-Inverting (1 + Rf/R1) amplifier mode.",
+        "Enter Rin/R1 (kΩ), Feedback Resistor Rf (kΩ), and Input Voltage Vin (V).",
+        "Read Closed-Loop Gain, V_out, and dB gain immediately.",
+      ],
+      faqs: [
+        {
+          question: "What does the negative sign in Inverting Gain mean?",
+          answer: "It indicates a 180° phase inversion between input and output signals.",
+        },
+        {
+          question: "What is a Voltage Follower?",
+          answer: "A Non-Inverting Op-Amp with Rf = 0 (gain = +1) used as a high-impedance buffer.",
+        },
+      ],
+    },
+    gu: {
+      title: "ઓપ-એમ્પ ગેઇન કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "Inverting કે Non-Inverting મોડ પસંદ કરો.",
+        "Rin/R1, Rf (kΩ) અને ઇનપુટ વોલ્ટેજ Vin નાખો.",
+        "તરત જ વોલ્ટેજ ગેઇન, V_out અને dB મેળવો.",
+      ],
+      faqs: [
+        {
+          question: "Inverting ગેઇનમાં ઋણ નિશાની શું દર્શાવે છે?",
+          answer: "તે ઇનપુટ અને આઉટપુટ વચ્ચે 180° ફેઝ તફાવત દર્શાવે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "ऑप-एम्प गेन कैलकुलेटर कैसे उपयोग करें",
+      steps: [
+        "Inverting या Non-Inverting मोड चुनें।",
+        "Rin/R1, Rf (kΩ) और Vin दर्ज करें।",
+        "तुरंत वोल्टेज गेन, V_out और dB देखें।",
+      ],
+      faqs: [
+        {
+          question: "Inverting गेन में ऋण चिन्ह का क्या अर्थ है?",
+          answer: "यह 180° फेज इनवर्जन दर्शाता है।",
+        },
+      ],
+    },
+  },
+  "minterm-helper": {
+    en: {
+      title: "How to Convert Minterms to SOP",
+      steps: [
+        "Select 2, 3, or 4 variables (A, B, C, D).",
+        "Enter comma-separated Minterm numbers (e.g. 1, 3, 5, 7).",
+        "Read each minterm's binary representation and the full Canonical SOP expression.",
+      ],
+      faqs: [
+        {
+          question: "How is a binary 0 vs 1 written in SOP?",
+          answer: "In Sum-of-Products (SOP), 1 represents the uncomplemented variable (A) and 0 represents the complemented variable (A').",
+        },
+        {
+          question: "Can I also generate Truth Tables?",
+          answer: "Yes, use our Boolean Truth Table Generator tool.",
+        },
+      ],
+    },
+    gu: {
+      title: "મિનટર્મને SOP માં કેવી રીતે ફેરવવું",
+      steps: [
+        "2, 3, કે 4 વેરિયેબલ પસંદ કરો.",
+        "કોમાથી અલગ કરેલા મિનટર્મ નંબરો નાખો.",
+        "તરત જ બાયનરી અને Canonical SOP સમીકરણ જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "SOP માં 0 અને 1 કેવી રીતે લખાય?",
+          answer: "1 એટલે A અને 0 એટલે A'.",
+        },
+      ],
+    },
+    hi: {
+      title: "मिनटरम को SOP में कैसे बदलें",
+      steps: [
+        "2, 3, या 4 चर चुनें और कॉमा से अलग मिनटरम संख्याएं दर्ज करें।",
+        "तुरंत बाइनरी और Canonical SOP व्यंजक देखें।",
+      ],
+      faqs: [
+        {
+          question: "SOP में 0 और 1 कैसे लिखा जाता है?",
+          answer: "1 को A और 0 को A' लिखा जाता है।",
+        },
+      ],
+    },
+  },
+  "ieee754-converter": {
+    en: {
+      title: "How IEEE-754 Single Precision Works",
+      steps: [
+        "Enter any positive or negative decimal number (e.g. -13.25 or 0.15625).",
+        "Inspect the 1-bit Sign, 8-bit Exponent (bias = 127), and 23-bit Mantissa.",
+        "Copy the 32-bit Hexadecimal or full Binary output for COA assignments.",
+      ],
+      faqs: [
+        {
+          question: "What is the bias in 32-bit IEEE-754?",
+          answer: "Single-precision (32-bit) uses an exponent bias of 127.",
+        },
+        {
+          question: "Can I also convert Binary, Octal, and Hex integers?",
+          answer: "Yes, use our Binary / Hex Base Converter.",
+        },
+      ],
+    },
+    gu: {
+      title: "IEEE-754 32-bit ફ્લોટ કન્વર્ટર કેવી રીતે વાપરવું",
+      steps: [
+        "કોઈપણ દશાંશ સંખ્યા (ધન કે ઋણ) લખો.",
+        "Sign (1-bit), Exponent (8-bit, bias 127) અને Mantissa (23-bit) સાથે Hex જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "32-bit IEEE-754 માં બાયસ કેટલો હોય છે?",
+          answer: "127.",
+        },
+      ],
+    },
+    hi: {
+      title: "IEEE-754 कनवर्टर कैसे उपयोग करें",
+      steps: [
+        "कोई भी दशमलव संख्या दर्ज करें।",
+        "Sign, Exponent (bias 127), Mantissa और 32-bit Hex देखें।",
+      ],
+      faqs: [
+        {
+          question: "32-bit IEEE-754 में बायस कितना होता है?",
+          answer: "127।",
+        },
+      ],
+    },
+  },
+  "breakeven-calculator": {
+    en: {
+      title: "How to Calculate Break-Even Point",
+      steps: [
+        "Enter Total Fixed Cost (rent, salaries), Variable Cost per Unit, and Selling Price per Unit.",
+        "Optionally enter Expected Sales Volume to estimate Profit or Loss.",
+        "Read Break-Even Units = Fixed Cost / (Selling Price − Variable Cost).",
+      ],
+      faqs: [
+        {
+          question: "What is Contribution Margin?",
+          answer: "Contribution Margin = Selling Price − Variable Cost per unit.",
+        },
+        {
+          question: "What happens if Selling Price ≤ Variable Cost?",
+          answer: "You lose money on every unit sold, so break-even is impossible.",
+        },
+      ],
+    },
+    gu: {
+      title: "બ્રેક-ઇવન પોઇન્ટ કેવી રીતે ગણવો",
+      steps: [
+        "કુલ ફિક્સ ખર્ચ, પ્રતિ યુનિટ વેરિયેબલ ખર્ચ અને વેચાણ કિંમત નાખો.",
+        "તરત જ Break-Even યુનિટ્સ, રેવન્યુ અને અંદાજિત નફો/નુકસાન જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "Contribution Margin શું છે?",
+          answer: "વેચાણ કિંમત − વેરિયેબલ ખર્ચ.",
+        },
+      ],
+    },
+    hi: {
+      title: "ब्रेक-ईवन पॉइंट कैसे निकालें",
+      steps: [
+        "कुल स्थिर लागत, प्रति यूनिट परिवर्तनीय लागत और विक्रय मूल्य दर्ज करें।",
+        "तुरंत Break-Even यूनिट्स, राजस्व और लाभ/हानि देखें।",
+      ],
+      faqs: [
+        {
+          question: "Contribution Margin क्या है?",
+          answer: "विक्रय मूल्य − प्रति यूनिट परिवर्तनीय लागत।",
+        },
+      ],
+    },
+  },
+  "depreciation-calculator": {
+    en: {
+      title: "How to Calculate SLM & WDV Depreciation",
+      steps: [
+        "Select Straight-Line Method (SLM) or Written Down Value (WDV %).",
+        "Enter Asset Cost, Scrap Value (or WDV Rate %), and Useful Life in years.",
+        "Inspect the complete year-by-year Opening, Depreciation, and Closing Balance table.",
+      ],
+      faqs: [
+        {
+          question: "What is the formula for SLM Depreciation?",
+          answer: "Annual Depreciation = (Cost of Asset − Scrap Value) / Useful Life.",
+        },
+        {
+          question: "Why does WDV depreciation decrease every year?",
+          answer: "Because WDV applies a fixed percentage to the reducing opening book value each year.",
+        },
+      ],
+    },
+    gu: {
+      title: "SLM અને WDV ઘસારો કેવી રીતે ગણવો",
+      steps: [
+        "Straight-Line (SLM) અથવા WDV પદ્ધતિ પસંદ કરો.",
+        "મિલકતની કિંમત, ભંગાર કિંમત (કે દર %) અને વર્ષ નાખો.",
+        "વર્ષવાર ઘસારાનું સંપૂર્ણ ટેબલ જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "SLM ઘસારાનું સૂત્ર શું છે?",
+          answer: "(ખરીદ કિંમત − ભંગાર કિંમત) / અંદાજિત આયુષ્ય.",
+        },
+      ],
+    },
+    hi: {
+      title: "SLM और WDV मूल्यह्रास कैसे निकालें",
+      steps: [
+        "SLM या WDV विधि चुनें, संपत्ति मूल्य, अवशिष्ट मूल्य (या दर %) और वर्ष दर्ज करें।",
+        "वर्षवार मूल्यह्रास तालिका तुरंत देखें।",
+      ],
+      faqs: [
+        {
+          question: "SLM मूल्यह्रास का सूत्र क्या है?",
+          answer: "(संपत्ति लागत − अवशिष्ट मूल्य) / उपयोगी जीवन।",
+        },
+      ],
+    },
+  },
+  "gst-calculator": {
+    en: {
+      title: "How to Calculate GST, CGST & SGST",
+      steps: [
+        "Choose Add GST (Exclusive) or Remove GST (Inclusive).",
+        "Click a standard slab (5%, 12%, 18%, 28%) or enter a custom rate.",
+        "View Net Amount, Total GST (IGST), and 50/50 CGST + SGST split.",
+      ],
+      faqs: [
+        {
+          question: "How is Inclusive GST extracted from a gross bill?",
+          answer: "Base Amount = Gross Amount / (1 + GST% / 100).",
+        },
+        {
+          question: "When does CGST + SGST apply vs IGST?",
+          answer: "Intra-state sales split GST equally into CGST + SGST; inter-state sales charge IGST.",
+        },
+      ],
+    },
+    gu: {
+      title: "GST, CGST અને SGST કેવી રીતે ગણવો",
+      steps: [
+        "Add GST (Exclusive) અથવા Remove GST (Inclusive) પસંદ કરો.",
+        "5%, 12%, 18%, 28% સ્લેબ પસંદ કરો અને રકમ નાખો.",
+        "મૂળ રકમ, કુલ GST અને CGST + SGST ભાગલા જુઓ.",
+      ],
+      faqs: [
+        {
+          question: "Inclusive GST માંથી મૂળ રકમ કેવી રીતે કાઢવી?",
+          answer: "મૂળ રકમ = કુલ રકમ / (1 + GST%/100).",
+        },
+      ],
+    },
+    hi: {
+      title: "GST, CGST और SGST कैसे निकालें",
+      steps: [
+        "Add GST या Remove GST चुनें, स्लैब (5%, 12%, 18%, 28%) चुनें और राशि दर्ज करें।",
+        "मूल राशि, कुल GST और CGST + SGST विभाजन देखें।",
+      ],
+      faqs: [
+        {
+          question: "Inclusive GST से मूल राशि कैसे निकालें?",
+          answer: "मूल राशि = कुल राशि / (1 + GST%/100)।",
+        },
+      ],
+    },
+  },
+  "reimbursement-log": {
+    en: {
+      title: "How to Prepare a Student Expense Claim",
+      steps: [
+        "Enter the Event / Trip Title at the top.",
+        "Add each bill with Date, Description, and Amount in ₹.",
+        "Click Export CSV or Print PDF to attach with your original receipts.",
+      ],
+      faqs: [
+        {
+          question: "Is any receipt data uploaded to a server?",
+          answer: "No, everything is processed 100% locally in your browser.",
+        },
+        {
+          question: "Need an On-Duty attendance letter too?",
+          answer: "Use our Hackathon / NCC / Sports On-Duty (OD) Leave Maker.",
+        },
+      ],
+    },
+    gu: {
+      title: "સ્ટુડન્ટ ખર્ચ ક્લેમ શીટ કેવી રીતે બનાવવી",
+      steps: [
+        "ઉપર ઇવેન્ટ કે ટૂરનું નામ લખો.",
+        "તારીખ, વિગત અને રકમ (₹) ઉમેરીને Export CSV કે Print PDF કરો.",
+      ],
+      faqs: [
+        {
+          question: "શું ડેટા સર્વર પર અપલોડ થાય છે?",
+          answer: "ના, બધું તમારા બ્રાઉઝરમાં જ બને છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "स्टूडेंट खर्च क्लेम शीट कैसे बनाएं",
+      steps: [
+        "ऊपर इवेंट का नाम और नीचे प्रत्येक बिल की तारीख, विवरण व राशि (₹) जोड़ें।",
+        "Export CSV या Print PDF से क्लेम शीट डाउनलोड करें।",
+      ],
+      faqs: [
+        {
+          question: "क्या बिल डेटा सर्वर पर अपलोड होता है?",
+          answer: "नहीं, सब कुछ आपके ब्राउज़र में लोकली तैयार होता है।",
+        },
+      ],
+    },
+  },
+  "reading-bookmarks": {
+    en: {
+      title: "How to Save Book & Thesis Page References",
+      steps: [
+        "Enter the Book or Research Paper Title and exact Page Number.",
+        "Paste the important quote or key point and click Save.",
+        "Click Copy All Notes whenever you are ready to cite them in your report.",
+      ],
+      faqs: [
+        {
+          question: "Are my saved quotes stored privately?",
+          answer: "Yes, everything is saved locally in your browser's localStorage.",
+        },
+        {
+          question: "Need formatted APA/IEEE citations?",
+          answer: "Use our APA/IEEE/MLA Citation Generator tool.",
+        },
+      ],
+    },
+    gu: {
+      title: "બુક અને થીસિસ પેજ રેફરન્સ કેવી રીતે સેવ કરવા",
+      steps: [
+        "ચોપડી કે રિસર્ચ પેપરનું નામ, પેજ નંબર અને ક્વોટ લખી Save કરો.",
+        "જરૂર પડે ત્યારે Copy All Notes વડે બધા રેફરન્સ કોપી કરો.",
+      ],
+      faqs: [
+        {
+          question: "શું મારા સેવ કરેલા ક્વોટ્સ ખાનગી રહે છે?",
+          answer: "હા, તે ફક્ત તમારા બ્રાઉઝરના localStorage માં સેવ રહે છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "किताब और थीसिस पेज रेफरेंस कैसे सेव करें",
+      steps: [
+        "किताब या शोध पत्र का नाम, पेज नंबर और मुख्य वाक्य लिखकर Save करें।",
+        "रिपोर्ट लिखते समय Copy All Notes से सभी नोट्स कॉपी करें।",
+      ],
+      faqs: [
+        {
+          question: "क्या मेरे सेव किए गए कोट्स निजी रहते हैं?",
+          answer: "हाँ, सब कुछ आपके ब्राउज़र के localStorage में सुरक्षित रहता है।",
+        },
+      ],
+    },
+  },
 };

@@ -959,6 +959,81 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Plan Q1–Q5 section-wise target marks for exams",
         desc: "Plan section-wise target marks (Q1–Q5) for GTU, Board & University exams.",
       },
+      "faraday-electrolysis-calculator": {
+        title: "Faraday's Electrolysis",
+        hint: "Calculate deposited mass, Faradays & STP volume",
+        desc: "Calculate deposited mass, charge in Faradays & STP gas volume for Chemistry.",
+      },
+      "beer-lambert-calculator": {
+        title: "Beer-Lambert & Absorbance",
+        hint: "Solve A = ε·c·l & convert to % Transmittance",
+        desc: "Solve Beer-Lambert Law (A = ε·c·l) and convert Absorbance to % Transmittance.",
+      },
+      "transformer-calculator": {
+        title: "Transformer Turns & Eff.",
+        hint: "Solve Secondary V2, I2, Turns Ratio & Efficiency",
+        desc: "Calculate Transformer Secondary Voltage V2, Current I2 & Efficiency %.",
+      },
+      "circular-motion-calculator": {
+        title: "Circular Motion & Banking",
+        hint: "Compute Centripetal Force, Safe Speed & Banking θ",
+        desc: "Solve Centripetal Force, Safe Turning Speed & Ideal Road Banking Angle.",
+      },
+      "blackbody-radiation-calculator": {
+        title: "Stefan & Wien's Radiation",
+        hint: "Find Wien Peak λ_m & Stefan-Boltzmann Power",
+        desc: "Compute Wien Peak Wavelength (λ_m·T = b) & Stefan-Boltzmann Power (eσAT⁴).",
+      },
+      "arrhenius-kinetics-calculator": {
+        title: "Arrhenius Activation Ea",
+        hint: "Solve Activation Energy Ea (kJ/mol) from k1, k2",
+        desc: "Calculate Activation Energy Ea (kJ/mol) from two-temperature rate constants.",
+      },
+      "timer-555-calculator": {
+        title: "555 Timer IC Calculator",
+        hint: "Compute Astable Frequency, Duty Cycle & Pulse Width",
+        desc: "Calculate 555 Timer Astable Frequency, Duty Cycle % & Monostable Pulse Width.",
+      },
+      "opamp-gain-calculator": {
+        title: "Op-Amp Gain Calculator",
+        hint: "Solve Inverting & Non-Inverting Av, Vout & dB",
+        desc: "Compute Inverting & Non-Inverting Op-Amp Voltage Gain Av, Vout & dB.",
+      },
+      "minterm-helper": {
+        title: "DLD Minterm (Σm) Helper",
+        hint: "Convert Minterms (Σm) to Binary & Canonical SOP",
+        desc: "Convert Digital Logic Minterms (Σm) into binary rows & Canonical SOP terms.",
+      },
+      "ieee754-converter": {
+        title: "IEEE-754 Float Converter",
+        hint: "Inspect 32-bit Sign, Exponent, Mantissa & Hex",
+        desc: "Convert any decimal into 32-bit IEEE-754 Sign, Exponent, Mantissa & Hex.",
+      },
+      "breakeven-calculator": {
+        title: "Break-Even & Profit Calc",
+        hint: "Compute Break-Even Units, Revenue & Profit",
+        desc: "Calculate Break-Even Units, Sales Revenue, Contribution Margin & Net Profit.",
+      },
+      "depreciation-calculator": {
+        title: "Depreciation (SLM & WDV)",
+        hint: "Generate year-by-year SLM & WDV schedules",
+        desc: "Build year-by-year Asset Depreciation Schedules using SLM or WDV methods.",
+      },
+      "gst-calculator": {
+        title: "GST & CGST/SGST Splitter",
+        hint: "Calculate Exclusive/Inclusive GST & CGST+SGST",
+        desc: "Calculate Exclusive or Inclusive GST with 50/50 CGST + SGST & IGST split.",
+      },
+      "reimbursement-log": {
+        title: "Event Expense Claim Log",
+        hint: "Log Hackathon/IV bills & export Claim CSV/PDF",
+        desc: "Log college event travel & prototype bills and export a Claim CSV or PDF.",
+      },
+      "reading-bookmarks": {
+        title: "Thesis & Book Bookmarks",
+        hint: "Save book page numbers & key quotes locally",
+        desc: "Save textbook page numbers, quotes & paper references locally and copy all.",
+      },
     },
   },
   gu: {
@@ -1867,6 +1942,81 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "GTU 70-માર્ક કે બોર્ડ પેપરના Q1–Q5 ટાર્ગેટ માર્ક્સ પ્લાન કરો",
         desc: "પરીક્ષાના દરેક વિભાગ માટે અંદાજિત ટાર્ગેટ ગુણ અને % પ્લાન કરો.",
       },
+      "faraday-electrolysis-calculator": {
+        title: "ફેરાડે ઇલેક્ટ્રોલિસિસ કેલ્ક્યુલેટર",
+        hint: "જમા થયેલ દળ w = (E·I·t)/96500 અને STP કદ ગણો",
+        desc: "રસાયણશાસ્ત્ર માટે ઇલેક્ટ્રોલિસિસ દળ, ફેરાડે ચાર્જ અને ગેસ કદ ગણો.",
+      },
+      "beer-lambert-calculator": {
+        title: "બીયર-લેમ્બર્ટ અને એબ્સોર્બન્સ",
+        hint: "A = ε·c·l અને % ટ્રાન્સમિટન્સ તરત ગણો",
+        desc: "કેમિસ્ટ્રી અને ફાર્મસી લેબ માટે સ્પેક્ટ્રોફોટોમીટર કેલ્ક્યુલેટર.",
+      },
+      "transformer-calculator": {
+        title: "ટ્રાન્સફોર્મર ટર્ન્સ અને કાર્યક્ષમતા",
+        hint: "સેકન્ડરી વોલ્ટેજ V₂, કરંટ I₂ અને એફિશિયન્સી % ગણો",
+        desc: "Step-Up અને Step-Down ટ્રાન્સફોર્મરના દાખલા તરત ઉકેલો.",
+      },
+      "circular-motion-calculator": {
+        title: "વર્તુળાકાર ગતિ અને રોડ બેન્કિંગ",
+        hint: "કેન્દ્રગામી બળ mv²/r, સેફ સ્પીડ √μrg અને બેન્કિંગ ખૂણો θ ગણો",
+        desc: "ફિઝિક્સ મિકેનિક્સ માટે Circular Motion અને Road Banking ગણો.",
+      },
+      "blackbody-radiation-calculator": {
+        title: "સ્ટીફન અને વિન રેડિયેશન",
+        hint: "પીક તરંગલંબાઈ λ_m અને રેડિયેટેડ પાવર eσAT⁴ ગણો",
+        desc: "બ્લેકબોડી રેડિયેશનના થર્મલ ફિઝિક્સ દાખલા તરત ઉકેલો.",
+      },
+      "arrhenius-kinetics-calculator": {
+        title: "આર્હેનિયસ એક્ટિવેશન એનર્જી",
+        hint: "k₁, k₂ અને T₁, T₂ પરથી સક્રિયકરણ ઊર્જા Eₐ (kJ/mol) ગણો",
+        desc: "કેમિકલ કાઇનેટિક્સ માટે Arrhenius સમીકરણ તરત ઉકેલો.",
+      },
+      "timer-555-calculator": {
+        title: "555 ટાઇમર IC કેલ્ક્યુલેટર",
+        hint: "Astable ફ્રીક્વન્સી, ડ્યુટી સાયકલ % અને Monostable પલ્સ ગણો",
+        desc: "ઇલેક્ટ્રોનિક્સ લેબ માટે 555 IC ના બધા પેરામીટર્સ ગણો.",
+      },
+      "opamp-gain-calculator": {
+        title: "ઓપ-એમ્પ ગેઇન કેલ્ક્યુલેટર",
+        hint: "Inverting (−Rf/Rin) અને Non-Inverting (1+Rf/R1) ગેઇન ગણો",
+        desc: "એનાલોગ ઇલેક્ટ્રોનિક્સ માટે Op-Amp A_v, V_out અને dB ગણો.",
+      },
+      "minterm-helper": {
+        title: "DLD મિનટર્મ (Σm) હેલ્પર",
+        hint: "2/3/4-વેરિયેબલ મિનટર્મ પરથી બાયનરી અને SOP પદ બનાવો",
+        desc: "ડિજિટલ લોજિક ડિઝાઇન માટે Minterm થી SOP કન્વર્ટર.",
+      },
+      "ieee754-converter": {
+        title: "IEEE-754 ફ્લોટ કન્વર્ટર",
+        hint: "દશાંશ સંખ્યાને 32-bit Sign, Exponent, Mantissa અને Hex માં ફેરવો",
+        desc: "COA વિષય માટે 32-bit IEEE-754 ફ્લોટિંગ પોઇન્ટ બ્રેકડાઉન.",
+      },
+      "breakeven-calculator": {
+        title: "બ્રેક-ઇવન અને નફો કેલ્ક્યુલેટર",
+        hint: "ફિક્સ/વેરિયેબલ ખર્ચ પરથી Break-Even યુનિટ્સ અને નફો ગણો",
+        desc: "B.Com, BBA અને MBA માટે કોસ્ટ એકાઉન્ટિંગ કેલ્ક્યુલેટર.",
+      },
+      "depreciation-calculator": {
+        title: "ઘસારો (SLM & WDV) કેલ્ક્યુલેટર",
+        hint: "એકાઉન્ટન્સી માટે SLM અને WDV મુજબ વર્ષવાર ઘસારાનું કોષ્ટક",
+        desc: "મિલકત પરનો વાર્ષિક ઘસારો અને બંધ બાકીનું ટેબલ બનાવો.",
+      },
+      "gst-calculator": {
+        title: "GST અને CGST/SGST સ્પ્લિટર",
+        hint: "5%, 12%, 18%, 28% Inclusive/Exclusive GST અને ટેક્સ ભાગલા ગણો",
+        desc: "કોમર્સ વિદ્યાર્થીઓ માટે ચોક્કસ GST અને CGST + SGST ગણતરી.",
+      },
+      "reimbursement-log": {
+        title: "ઇવેન્ટ ખર્ચ ક્લેમ લોગ",
+        hint: "હેકાથોન, NCC કે ટૂરના બિલ્સ નોંધીને CSV/PDF ક્લેમ બનાવો",
+        desc: "કોલેજ ટ્રાવેલ અને પ્રોજેક્ટ ખર્ચનું ક્લેમ ટેબલ પ્રિન્ટ કરો.",
+      },
+      "reading-bookmarks": {
+        title: "થીસિસ અને બુક બુકમાર્ક્સ",
+        hint: "ચોપડીના પેજ નંબર અને મહત્વના ક્વોટ્સ ઓફલાઇન સેવ કરો",
+        desc: "અસાઇનમેન્ટ અને રિસર્ચ માટે પેજ રેફરન્સ સેવ કરી કોપી કરો.",
+      },
     },
   },
   hi: {
@@ -2774,6 +2924,81 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "पेपर पैटर्न और टारगेट मार्क्स",
         hint: "GTU 70-अंक या बोर्ड पेपर के Q1–Q5 लक्ष्य अंक प्लान करें",
         desc: "विश्वविद्यालय और बोर्ड परीक्षा के प्रत्येक सेक्शन के लक्ष्य अंक जोड़ें।",
+      },
+      "faraday-electrolysis-calculator": {
+        title: "फैराडे विद्युत-अपघटन कैलकुलेटर",
+        hint: "जमा द्रव्यमान w = (E·I·t)/96500 व STP गैस आयतन गिनें",
+        desc: "कक्षा 12 रसायन विज्ञान के लिए फैराडे के नियम के सवाल हल करें।",
+      },
+      "beer-lambert-calculator": {
+        title: "बीयर-लैम्बर्ट और अवशोषण",
+        hint: "A = ε·c·l और % पारगम्यता (Transmittance) निकालें",
+        desc: "केमिस्ट्री और फार्मेसी लैब के लिए स्पेक्ट्रोफोटोमीटर कैलकुलेटर।",
+      },
+      "transformer-calculator": {
+        title: "ट्रांसफार्मर टर्न्स और दक्षता",
+        hint: "द्वितीयक वोल्टेज V₂, धारा I₂ और दक्षता % गिनें",
+        desc: "Step-Up और Step-Down ट्रांसफार्मर न्यूमेरिकल तुरंत हल करें।",
+      },
+      "circular-motion-calculator": {
+        title: "वृत्तीय गति और रोड बैंकिंग",
+        hint: "अभिकेंद्रीय बल mv²/r, सुरक्षित गति √μrg और बैंकिंग कोण θ गिनें",
+        desc: "भौतिकी यांत्रिकी के लिए Circular Motion व Road Banking हल करें।",
+      },
+      "blackbody-radiation-calculator": {
+        title: "स्टीफन और वीन विकिरण",
+        hint: "पीक तरंगदैर्घ्य λ_m और विकिरित शक्ति eσAT⁴ निकालें",
+        desc: "ब्लैकबॉडी विकिरण और थर्मल भौतिकी के सवाल तुरंत गिनें।",
+      },
+      "arrhenius-kinetics-calculator": {
+        title: "आर्हेनियस सक्रियण ऊर्जा (Ea)",
+        hint: "k₁, k₂ और T₁, T₂ से सक्रियण ऊर्जा Ea (kJ/mol) गिनें",
+        desc: "रासायनिक बलगतिकी के लिए आर्हेनियस समीकरण हल करें।",
+      },
+      "timer-555-calculator": {
+        title: "555 टाइमर IC कैलकुलेटर",
+        hint: "Astable आवृत्ति, ड्यूटी साइकिल % और Monostable पल्स निकालें",
+        desc: "इलेक्ट्रॉनिक्स लैब के लिए 555 IC के सभी मान गिनें।",
+      },
+      "opamp-gain-calculator": {
+        title: "ऑप-एम्प गेन कैलकुलेटर",
+        hint: "Inverting (−Rf/Rin) व Non-Inverting (1+Rf/R1) गेन गिनें",
+        desc: "एनालॉग इलेक्ट्रॉनिक्स के लिए Op-Amp Av, Vout और dB निकालें।",
+      },
+      "minterm-helper": {
+        title: "DLD मिनटरम (Σm) हेल्पर",
+        hint: "2/3/4-चर मिनटरम से बाइनरी और SOP बूलियन पद बनाएं",
+        desc: "डिजिटल लॉजिक डिज़ाइन के लिए Minterm से SOP कनवर्टर।",
+      },
+      "ieee754-converter": {
+        title: "IEEE-754 फ्लोट कनवर्टर",
+        hint: "दशमलव को 32-bit Sign, Exponent, Mantissa व Hex में बदलें",
+        desc: "COA विषय के लिए 32-bit IEEE-754 फ्लोटिंग पॉइंट ब्रेकडाउन।",
+      },
+      "breakeven-calculator": {
+        title: "ब्रेक-ईवन और लाभ कैलकुलेटर",
+        hint: "लागत और बिक्री मूल्य से Break-Even यूनिट्स व लाभ गिनें",
+        desc: "B.Com, BBA और MBA के लिए कॉस्ट अकाउंटिंग कैलकुलेटर।",
+      },
+      "depreciation-calculator": {
+        title: "मूल्यह्रास (SLM & WDV) कैलकुलेटर",
+        hint: "अकाउंटेंसी के लिए SLM और WDV वर्षवार तालिका बनाएं",
+        desc: "संपत्ति का वार्षिक मूल्यह्रास और क्लोजिंग बैलेंस शेड्यूल।",
+      },
+      "gst-calculator": {
+        title: "GST और CGST/SGST स्प्लिटर",
+        hint: "5%, 12%, 18%, 28% Exclusive/Inclusive GST व कर विभाजन गिनें",
+        desc: "कॉमर्स छात्रों के लिए सटीक GST, CGST + SGST और IGST गणना।",
+      },
+      "reimbursement-log": {
+        title: "इवेंट खर्च क्लेम लॉग",
+        hint: "हैकथॉन, NCC या टूर बिल जोड़कर क्लेम CSV/PDF निकालें",
+        desc: "कॉलेज यात्रा और प्रोजेक्ट खर्च की क्लेम शीट प्रिंट करें।",
+      },
+      "reading-bookmarks": {
+        title: "थीसिस और बुक बुकमार्क्स",
+        hint: "किताब के पेज नंबर और मुख्य कोट्स ऑफलाइन सेव करें",
+        desc: "असाइनमेंट व शोध के लिए पेज रेफरेंस सेव करके कॉपी करें।",
       },
     },
   },
