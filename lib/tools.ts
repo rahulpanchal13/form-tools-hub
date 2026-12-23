@@ -2657,4 +2657,204 @@ export const TOOLS: ToolMeta[] = [
     badge: "Study",
     category: "Calculators",
   },
+  {
+    id: "confusion-matrix-calculator",
+    href: "/tools/confusion-matrix-calculator",
+    title: "ML Confusion Matrix & F1-Score",
+    gujaratiHint: "AI/ML mate TP, FP, FN, TN parthi Accuracy, Precision, Recall & F1-Score gano",
+    description:
+      "Compute Accuracy, Precision, Recall, Specificity, and F1-Score from a confusion matrix.",
+    badge: "Coding",
+    category: "Calculators",
+  },
+  {
+    id: "shannon-entropy-calculator",
+    href: "/tools/shannon-entropy-calculator",
+    title: "Shannon Entropy H(X) Calc",
+    gujaratiHint: "Information Theory/CN mate Entropy H(X) bits/symbol & Source Efficiency gano",
+    description:
+      "Calculate Information Theory Shannon Entropy H(X) = -Σ p_i log2(p_i) and efficiency.",
+    badge: "Coding",
+    category: "Calculators",
+  },
+  {
+    id: "ipv4-class-checker",
+    href: "/tools/ipv4-class-checker",
+    title: "IPv4 Class & Binary Checker",
+    gujaratiHint: "Networking mate IPv4 Class (A-E), Private RFC1918 & 32-bit Binary format check karo",
+    description:
+      "Identify IPv4 Address Class, Private vs Public scope, default mask, and 32-bit binary.",
+    badge: "Coding",
+    category: "Calculators",
+  },
+  {
+    id: "postfix-stack-evaluator",
+    href: "/tools/postfix-stack-evaluator",
+    title: "DSA Postfix Stack Evaluator",
+    gujaratiHint: "DSA Stack exam mate Postfix (RPN) expression step-by-step trace sathe solve karo",
+    description:
+      "Evaluate Reverse Polish Notation (Postfix) expressions step-by-step with a Stack log.",
+    badge: "Coding",
+    category: "Calculators",
+  },
+  {
+    id: "control-system-damping",
+    href: "/tools/control-system-damping",
+    title: "Control Systems Damping & %Mp",
+    gujaratiHint: "Control Systems mate ζ & ωn parthi % Overshoot, Peak Time Tp & Settling Time Ts",
+    description:
+      "Calculate 2nd-order % Overshoot, Peak Time, Settling Time, and damping regime.",
+    badge: "Engineering",
+    category: "Calculators",
+  },
+  {
+    id: "concrete-mix-estimator",
+    href: "/tools/concrete-mix-estimator",
+    title: "Concrete Mix (M15/M20/M25)",
+    gujaratiHint: "Civil Engineering mate Wet volume parthi Cement bags, Sand & Aggregate quantity",
+    description:
+      "Estimate Dry Volume (1.54×), Cement Bags, Sand, and Aggregate for M15/M20/M25 mixes.",
+    badge: "Engineering",
+    category: "Calculators",
+  },
+  {
+    id: "dew-point-calculator",
+    href: "/tools/dew-point-calculator",
+    title: "Dew Point & Vapor Pressure",
+    gujaratiHint: "HVAC/Thermo mate Temp & Humidity % parthi Dew Point °C & Vapor Pressure gano",
+    description:
+      "Calculate Dew Point Temperature and Saturation/Actual Vapor Pressure via Magnus formula.",
+    badge: "Engineering",
+    category: "Calculators",
+  },
+  {
+    id: "pump-power-calculator",
+    href: "/tools/pump-power-calculator",
+    title: "Hydraulic Pump Power & Head",
+    gujaratiHint: "Fluid Mechanics mate Flow Q, Head H & η parthi Hydraulic & Shaft Power (kW/HP)",
+    description:
+      "Compute Hydraulic Power (ρgQH) and Shaft Power in kW and HP from flow rate and head.",
+    badge: "Engineering",
+    category: "Calculators",
+  },
+  {
+    id: "molarity-molality-converter",
+    href: "/tools/molarity-molality-converter",
+    title: "Molarity, Molality & Normality",
+    gujaratiHint: "Chemistry Solutions mate Mass % w/w & Density parthi M, m & N convert karo",
+    description:
+      "Convert Mass Percentage (% w/w) and Density into Molarity, Molality, and Normality.",
+    badge: "Chemistry",
+    category: "Calculators",
+  },
+  {
+    id: "vant-hoff-osmotic-calculator",
+    href: "/tools/vant-hoff-osmotic-calculator",
+    title: "Van 't Hoff & Osmotic Pressure",
+    gujaratiHint: "Solutions Chemistry mate Van 't Hoff factor i & Osmotic Pressure π = iMRT gano",
+    description:
+      "Calculate Van 't Hoff factor i and Osmotic Pressure π = iMRT for electrolytes.",
+    badge: "Chemistry",
+    category: "Calculators",
+  },
+  {
+    id: "braggs-law-calculator",
+    href: "/tools/braggs-law-calculator",
+    title: "Bragg's Law (2d sinθ = nλ)",
+    gujaratiHint: "Solid State Physics mate X-ray Diffraction Angle θ, 2θ & Max Order n_max gano",
+    description:
+      "Calculate Bragg Diffraction Angle θ and maximum observable diffraction order.",
+    badge: "Science",
+    category: "Calculators",
+  },
+  {
+    id: "student-bmr-protein-calculator",
+    href: "/tools/student-bmr-protein-calculator",
+    title: "Student BMR, Calorie & Protein",
+    gujaratiHint: "Hostel/College students mate BMI, Daily Calories (TDEE) & Protein intake target",
+    description:
+      "Calculate BMI, Mifflin-St Jeor BMR, maintenance calories, and daily protein range.",
+    badge: "Study",
+    category: "Calculators",
+  },
+  {
+    id: "matrix-3x3-determinant",
+    href: "/tools/matrix-3x3-determinant",
+    title: "3×3 Matrix Determinant & Trace",
+    gujaratiHint: "Linear Algebra/JEE mate 3×3 Matrix no Determinant |A|, Trace & Invertibility",
+    description:
+      "Compute Determinant, Trace, and Invertibility status for any 3×3 matrix.",
+    badge: "Science",
+    category: "Calculators",
+  },
+  {
+    id: "vector-cross-area-calculator",
+    href: "/tools/vector-cross-area-calculator",
+    title: "Vector Cross Product & Area",
+    gujaratiHint: "3D Vectors mate a × b, Triangle Area (½|a×b|) & Parallelogram Area gano",
+    description:
+      "Compute 3D Vector Cross Product, Triangle & Parallelogram Area, and Dot Product.",
+    badge: "Science",
+    category: "Calculators",
+  },
+  {
+    id: "partial-fractions-calculator",
+    href: "/tools/partial-fractions-calculator",
+    title: "Partial Fractions Decomposer",
+    gujaratiHint: "Integration/Laplace mate (px+q)/[(x-a)(x-b)] nu A/(x-a) + B/(x-b) ma split karo",
+    description:
+      "Decompose 2-linear-factor rational functions into A/(x−a) + B/(x−b) instantly.",
+    badge: "Engineering",
+    category: "Calculators",
+  },
+  {
+    id: "payback-arr-calculator",
+    href: "/tools/payback-arr-calculator",
+    title: "Payback Period & ARR Calc",
+    gujaratiHint: "Capital Budgeting/BBA/CA mate Project Payback Period (yrs) ane ARR % gano",
+    description:
+      "Calculate fractional Payback Period and Accounting Rate of Return (ARR %) from cash flows.",
+    badge: "Finance",
+    category: "Calculators",
+  },
+  {
+    id: "markup-margin-discount-calc",
+    href: "/tools/markup-margin-discount-calc",
+    title: "Markup vs Margin & Discount",
+    gujaratiHint: "Business Maths mate Successive Trade Discount (10%+5%) & Markup vs Margin % gano",
+    description:
+      "Compute net price after chained discounts and convert between Cost Markup % and Margin %.",
+    badge: "Finance",
+    category: "Calculators",
+  },
+  {
+    id: "step-up-sip-calculator",
+    href: "/tools/step-up-sip-calculator",
+    title: "Step-Up SIP Wealth Projector",
+    gujaratiHint: "Annual % increment sathe Step-Up SIP Final Corpus & Wealth Gain project karo",
+    description:
+      "Project long-term mutual fund corpus with an Annual SIP Step-Up (%).",
+    badge: "Finance",
+    category: "Calculators",
+  },
+  {
+    id: "playback-speed-calculator",
+    href: "/tools/playback-speed-calculator",
+    title: "Lecture Playback Speed Saver",
+    gujaratiHint: "Recorded lecture 1.25×, 1.5×, 1.75×, 2× speed par ketla time ma puro thase te gano",
+    description:
+      "Calculate exact watch duration and minutes saved at 1.25× to 2× playback speeds.",
+    badge: "Study",
+    category: "Calculators",
+  },
+  {
+    id: "assignment-deadline-tracker",
+    href: "/tools/assignment-deadline-tracker",
+    title: "Assignment Deadline Tracker",
+    gujaratiHint: "College assignments ane lab submissions na Days-Left / Overdue countdown offline",
+    description:
+      "Track college assignments and practical submissions offline with live countdown badges.",
+    badge: "Study",
+    category: "PDF & Docs",
+  },
 ];

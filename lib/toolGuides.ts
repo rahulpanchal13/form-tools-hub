@@ -12191,4 +12191,344 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       faqs: [{ question: "शुद्ध स्कोर कैसे निकलता है?", answer: "(सही × प्लस) − (गलत × माइनस)।" }],
     },
   },
+  "confusion-matrix-calculator": {
+    en: {
+      title: "How Confusion Matrix Metrics Work",
+      steps: ["Enter TP, FP, FN, and TN counts.", "Inspect Accuracy, Precision, Recall, and F1-Score."],
+      faqs: [{ question: "What is F1-Score?", answer: "Harmonic mean of Precision and Recall: 2PR / (P + R)." }],
+    },
+    gu: {
+      title: "કન્ફ્યુઝન મેટ્રિક્સ કેવી રીતે ગણવું",
+      steps: ["TP, FP, FN, TN દાખલ કરી Precision, Recall અને F1-Score જુઓ."],
+      faqs: [{ question: "F1-Score એટલે શું?", answer: "Precision અને Recall નો હાર્મોનિક મીન." }],
+    },
+    hi: {
+      title: "कन्फ्यूजन मैट्रिक्स कैसे निकालें",
+      steps: ["TP, FP, FN, TN दर्ज करके Precision, Recall और F1-Score देखें।"],
+      faqs: [{ question: "F1-Score क्या है?", answer: "Precision और Recall का हरात्मक माध्य।" }],
+    },
+  },
+  "shannon-entropy-calculator": {
+    en: {
+      title: "How to Calculate Shannon Entropy",
+      steps: ["Enter symbol probabilities or counts.", "Read H(X) in bits/symbol and source efficiency %."],
+      faqs: [{ question: "What unit is H(X) in?", answer: "Bits per symbol (when using log base 2)." }],
+    },
+    gu: {
+      title: "શેનોન એન્ટ્રોપી કેવી રીતે ગણવી",
+      steps: ["સંભાવનાઓ દાખલ કરી H(X) bits/symbol માં મેળવો."],
+      faqs: [{ question: "H(X) નો એકમ શું છે?", answer: "Bits per symbol." }],
+    },
+    hi: {
+      title: "शैनन एन्ट्रॉपी कैसे निकालें",
+      steps: ["प्रायिकताएं दर्ज करके bits/symbol में H(X) देखें।"],
+      faqs: [{ question: "H(X) की इकाई क्या है?", answer: "Bits per symbol।" }],
+    },
+  },
+  "ipv4-class-checker": {
+    en: {
+      title: "How to Inspect IPv4 Class & Scope",
+      steps: ["Enter a dotted IPv4 address.", "View its class (A–E), RFC 1918 scope, and 32-bit binary form."],
+      faqs: [{ question: "What is Class C range?", answer: "First octet 192 to 223." }],
+    },
+    gu: {
+      title: "IPv4 ક્લાસ કેવી રીતે ચેક કરવો",
+      steps: ["IPv4 એડ્રેસ દાખલ કરી ક્લાસ, પ્રાઇવેટ/પબ્લિક અને બાયનરી જુઓ."],
+      faqs: [{ question: "Class C ની રેન્જ શું છે?", answer: "192 થી 223." }],
+    },
+    hi: {
+      title: "IPv4 क्लास कैसे जांचें",
+      steps: ["IPv4 पता दर्ज करके क्लास, स्कोप और बाइनरी रूप देखें।"],
+      faqs: [{ question: "Class C की सीमा क्या है?", answer: "192 से 223।" }],
+    },
+  },
+  "postfix-stack-evaluator": {
+    en: {
+      title: "How to Evaluate Postfix Expressions",
+      steps: ["Enter space-separated numbers and operators.", "Follow the stack trace table from left to right."],
+      faqs: [{ question: "What is another name for Postfix?", answer: "Reverse Polish Notation (RPN)." }],
+    },
+    gu: {
+      title: "પોસ્ટફિક્સ એક્સપ્રેશન કેવી રીતે ઉકેલવું",
+      steps: ["સ્પેસ-સેપરેટેડ અંકો અને ઓપરેટર્સ દાખલ કરી સ્ટેક ટ્રેસ જુઓ."],
+      faqs: [{ question: "પોસ્ટફિક્સનું બીજું નામ શું?", answer: "Reverse Polish Notation (RPN)." }],
+    },
+    hi: {
+      title: "पोस्टफिक्स व्यंजक कैसे हल करें",
+      steps: ["स्पेस से अलग संख्याएं व ऑपरेटर दर्ज कर स्टैक ट्रेस देखें।"],
+      faqs: [{ question: "पोस्टफिक्स का दूसरा नाम क्या है?", answer: "रिवर्स पोलिश नोटेशन (RPN)।" }],
+    },
+  },
+  "control-system-damping": {
+    en: {
+      title: "How to Compute 2nd-Order Step Metrics",
+      steps: ["Enter damping ratio ζ and natural frequency ωₙ.", "Inspect % Overshoot, Peak Time, and 2% Settling Time."],
+      faqs: [{ question: "What is 2% settling time?", answer: "T_s ≈ 4 / (ζωₙ)." }],
+    },
+    gu: {
+      title: "2nd-ઓર્ડર કંટ્રોલ સિસ્ટમ કેવી રીતે ગણવી",
+      steps: ["ζ અને ωₙ દાખલ કરી % ઓવરશૂટ અને સેટલિંગ ટાઇમ મેળવો."],
+      faqs: [{ question: "2% સેટલિંગ ટાઇમનું સૂત્ર?", answer: "T_s ≈ 4 / (ζωₙ)." }],
+    },
+    hi: {
+      title: "2nd-ऑर्डर कंट्रोल सिस्टम कैसे हल करें",
+      steps: ["ζ और ωₙ दर्ज करके % ओवरशूट व सेटलिंग टाइम देखें।"],
+      faqs: [{ question: "2% सेटलिंग टाइम का सूत्र?", answer: "T_s ≈ 4 / (ζωₙ)।" }],
+    },
+  },
+  "concrete-mix-estimator": {
+    en: {
+      title: "How to Estimate Concrete Quantities",
+      steps: ["Select M15, M20, or M25 mix and enter wet volume in m³.", "Read 50 kg cement bags, sand, and coarse aggregate volumes."],
+      faqs: [{ question: "Why multiply wet volume by 1.54?", answer: "To account for voids and shrinkage in dry materials." }],
+    },
+    gu: {
+      title: "કોંક્રિટ મિક્સ જથ્થો કેવી રીતે ગણવો",
+      steps: ["M15/M20/M25 પસંદ કરી વેટ વોલ્યુમ (m³) દાખલ કરો."],
+      faqs: [{ question: "1.54 વડે કેમ ગુણાય છે?", answer: "ડ્રાય મટીરિયલમાં રહેલા ખાલી અવકાશ (voids) માટે." }],
+    },
+    hi: {
+      title: "कंक्रीट मात्रा का अनुमान कैसे लगाएं",
+      steps: ["M15/M20/M25 चुनें और गीला आयतन (m³) दर्ज करें।"],
+      faqs: [{ question: "1.54 से गुणा क्यों करते हैं?", answer: "सूखी सामग्री के रिक्त स्थान की पूर्ति के लिए।" }],
+    },
+  },
+  "dew-point-calculator": {
+    en: {
+      title: "How to Find Dew Point & Vapor Pressure",
+      steps: ["Enter Dry-Bulb Temperature (°C) and Relative Humidity (%).", "Read Dew Point °C and Saturation/Actual Vapor Pressure."],
+      faqs: [{ question: "What formula is used?", answer: "The Magnus-Tetens approximation." }],
+    },
+    gu: {
+      title: "ડ્યુ પોઇન્ટ કેવી રીતે ગણવો",
+      steps: ["તાપમાન (°C) અને ભેજ (%) દાખલ કરી ડ્યુ પોઇન્ટ મેળવો."],
+      faqs: [{ question: "કયું સૂત્ર વપરાય છે?", answer: "મેગ્નસ-ટેટેન્સ સૂત્ર." }],
+    },
+    hi: {
+      title: "ओसांक (Dew Point) कैसे निकालें",
+      steps: ["तापमान (°C) और सापेक्ष आर्द्रता (%) दर्ज करें।"],
+      faqs: [{ question: "कौन सा सूत्र उपयोग होता है?", answer: "मैग्नस-टेटेंस सूत्र।" }],
+    },
+  },
+  "pump-power-calculator": {
+    en: {
+      title: "How to Calculate Pump Power",
+      steps: ["Enter flow rate Q (L/s), head H (m), efficiency %, and density.", "Read Hydraulic Power and required Shaft Power (kW and HP)."],
+      faqs: [{ question: "What is 1 HP in kW?", answer: "0.7457 kW." }],
+    },
+    gu: {
+      title: "પંપ પાવર કેવી રીતે ગણવો",
+      steps: ["ફ્લો Q (L/s), હેડ H (m) અને કાર્યક્ષમતા % દાખલ કરો."],
+      faqs: [{ question: "1 HP બરાબર કેટલા kW?", answer: "0.7457 kW." }],
+    },
+    hi: {
+      title: "पंप पावर कैसे निकालें",
+      steps: ["प्रवाह दर Q (L/s), हेड H (m) और दक्षता % दर्ज करें।"],
+      faqs: [{ question: "1 HP कितने kW होता है?", answer: "0.7457 kW।" }],
+    },
+  },
+  "molarity-molality-converter": {
+    en: {
+      title: "How to Convert % w/w to M, m & N",
+      steps: ["Enter Mass %, Density (g/mL), Molar Mass, and n-factor.", "Inspect Molarity, Normality, and Molality."],
+      faqs: [{ question: "How does Normality relate to Molarity?", answer: "Normality = Molarity × n-factor." }],
+    },
+    gu: {
+      title: "M, m અને N કેવી રીતે ગણવા",
+      steps: ["માસ %, ઘનતા, મોલર માસ અને n-ફેક્ટર દાખલ કરો."],
+      faqs: [{ question: "નોર્માલિટી અને મોલારિટીનો સંબંધ?", answer: "N = M × n-ફેક્ટર." }],
+    },
+    hi: {
+      title: "M, m और N कैसे निकालें",
+      steps: ["द्रव्यमान %, घनत्व, मोलर द्रव्यमान व n-कारक दर्ज करें।"],
+      faqs: [{ question: "नॉर्मलता व मोलरता में संबंध?", answer: "N = M × n-कारक।" }],
+    },
+  },
+  "vant-hoff-osmotic-calculator": {
+    en: {
+      title: "How to Compute Van 't Hoff Factor & π",
+      steps: ["Enter ions per formula n, dissociation α, Molarity M, and Temp T (K).", "View i and Osmotic Pressure in atm and kPa."],
+      faqs: [{ question: "What is i for 100% dissociated CaCl₂?", answer: "i = 3." }],
+    },
+    gu: {
+      title: "વાન ટ હોફ અવયવ i અને π કેવી રીતે ગણવું",
+      steps: ["આયનો n, વિયોજન α, મોલારિટી M અને તાપમાન T (K) દાખલ કરો."],
+      faqs: [{ question: "100% વિયોજિત CaCl₂ માટે i કેટલો?", answer: "i = 3." }],
+    },
+    hi: {
+      title: "वान्ट हॉफ गुणांक i व π कैसे निकालें",
+      steps: ["आयनों n, वियोजन α, मोलरता M और ताप T (K) दर्ज करें।"],
+      faqs: [{ question: "पूर्ण वियोजित CaCl₂ के लिए i?", answer: "i = 3।" }],
+    },
+  },
+  "braggs-law-calculator": {
+    en: {
+      title: "How to Solve Bragg's Law",
+      steps: ["Enter lattice spacing d (Å), wavelength λ (Å), and order n.", "Read Bragg angle θ, 2θ, and max order."],
+      faqs: [{ question: "What is Bragg's equation?", answer: "2d sinθ = nλ." }],
+    },
+    gu: {
+      title: "બ્રેગનો નિયમ કેવી રીતે વાપરવો",
+      steps: ["d (Å), λ (Å) અને ક્રમ n દાખલ કરી ખૂણો θ મેળવો."],
+      faqs: [{ question: "બ્રેગનું સમીકરણ શું છે?", answer: "2d sinθ = nλ." }],
+    },
+    hi: {
+      title: "ब्रैग का नियम कैसे उपयोग करें",
+      steps: ["d (Å), λ (Å) और क्रम n दर्ज करके कोण θ देखें।"],
+      faqs: [{ question: "ब्रैग का समीकरण क्या है?", answer: "2d sinθ = nλ।" }],
+    },
+  },
+  "student-bmr-protein-calculator": {
+    en: {
+      title: "How to Estimate Student BMR & Protein",
+      steps: ["Enter weight, height, age, gender, and activity.", "Read BMI, BMR, TDEE calories, and daily protein range."],
+      faqs: [{ question: "Which equation computes BMR?", answer: "Mifflin-St Jeor equation." }],
+    },
+    gu: {
+      title: "BMR, કેલરી અને પ્રોટીન કેવી રીતે ગણવું",
+      steps: ["વજન, ઊંચાઈ, ઉંમર અને એક્ટિવિટી પસંદ કરી દૈનિક કેલરી અને પ્રોટીન જુઓ."],
+      faqs: [{ question: "BMR માટે કયું સૂત્ર વપરાય છે?", answer: "મિફ્લિન-સેન્ટ જ્યોર સૂત્ર." }],
+    },
+    hi: {
+      title: "BMR, कैलोरी व प्रोटीन कैसे निकालें",
+      steps: ["वजन, ऊंचाई, आयु व गतिविधि स्तर चुनकर दैनिक लक्ष्य देखें।"],
+      faqs: [{ question: "BMR के लिए कौन सा सूत्र है?", answer: "मिफ्लिन-सेंट ज्योर सूत्र।" }],
+    },
+  },
+  "matrix-3x3-determinant": {
+    en: {
+      title: "How to Compute a 3×3 Determinant",
+      steps: ["Enter all 9 elements of the 3×3 matrix.", "Check Determinant |A|, Trace, and Invertibility."],
+      faqs: [{ question: "When is a matrix Singular?", answer: "When its determinant equals 0." }],
+    },
+    gu: {
+      title: "3×3 નિશ્ચાયક કેવી રીતે ગણવો",
+      steps: ["3×3 મેટ્રિક્સના 9 અંકો દાખલ કરી |A| અને ટ્રેસ જુઓ."],
+      faqs: [{ question: "મેટ્રિક્સ સિંગ્યુલર ક્યારે કહેવાય?", answer: "જ્યારે નિશ્ચાયક |A| = 0 હોય." }],
+    },
+    hi: {
+      title: "3×3 सारणिक कैसे निकालें",
+      steps: ["3×3 आव्यूह के सभी 9 मान दर्ज करके |A| व ट्रेस देखें।"],
+      faqs: [{ question: "आव्यूह सिंगुलर कब होता है?", answer: "जब सारणिक 0 हो।" }],
+    },
+  },
+  "vector-cross-area-calculator": {
+    en: {
+      title: "How to Compute Vector Cross Product",
+      steps: ["Enter (x, y, z) components of vectors a and b.", "Inspect a × b, Parallelogram/Triangle Area, and Dot Product."],
+      faqs: [{ question: "What is Triangle Area?", answer: "Half the magnitude of the cross product: ½|a × b|." }],
+    },
+    gu: {
+      title: "વેક્ટર ક્રોસ પ્રોડક્ટ કેવી રીતે ગણવું",
+      steps: ["સદિશ a અને b ના ઘટકો દાખલ કરી a × b અને ત્રિકોણનું ક્ષેત્રફળ મેળવો."],
+      faqs: [{ question: "ત્રિકોણનું ક્ષેત્રફળ શું થાય?", answer: "½|a × b|." }],
+    },
+    hi: {
+      title: "सदिश क्रॉस गुणन कैसे निकालें",
+      steps: ["सदिश a और b के घटक दर्ज करके a × b व क्षेत्रफल देखें।"],
+      faqs: [{ question: "त्रिभुज का क्षेत्रफल क्या होता है?", answer: "½|a × b|।" }],
+    },
+  },
+  "partial-fractions-calculator": {
+    en: {
+      title: "How to Split Partial Fractions",
+      steps: ["Enter numerator (px + q) and distinct roots a, b.", "Read coefficients A and B instantly."],
+      faqs: [{ question: "Why must a ≠ b?", answer: "Repeated roots require a B/(x − a)² term instead." }],
+    },
+    gu: {
+      title: "પાર્શિયલ ફ્રેક્શન્સ કેવી રીતે ગણવા",
+      steps: ["p, q અને અલગ-અલગ મૂળ a, b દાખલ કરી A અને B મેળવો."],
+      faqs: [{ question: "a ≠ b કેમ જરૂરી છે?", answer: "સમાન મૂળ માટે B/(x−a)² પદ આવે છે." }],
+    },
+    hi: {
+      title: "आंशिक भिन्न कैसे हल करें",
+      steps: ["p, q और भिन्न मूल a, b दर्ज करके A व B पाएं।"],
+      faqs: [{ question: "a ≠ b क्यों आवश्यक है?", answer: "समान मूल के लिए B/(x−a)² पद आता है।" }],
+    },
+  },
+  "payback-arr-calculator": {
+    en: {
+      title: "How to Calculate Payback Period & ARR",
+      steps: ["Enter Initial Investment and comma-separated annual cash inflows.", "View fractional Payback Period and ARR %."],
+      faqs: [{ question: "How is ARR computed?", answer: "(Average Annual Profit / Initial Investment) × 100." }],
+    },
+    gu: {
+      title: "પેબેક પીરિયડ અને ARR કેવી રીતે ગણવું",
+      steps: ["શરૂઆતનું રોકાણ અને વાર્ષિક કેશ ઇનફ્લો દાખલ કરો."],
+      faqs: [{ question: "ARR કેવી રીતે ગણાય?", answer: "(સરેરાશ વાર્ષિક નફો / મૂળ રોકાણ) × 100." }],
+    },
+    hi: {
+      title: "पेबैक पीरियड व ARR कैसे निकालें",
+      steps: ["प्रारंभिक निवेश और वार्षिक नकदी प्रवाह दर्ज करें।"],
+      faqs: [{ question: "ARR कैसे निकलता है?", answer: "(औसत वार्षिक लाभ / प्रारंभिक निवेश) × 100।" }],
+    },
+  },
+  "markup-margin-discount-calc": {
+    en: {
+      title: "How to Compare Markup, Margin & Discounts",
+      steps: ["Enter List Price and two successive discounts for Net Price.", "Enter Cost & Selling Price to compare Markup % vs Margin %."],
+      faqs: [{ question: "Which is always larger for profitable sales: Markup or Margin?", answer: "Markup % (since Cost < Selling Price)." }],
+    },
+    gu: {
+      title: "માર્કઅપ, માર્જિન અને ડિસ્કાઉન્ટ કેવી રીતે ગણવું",
+      steps: ["લિસ્ટ પ્રાઇસ અને સતત ડિસ્કાઉન્ટ દાખલ કરી નેટ પ્રાઇસ મેળવો."],
+      faqs: [{ question: "નફાકારક વેચાણમાં કયું વધારે હોય?", answer: "માર્કઅપ % હંમેશા માર્જિન % કરતાં વધુ હોય છે." }],
+    },
+    hi: {
+      title: "मार्कअप, मार्जिन व छूट कैसे निकालें",
+      steps: ["सूची मूल्य व क्रमिक छूट दर्ज कर शुद्ध मूल्य देखें।"],
+      faqs: [{ question: "लाभ में कौन हमेशा अधिक होता है?", answer: "मार्कअप % (क्योंकि क्रय मूल्य < विक्रय मूल्य)।" }],
+    },
+  },
+  "step-up-sip-calculator": {
+    en: {
+      title: "How Step-Up SIP Works",
+      steps: ["Enter starting SIP, annual step-up %, expected CAGR %, and duration.", "Inspect Total Invested vs Projected Final Corpus."],
+      faqs: [{ question: "When does the step-up apply?", answer: "Once every 12 months." }],
+    },
+    gu: {
+      title: "સ્ટેપ-અપ SIP કેવી રીતે કામ કરે છે",
+      steps: ["માસિક SIP, વાર્ષિક વધારો % અને વ્યાજ દર દાખલ કરી કુલ કોર્પસ જુઓ."],
+      faqs: [{ question: "વધારો ક્યારે લાગુ પડે?", answer: "દર 12 મહિને એકવાર." }],
+    },
+    hi: {
+      title: "स्टेप-अप SIP कैसे काम करता है",
+      steps: ["मासिक SIP, वार्षिक वृद्धि % और अवधि दर्ज कर कुल कोष देखें।"],
+      faqs: [{ question: "वृद्धि कब लागू होती है?", answer: "हर 12 महीने में एक बार।" }],
+    },
+  },
+  "playback-speed-calculator": {
+    en: {
+      title: "How to Calculate Lecture Speed Savings",
+      steps: ["Enter total video hours and minutes.", "Compare finish time and time saved from 1.25× to 2×."],
+      faqs: [{ question: "How much time does 2× save?", answer: "Exactly 50% of the original duration." }],
+    },
+    gu: {
+      title: "પ્લેબેક સ્પીડ સમય કેવી રીતે ગણવો",
+      steps: ["વિડિયોના કલાક અને મિનિટ દાખલ કરી 1.25× થી 2× સ્પીડનો સમય જુઓ."],
+      faqs: [{ question: "2× સ્પીડથી કેટલો સમય બચે?", answer: "બરાબર 50% સમય." }],
+    },
+    hi: {
+      title: "प्लेबैक स्पीड समय कैसे निकालें",
+      steps: ["वीडियो के घंटे और मिनट दर्ज कर 1.25× से 2× गति पर समय देखें।"],
+      faqs: [{ question: "2× गति से कितना समय बचता है?", answer: "ठीक 50% समय।" }],
+    },
+  },
+  "assignment-deadline-tracker": {
+    en: {
+      title: "How to Track Submission Deadlines",
+      steps: ["Add subject, task title, and due date.", "Tasks auto-sort by urgency and save offline in your browser."],
+      faqs: [{ question: "Will deadlines stay after closing the browser?", answer: "Yes, stored locally in localStorage." }],
+    },
+    gu: {
+      title: "અસાઇનમેન્ટ ડેડલાઇન કેવી રીતે ટ્રેક કરવી",
+      steps: ["વિષય, ટાસ્ક અને તારીખ ઉમેરી કાઉન્ટડાઉન જુઓ."],
+      faqs: [{ question: "બ્રાઉઝર બંધ કરવાથી ડેટા રહેશે?", answer: "હા, ઓફલાઇન સેવ રહેશે." }],
+    },
+    hi: {
+      title: "असाइनमेंट डेडलाइन कैसे ट्रैक करें",
+      steps: ["विषय, कार्य और अंतिम तिथि जोड़ें; यह ऑफलाइन सहेजा जाएगा।"],
+      faqs: [{ question: "क्या ब्राउज़र बंद करने पर डेटा रहेगा?", answer: "हाँ, localStorage में सुरक्षित रहेगा।" }],
+    },
+  },
 };

@@ -1434,6 +1434,106 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Simulate negative-marked exam score scenarios",
         desc: "Simulate expected exam scores under negative marking across Attempt and Accuracy rates.",
       },
+      "confusion-matrix-calculator": {
+        title: "ML Confusion Matrix & F1-Score",
+        hint: "Accuracy, Precision, Recall & F1 from TP/FP/FN/TN",
+        desc: "Compute Accuracy, Precision, Recall, Specificity, and F1-Score from a confusion matrix.",
+      },
+      "shannon-entropy-calculator": {
+        title: "Shannon Entropy H(X) Calc",
+        hint: "Information entropy bits/symbol & efficiency",
+        desc: "Calculate Information Theory Shannon Entropy H(X) = -Σ p_i log2(p_i) and efficiency.",
+      },
+      "ipv4-class-checker": {
+        title: "IPv4 Class & Binary Checker",
+        hint: "Class A-E, RFC1918 private & 32-bit binary",
+        desc: "Identify IPv4 Address Class, Private vs Public scope, default mask, and 32-bit binary.",
+      },
+      "postfix-stack-evaluator": {
+        title: "DSA Postfix Stack Evaluator",
+        hint: "Step-by-step RPN stack trace & evaluation",
+        desc: "Evaluate Reverse Polish Notation (Postfix) expressions step-by-step with a Stack log.",
+      },
+      "control-system-damping": {
+        title: "Control Systems Damping & %Mp",
+        hint: "% Overshoot, Peak Time & Settling Time",
+        desc: "Calculate 2nd-order % Overshoot, Peak Time, Settling Time, and damping regime.",
+      },
+      "concrete-mix-estimator": {
+        title: "Concrete Mix (M15/M20/M25)",
+        hint: "Cement bags, sand & aggregate from wet volume",
+        desc: "Estimate Dry Volume (1.54×), Cement Bags, Sand, and Aggregate for M15/M20/M25 mixes.",
+      },
+      "dew-point-calculator": {
+        title: "Dew Point & Vapor Pressure",
+        hint: "Dew point °C & Magnus vapor pressure",
+        desc: "Calculate Dew Point Temperature and Saturation/Actual Vapor Pressure via Magnus formula.",
+      },
+      "pump-power-calculator": {
+        title: "Hydraulic Pump Power & Head",
+        hint: "Hydraulic ρgQH & shaft power (kW / HP)",
+        desc: "Compute Hydraulic Power (ρgQH) and Shaft Power in kW and HP from flow rate and head.",
+      },
+      "molarity-molality-converter": {
+        title: "Molarity, Molality & Normality",
+        hint: "Convert % w/w & density into M, m & N",
+        desc: "Convert Mass Percentage (% w/w) and Density into Molarity, Molality, and Normality.",
+      },
+      "vant-hoff-osmotic-calculator": {
+        title: "Van 't Hoff & Osmotic Pressure",
+        hint: "Dissociation factor i & π = iMRT",
+        desc: "Calculate Van 't Hoff factor i and Osmotic Pressure π = iMRT for electrolytes.",
+      },
+      "braggs-law-calculator": {
+        title: "Bragg's Law (2d sinθ = nλ)",
+        hint: "Crystal diffraction angle θ & max order",
+        desc: "Calculate Bragg Diffraction Angle θ and maximum observable diffraction order.",
+      },
+      "student-bmr-protein-calculator": {
+        title: "Student BMR, Calorie & Protein",
+        hint: "BMI, TDEE calories & daily protein target",
+        desc: "Calculate BMI, Mifflin-St Jeor BMR, maintenance calories, and daily protein range.",
+      },
+      "matrix-3x3-determinant": {
+        title: "3×3 Matrix Determinant & Trace",
+        hint: "Determinant |A|, Trace & invertibility check",
+        desc: "Compute Determinant, Trace, and Invertibility status for any 3×3 matrix.",
+      },
+      "vector-cross-area-calculator": {
+        title: "Vector Cross Product & Area",
+        hint: "3D cross product a×b & triangle area",
+        desc: "Compute 3D Vector Cross Product, Triangle & Parallelogram Area, and Dot Product.",
+      },
+      "partial-fractions-calculator": {
+        title: "Partial Fractions Decomposer",
+        hint: "Split (px+q)/[(x-a)(x-b)] into A & B",
+        desc: "Decompose 2-linear-factor rational functions into A/(x−a) + B/(x−b) instantly.",
+      },
+      "payback-arr-calculator": {
+        title: "Payback Period & ARR Calc",
+        hint: "Project payback years & ARR %",
+        desc: "Calculate fractional Payback Period and Accounting Rate of Return (ARR %) from cash flows.",
+      },
+      "markup-margin-discount-calc": {
+        title: "Markup vs Margin & Discount",
+        hint: "Chained trade discounts & markup vs margin %",
+        desc: "Compute net price after chained discounts and convert between Cost Markup % and Margin %.",
+      },
+      "step-up-sip-calculator": {
+        title: "Step-Up SIP Wealth Projector",
+        hint: "Annual % step-up mutual fund corpus",
+        desc: "Project long-term mutual fund corpus with an Annual SIP Step-Up (%).",
+      },
+      "playback-speed-calculator": {
+        title: "Lecture Playback Speed Saver",
+        hint: "Watch time & saved mins at 1.25× to 2×",
+        desc: "Calculate exact watch duration and minutes saved at 1.25× to 2× playback speeds.",
+      },
+      "assignment-deadline-tracker": {
+        title: "Assignment Deadline Tracker",
+        hint: "Offline assignment & lab submission countdown",
+        desc: "Track college assignments and practical submissions offline with live countdown badges.",
+      },
     },
   },
   gu: {
@@ -2817,6 +2917,106 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "નેગેટિવ માર્કિંગમાં અંદાજિત સ્કોર સિમ્યુલેટ કરો",
         desc: "અલગ-અલગ એટેમ્પ્ટ % અને એક્યુરસી % પરથી પરીક્ષાનો સ્કોર તપાસો.",
       },
+      "confusion-matrix-calculator": {
+        title: "ML કન્ફ્યુઝન મેટ્રિક્સ અને F1",
+        hint: "TP, FP, FN, TN પરથી Precision, Recall & F1",
+        desc: "મશીન લર્નિંગ માટે કન્ફ્યુઝન મેટ્રિક્સ પરથી Accuracy અને F1-Score ગણો.",
+      },
+      "shannon-entropy-calculator": {
+        title: "શેનોન એન્ટ્રોપી H(X) કેલ્ક",
+        hint: "ઇન્ફોર્મેશન એન્ટ્રોપી (bits/symbol)",
+        desc: "સિમ્બોલ સંભાવનાઓ પરથી શેનોન એન્ટ્રોપી H(X) અને કાર્યક્ષમતા ગણો.",
+      },
+      "ipv4-class-checker": {
+        title: "IPv4 ક્લાસ અને બાયનરી ચેકર",
+        hint: "Class A-E, Private RFC1918 અને 32-બિટ બાયનરી",
+        desc: "IPv4 એડ્રેસનો ક્લાસ, પબ્લિક/પ્રાઇવેટ સ્ટેટસ અને બાયનરી ફોર્મ જુઓ.",
+      },
+      "postfix-stack-evaluator": {
+        title: "DSA પોસ્ટફિક્સ સ્ટેક ઇવેલ્યુએટર",
+        hint: "સ્ટેપ-બાય-સ્ટેપ RPN સ્ટેક ટ્રેસ",
+        desc: "DSA માટે પોસ્ટફિક્સ એક્સપ્રેશનને સ્ટેક ટ્રેસ સાથે ઉકેલો.",
+      },
+      "control-system-damping": {
+        title: "કંટ્રોલ સિસ્ટમ્સ ડેમ્પિંગ અને %Mp",
+        hint: "% ઓવરશૂટ, પીક ટાઇમ અને સેટલિંગ ટાઇમ",
+        desc: "2nd-ઓર્ડર સિસ્ટમ માટે ζ અને ωₙ પરથી %Mp, Tₚ અને Tₛ ગણો.",
+      },
+      "concrete-mix-estimator": {
+        title: "કોંક્રિટ મિક્સ (M15/M20/M25)",
+        hint: "વેટ વોલ્યુમ પરથી સિમેન્ટ બેગ, રેતી અને કપચી",
+        desc: "સિવિલ એન્જિનિયરિંગ માટે સિમેન્ટ બેગ્સ, રેતી અને એગ્રીગેટ જથ્થો ગણો.",
+      },
+      "dew-point-calculator": {
+        title: "ડ્યુ પોઇન્ટ અને વેપર પ્રેશર",
+        hint: "તાપમાન અને ભેજ પરથી ડ્યુ પોઇન્ટ °C",
+        desc: "મેગ્નસ સૂત્રથી ડ્યુ પોઇન્ટ તાપમાન અને બાષ્પ દબાણ ગણો.",
+      },
+      "pump-power-calculator": {
+        title: "હાઇડ્રોલિક પંપ પાવર અને હેડ",
+        hint: "ફ્લો Q, હેડ H પરથી kW અને HP પાવર",
+        desc: "ફ્લુઇડ મિકેનિક્સ માટે હાઇડ્રોલિક અને શાફ્ટ પાવર ગણો.",
+      },
+      "molarity-molality-converter": {
+        title: "મોલારિટી, મોલાલિટી અને નોર્માલિટી",
+        hint: "% w/w અને ઘનતા પરથી M, m, N કન્વર્ટર",
+        desc: "દ્રાવણની ટકાવારી અને ઘનતા પરથી M, m અને N ગણો.",
+      },
+      "vant-hoff-osmotic-calculator": {
+        title: "વાન ટ હોફ અને ઓસ્મોટિક પ્રેશર",
+        hint: "અવયવ i અને ઓસ્મોટિક દબાણ π = iMRT",
+        desc: "ઇલેક્ટ્રોલાઇટ્સ માટે વાન ટ હોફ અવયવ i અને π ગણો.",
+      },
+      "braggs-law-calculator": {
+        title: "બ્રેગનો નિયમ (2d sinθ = nλ)",
+        hint: "એક્સ-રે વિવર્તન ખૂણો θ અને મહત્તમ ક્રમ",
+        desc: "ક્રિસ્ટલ અંતર d અને તરંગલંબાઈ λ પરથી બ્રેગ ખૂણો θ ગણો.",
+      },
+      "student-bmr-protein-calculator": {
+        title: "સ્ટુડન્ટ BMR, કેલરી અને પ્રોટીન",
+        hint: "BMI, દૈનિક કેલરી અને પ્રોટીન ટાર્ગેટ",
+        desc: "કોલેજ વિદ્યાર્થીઓ માટે BMI, BMR, TDEE અને પ્રોટીન જરૂરિયાત ગણો.",
+      },
+      "matrix-3x3-determinant": {
+        title: "3×3 મેટ્રિક્સ ડિટર્મિનન્ટ અને ટ્રેસ",
+        hint: "નિશ્ચાયક |A|, ટ્રેસ અને ઇન્વર્ટિબિલિટી",
+        desc: "કોઈપણ 3×3 મેટ્રિક્સનો નિશ્ચાયક અને ટ્રેસ ગણો.",
+      },
+      "vector-cross-area-calculator": {
+        title: "વેક્ટર ક્રોસ પ્રોડક્ટ અને ક્ષેત્રફળ",
+        hint: "3D ક્રોસ પ્રોડક્ટ a×b અને ત્રિકોણ ક્ષેત્રફળ",
+        desc: "બે 3D સદિશોનો ક્રોસ ગુણાકાર, ડોટ ગુણાકાર અને ક્ષેત્રફળ ગણો.",
+      },
+      "partial-fractions-calculator": {
+        title: "પાર્શિયલ ફ્રેક્શન્સ ડિકમ્પોઝર",
+        hint: "(px+q)/[(x-a)(x-b)] ને A અને B માં વહેંચો",
+        desc: "સંકલન અને લાપ્લાસ માટે આંશિક અપૂર્ણાંક A અને B ગણો.",
+      },
+      "payback-arr-calculator": {
+        title: "પેબેક પીરિયડ અને ARR કેલ્ક",
+        hint: "પ્રોજેક્ટ પેબેક વર્ષો અને ARR %",
+        desc: "કેશ ઇનફ્લો પરથી પેબેક પીરિયડ અને ARR % ગણો.",
+      },
+      "markup-margin-discount-calc": {
+        title: "માર્કઅપ vs માર્જિન અને ડિસ્કાઉન્ટ",
+        hint: "સતત ડિસ્કાઉન્ટ અને માર્કઅપ vs માર્જિન %",
+        desc: "ટ્રેડ ડિસ્કાઉન્ટ પછીની કિંમત અને માર્કઅપ-માર્જિન સરખાવો.",
+      },
+      "step-up-sip-calculator": {
+        title: "સ્ટેપ-અપ SIP વેલ્થ પ્રોજેક્ટર",
+        hint: "વાર્ષિક % વધારા સાથે SIP કોર્પસ",
+        desc: "દર વર્ષે SIP રકમમાં % વધારા સાથે કુલ ફંડનો અંદાજ મેળવો.",
+      },
+      "playback-speed-calculator": {
+        title: "લેક્ચર પ્લેબેક સ્પીડ સેવર",
+        hint: "1.25× થી 2× સ્પીડ પર બચતો સમય",
+        desc: "રેકોર્ડેડ લેક્ચર ઝડપી સ્પીડ પર જોવાથી કેટલો સમય બચે તે ગણો.",
+      },
+      "assignment-deadline-tracker": {
+        title: "અસાઇનમેન્ટ ડેડલાઇન ટ્રેકર",
+        hint: "ઓફલાઇન સબમિશન કાઉન્ટડાઉન ટ્રેકર",
+        desc: "કોલેજ અસાઇનમેન્ટ અને લેબ ફાઇલની અંતિમ તારીખો બ્રાઉઝરમાં સાચવો.",
+      },
     },
   },
   hi: {
@@ -4199,6 +4399,106 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "अटेम्प्ट बनाम एक्यूरेसी सिम्युलेटर",
         hint: "नेगेटिव मार्किंग में संभावित स्कोर सिम्युलेट करें",
         desc: "अटेम्प्ट % और एक्यूरेसी % के आधार पर परीक्षा स्कोर का अनुमान लगाएं।",
+      },
+      "confusion-matrix-calculator": {
+        title: "ML कन्फ्यूजन मैट्रिक्स और F1-स्कोर",
+        hint: "TP, FP, FN, TN से Precision, Recall व F1",
+        desc: "कन्फ्यूजन मैट्रिक्स से Accuracy, Precision, Recall और F1-Score निकालें।",
+      },
+      "shannon-entropy-calculator": {
+        title: "शैनन एन्ट्रॉपी H(X) कैल्क",
+        hint: "सूचना एन्ट्रॉपी (bits/symbol) व दक्षता",
+        desc: "प्रतीक प्रायिकताओं से शैनन एन्ट्रॉपी H(X) और स्रोत दक्षता निकालें।",
+      },
+      "ipv4-class-checker": {
+        title: "IPv4 क्लास व बाइनरी चेकर",
+        hint: "Class A-E, Private RFC1918 व 32-बिट बाइनरी",
+        desc: "IPv4 पते का क्लास, प्राइवेट/पब्लिक स्थिति और 32-बिट बाइनरी देखें।",
+      },
+      "postfix-stack-evaluator": {
+        title: "DSA पोस्टफिक्स स्टैक इवेल्युएटर",
+        hint: "स्टेप-बाय-स्टेप RPN स्टैक ट्रेस",
+        desc: "DSA के लिए पोस्टफिक्स व्यंजक को लाइव स्टैक ट्रेस के साथ हल करें।",
+      },
+      "control-system-damping": {
+        title: "कंट्रोल सिस्टम डैम्पिंग और %Mp",
+        hint: "% ओवरशूट, पीक टाइम व सेटलिंग टाइम",
+        desc: "2nd-ऑर्डर सिस्टम के लिए ζ व ωₙ से %Mp, Tₚ और Tₛ निकालें।",
+      },
+      "concrete-mix-estimator": {
+        title: "कंक्रीट मिक्स (M15/M20/M25)",
+        hint: "गीले आयतन से सीमेंट बैग, रेत व गिट्टी",
+        desc: "सिविल इंजीनियरिंग के लिए सीमेंट बैग, रेत और एग्रीगेट मात्रा निकालें।",
+      },
+      "dew-point-calculator": {
+        title: "ओसांक (Dew Point) व वाष्प दाब",
+        hint: "तापमान और आर्द्रता से ड्यू पॉइंट °C",
+        desc: "मैग्नस सूत्र से ओसांक तापमान और संतृप्त वाष्प दाब निकालें।",
+      },
+      "pump-power-calculator": {
+        title: "हाइड्रोलिक पंप पावर व हेड",
+        hint: "फ्लो Q, हेड H से kW और HP पावर",
+        desc: "द्रव यांत्रिकी के लिए हाइड्रोलिक और शाफ्ट पावर की गणना करें।",
+      },
+      "molarity-molality-converter": {
+        title: "मोलरता, मोललता और नॉर्मलता",
+        hint: "% w/w और घनत्व से M, m, N कन्वर्टर",
+        desc: "द्रव्यमान प्रतिशत और घनत्व से M, m और N की गणना करें।",
+      },
+      "vant-hoff-osmotic-calculator": {
+        title: "वान्ट हॉफ और परासरण दाब",
+        hint: "वियोजन गुणांक i व π = iMRT",
+        desc: "विद्युत-अपघट्यों के लिए वान्ट हॉफ गुणांक i और परासरण दाब निकालें।",
+      },
+      "braggs-law-calculator": {
+        title: "ब्रैग का नियम (2d sinθ = nλ)",
+        hint: "एक्स-रे विवर्तन कोण θ व अधिकतम क्रम",
+        desc: "क्रिस्टल दूरी d और तरंगदैर्ध्य λ से ब्रैग कोण θ की गणना करें।",
+      },
+      "student-bmr-protein-calculator": {
+        title: "छात्र BMR, कैलोरी व प्रोटीन कैल्क",
+        hint: "BMI, दैनिक कैलोरी और प्रोटीन लक्ष्य",
+        desc: "कॉलेज छात्रों के लिए BMI, BMR, TDEE और दैनिक प्रोटीन लक्ष्य निकालें।",
+      },
+      "matrix-3x3-determinant": {
+        title: "3×3 मैट्रिक्स सारणिक व ट्रेस",
+        hint: "सारणिक |A|, ट्रेस और व्युत्क्रमणीयता",
+        desc: "किसी भी 3×3 आव्यूह का सारणिक और ट्रेस ज्ञात करें।",
+      },
+      "vector-cross-area-calculator": {
+        title: "सदिश क्रॉस गुणन व क्षेत्रफल",
+        hint: "3D क्रॉस गुणन a×b और त्रिभुज क्षेत्रफल",
+        desc: "दो 3D सदिशों का क्रॉस गुणनफल, डॉट गुणनफल और क्षेत्रफल निकालें।",
+      },
+      "partial-fractions-calculator": {
+        title: "आंशिक भिन्न (Partial Fractions)",
+        hint: "(px+q)/[(x-a)(x-b)] को A व B में तोड़ें",
+        desc: "समाकलन और लाप्लास के लिए आंशिक भिन्न गुणांक A और B निकालें।",
+      },
+      "payback-arr-calculator": {
+        title: "पेबैक पीरियड व ARR कैल्क",
+        hint: "प्रोजेक्ट पेबैक वर्ष और ARR %",
+        desc: "नकदी प्रवाह से पेबैक अवधि और ARR % की गणना करें।",
+      },
+      "markup-margin-discount-calc": {
+        title: "मार्कअप बनाम मार्जिन व छूट",
+        hint: "क्रमिक छूट और मार्कअप बनाम मार्जिन %",
+        desc: "व्यापारिक छूट के बाद शुद्ध मूल्य और मार्कअप-मार्जिन तुलना करें।",
+      },
+      "step-up-sip-calculator": {
+        title: "स्टेप-अप SIP वेल्थ प्रोजेक्टर",
+        hint: "वार्षिक % वृद्धि के साथ SIP कोष",
+        desc: "वार्षिक स्टेप-अप % के साथ दीर्घकालिक म्यूचुअल फंड कोष का अनुमान लगाएं।",
+      },
+      "playback-speed-calculator": {
+        title: "लेक्चर प्लेबैक स्पीड सेवर",
+        hint: "1.25× से 2× गति पर समय की बचत",
+        desc: "तेज गति पर रिकॉर्डेड लेक्चर देखने से बचने वाला समय निकालें।",
+      },
+      "assignment-deadline-tracker": {
+        title: "असाइनमेंट डेडलाइन ट्रैकर",
+        hint: "ऑफलाइन सबमिशन काउंटडाउन ट्रैकर",
+        desc: "कॉलेज असाइनमेंट और लैब जमा करने की अंतिम तिथियां ब्राउज़र में सहेजें।",
       },
     },
   },
