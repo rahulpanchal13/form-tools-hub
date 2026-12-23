@@ -1349,4 +1349,44 @@ export const TOOLS: ToolMeta[] = [
     badge: "Writing",
     category: "PDF & Docs",
   },
+  {
+    id: "electrochemistry-calculator",
+    href: "/tools/electrochemistry-calculator",
+    title: "Nernst & Cell EMF Calc",
+    gujaratiHint: "JEE/NEET Chemistry mate Standard EMF, Nernst Equation & ΔG° gano",
+    description:
+      "Compute Standard Cell EMF, Nernst Potential at 298K, and Gibbs Energy ΔG°.",
+    badge: "Chemistry",
+    category: "Calculators",
+  },
+  {
+    id: "ac-circuit-calculator",
+    href: "/tools/ac-circuit-calculator",
+    title: "AC Circuit & RLC Resonance",
+    gujaratiHint: "Series RLC Impedance Z, XL, XC, Resonant Freq f₀ & Power Factor gano",
+    description:
+      "Solve Series RLC Impedance, Resonant Frequency f₀, Power Factor & RMS Current.",
+    badge: "Physics",
+    category: "Calculators",
+  },
+  {
+    id: "library-fine-calculator",
+    href: "/tools/library-fine-calculator",
+    title: "Library Book & Fine Tracker",
+    gujaratiHint: "College library books ni return due date & ₹/day late fine track karo",
+    description:
+      "Track issued library books, return due dates & overdue fines locally offline.",
+    badge: "College",
+    category: "Calculators",
+  },
+  {
+    id: "study-habit-tracker",
+    href: "/tools/study-habit-tracker",
+    title: "Study Habit Consistency",
+    gujaratiHint: "Mon–Sun daily study habits tick kari weekly consistency % track karo",
+    description:
+      "Track daily study routines across Mon–Sun and measure weekly consistency %.",
+    badge: "Study",
+    category: "Calculators",
+  },
 ];

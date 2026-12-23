@@ -799,6 +799,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "Structure essays & talks into Intro, Body & Conclusion",
         desc: "Structure exam essays and seminars into Intro, Body Points & Conclusion PDF.",
       },
+      "electrochemistry-calculator": {
+        title: "Nernst & Cell EMF Calc",
+        hint: "Solve Standard EMF, Nernst Equation & Gibbs Energy ΔG°",
+        desc: "Compute Standard Cell EMF, Nernst Potential at 298K, and Gibbs Energy ΔG°.",
+      },
+      "ac-circuit-calculator": {
+        title: "AC Circuit & RLC Resonance",
+        hint: "Calculate XL, XC, Impedance Z, f₀ & Power Factor",
+        desc: "Solve Series RLC Impedance, Resonant Frequency f₀, Power Factor & RMS Current.",
+      },
+      "library-fine-calculator": {
+        title: "Library Book & Fine Tracker",
+        hint: "Track college library return due dates & late fines",
+        desc: "Track issued library books, return due dates & overdue fines locally offline.",
+      },
+      "study-habit-tracker": {
+        title: "Study Habit Consistency",
+        hint: "Check off Mon–Sun study habits & track weekly %",
+        desc: "Track daily study routines across Mon–Sun and measure weekly consistency %.",
+      },
     },
   },
   gu: {
@@ -1547,6 +1567,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         hint: "પરીક્ષાના નિબંધ કે સેમિનાર માટે Intro, Body અને Conclusion બનાવો",
         desc: "વ્યવસ્થિત 5-ભાગમાં નિબંધ કે સ્પીચની રૂપરેખા બનાવી PDF પ્રિન્ટ કરો.",
       },
+      "electrochemistry-calculator": {
+        title: "નર્નસ્ટ અને સેલ EMF કેલ્ક્યુલેટર",
+        hint: "JEE/NEET માટે Standard EMF, Nernst Equation અને ΔG° ગણો",
+        desc: "298 K પર સેલ પોટેન્શિયલ E_cell અને ગિબ્સ ઊર્જા ΔG° તરત ગણો.",
+      },
+      "ac-circuit-calculator": {
+        title: "AC સર્કિટ અને RLC રેઝોનન્સ",
+        hint: "XL, XC, ઇમ્પીડન્સ Z, રેઝોનન્ટ ફ્રીક્વન્સી f₀ અને પાવર ફેક્ટર ગણો",
+        desc: "Series RLC AC સર્કિટના બધા દાખલા અને RMS કરંટ તરત ઉકેલો.",
+      },
+      "library-fine-calculator": {
+        title: "લાઇબ્રેરી બુક અને ફાઇન ટ્રેકર",
+        hint: "કોલેજ લાઇબ્રેરીની બુક રિટર્ન તારીખ અને લેટ ફી ટ્રેક કરો",
+        desc: "ઇશ્યૂ કરેલી બુક્સ, બાકી દિવસો અને ₹/day દંડ ઓફલાઇન ટ્રેક કરો.",
+      },
+      "study-habit-tracker": {
+        title: "સ્ટડી હેબિટ અને કન્સિસ્ટન્સી",
+        hint: "સોમ–રવિ દૈનિક અભ્યાસ આદતો ટિક કરી સાપ્તાહિક % ટ્રેક કરો",
+        desc: "રોજની વાંચન અને પ્રેક્ટિસ આદતોનું સાપ્તાહિક પ્રોગ્રેસ ટેબલ.",
+      },
     },
   },
   hi: {
@@ -2294,6 +2334,26 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
         title: "निबंध और सेमिनार आउटलाइन",
         hint: "निबंध या सेमिनार के लिए Intro, Body और Conclusion रूपरेखा बनाएं",
         desc: "परीक्षा निबंध और भाषण की साफ रूपरेखा बनाकर कॉपी या PDF प्रिंट करें।",
+      },
+      "electrochemistry-calculator": {
+        title: "नर्नस्ट और सेल EMF कैलकुलेटर",
+        hint: "JEE/NEET के लिए Standard EMF, Nernst समीकरण व ΔG° गिनें",
+        desc: "298 K पर सेल विभव और मानक गिब्स ऊर्जा ΔG° तुरंत निकालें।",
+      },
+      "ac-circuit-calculator": {
+        title: "AC सर्किट और RLC रेजोनेंस",
+        hint: "XL, XC, प्रतिबाधा Z, अनुनाद आवृत्ति f₀ और पावर फैक्टर गिनें",
+        desc: "Series RLC AC सर्किट के सभी मान और RMS करंट हल करें।",
+      },
+      "library-fine-calculator": {
+        title: "लाइब्रेरी बुक और फाइन ट्रैकर",
+        hint: "कॉलेज लाइब्रेरी किताबों की अंतिम तिथि और लेट फाइन ट्रैक करें",
+        desc: "जारी की गई किताबें, बचे दिन और ₹/दिन जुर्माना ऑफलाइन ट्रैक करें।",
+      },
+      "study-habit-tracker": {
+        title: "स्टडी हैबिट और कंसिस्टेंसी",
+        hint: "सोम–रवि दैनिक पढ़ाई आदतें टिक करके साप्ताहिक % ट्रैक करें",
+        desc: "दैनिक रिवीजन और अभ्यास आदतों का साप्ताहिक ट्रैकर।",
       },
     },
   },

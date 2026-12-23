@@ -8069,4 +8069,230 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
       ],
     },
   },
+  "electrochemistry-calculator": {
+    en: {
+      title: "How to Use the Nernst Equation Calculator",
+      steps: [
+        "Enter the Standard Reduction Potentials E° of Cathode and Anode in Volts (e.g. +0.34 V for Cu and -0.76 V for Zn).",
+        "Enter the number of electrons transferred (n) and Reaction Quotient (Q = [Products]/[Reactants]).",
+        "Read Standard EMF, Nernst Cell Potential at 298K, and Standard Gibbs Free Energy ΔG°.",
+      ],
+      faqs: [
+        {
+          question: "What is the sign of ΔG° for a working galvanic cell?",
+          answer:
+            "For a spontaneous galvanic cell, E°_cell is positive (> 0) and ΔG° is negative (< 0).",
+        },
+        {
+          question: "Why is 0.0591 used in the Nernst equation?",
+          answer: "At 298 K (25°C), (2.303 × R × T) / F equals approximately 0.0591 Volts.",
+        },
+      ],
+    },
+    gu: {
+      title: "નર્નસ્ટ અને સેલ EMF કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "Cathode અને Anode ના સ્ટાન્ડર્ડ રિડક્શન પોટેન્શિયલ E° (Volts માં) નાખો.",
+        "ટ્રાન્સફર થયેલા ઇલેક્ટ્રોનની સંખ્યા n અને Reaction Quotient Q નાખો.",
+        "તરત જ Standard EMF, Nernst EMF (298 K) અને ΔG° મેળવો.",
+      ],
+      faqs: [
+        {
+          question: "ગેલ્વેનિક સેલ માટે ΔG° ની નિશાની શું હોય?",
+          answer: "સ્વયંભૂ સેલ માટે E°_cell ધન (> 0) અને ΔG° ઋણ (< 0) હોય છે.",
+        },
+        {
+          question: "0.0591 કેમ વપરાય છે?",
+          answer: "298 K તાપમાને (2.303 RT / F) ની કિંમત 0.0591 વોલ્ટ થાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "नर्नस्ट और सेल EMF कैलकुलेटर कैसे उपयोग करें",
+      steps: [
+        "Cathode और Anode के मानक अपचयन विभव E° (वोल्ट में) दर्ज करें।",
+        "स्थानांतरित इलेक्ट्रॉनों की संख्या n और Reaction Quotient Q डालें।",
+        "तुरंत Standard EMF, Nernst विभव (298K) और ΔG° देखें।",
+      ],
+      faqs: [
+        {
+          question: "गैल्वेनिक सेल के लिए ΔG° का चिन्ह क्या होता है?",
+          answer: "स्वतः प्रवर्तित सेल के लिए E°_cell धनात्मक और ΔG° ऋणात्मक होता है।",
+        },
+        {
+          question: "नर्नस्ट समीकरण में 0.0591 क्यों आता है?",
+          answer: "298 K पर (2.303 RT / F) का मान लगभग 0.0591 V होता है।",
+        },
+      ],
+    },
+  },
+  "ac-circuit-calculator": {
+    en: {
+      title: "How to Solve Series RLC AC Circuits",
+      steps: [
+        "Enter Resistance R (Ω), Inductance L (mH), and Capacitance C (µF).",
+        "Enter AC Frequency f (e.g. 50 Hz in India) and RMS Supply Voltage (230 V).",
+        "Read XL, XC, Impedance Z, Resonant Frequency f₀, Power Factor, and RMS Current.",
+      ],
+      faqs: [
+        {
+          question: "What happens at Resonance (f = f₀)?",
+          answer:
+            "At resonance, XL equals XC, so Impedance Z is minimum (Z = R), Power Factor cosφ = 1, and circuit current is maximum.",
+        },
+        {
+          question: "How is Peak Voltage related to RMS Voltage?",
+          answer: "V_peak = V_rms × √2 ≈ 1.414 × V_rms.",
+        },
+      ],
+    },
+    gu: {
+      title: "AC સર્કિટ અને RLC રેઝોનન્સ કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      steps: [
+        "Resistance R (Ω), Inductance L (mH) અને Capacitance C (µF) નાખો.",
+        "AC ફ્રીક્વન્સી f (50 Hz) અને સપ્લાય વોલ્ટેજ V_rms નાખો.",
+        "તરત જ XL, XC, Impedance Z, Resonant Frequency f₀ અને RMS કરંટ મેળવો.",
+      ],
+      faqs: [
+        {
+          question: "રેઝોનન્સ (f = f₀) પર શું થાય છે?",
+          answer: "XL = XC થાય છે, તેથી અવરોધ Z લઘુત્તમ (Z = R) અને કરંટ મહત્તમ બને છે.",
+        },
+        {
+          question: "Peak અને RMS વોલ્ટેજ વચ્ચે શું સંબંધ છે?",
+          answer: "V_peak = V_rms × √2 ≈ 1.414 × V_rms.",
+        },
+      ],
+    },
+    hi: {
+      title: "Series RLC AC सर्किट कैलकुलेटर कैसे उपयोग करें",
+      steps: [
+        "प्रतिरोध R (Ω), प्रेरकत्व L (mH) और धारिता C (µF) दर्ज करें।",
+        "AC आवृत्ति f (50 Hz) और RMS वोल्टेज डालें।",
+        "तुरंत XL, XC, प्रतिबाधा Z, अनुनाद आवृत्ति f₀ और RMS करंट देखें।",
+      ],
+      faqs: [
+        {
+          question: "अनुनाद (Resonance) पर क्या होता है?",
+          answer: "XL = XC होने से प्रतिबाधा Z न्यूनतम (Z = R) और करंट अधिकतम होता है।",
+        },
+        {
+          question: "Peak वोल्टेज और RMS वोल्टेज में क्या संबंध है?",
+          answer: "V_peak = V_rms × √2 ≈ 1.414 × V_rms.",
+        },
+      ],
+    },
+  },
+  "library-fine-calculator": {
+    en: {
+      title: "How to Track Library Due Dates & Fines",
+      steps: [
+        "Enter the Book Title, Return Due Date, and your college library's daily late fine (e.g. ₹2 or ₹5/day).",
+        "Click Add to save the book in your browser.",
+        "Check days remaining or overdue fine anytime without any login.",
+      ],
+      faqs: [
+        {
+          question: "Are my issued books saved if I refresh the page?",
+          answer: "Yes, everything is stored locally in your browser's localStorage.",
+        },
+        {
+          question: "Can I also calculate date differences?",
+          answer: "Yes, use our Date Difference Calculator for exact day counts.",
+        },
+      ],
+    },
+    gu: {
+      title: "લાઇબ્રેરી બુક રિટર્ન તારીખ અને દંડ કેવી રીતે ટ્રેક કરવો",
+      steps: [
+        "બુકનું નામ, પરત કરવાની તારીખ અને દૈનિક દંડ (₹/day) નાખો.",
+        "Add દબાવીને તમારા બ્રાઉઝરમાં સેવ કરો.",
+        "ગમે ત્યારે બાકી દિવસો અને કુલ દંડ ચેક કરો.",
+      ],
+      faqs: [
+        {
+          question: "શું પેજ રિફ્રેશ કરવાથી ડેટા જતો રહેશે?",
+          answer: "ના, બધું localStorage માં સેવ રહે છે.",
+        },
+        {
+          question: "બે તારીખ વચ્ચેના દિવસો ગણવા હોય તો?",
+          answer: "Date Difference Calculator વાપરો.",
+        },
+      ],
+    },
+    hi: {
+      title: "लाइब्रेरी किताबों की अंतिम तिथि और फाइन कैसे ट्रैक करें",
+      steps: [
+        "किताब का नाम, लौटाने की तारीख और प्रतिदिन जुर्माना (₹/दिन) दर्ज करें।",
+        "Add दबाकर अपने ब्राउज़र में सेव करें।",
+        "कभी भी बचे दिन और कुल लेट फाइन जांचें।",
+      ],
+      faqs: [
+        {
+          question: "क्या पेज रिफ्रेश करने पर डेटा सुरक्षित रहेगा?",
+          answer: "हाँ, यह आपके ब्राउज़र के localStorage में सेव रहता है।",
+        },
+        {
+          question: "दो तारीखों के बीच दिन गिनने के लिए?",
+          answer: "हमारा Date Difference Calculator उपयोग करें।",
+        },
+      ],
+    },
+  },
+  "study-habit-tracker": {
+    en: {
+      title: "How to Build Daily Study Consistency",
+      steps: [
+        "Add your 3–5 core daily study habits (revision, MCQs, reading, deep focus).",
+        "Tick each day from Monday to Sunday as you complete your habit.",
+        "Click New Week every Monday to reset checkboxes while keeping your habit list.",
+      ],
+      faqs: [
+        {
+          question: "Is my habit checklist saved privately?",
+          answer: "Yes, it is saved only in your browser's localStorage with zero server upload.",
+        },
+        {
+          question: "What consistency score should I aim for?",
+          answer: "Aiming for 80%+ weekly consistency beats irregular 12-hour cramming sessions.",
+        },
+      ],
+    },
+    gu: {
+      title: "રોજિંદા અભ્યાસની આદત અને કન્સિસ્ટન્સી કેવી રીતે ટ્રેક કરવી",
+      steps: [
+        "તમારી 3–5 મુખ્ય રોજિંદી અભ્યાસ આદતો ઉમેરો.",
+        "સોમવારથી રવિવાર સુધી રોજ પૂરી થયેલી આદત ટિક કરો.",
+        "નવા અઠવાડિયે New Week દબાવીને ચેકબોક્સ રિસેટ કરો.",
+      ],
+      faqs: [
+        {
+          question: "શું મારો ચેકલિસ્ટ ડેટા ખાનગી રહેશે?",
+          answer: "હા, તે ફક્ત તમારા બ્રાઉઝરના localStorage માં સેવ રહે છે.",
+        },
+        {
+          question: "સારી કન્સિસ્ટન્સી કેટલી ગણાય?",
+          answer: "સાપ્તાહિક 80%+ કન્સિસ્ટન્સી પરીક્ષાની તૈયારી માટે શ્રેષ્ઠ ગણાય છે.",
+        },
+      ],
+    },
+    hi: {
+      title: "दैनिक पढ़ाई की आदत और कंसिस्टेंसी कैसे ट्रैक करें",
+      steps: [
+        "अपनी 3–5 मुख्य दैनिक पढ़ाई की आदतें जोड़ें।",
+        "सोमवार से रविवार तक रोज़ पूरी होने वाली आदत पर टिक लगाएं।",
+        "हर सोमवार New Week दबाकर चेकबॉक्स रीसेट करें।",
+      ],
+      faqs: [
+        {
+          question: "क्या मेरा हैबिट डेटा निजी रहता है?",
+          answer: "हाँ, यह केवल आपके ब्राउज़र के localStorage में सेव होता है।",
+        },
+        {
+          question: "अच्छी साप्ताहिक कंसिस्टेंसी कितनी होनी चाहिए?",
+          answer: "80%+ साप्ताहिक निरंतरता परीक्षा की तैयारी के लिए बहुत प्रभावी मानी जाती है।",
+        },
+      ],
+    },
+  },
 };
