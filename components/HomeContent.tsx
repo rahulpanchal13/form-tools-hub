@@ -155,9 +155,14 @@ export function HomeContent() {
     <>
       {/* Clean shadcn Header Card */}
       <Card className="px-6 py-8 sm:px-8 sm:py-10">
-        <div className="flex items-center gap-2 text-xs font-semibold text-emerald-600 dark:text-emerald-400">
-          <Lock className="h-3.5 w-3.5" />
-          <span>{t.heroBadge}</span>
+        <div className="flex flex-wrap items-center gap-2 text-xs font-semibold text-emerald-600 dark:text-emerald-400">
+          <span className="inline-flex items-center gap-1 rounded-full bg-primary/10 px-2.5 py-0.5 font-bold text-primary">
+            {TOOLS.length} Tools Live
+          </span>
+          <span className="inline-flex items-center gap-1.5">
+            <Lock className="h-3.5 w-3.5" />
+            {t.heroBadge}
+          </span>
         </div>
 
         <h1 className="mt-3 max-w-3xl text-2xl font-bold leading-snug text-foreground sm:text-3xl">
@@ -248,7 +253,10 @@ export function HomeContent() {
         <div className="mb-4 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <h2 className="text-lg font-bold text-foreground sm:text-xl">
-              {t.allToolsTitle}
+              {t.allToolsTitle}{" "}
+              <span className="text-sm font-semibold text-primary">
+                ({filteredTools.length})
+              </span>
             </h2>
             <p className="mt-0.5 text-[13px] text-muted-foreground sm:text-sm">
               {t.allToolsSub}
@@ -261,7 +269,7 @@ export function HomeContent() {
             <Input
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Search 100+ tools (SGPA, OJAS, PDF...)"
+              placeholder={`Search ${TOOLS.length} tools (SGPA, OJAS, Gold, PDF...)`}
               className="pl-9 pr-8"
               aria-label="Search tools"
             />

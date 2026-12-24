@@ -36,9 +36,9 @@ export function Navbar() {
   const navLinks = [
     { href: "/", label: t.navAllTools },
     { href: "/tools/photo-resizer", label: t.navPhotoSign },
-    { href: "/tools/kb-compressor", label: t.navKbCompressor },
     { href: "/tools/pdf-merger", label: t.navPdfMerger },
-    { href: "/tools/age-calculator", label: t.navAgeCalc },
+    { href: "/tools/percentage-cgpa", label: "CGPA Calc" },
+    { href: "/tools/gold-jewellery-bill-calculator", label: "Gold Bill" },
     { href: "/presets", label: t.navPresets },
   ];
 

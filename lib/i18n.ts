@@ -54,7 +54,7 @@ export interface Translations {
 
 export const TRANSLATIONS: Record<Lang, Translations> = {
   en: {
-    brandSub: "Exam & Sarkari Form Tools",
+    brandSub: "Student, Exam & Utility Tools",
     privacyBadge: "100% Private (No Upload)",
     navAllTools: "All Tools",
     navPhotoSign: "Photo & Sign",
@@ -62,14 +62,14 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
     navPdfMerger: "PDF Merger",
     navAgeCalc: "Age Calc",
     navPresets: "Exam Presets",
-    heroBadge: "100% Free • Zero Login • Files Never Leave Your Phone",
-    heroTitle: "Sarkari & Exam Form Tools in One Click",
+    heroBadge: "100% Free • Zero Login • Files Never Leave Your Device",
+    heroTitle: "AbhyasTools — Student, College & Exam Tools in One Click",
     heroDesc:
-      "Resize Photo & Signature (15KB–50KB) for OJAS, GPSC, SSC, UPSC, NEET, IBPS, PAN & Passport, add Date on Photo (DOP), merge PDFs, and calculate exact exam age.",
+      "All-in-one browser tools for College Students, Engineering, JEE/NEET, Commerce & Sarkari Exams (OJAS, SSC, UPSC). Resize Photo/Sign, merge PDFs, compute SGPA, Physics/Maths, Tax & Gold Jewellery Bills.",
     quickPresets: "Quick Exam Presets:",
     viewAllPresets: "View All Presets →",
-    allToolsTitle: "All Essential Form Tools",
-    allToolsSub: "Fast, mobile-friendly tools designed for Indian competitive exams & portals.",
+    allToolsTitle: "All Student & Exam Tools",
+    allToolsSub: "Fast, mobile-friendly calculators, PDF utilities & form tools running 100% privately in your browser.",
     openTool: "Open Tool",
     trust1Title: "100% Document Privacy",
     trust1Desc:
@@ -85,7 +85,7 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
       "Quick reference for pixel dimensions and KB limits required on major Indian exam portals. Click any exam to resize in 1 click.",
     resizeNow: "Resize Now →",
     footerDesc:
-      "Free, fast, and 100% browser-based tools for students and job seekers filling OJAS, GPSC, SSC, UPSC, NEET, IBPS, PAN, and Passport forms. Your photos and documents never leave your device.",
+      "Free, fast, and 100% browser-based tools for College Students, Engineering, JEE/NEET, Commerce, and Sarkari Exam aspirants (OJAS, SSC, UPSC). Your files never leave your device.",
     footerPopular: "Popular Tools",
     footerPresets: "Exam Presets",
     step1Title: "1. Select Exam Preset (1-Click Auto Size)",
@@ -1632,7 +1632,7 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
     },
   },
   gu: {
-    brandSub: "પરીક્ષા અને સરકારી ફોર્મ ટૂલ્સ",
+    brandSub: "સ્ટુડન્ટ, પરીક્ષા અને ડેઇલી ટૂલ્સ",
     privacyBadge: "100% સુરક્ષિત (નો અપલોડ)",
     navAllTools: "બધા ટૂલ્સ",
     navPhotoSign: "ફોટો અને સહી",
@@ -1641,13 +1641,13 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
     navAgeCalc: "ઉંમર કેલ્ક્યુલેટર",
     navPresets: "પરીક્ષા પ્રીસેટ્સ",
     heroBadge: "100% ફ્રી • લોગિન વગર • ફાઇલ ફોનમાં જ રહેશે",
-    heroTitle: "સરકારી અને પરીક્ષા ફોર્મ ટૂલ્સ એક ક્લિકમાં",
+    heroTitle: "AbhyasTools — સ્ટુડન્ટ, કોલેજ અને પરીક્ષા ટૂલ્સ એક ક્લિકમાં",
     heroDesc:
-      "OJAS, GPSC, SSC, UPSC, NEET, IBPS, PAN અને Passport ફોર્મ માટે ફોટો/સહી સાઇઝ (15KB–50KB), ફોટો પર તારીખ (DOP), PDF મર્જ અને ઉંમર ગણતરી — બધું એક જ જગ્યાએ.",
+      "કોલેજ સ્ટુડન્ટ્સ, એન્જિનિયરિંગ, JEE/NEET, કોમર્સ અને સરકારી પરીક્ષાઓ (OJAS, SSC, UPSC) માટે ફોટો/સહી સાઇઝ, PDF મર્જ, SGPA, સાયન્સ કેલ્ક્યુલેટર અને ગોલ્ડ બિલ કેલ્ક્યુલેટર.",
     quickPresets: "ઝડપી પરીક્ષા પ્રીસેટ્સ:",
     viewAllPresets: "બધા પ્રીસેટ્સ જુઓ →",
-    allToolsTitle: "બધા જરૂરી ફોર્મ ટૂલ્સ",
-    allToolsSub: "ભારતીય સ્પર્ધાત્મક પરીક્ષાઓ અને પોર્ટલ માટે ઝડપી અને મોબાઇલ-ફ્રેન્ડલી ટૂલ્સ.",
+    allToolsTitle: "બધા સ્ટુડન્ટ અને ફોર્મ ટૂલ્સ",
+    allToolsSub: "વિદ્યાર્થીઓ, કોલેજ લેબ્સ અને ભારતીય પરીક્ષાઓ માટે ઝડપી અને મોબાઇલ-ફ્રેન્ડલી ટૂલ્સ.",
     openTool: "ટૂલ ખોલો",
     trust1Title: "100% ડોક્યુમેન્ટ પ્રાઇવસી",
     trust1Desc:
@@ -1663,7 +1663,7 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
       "મુખ્ય પરીક્ષાઓ માટે જરૂરી પિક્સેલ અને KB સાઇઝની યાદી. 1 ક્લિકમાં રિસાઇઝ કરવા પરીક્ષા પર ક્લિક કરો.",
     resizeNow: "રિસાઇઝ કરો →",
     footerDesc:
-      "OJAS, GPSC, SSC, UPSC, NEET, IBPS, PAN અને Passport ફોર્મ ભરતા વિદ્યાર્થીઓ માટે ફ્રી અને 100% બ્રાઉઝર-આધારિત ટૂલ્સ. તમારા ડોક્યુમેન્ટ્સ તમારા ડિવાઇસની બહાર જતા નથી.",
+      "કોલેજ સ્ટુડન્ટ્સ, એન્જિનિયરિંગ, JEE/NEET, કોમર્સ અને સરકારી પરીક્ષા (OJAS, SSC, UPSC) માટે ફ્રી અને 100% બ્રાઉઝર-આધારિત ટૂલ્સ. તમારા ડોક્યુમેન્ટ્સ તમારા ડિવાઇસની બહાર જતા નથી.",
     footerPopular: "લોકપ્રિય ટૂલ્સ",
     footerPresets: "પરીક્ષા પ્રીસેટ્સ",
     step1Title: "1. પરીક્ષા પ્રીસેટ પસંદ કરો (1-ક્લિક ઓટો સાઇઝ)",
@@ -3210,7 +3210,7 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
     },
   },
   hi: {
-    brandSub: "परीक्षा और सरकारी फॉर्म टूल्स",
+    brandSub: "स्टूडेंट, परीक्षा और डेली टूल्स",
     privacyBadge: "100% सुरक्षित (नो अपलोड)",
     navAllTools: "सभी टूल्स",
     navPhotoSign: "फोटो और साइन",
@@ -3219,13 +3219,13 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
     navAgeCalc: "आयु कैलकुलेटर",
     navPresets: "परीक्षा प्रीसेट्स",
     heroBadge: "100% फ्री • बिना लॉगिन • फाइलें फोन में ही रहेंगी",
-    heroTitle: "सरकारी और परीक्षा फॉर्म टूल्स एक क्लिक में",
+    heroTitle: "AbhyasTools — स्टूडेंट, कॉलेज और परीक्षा टूल्स एक क्लिक में",
     heroDesc:
-      "OJAS, GPSC, SSC, UPSC, NEET, IBPS, PAN और Passport के लिए फोटो/साइन साइज (15KB–50KB), फोटो पर तारीख (DOP), PDF मर्ज और उम्र की गणना एक ही जगह।",
+      "कॉलेज छात्रों, इंजीनियरिंग, JEE/NEET, कॉमर्स और सरकारी परीक्षाओं (OJAS, SSC, UPSC) के लिए फोटो/साइन रिसाइज, PDF मर्ज, SGPA, साइंस कैलकुलेटर और गोल्ड बिल कैलकुलेटर।",
     quickPresets: "त्वरित परीक्षा प्रीसेट्स:",
     viewAllPresets: "सभी प्रीसेट्स देखें →",
-    allToolsTitle: "सभी जरूरी फॉर्म टूल्स",
-    allToolsSub: "भारतीय प्रतियोगी परीक्षाओं और सरकारी पोर्टल्स के लिए तेज़ व मोबाइल-फ्रेंडली टूल्स।",
+    allToolsTitle: "सभी स्टूडेंट और फॉर्म टूल्स",
+    allToolsSub: "कॉलेज छात्रों, प्रयोगशालाओं और भारतीय परीक्षाओं के लिए तेज़ व मोबाइल-फ्रेंडली टूल्स।",
     openTool: "टूल खोलें",
     trust1Title: "100% डॉक्यूमेंट प्राइवेसी",
     trust1Desc:
@@ -3241,7 +3241,7 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
       "प्रमुख भारतीय परीक्षाओं के लिए पिक्सेल और KB सीमा की सूची। 1 क्लिक में रिसाइज करने के लिए क्लिक करें।",
     resizeNow: "रिसाइज करें →",
     footerDesc:
-      "OJAS, GPSC, SSC, UPSC, NEET, IBPS, PAN और Passport फॉर्म भरने वाले छात्रों के लिए 100% फ्री ब्राउज़र-आधारित टूल्स। आपके दस्तावेज़ कभी आपके डिवाइस से बाहर नहीं जाते।",
+      "कॉलेज छात्रों, इंजीनियरिंग, JEE/NEET, कॉमर्स और सरकारी परीक्षाओं (OJAS, SSC, UPSC) के लिए 100% फ्री ब्राउज़र-आधारित टूल्स। आपके दस्तावेज़ कभी आपके डिवाइस से बाहर नहीं जाते।",
     footerPopular: "लोकप्रिय टूल्स",
     footerPresets: "परीक्षा प्रीसेट्स",
     step1Title: "1. परीक्षा प्रीसेट चुनें (1-क्लिक ऑटो साइज)",
