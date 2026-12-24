@@ -89,7 +89,7 @@ export default function RootLayout({
       </head>
       <body className="flex min-h-full flex-col bg-background text-foreground">
         <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-9D1BWQ0VHH"
+          src="https://www.googletagmanager.com/gtag/js?id=G-JXB155X1VZ"
           strategy="afterInteractive"
         />
         <Script id="google-analytics" strategy="afterInteractive">
@@ -97,7 +97,7 @@ export default function RootLayout({
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
-            gtag('config', 'G-9D1BWQ0VHH');
+            gtag('config', 'G-JXB155X1VZ');
           `}
         </Script>
         <ThemeProvider>
