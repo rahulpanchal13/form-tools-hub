@@ -154,7 +154,7 @@ export function HomeContent() {
   return (
     <>
       {/* Clean shadcn Header Card */}
-      <Card className="px-6 py-8 sm:px-8 sm:py-10">
+      <Card className="px-4 py-6 sm:px-8 sm:py-10">
         <div className="flex flex-wrap items-center gap-2 text-xs font-semibold text-emerald-600 dark:text-emerald-400">
           <span className="inline-flex items-center gap-1 rounded-full bg-primary/10 px-2.5 py-0.5 font-bold text-primary">
             {TOOLS.length} Tools Live
