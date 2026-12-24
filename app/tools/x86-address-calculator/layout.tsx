@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "8086 Physical Address (Segment:Offset) Calculator | FormSeva Hub",
+  title: "8086 Physical Address (Segment:Offset) Calculator",
   description:
     "Calculate 20-bit Physical Memory Address (Segment × 16 + Offset) from 16-bit Hexadecimal Segment and Offset registers for 8086 Microprocessor labs.",
   keywords: [
@@ -10,6 +10,12 @@ export const metadata: Metadata = {
     "microprocessor 8086 lab calculator",
   ],
   alternates: { canonical: "/tools/x86-address-calculator" },
+  openGraph: {
+    title: "8086 Physical Address (Segment:Offset) Calculator",
+    description: "Calculate 20-bit Physical Memory Address (Segment × 16 + Offset) from 16-bit Hexadecimal Segment and Offset registers for 8086 Microprocessor labs.",
+    url: "/tools/x86-address-calculator",
+    type: "website",
+  },
 };
 
 export default function X86AddressLayout({

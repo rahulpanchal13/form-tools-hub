@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Beer-Lambert Law & Spectrophotometer Calculator | FormSeva Hub",
+  title: "Beer-Lambert Law & Spectrophotometer Calculator",
   description:
     "Solve Beer-Lambert Law (A = ε·c·l), convert Absorbance ↔ % Transmittance, and find unknown Concentration for Chemistry & Pharmacy labs.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "pharmacy analytical chemistry calculator",
   ],
   alternates: { canonical: "/tools/beer-lambert-calculator" },
+  openGraph: {
+    title: "Beer-Lambert Law & Spectrophotometer Calculator",
+    description: "Solve Beer-Lambert Law (A = ε·c·l), convert Absorbance ↔ % Transmittance, and find unknown Concentration for Chemistry & Pharmacy labs.",
+    url: "/tools/beer-lambert-calculator",
+    type: "website",
+  },
 };
 
 export default function BeerLambertLayout({

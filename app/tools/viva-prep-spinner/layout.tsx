@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Lab Viva & Oral Mock Question Picker | FormSeva Hub",
+  title: "Lab Viva & Oral Mock Question Picker",
   description:
     "Paste your viva or interview questions and practice rapid random oral questions with a live countdown timer — 100% offline for students.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "semester practical viva prep",
   ],
   alternates: { canonical: "/tools/viva-prep-spinner" },
+  openGraph: {
+    title: "Lab Viva & Oral Mock Question Picker",
+    description: "Paste your viva or interview questions and practice rapid random oral questions with a live countdown timer — 100% offline for students.",
+    url: "/tools/viva-prep-spinner",
+    type: "website",
+  },
 };
 
 export default function VivaPrepLayout({

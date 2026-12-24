@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Exam Portal Password Strength Checker (Offline) | FormSeva Hub",
+  title: "Exam Portal Password Strength Checker (Offline)",
   description:
     "Test your password strength against exam portal rules (Length ≥ 8, Uppercase, Lowercase, Digit, Symbol, No weak patterns) 100% locally in your browser.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "strong password tester",
   ],
   alternates: { canonical: "/tools/password-strength" },
+  openGraph: {
+    title: "Exam Portal Password Strength Checker (Offline)",
+    description: "Test your password strength against exam portal rules (Length ≥ 8, Uppercase, Lowercase, Digit, Symbol, No weak patterns) 100% locally in your browser.",
+    url: "/tools/password-strength",
+    type: "website",
+  },
 };
 
 export default function PasswordStrengthLayout({

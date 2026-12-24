@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "College Leave Application & Bonafide Letter Generator | FormSeva Hub",
+  title: "College Leave Application & Bonafide Letter Generator",
   description:
     "Generate formal Medical Leave, Exam/Event Leave, or Bonafide Certificate request letters for school and college in 1 minute. Copy or save as PDF.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "school leave application maker",
   ],
   alternates: { canonical: "/tools/leave-letter-maker" },
+  openGraph: {
+    title: "College Leave Application & Bonafide Letter Generator",
+    description: "Generate formal Medical Leave, Exam/Event Leave, or Bonafide Certificate request letters for school and college in 1 minute. Copy or save as PDF.",
+    url: "/tools/leave-letter-maker",
+    type: "website",
+  },
 };
 
 export default function LeaveLetterLayout({

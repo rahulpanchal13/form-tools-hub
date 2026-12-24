@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "image format converter",
   ],
   alternates: { canonical: "/tools/image-converter" },
+  openGraph: {
+    title: "Image Format Converter (JPG, PNG, WebP) — Free Online",
+    description: "Convert PNG, WebP, or JPG images to exact JPG, PNG, or WebP format in 1 click inside your browser. 100% private, zero server upload.",
+    url: "/tools/image-converter",
+    type: "website",
+  },
 };
 
 export default function ImageConverterLayout({

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Three-Phase AC Power & Star-Delta Converter | FormSeva Hub",
+  title: "Three-Phase AC Power & Star-Delta Converter",
   description:
     "Calculate Three-Phase Active (kW), Reactive (kVAR), and Apparent Power (kVA) plus Star (Y) ↔ Delta (Δ) equal/unequal resistor conversions.",
   keywords: [
@@ -10,6 +10,12 @@ export const metadata: Metadata = {
     "electrical engineering ac power",
   ],
   alternates: { canonical: "/tools/three-phase-power-calculator" },
+  openGraph: {
+    title: "Three-Phase AC Power & Star-Delta Converter",
+    description: "Calculate Three-Phase Active (kW), Reactive (kVAR), and Apparent Power (kVA) plus Star (Y) ↔ Delta (Δ) equal/unequal resistor conversions.",
+    url: "/tools/three-phase-power-calculator",
+    type: "website",
+  },
 };
 
 export default function ThreePhasePowerLayout({

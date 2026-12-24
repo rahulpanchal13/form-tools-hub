@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "ojas signature cleaner",
   ],
   alternates: { canonical: "/tools/signature-cleaner" },
+  openGraph: {
+    title: "Signature Whitener & Background Cleaner (White BG + 15KB)",
+    description: "Remove grey shadow from phone-clicked signature photos, make background pure white, sharpen ink, and compress to 15KB or 20KB for OJAS, GPSC, and SSC.",
+    url: "/tools/signature-cleaner",
+    type: "website",
+  },
 };
 
 export default function SignatureCleanerLayout({

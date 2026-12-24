@@ -24,7 +24,7 @@ function base64ToUtf8(b64: string): string {
 }
 
 export default function Base64EncoderPage() {
-  const [text, setText] = useState("FormSeva Hub Student Lab 2026");
+  const [text, setText] = useState("AbhyasTools Student Lab 2026");
   const [error, setError] = useState<string | null>(null);
   const [copied, setCopied] = useState(false);
 

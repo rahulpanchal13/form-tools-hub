@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Scientific Calculator with History (Sin, Cos, Log, √) | FormSeva Hub",
+  title: "Scientific Calculator with History (Sin, Cos, Log, √)",
   description:
     "Free online Scientific Calculator with sin, cos, tan, log, ln, sqrt, powers, factorial, DEG/RAD mode, and calculation history for Science & Engineering students.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "student scientific calculator",
   ],
   alternates: { canonical: "/tools/scientific-calculator" },
+  openGraph: {
+    title: "Scientific Calculator with History (Sin, Cos, Log, √)",
+    description: "Free online Scientific Calculator with sin, cos, tan, log, ln, sqrt, powers, factorial, DEG/RAD mode, and calculation history for Science & Engineering students.",
+    url: "/tools/scientific-calculator",
+    type: "website",
+  },
 };
 
 export default function ScientificCalculatorLayout({

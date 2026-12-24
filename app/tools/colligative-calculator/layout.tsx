@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Colligative Properties (ΔTb, ΔTf & Osmotic Pressure) | FormSeva Hub",
+  title: "Colligative Properties (ΔTb, ΔTf & Osmotic Pressure)",
   description:
     "Calculate Boiling Point Elevation (ΔTb = iKbm), Freezing Point Depression (ΔTf = iKfm), and Osmotic Pressure (π = iMRT) for Class 12 Chemistry, JEE, and NEET.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "osmotic pressure imrt calculator",
   ],
   alternates: { canonical: "/tools/colligative-calculator" },
+  openGraph: {
+    title: "Colligative Properties (ΔTb, ΔTf & Osmotic Pressure)",
+    description: "Calculate Boiling Point Elevation (ΔTb = iKbm), Freezing Point Depression (ΔTf = iKfm), and Osmotic Pressure (π = iMRT) for Class 12 Chemistry, JEE, and NEET.",
+    url: "/tools/colligative-calculator",
+    type: "website",
+  },
 };
 
 export default function ColligativeLayout({

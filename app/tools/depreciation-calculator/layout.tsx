@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Depreciation (SLM & WDV) Accounting Calculator | FormSeva Hub",
+  title: "Depreciation (SLM & WDV) Accounting Calculator",
   description:
     "Generate a year-by-year Depreciation Schedule using Straight-Line Method (SLM) and Written Down Value (WDV) for B.Com, BBA, and CA Foundation.",
   keywords: [
@@ -10,6 +10,12 @@ export const metadata: Metadata = {
     "bcom ca foundation accountancy calculator",
   ],
   alternates: { canonical: "/tools/depreciation-calculator" },
+  openGraph: {
+    title: "Depreciation (SLM & WDV) Accounting Calculator",
+    description: "Generate a year-by-year Depreciation Schedule using Straight-Line Method (SLM) and Written Down Value (WDV) for B.Com, BBA, and CA Foundation.",
+    url: "/tools/depreciation-calculator",
+    type: "website",
+  },
 };
 
 export default function DepreciationLayout({

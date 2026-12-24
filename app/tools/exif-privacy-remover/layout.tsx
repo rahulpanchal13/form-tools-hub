@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Photo EXIF & GPS Location Privacy Remover (Free) | FormSeva Hub",
+  title: "Photo EXIF & GPS Location Privacy Remover (Free)",
   description:
     "Strip hidden EXIF metadata, GPS location, and camera model details from your phone photos locally in your browser before uploading to portals.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "privacy photo cleaner browser",
   ],
   alternates: { canonical: "/tools/exif-privacy-remover" },
+  openGraph: {
+    title: "Photo EXIF & GPS Location Privacy Remover (Free)",
+    description: "Strip hidden EXIF metadata, GPS location, and camera model details from your phone photos locally in your browser before uploading to portals.",
+    url: "/tools/exif-privacy-remover",
+    type: "website",
+  },
 };
 
 export default function ExifPrivacyRemoverLayout({

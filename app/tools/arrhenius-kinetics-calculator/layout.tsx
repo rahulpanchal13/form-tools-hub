@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Arrhenius Activation Energy (Ea) Calculator | FormSeva Hub",
+  title: "Arrhenius Activation Energy (Ea) Calculator",
   description:
     "Solve Arrhenius Equation ln(k2/k1) = (Ea/R)(1/T1 - 1/T2) for Chemical Kinetics Activation Energy Ea in kJ/mol for Class 12, JEE, and NEET.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "jee neet chemical kinetics calculator",
   ],
   alternates: { canonical: "/tools/arrhenius-kinetics-calculator" },
+  openGraph: {
+    title: "Arrhenius Activation Energy (Ea) Calculator",
+    description: "Solve Arrhenius Equation ln(k2/k1) = (Ea/R)(1/T1 - 1/T2) for Chemical Kinetics Activation Energy Ea in kJ/mol for Class 12, JEE, and NEET.",
+    url: "/tools/arrhenius-kinetics-calculator",
+    type: "website",
+  },
 };
 
 export default function ArrheniusLayout({

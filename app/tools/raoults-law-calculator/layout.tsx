@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Raoult's Law & Vapor Pressure Calculator | FormSeva Hub",
+  title: "Raoult's Law & Vapor Pressure Calculator",
   description:
     "Calculate Total Vapor Pressure of an Ideal Binary Solution (P_total = P°A·XA + P°B·XB) and Vapor Phase Mole Fractions for Chemistry.",
   keywords: [
@@ -10,6 +10,12 @@ export const metadata: Metadata = {
     "class 12 solutions chemistry calculator",
   ],
   alternates: { canonical: "/tools/raoults-law-calculator" },
+  openGraph: {
+    title: "Raoult's Law & Vapor Pressure Calculator",
+    description: "Calculate Total Vapor Pressure of an Ideal Binary Solution (P_total = P°A·XA + P°B·XB) and Vapor Phase Mole Fractions for Chemistry.",
+    url: "/tools/raoults-law-calculator",
+    type: "website",
+  },
 };
 
 export default function RaoultsLawLayout({

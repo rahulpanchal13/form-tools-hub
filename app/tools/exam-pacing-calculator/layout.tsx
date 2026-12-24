@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Exam Hall Time-Per-Question Pacing Calculator | FormSeva Hub",
+  title: "Exam Hall Time-Per-Question Pacing Calculator",
   description:
     "Plan your exact time per question (minutes/seconds) and OMR/revision buffer for JEE, NEET, GPSC, SSC, UPSC, and Board exams.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "competitive exam time management",
   ],
   alternates: { canonical: "/tools/exam-pacing-calculator" },
+  openGraph: {
+    title: "Exam Hall Time-Per-Question Pacing Calculator",
+    description: "Plan your exact time per question (minutes/seconds) and OMR/revision buffer for JEE, NEET, GPSC, SSC, UPSC, and Board exams.",
+    url: "/tools/exam-pacing-calculator",
+    type: "website",
+  },
 };
 
 export default function ExamPacingLayout({

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Empirical & Molecular Formula Finder | FormSeva Hub",
+  title: "Empirical & Molecular Formula Finder",
   description:
     "Calculate Empirical Formula and Molecular Formula from % composition of C, H, N, O and Molar Mass for Class 11 Chemistry, JEE, and NEET.",
   keywords: [
@@ -10,6 +10,12 @@ export const metadata: Metadata = {
     "mole concept empirical formula",
   ],
   alternates: { canonical: "/tools/empirical-formula-calculator" },
+  openGraph: {
+    title: "Empirical & Molecular Formula Finder",
+    description: "Calculate Empirical Formula and Molecular Formula from % composition of C, H, N, O and Molar Mass for Class 11 Chemistry, JEE, and NEET.",
+    url: "/tools/empirical-formula-calculator",
+    type: "website",
+  },
 };
 
 export default function EmpiricalFormulaLayout({

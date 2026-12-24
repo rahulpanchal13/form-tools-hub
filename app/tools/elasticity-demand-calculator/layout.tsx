@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Price Elasticity of Demand Calculator | FormSeva Hub",
+  title: "Price Elasticity of Demand Calculator",
   description:
     "Calculate Price Elasticity of Demand (Midpoint / Arc Elasticity) and classify Elastic, Inelastic, or Unitary Elastic goods for Economics & Commerce.",
   keywords: [
@@ -10,6 +10,12 @@ export const metadata: Metadata = {
     "elastic inelastic unitary demand",
   ],
   alternates: { canonical: "/tools/elasticity-demand-calculator" },
+  openGraph: {
+    title: "Price Elasticity of Demand Calculator",
+    description: "Calculate Price Elasticity of Demand (Midpoint / Arc Elasticity) and classify Elastic, Inelastic, or Unitary Elastic goods for Economics & Commerce.",
+    url: "/tools/elasticity-demand-calculator",
+    type: "website",
+  },
 };
 
 export default function ElasticityDemandLayout({

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Markdown Notes to Clean PDF & HTML Previewer | FormSeva Hub",
+  title: "Markdown Notes to Clean PDF & HTML Previewer",
   description:
     "Write Markdown study notes or README.md files with live preview, copy HTML, or save cleanly as an A4 PDF in 1 click.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "markdown notes to html",
   ],
   alternates: { canonical: "/tools/markdown-notes" },
+  openGraph: {
+    title: "Markdown Notes to Clean PDF & HTML Previewer",
+    description: "Write Markdown study notes or README.md files with live preview, copy HTML, or save cleanly as an A4 PDF in 1 click.",
+    url: "/tools/markdown-notes",
+    type: "website",
+  },
 };
 
 export default function MarkdownNotesLayout({

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "SI Prefix & Dimension Checker | FormSeva Hub",
+  title: "SI Prefix & Dimension Checker",
   description:
     "Convert between SI Metric Prefixes (Tera, Giga, Mega, Kilo, Milli, Micro, Nano, Pico, Femto) and verify Physics SI base dimensions.",
   keywords: [
@@ -10,6 +10,12 @@ export const metadata: Metadata = {
     "metric unit prefix calculator",
   ],
   alternates: { canonical: "/tools/si-prefix-dimension-checker" },
+  openGraph: {
+    title: "SI Prefix & Dimension Checker",
+    description: "Convert between SI Metric Prefixes (Tera, Giga, Mega, Kilo, Milli, Micro, Nano, Pico, Femto) and verify Physics SI base dimensions.",
+    url: "/tools/si-prefix-dimension-checker",
+    type: "website",
+  },
 };
 
 export default function SiPrefixDimensionLayout({

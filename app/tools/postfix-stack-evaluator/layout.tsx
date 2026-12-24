@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "DSA Postfix (RPN) Stack Evaluator | FormSeva Hub",
+  title: "DSA Postfix (RPN) Stack Evaluator",
   description:
     "Evaluate Reverse Polish Notation (Postfix) arithmetic expressions step-by-step with a live Stack trace for Data Structures & Algorithms.",
   keywords: [
@@ -10,6 +10,12 @@ export const metadata: Metadata = {
     "data structures stack evaluation",
   ],
   alternates: { canonical: "/tools/postfix-stack-evaluator" },
+  openGraph: {
+    title: "DSA Postfix (RPN) Stack Evaluator",
+    description: "Evaluate Reverse Polish Notation (Postfix) arithmetic expressions step-by-step with a live Stack trace for Data Structures & Algorithms.",
+    url: "/tools/postfix-stack-evaluator",
+    type: "website",
+  },
 };
 
 export default function PostfixStackLayout({

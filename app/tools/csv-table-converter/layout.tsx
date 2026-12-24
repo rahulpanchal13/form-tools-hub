@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "CSV / Excel to Markdown Table & JSON Converter | FormSeva Hub",
+  title: "CSV / Excel to Markdown Table & JSON Converter",
   description:
     "Convert CSV or Excel tab-separated data into a clean Markdown Table or JSON array locally in your browser with 1-click Copy.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "github readme table generator",
   ],
   alternates: { canonical: "/tools/csv-table-converter" },
+  openGraph: {
+    title: "CSV / Excel to Markdown Table & JSON Converter",
+    description: "Convert CSV or Excel tab-separated data into a clean Markdown Table or JSON array locally in your browser with 1-click Copy.",
+    url: "/tools/csv-table-converter",
+    type: "website",
+  },
 };
 
 export default function CsvTableConverterLayout({

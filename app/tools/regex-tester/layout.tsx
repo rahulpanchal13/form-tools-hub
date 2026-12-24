@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Regex Tester & Live Pattern Matcher (CS / Coding) | FormSeva Hub",
+  title: "Regex Tester & Live Pattern Matcher (CS / Coding)",
   description:
     "Test Regular Expressions (Regex) with live match highlighting, flags (g, i, m), and quick presets for Email, Phone, and Date validation.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "cs coding regex practice tool",
   ],
   alternates: { canonical: "/tools/regex-tester" },
+  openGraph: {
+    title: "Regex Tester & Live Pattern Matcher (CS / Coding)",
+    description: "Test Regular Expressions (Regex) with live match highlighting, flags (g, i, m), and quick presets for Email, Phone, and Date validation.",
+    url: "/tools/regex-tester",
+    type: "website",
+  },
 };
 
 export default function RegexTesterLayout({

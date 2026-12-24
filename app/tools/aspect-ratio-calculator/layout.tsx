@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Aspect Ratio & Proportional Resize Calculator | FormSeva Hub",
+  title: "Aspect Ratio & Proportional Resize Calculator",
   description:
     "Calculate simplified Aspect Ratio (16:9, 4:5, 3:4) from Width × Height and compute proportional resize dimensions for posters, photos, and slides.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "photo poster dimension calculator",
   ],
   alternates: { canonical: "/tools/aspect-ratio-calculator" },
+  openGraph: {
+    title: "Aspect Ratio & Proportional Resize Calculator",
+    description: "Calculate simplified Aspect Ratio (16:9, 4:5, 3:4) from Width × Height and compute proportional resize dimensions for posters, photos, and slides.",
+    url: "/tools/aspect-ratio-calculator",
+    type: "website",
+  },
 };
 
 export default function AspectRatioLayout({

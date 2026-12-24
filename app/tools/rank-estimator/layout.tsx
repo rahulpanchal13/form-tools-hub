@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Percentile to Expected Rank Calculator (JEE, GUJCET, CAT) | FormSeva Hub",
+  title: "Percentile to Expected Rank Calculator (JEE, GUJCET, CAT)",
   description:
     "Estimate your expected All-India or State Rank from your exam percentile and total appeared candidates for JEE Main, GUJCET, CAT, and MHT-CET.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "cat percentile to rank calculator",
   ],
   alternates: { canonical: "/tools/rank-estimator" },
+  openGraph: {
+    title: "Percentile to Expected Rank Calculator (JEE, GUJCET, CAT)",
+    description: "Estimate your expected All-India or State Rank from your exam percentile and total appeared candidates for JEE Main, GUJCET, CAT, and MHT-CET.",
+    url: "/tools/rank-estimator",
+    type: "website",
+  },
 };
 
 export default function RankEstimatorLayout({

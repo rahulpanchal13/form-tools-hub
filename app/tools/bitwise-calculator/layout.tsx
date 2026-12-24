@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Bitwise Operator Calculator (AND, OR, XOR, Shift) | FormSeva Hub",
+  title: "Bitwise Operator Calculator (AND, OR, XOR, Shift)",
   description:
     "Calculate Bitwise AND (&), OR (|), XOR (^), Left Shift (<<), and Right Shift (>>) in both Decimal and 8-bit/16-bit Binary for C, C++, and Java.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "c programming bitwise calculator",
   ],
   alternates: { canonical: "/tools/bitwise-calculator" },
+  openGraph: {
+    title: "Bitwise Operator Calculator (AND, OR, XOR, Shift)",
+    description: "Calculate Bitwise AND (&), OR (|), XOR (^), Left Shift (<<), and Right Shift (>>) in both Decimal and 8-bit/16-bit Binary for C, C++, and Java.",
+    url: "/tools/bitwise-calculator",
+    type: "website",
+  },
 };
 
 export default function BitwiseCalculatorLayout({

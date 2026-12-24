@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Circular Motion & Banking of Roads Calculator | FormSeva Hub",
+  title: "Circular Motion & Banking of Roads Calculator",
   description:
     "Calculate Centripetal Force (mv²/r), Centripetal Acceleration (v²/r), Max Safe Turning Speed (√μrg), and Ideal Banking Angle (tanθ = v²/rg).",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "jee neet circular motion calculator",
   ],
   alternates: { canonical: "/tools/circular-motion-calculator" },
+  openGraph: {
+    title: "Circular Motion & Banking of Roads Calculator",
+    description: "Calculate Centripetal Force (mv²/r), Centripetal Acceleration (v²/r), Max Safe Turning Speed (√μrg), and Ideal Banking Angle (tanθ = v²/rg).",
+    url: "/tools/circular-motion-calculator",
+    type: "website",
+  },
 };
 
 export default function CircularMotionLayout({

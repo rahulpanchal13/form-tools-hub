@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "QR Code Reader & Scanner (From Uploaded Image) | FormSeva Hub",
+  title: "QR Code Reader & Scanner (From Uploaded Image)",
   description:
     "Scan and decode QR codes from admit cards, marksheets, or screenshots locally in your browser. Copy text or open links in 1 click.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "admit card qr scanner",
   ],
   alternates: { canonical: "/tools/qr-scanner" },
+  openGraph: {
+    title: "QR Code Reader & Scanner (From Uploaded Image)",
+    description: "Scan and decode QR codes from admit cards, marksheets, or screenshots locally in your browser. Copy text or open links in 1 click.",
+    url: "/tools/qr-scanner",
+    type: "website",
+  },
 };
 
 export default function QrScannerLayout({

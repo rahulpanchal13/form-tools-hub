@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "2D & 3D Geometry Area, Perimeter & Volume Calculator | FormSeva Hub",
+  title: "2D & 3D Geometry Area, Perimeter & Volume Calculator",
   description:
     "Calculate Area, Perimeter, Surface Area, and Volume for Circle, Rectangle, Triangle, Cylinder, Cone, and Sphere instantly.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "geometry mensuration calculator",
   ],
   alternates: { canonical: "/tools/geometry-calculator" },
+  openGraph: {
+    title: "2D & 3D Geometry Area, Perimeter & Volume Calculator",
+    description: "Calculate Area, Perimeter, Surface Area, and Volume for Circle, Rectangle, Triangle, Cylinder, Cone, and Sphere instantly.",
+    url: "/tools/geometry-calculator",
+    type: "website",
+  },
 };
 
 export default function GeometryCalculatorLayout({

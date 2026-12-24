@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Study Flashcards & Quick Revision Deck | FormSeva Hub",
+  title: "Study Flashcards & Quick Revision Deck",
   description:
     "Create and practice interactive flip flashcards for GPSC, UPSC, SSC, NEET, and college exams. Saved locally in your browser with zero login.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "interactive flip cards for students",
   ],
   alternates: { canonical: "/tools/flashcards" },
+  openGraph: {
+    title: "Study Flashcards & Quick Revision Deck",
+    description: "Create and practice interactive flip flashcards for GPSC, UPSC, SSC, NEET, and college exams. Saved locally in your browser with zero login.",
+    url: "/tools/flashcards",
+    type: "website",
+  },
 };
 
 export default function FlashcardsLayout({

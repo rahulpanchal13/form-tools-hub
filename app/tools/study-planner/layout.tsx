@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Exam Syllabus & Chapter Revision Tracker | FormSeva Hub",
+  title: "Exam Syllabus & Chapter Revision Tracker",
   description:
     "Track your exam syllabus chapters with Not Started, Revised, and Mastered status plus overall completion percentage. Saved locally in your browser.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "syllabus completion tracker free",
   ],
   alternates: { canonical: "/tools/study-planner" },
+  openGraph: {
+    title: "Exam Syllabus & Chapter Revision Tracker",
+    description: "Track your exam syllabus chapters with Not Started, Revised, and Mastered status plus overall completion percentage. Saved locally in your browser.",
+    url: "/tools/study-planner",
+    type: "website",
+  },
 };
 
 export default function StudyPlannerLayout({

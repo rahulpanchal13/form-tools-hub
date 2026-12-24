@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "PDF Copy-Paste Text Cleaner & Case Formatter | FormSeva Hub",
+  title: "PDF Copy-Paste Text Cleaner & Case Formatter",
   description:
     "Clean broken PDF line breaks, remove extra spaces, and convert text to UPPERCASE, lowercase, Title Case, or Sentence case in 1 click.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "assignment text cleaner online",
   ],
   alternates: { canonical: "/tools/text-formatter" },
+  openGraph: {
+    title: "PDF Copy-Paste Text Cleaner & Case Formatter",
+    description: "Clean broken PDF line breaks, remove extra spaces, and convert text to UPPERCASE, lowercase, Title Case, or Sentence case in 1 click.",
+    url: "/tools/text-formatter",
+    type: "website",
+  },
 };
 
 export default function TextFormatterLayout({

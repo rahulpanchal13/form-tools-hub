@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AC Circuit, RLC Impedance & Resonance Calculator | FormSeva Hub",
+  title: "AC Circuit, RLC Impedance & Resonance Calculator",
   description:
     "Calculate Inductive Reactance XL, Capacitive Reactance XC, Series RLC Impedance Z, Resonant Frequency f₀, Power Factor cosφ, and RMS/Peak Voltage.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "rms to peak voltage calculator",
   ],
   alternates: { canonical: "/tools/ac-circuit-calculator" },
+  openGraph: {
+    title: "AC Circuit, RLC Impedance & Resonance Calculator",
+    description: "Calculate Inductive Reactance XL, Capacitive Reactance XC, Series RLC Impedance Z, Resonant Frequency f₀, Power Factor cosφ, and RMS/Peak Voltage.",
+    url: "/tools/ac-circuit-calculator",
+    type: "website",
+  },
 };
 
 export default function AcCircuitLayout({

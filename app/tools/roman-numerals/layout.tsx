@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Roman Numerals Converter (Number ↔ Roman) | FormSeva Hub",
+  title: "Roman Numerals Converter (Number ↔ Roman)",
   description:
     "Convert numbers (1–3999) to Roman Numerals and Roman Numerals back to numbers instantly for Maths, History, and document headings.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "roman numeral to number calculator",
   ],
   alternates: { canonical: "/tools/roman-numerals" },
+  openGraph: {
+    title: "Roman Numerals Converter (Number ↔ Roman)",
+    description: "Convert numbers (1–3999) to Roman Numerals and Roman Numerals back to numbers instantly for Maths, History, and document headings.",
+    url: "/tools/roman-numerals",
+    type: "website",
+  },
 };
 
 export default function RomanNumeralsLayout({

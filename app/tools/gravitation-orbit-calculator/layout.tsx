@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Gravitation, Escape & Orbital Velocity Calculator | FormSeva Hub",
+  title: "Gravitation, Escape & Orbital Velocity Calculator",
   description:
     "Calculate Universal Gravitational Force (F = GMm/r²), Orbital Velocity, Escape Velocity, and Gravity g at Altitude h for Class 11–12, JEE, and NEET.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "jee neet gravitation calculator",
   ],
   alternates: { canonical: "/tools/gravitation-orbit-calculator" },
+  openGraph: {
+    title: "Gravitation, Escape & Orbital Velocity Calculator",
+    description: "Calculate Universal Gravitational Force (F = GMm/r²), Orbital Velocity, Escape Velocity, and Gravity g at Altitude h for Class 11–12, JEE, and NEET.",
+    url: "/tools/gravitation-orbit-calculator",
+    type: "website",
+  },
 };
 
 export default function GravitationOrbitLayout({

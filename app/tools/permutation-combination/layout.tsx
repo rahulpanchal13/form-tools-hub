@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Permutation & Combination Calculator (nPr, nCr, n!) | FormSeva Hub",
+  title: "Permutation & Combination Calculator (nPr, nCr, n!)",
   description:
     "Calculate Permutation (nPr), Combination (nCr), and Factorial (n!) instantly for Class 11–12 Maths, JEE, CAT, and placement aptitude tests.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "probability aptitude calculator",
   ],
   alternates: { canonical: "/tools/permutation-combination" },
+  openGraph: {
+    title: "Permutation & Combination Calculator (nPr, nCr, n!)",
+    description: "Calculate Permutation (nPr), Combination (nCr), and Factorial (n!) instantly for Class 11–12 Maths, JEE, CAT, and placement aptitude tests.",
+    url: "/tools/permutation-combination",
+    type: "website",
+  },
 };
 
 export default function PermutationCombinationLayout({

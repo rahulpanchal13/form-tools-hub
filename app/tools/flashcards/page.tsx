@@ -260,7 +260,7 @@ export default function FlashcardsPage() {
           {
             question: "Do I need to create an account?",
             answer:
-              "No, FormSeva Hub requires zero login and works offline as an installed PWA.",
+              "No, AbhyasTools requires zero login and works offline as an installed PWA.",
           },
         ]}
         relatedLinks={[

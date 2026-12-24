@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Quick Exam Formula & Shortcut Cheat Sheet | FormSeva Hub",
+  title: "Quick Exam Formula & Shortcut Cheat Sheet",
   description:
     "Searchable and printable cheat sheet of Maths Formulas, Physics Constants, SQL/Git Commands, and MS Office Shortcuts for quick exam revision.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "quick exam revision formulas",
   ],
   alternates: { canonical: "/tools/formula-cheatsheet" },
+  openGraph: {
+    title: "Quick Exam Formula & Shortcut Cheat Sheet",
+    description: "Searchable and printable cheat sheet of Maths Formulas, Physics Constants, SQL/Git Commands, and MS Office Shortcuts for quick exam revision.",
+    url: "/tools/formula-cheatsheet",
+    type: "website",
+  },
 };
 
 export default function FormulaCheatsheetLayout({

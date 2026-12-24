@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Daily Study Habit & Consistency Tracker | FormSeva Hub",
+  title: "Daily Study Habit & Consistency Tracker",
   description:
     "Track daily study habits (Revision, Mock Practice, Numericals, Reading) across the week and calculate your consistency score — 100% offline.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "student routine tracker offline",
   ],
   alternates: { canonical: "/tools/study-habit-tracker" },
+  openGraph: {
+    title: "Daily Study Habit & Consistency Tracker",
+    description: "Track daily study habits (Revision, Mock Practice, Numericals, Reading) across the week and calculate your consistency score — 100% offline.",
+    url: "/tools/study-habit-tracker",
+    type: "website",
+  },
 };
 
 export default function StudyHabitLayout({

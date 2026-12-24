@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Stress, Strain & Young's Modulus Calculator | FormSeva Hub",
+  title: "Stress, Strain & Young's Modulus Calculator",
   description:
     "Calculate Tensile Stress (F/A), Longitudinal Strain (ΔL/L), Young's Modulus (Y = σ/ε), and Elastic Potential Energy Density for Physics & Engineering.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "mechanics of solids calculator",
   ],
   alternates: { canonical: "/tools/elasticity-modulus-calculator" },
+  openGraph: {
+    title: "Stress, Strain & Young's Modulus Calculator",
+    description: "Calculate Tensile Stress (F/A), Longitudinal Strain (ΔL/L), Young's Modulus (Y = σ/ε), and Elastic Potential Energy Density for Physics & Engineering.",
+    url: "/tools/elasticity-modulus-calculator",
+    type: "website",
+  },
 };
 
 export default function ElasticityModulusLayout({

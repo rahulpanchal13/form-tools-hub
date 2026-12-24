@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Bohr Atom & Hydrogen Spectrum Calculator | FormSeva Hub",
+  title: "Bohr Atom & Hydrogen Spectrum Calculator",
   description:
     "Calculate Bohr Orbit Energy (En = -13.6 Z²/n² eV), Orbit Radius (rn), Velocity, and Rydberg Spectral Transition Wavelength for JEE, NEET, and Class 12.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "jee neet atomic structure calculator",
   ],
   alternates: { canonical: "/tools/bohr-atom-calculator" },
+  openGraph: {
+    title: "Bohr Atom & Hydrogen Spectrum Calculator",
+    description: "Calculate Bohr Orbit Energy (En = -13.6 Z²/n² eV), Orbit Radius (rn), Velocity, and Rydberg Spectral Transition Wavelength for JEE, NEET, and Class 12.",
+    url: "/tools/bohr-atom-calculator",
+    type: "website",
+  },
 };
 
 export default function BohrAtomLayout({

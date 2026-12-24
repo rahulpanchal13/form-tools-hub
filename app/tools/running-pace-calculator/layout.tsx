@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Running Pace & 400m Lap Calculator (Police, Army, SSC GD PET) | FormSeva Hub",
+  title: "Running Pace & 400m Lap Calculator (Police, Army, SSC GD PET)",
   description:
     "Calculate required 400m track lap time and km/h speed for Gujarat Police (1600m/5000m), SSC GD, and Army Agniveer Physical Efficiency Test (PET).",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "army agniveer 1600m lap time",
   ],
   alternates: { canonical: "/tools/running-pace-calculator" },
+  openGraph: {
+    title: "Running Pace & 400m Lap Calculator (Police, Army, SSC GD PET)",
+    description: "Calculate required 400m track lap time and km/h speed for Gujarat Police (1600m/5000m), SSC GD, and Army Agniveer Physical Efficiency Test (PET).",
+    url: "/tools/running-pace-calculator",
+    type: "website",
+  },
 };
 
 export default function RunningPaceLayout({

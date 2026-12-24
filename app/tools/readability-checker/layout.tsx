@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Essay Readability & Repeated Words Checker | FormSeva Hub",
+  title: "Essay Readability & Repeated Words Checker",
   description:
     "Check Flesch Reading Ease score, average sentence length, and most repeated words in your essay, SOP, or college assignment locally.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "sop assignment checker",
   ],
   alternates: { canonical: "/tools/readability-checker" },
+  openGraph: {
+    title: "Essay Readability & Repeated Words Checker",
+    description: "Check Flesch Reading Ease score, average sentence length, and most repeated words in your essay, SOP, or college assignment locally.",
+    url: "/tools/readability-checker",
+    type: "website",
+  },
 };
 
 export default function ReadabilityCheckerLayout({

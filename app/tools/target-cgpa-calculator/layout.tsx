@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Target CGPA Predictor (Required SGPA Calculator) | FormSeva Hub",
+  title: "Target CGPA Predictor (Required SGPA Calculator)",
   description:
     "Find out what SGPA / SPI you need in your upcoming semesters to achieve your target CGPA or CPI for placements and scholarships.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "gtu cpi predictor",
   ],
   alternates: { canonical: "/tools/target-cgpa-calculator" },
+  openGraph: {
+    title: "Target CGPA Predictor (Required SGPA Calculator)",
+    description: "Find out what SGPA / SPI you need in your upcoming semesters to achieve your target CGPA or CPI for placements and scholarships.",
+    url: "/tools/target-cgpa-calculator",
+    type: "website",
+  },
 };
 
 export default function TargetCgpaCalculatorLayout({

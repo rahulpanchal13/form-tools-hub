@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Enzyme Kinetics (Michaelis-Menten) Calculator | FormSeva Hub",
+  title: "Enzyme Kinetics (Michaelis-Menten) Calculator",
   description:
     "Calculate Enzyme Reaction Velocity v = Vmax[S] / (Km + [S]) and Lineweaver-Burk double-reciprocal intercepts for Biochemistry & Biotech.",
   keywords: [
@@ -10,6 +10,12 @@ export const metadata: Metadata = {
     "lineweaver burk biochemistry",
   ],
   alternates: { canonical: "/tools/enzyme-kinetics-calculator" },
+  openGraph: {
+    title: "Enzyme Kinetics (Michaelis-Menten) Calculator",
+    description: "Calculate Enzyme Reaction Velocity v = Vmax[S] / (Km + [S]) and Lineweaver-Burk double-reciprocal intercepts for Biochemistry & Biotech.",
+    url: "/tools/enzyme-kinetics-calculator",
+    type: "website",
+  },
 };
 
 export default function EnzymeKineticsLayout({

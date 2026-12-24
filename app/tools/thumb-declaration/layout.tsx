@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "800x400 declaration 50kb to 100kb",
   ],
   alternates: { canonical: "/tools/thumb-declaration" },
+  openGraph: {
+    title: "Thumb Impression & Hand-Written Declaration Resizer (IBPS, SBI, NEET)",
+    description: "Resize Left Thumb Impression (240x240 px, 20-50KB) and Hand-Written Declaration (800x400 px, 50-100KB) for IBPS, SBI, RRB, and NEET forms.",
+    url: "/tools/thumb-declaration",
+    type: "website",
+  },
 };
 
 export default function ThumbDeclarationLayout({

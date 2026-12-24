@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Essay & Seminar Outline Builder | FormSeva Hub",
+  title: "Essay & Seminar Outline Builder",
   description:
     "Structure descriptive exam essays, college seminars, or reports into Introduction, 3 Body Arguments, Examples, and Conclusion — copy or print as PDF.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "paragraph structure generator",
   ],
   alternates: { canonical: "/tools/essay-outline-builder" },
+  openGraph: {
+    title: "Essay & Seminar Outline Builder",
+    description: "Structure descriptive exam essays, college seminars, or reports into Introduction, 3 Body Arguments, Examples, and Conclusion — copy or print as PDF.",
+    url: "/tools/essay-outline-builder",
+    type: "website",
+  },
 };
 
 export default function EssayOutlineLayout({

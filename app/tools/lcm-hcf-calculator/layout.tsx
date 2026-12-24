@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "LCM, HCF / GCD & Prime Factorization Calculator | FormSeva Hub",
+  title: "LCM, HCF / GCD & Prime Factorization Calculator",
   description:
     "Calculate LCM, HCF (GCD), and Prime Factors of 2 or more numbers instantly for school Maths, SSC, GPSC, and aptitude exams.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "prime factors calculator",
   ],
   alternates: { canonical: "/tools/lcm-hcf-calculator" },
+  openGraph: {
+    title: "LCM, HCF / GCD & Prime Factorization Calculator",
+    description: "Calculate LCM, HCF (GCD), and Prime Factors of 2 or more numbers instantly for school Maths, SSC, GPSC, and aptitude exams.",
+    url: "/tools/lcm-hcf-calculator",
+    type: "website",
+  },
 };
 
 export default function LcmHcfLayout({

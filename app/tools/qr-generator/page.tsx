@@ -21,7 +21,7 @@ const QR_COLORS = [
 
 export default function QrGeneratorPage() {
   const [mode, setMode] = useState<QrMode>("url");
-  const [textValue, setTextValue] = useState("https://form-tools-hub.formseva.workers.dev/");
+  const [textValue, setTextValue] = useState("https://abhyastools.in/");
   const [upiId, setUpiId] = useState("");
   const [upiName, setUpiName] = useState("");
   const [upiAmount, setUpiAmount] = useState("");

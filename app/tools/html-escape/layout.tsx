@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "HTML & XML Entity Escape / Unescape (Web Lab) | FormSeva Hub",
+  title: "HTML & XML Entity Escape / Unescape (Web Lab)",
   description:
     "Escape or unescape HTML special characters (<, >, &, quotes) safely in your browser for Web Development labs and technical reports.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "web dev html entity tool",
   ],
   alternates: { canonical: "/tools/html-escape" },
+  openGraph: {
+    title: "HTML & XML Entity Escape / Unescape (Web Lab)",
+    description: "Escape or unescape HTML special characters (<, >, &, quotes) safely in your browser for Web Development labs and technical reports.",
+    url: "/tools/html-escape",
+    type: "website",
+  },
 };
 
 export default function HtmlEscapeLayout({

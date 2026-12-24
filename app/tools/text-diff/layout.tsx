@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Text & Code Compare (Diff Checker Online) | FormSeva Hub",
+  title: "Text & Code Compare (Diff Checker Online)",
   description:
     "Compare two versions of text, essays, or code line-by-line and highlight added or removed lines locally in your browser.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "assignment version compare",
   ],
   alternates: { canonical: "/tools/text-diff" },
+  openGraph: {
+    title: "Text & Code Compare (Diff Checker Online)",
+    description: "Compare two versions of text, essays, or code line-by-line and highlight added or removed lines locally in your browser.",
+    url: "/tools/text-diff",
+    type: "website",
+  },
 };
 
 export default function TextDiffLayout({

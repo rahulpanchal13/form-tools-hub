@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Abroad Exam & University Timezone Converter (IST ↔ UTC/EST/GMT) | FormSeva Hub",
+  title: "Abroad Exam & University Timezone Converter (IST ↔ UTC/EST/GMT)",
   description:
     "Convert India (IST) time to UTC, US EST, US PST, UK GMT/BST, and Australia AEST for IELTS, GRE, TOEFL, and foreign university deadlines.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "india time to usa uk australia time",
   ],
   alternates: { canonical: "/tools/timezone-converter" },
+  openGraph: {
+    title: "Abroad Exam & University Timezone Converter (IST ↔ UTC/EST/GMT)",
+    description: "Convert India (IST) time to UTC, US EST, US PST, UK GMT/BST, and Australia AEST for IELTS, GRE, TOEFL, and foreign university deadlines.",
+    url: "/tools/timezone-converter",
+    type: "website",
+  },
 };
 
 export default function TimezoneConverterLayout({

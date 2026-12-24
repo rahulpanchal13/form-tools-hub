@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Lab Equipment & Component Issue Tracker | FormSeva Hub",
+  title: "Lab Equipment & Component Issue Tracker",
   description:
     "Track Arduino boards, Multimeters, Breadboards, Sensors, and Chemistry Glassware issued from your college lab with return status saved locally.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "engineering lab inventory log",
   ],
   alternates: { canonical: "/tools/lab-equipment-log" },
+  openGraph: {
+    title: "Lab Equipment & Component Issue Tracker",
+    description: "Track Arduino boards, Multimeters, Breadboards, Sensors, and Chemistry Glassware issued from your college lab with return status saved locally.",
+    url: "/tools/lab-equipment-log",
+    type: "website",
+  },
 };
 
 export default function LabEquipmentLayout({

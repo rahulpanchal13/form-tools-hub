@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Chemistry Molarity, Dilution (M1V1 = M2V2) & pH Calculator | FormSeva Hub",
+  title: "Chemistry Molarity, Dilution (M1V1 = M2V2) & pH Calculator",
   description:
     "Calculate Molarity, Solution Dilution (M1V1 = M2V2), and pH / pOH values for 11th–12th Science, B.Sc Chemistry, and Pharmacy labs.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "chemistry lab calculator for students",
   ],
   alternates: { canonical: "/tools/chemistry-calculator" },
+  openGraph: {
+    title: "Chemistry Molarity, Dilution (M1V1 = M2V2) & pH Calculator",
+    description: "Calculate Molarity, Solution Dilution (M1V1 = M2V2), and pH / pOH values for 11th–12th Science, B.Sc Chemistry, and Pharmacy labs.",
+    url: "/tools/chemistry-calculator",
+    type: "website",
+  },
 };
 
 export default function ChemistryCalculatorLayout({

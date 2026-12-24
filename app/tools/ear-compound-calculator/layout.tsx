@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Nominal vs Effective Annual Rate (EAR) Calculator | FormSeva Hub",
+  title: "Nominal vs Effective Annual Rate (EAR) Calculator",
   description:
     "Compare Nominal Interest Rate vs Effective Annual Rate (EAR) across Annual, Semi-Annual, Quarterly, Monthly, Daily, and Continuous compounding.",
   keywords: [
@@ -10,6 +10,12 @@ export const metadata: Metadata = {
     "continuous compounding finance calculator",
   ],
   alternates: { canonical: "/tools/ear-compound-calculator" },
+  openGraph: {
+    title: "Nominal vs Effective Annual Rate (EAR) Calculator",
+    description: "Compare Nominal Interest Rate vs Effective Annual Rate (EAR) across Annual, Semi-Annual, Quarterly, Monthly, Daily, and Continuous compounding.",
+    url: "/tools/ear-compound-calculator",
+    type: "website",
+  },
 };
 
 export default function EarCompoundLayout({

@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "gpsc class 1 2 salary",
   ],
   alternates: { canonical: "/tools/salary-calculator" },
+  openGraph: {
+    title: "Govt Job Salary Calculator (7th Pay Commission & Fix-Pay)",
+    description: "Calculate monthly in-hand salary for GPSC, Clerk, Talati, Police Constable, PSI, SSC, and UPSC jobs with DA, HRA, TA, NPS, and Professional Tax.",
+    url: "/tools/salary-calculator",
+    type: "website",
+  },
 };
 
 export default function SalaryCalculatorLayout({

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Molarity, Molality & Normality Inter-Converter | FormSeva Hub",
+  title: "Molarity, Molality & Normality Inter-Converter",
   description:
     "Convert Mass Percentage (% w/w) and Solution Density (g/mL) into Molarity (M), Molality (m), and Normality (N) for JEE & NEET Chemistry.",
   keywords: [
@@ -10,6 +10,12 @@ export const metadata: Metadata = {
     "solutions chemistry jee neet",
   ],
   alternates: { canonical: "/tools/molarity-molality-converter" },
+  openGraph: {
+    title: "Molarity, Molality & Normality Inter-Converter",
+    description: "Convert Mass Percentage (% w/w) and Solution Density (g/mL) into Molarity (M), Molality (m), and Normality (N) for JEE & NEET Chemistry.",
+    url: "/tools/molarity-molality-converter",
+    type: "website",
+  },
 };
 
 export default function MolarityMolalityLayout({

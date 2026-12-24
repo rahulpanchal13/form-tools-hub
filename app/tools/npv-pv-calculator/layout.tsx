@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "NPV & Present Value (PV) Calculator | FormSeva Hub",
+  title: "NPV & Present Value (PV) Calculator",
   description:
     "Calculate Net Present Value (NPV) and Discounted Cash Flows from Initial Outlay, Discount Rate %, and annual cash inflows for BBA & MBA Finance.",
   keywords: [
@@ -10,6 +10,12 @@ export const metadata: Metadata = {
     "bba mba financial management calculator",
   ],
   alternates: { canonical: "/tools/npv-pv-calculator" },
+  openGraph: {
+    title: "NPV & Present Value (PV) Calculator",
+    description: "Calculate Net Present Value (NPV) and Discounted Cash Flows from Initial Outlay, Discount Rate %, and annual cash inflows for BBA & MBA Finance.",
+    url: "/tools/npv-pv-calculator",
+    type: "website",
+  },
 };
 
 export default function NpvPvLayout({

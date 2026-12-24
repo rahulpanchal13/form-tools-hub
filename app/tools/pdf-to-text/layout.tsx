@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "PDF to Text Extractor (Copy Text from PDF Free) | FormSeva Hub",
+  title: "PDF to Text Extractor (Copy Text from PDF Free)",
   description:
     "Extract and copy clean text from any PDF notes, syllabus, or e-book locally in your browser. Download as .txt or copy in 1 click with zero server upload.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "pdf text reader browser",
   ],
   alternates: { canonical: "/tools/pdf-to-text" },
+  openGraph: {
+    title: "PDF to Text Extractor (Copy Text from PDF Free)",
+    description: "Extract and copy clean text from any PDF notes, syllabus, or e-book locally in your browser. Download as .txt or copy in 1 click with zero server upload.",
+    url: "/tools/pdf-to-text",
+    type: "website",
+  },
 };
 
 export default function PdfToTextLayout({

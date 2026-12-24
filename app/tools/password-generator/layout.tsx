@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Exam Portal Strong Password Generator (OJAS, SSC, NTA) | FormSeva Hub",
+  title: "Exam Portal Strong Password Generator (OJAS, SSC, NTA)",
   description:
     "Generate strong, exam-portal compliant passwords (Uppercase + Lowercase + Numbers + Special Characters) locally in your browser using crypto randomness.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "secure password generator free",
   ],
   alternates: { canonical: "/tools/password-generator" },
+  openGraph: {
+    title: "Exam Portal Strong Password Generator (OJAS, SSC, NTA)",
+    description: "Generate strong, exam-portal compliant passwords (Uppercase + Lowercase + Numbers + Special Characters) locally in your browser using crypto randomness.",
+    url: "/tools/password-generator",
+    type: "website",
+  },
 };
 
 export default function PasswordGeneratorLayout({

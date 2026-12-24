@@ -266,7 +266,7 @@ export default function FrontPageMakerPage() {
             {
               question: "Is there any watermark on the generated PDF?",
               answer:
-                "No, FormSeva Hub never adds any branding or watermark to your college front page.",
+                "No, AbhyasTools never adds any branding or watermark to your college front page.",
             },
             {
               question: "How do I save it as a PDF file on mobile or PC?",

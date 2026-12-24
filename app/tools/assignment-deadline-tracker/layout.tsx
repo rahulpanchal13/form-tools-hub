@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Assignment & Lab Deadline Countdown Tracker | FormSeva Hub",
+  title: "Assignment & Lab Deadline Countdown Tracker",
   description:
     "Track college assignments, practical files, and project submission deadlines offline with live Days-Left / Overdue countdown badges.",
   keywords: [
@@ -10,6 +10,12 @@ export const metadata: Metadata = {
     "lab submission tracker offline",
   ],
   alternates: { canonical: "/tools/assignment-deadline-tracker" },
+  openGraph: {
+    title: "Assignment & Lab Deadline Countdown Tracker",
+    description: "Track college assignments, practical files, and project submission deadlines offline with live Days-Left / Overdue countdown badges.",
+    url: "/tools/assignment-deadline-tracker",
+    type: "website",
+  },
 };
 
 export default function AssignmentDeadlineLayout({

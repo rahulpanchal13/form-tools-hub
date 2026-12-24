@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "College Assignment & Practical Front Page PDF Maker | FormSeva Hub",
+  title: "College Assignment & Practical Front Page PDF Maker",
   description:
     "Create a clean, printable A4 Assignment, Lab Practical, or Project Front Page PDF for college submission in 1 minute. Free & no watermark.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "gtu assignment front page",
   ],
   alternates: { canonical: "/tools/front-page-maker" },
+  openGraph: {
+    title: "College Assignment & Practical Front Page PDF Maker",
+    description: "Create a clean, printable A4 Assignment, Lab Practical, or Project Front Page PDF for college submission in 1 minute. Free & no watermark.",
+    url: "/tools/front-page-maker",
+    type: "website",
+  },
 };
 
 export default function FrontPageMakerLayout({

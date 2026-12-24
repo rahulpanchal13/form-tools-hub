@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Working Capital & Cash Conversion Cycle Calculator | FormSeva Hub",
+  title: "Working Capital & Cash Conversion Cycle Calculator",
   description:
     "Calculate Net Working Capital, Current Ratio, Quick Ratio, and Cash Conversion Cycle (DIO + DSO - DPO) for Commerce, BBA, MBA & CA exams.",
   keywords: [
@@ -10,6 +10,12 @@ export const metadata: Metadata = {
     "current ratio quick ratio commerce",
   ],
   alternates: { canonical: "/tools/working-capital-calculator" },
+  openGraph: {
+    title: "Working Capital & Cash Conversion Cycle Calculator",
+    description: "Calculate Net Working Capital, Current Ratio, Quick Ratio, and Cash Conversion Cycle (DIO + DSO - DPO) for Commerce, BBA, MBA & CA exams.",
+    url: "/tools/working-capital-calculator",
+    type: "website",
+  },
 };
 
 export default function WorkingCapitalLayout({

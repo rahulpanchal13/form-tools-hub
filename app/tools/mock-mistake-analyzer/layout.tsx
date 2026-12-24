@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Mock Test Mistake Analyzer (Silly vs Conceptual) | FormSeva Hub",
+  title: "Mock Test Mistake Analyzer (Silly vs Conceptual)",
   description:
     "Log mock test mistakes by category (Silly Error, Conceptual Gap, Formula Forgot, Time Pressure) to pinpoint where exam marks leak.",
   keywords: [
@@ -10,6 +10,12 @@ export const metadata: Metadata = {
     "silly mistakes vs conceptual gaps",
   ],
   alternates: { canonical: "/tools/mock-mistake-analyzer" },
+  openGraph: {
+    title: "Mock Test Mistake Analyzer (Silly vs Conceptual)",
+    description: "Log mock test mistakes by category (Silly Error, Conceptual Gap, Formula Forgot, Time Pressure) to pinpoint where exam marks leak.",
+    url: "/tools/mock-mistake-analyzer",
+    type: "website",
+  },
 };
 
 export default function MockMistakeAnalyzerLayout({

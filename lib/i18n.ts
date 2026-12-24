@@ -113,7 +113,7 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
           "Open our OJAS / GPSC Photo Resizer, upload your passport photo, and click Resize & Compress Now. It automatically sets 120×150 px and compresses the JPG under 15 KB.",
       },
       {
-        question: "Are my Aadhar card, marksheets, and photos safe on FormSeva Hub?",
+        question: "Are my Aadhar card, marksheets, and photos safe on AbhyasTools?",
         answer:
           "Yes, 100% safe. All image resizing, KB compression, and PDF merging happens locally inside your own browser using HTML5 Canvas and pdf-lib. Your files never leave your device.",
       },
@@ -1691,7 +1691,7 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
           "અમારું OJAS / GPSC Photo Resizer ખોલો, તમારો પાસપોર્ટ ફોટો અપલોડ કરો અને ક્રોપ સેટ કરીને Resize & Compress Now પર ક્લિક કરો. તે આપમેળે 120×150 px અને 15 KB થી ઓછી JPG સાઇઝ બનાવી દેશે.",
       },
       {
-        question: "શું મારું આધાર કાર્ડ, માર્કશીટ અને ફોટો FormSeva Hub પર સુરક્ષિત છે?",
+        question: "શું મારું આધાર કાર્ડ, માર્કશીટ અને ફોટો AbhyasTools પર સુરક્ષિત છે?",
         answer:
           "હા, 100% સુરક્ષિત. ફોટો રિસાઇઝ, KB કોમ્પ્રેસ અને PDF મર્જ બધું તમારા જ બ્રાઉઝરમાં થાય છે. તમારી ફાઇલો તમારા ડિવાઇસની બહાર જતી નથી.",
       },
@@ -3269,7 +3269,7 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
           "हमारा OJAS / GPSC Photo Resizer खोलें, अपना पासपोर्ट फोटो अपलोड करें और Resize & Compress Now पर क्लिक करें। यह अपने आप 120×150 px और 15 KB से कम JPG बना देगा।",
       },
       {
-        question: "क्या मेरा आधार कार्ड, मार्कशीट और फोटो FormSeva Hub पर सुरक्षित हैं?",
+        question: "क्या मेरा आधार कार्ड, मार्कशीट और फोटो AbhyasTools पर सुरक्षित हैं?",
         answer:
           "हाँ, 100% सुरक्षित। फोटो रिसाइज, KB कंप्रेस और PDF मर्ज सब कुछ आपके ही ब्राउज़र में होता है। आपकी फाइलें कभी आपके डिवाइस से बाहर नहीं जातीं।",
       },

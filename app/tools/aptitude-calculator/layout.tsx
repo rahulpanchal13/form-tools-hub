@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Aptitude Helper (Profit/Loss, SI/CI & Speed-Time) | FormSeva Hub",
+  title: "Aptitude Helper (Profit/Loss, SI/CI & Speed-Time)",
   description:
     "Solve Profit & Loss %, Simple vs Compound Interest, and Speed-Distance-Time problems instantly for SSC, Bank, GPSC, and placement aptitude tests.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "aptitude formula calculator for placements",
   ],
   alternates: { canonical: "/tools/aptitude-calculator" },
+  openGraph: {
+    title: "Aptitude Helper (Profit/Loss, SI/CI & Speed-Time)",
+    description: "Solve Profit & Loss %, Simple vs Compound Interest, and Speed-Distance-Time problems instantly for SSC, Bank, GPSC, and placement aptitude tests.",
+    url: "/tools/aptitude-calculator",
+    type: "website",
+  },
 };
 
 export default function AptitudeCalculatorLayout({

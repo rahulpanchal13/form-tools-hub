@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Lecture Video & File Download Time Calculator | FormSeva Hub",
+  title: "Lecture Video & File Download Time Calculator",
   description:
     "Calculate exact download time for lecture videos, PDFs, or software ISOs from file size (MB/GB) and internet speed (Mbps).",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "internet speed download estimator",
   ],
   alternates: { canonical: "/tools/download-time-calculator" },
+  openGraph: {
+    title: "Lecture Video & File Download Time Calculator",
+    description: "Calculate exact download time for lecture videos, PDFs, or software ISOs from file size (MB/GB) and internet speed (Mbps).",
+    url: "/tools/download-time-calculator",
+    type: "website",
+  },
 };
 
 export default function DownloadTimeLayout({

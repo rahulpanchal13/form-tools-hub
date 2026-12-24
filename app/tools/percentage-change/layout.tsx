@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Mock Test & Marks Improvement (% Change) Calculator | FormSeva Hub",
+  title: "Mock Test & Marks Improvement (% Change) Calculator",
   description:
     "Calculate exact percentage increase, percentage decrease, and marks difference between two test scores or semester results.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "marks comparison calculator",
   ],
   alternates: { canonical: "/tools/percentage-change" },
+  openGraph: {
+    title: "Mock Test & Marks Improvement (% Change) Calculator",
+    description: "Calculate exact percentage increase, percentage decrease, and marks difference between two test scores or semester results.",
+    url: "/tools/percentage-change",
+    type: "website",
+  },
 };
 
 export default function PercentageChangeLayout({

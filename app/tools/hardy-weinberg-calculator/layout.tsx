@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Hardy-Weinberg Equilibrium (NEET Biology) Calculator | FormSeva Hub",
+  title: "Hardy-Weinberg Equilibrium (NEET Biology) Calculator",
   description:
     "Calculate allele frequencies (p, q) and genotype frequencies (p², 2pq, q²) for Class 12 Biology and NEET Evolution numericals.",
   keywords: [
@@ -10,6 +10,12 @@ export const metadata: Metadata = {
     "class 12 biology evolution calculator",
   ],
   alternates: { canonical: "/tools/hardy-weinberg-calculator" },
+  openGraph: {
+    title: "Hardy-Weinberg Equilibrium (NEET Biology) Calculator",
+    description: "Calculate allele frequencies (p, q) and genotype frequencies (p², 2pq, q²) for Class 12 Biology and NEET Evolution numericals.",
+    url: "/tools/hardy-weinberg-calculator",
+    type: "website",
+  },
 };
 
 export default function HardyWeinbergLayout({

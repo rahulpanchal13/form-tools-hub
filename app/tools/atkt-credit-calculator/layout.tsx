@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Semester Credit & Backlog / ATKT Checker | FormSeva Hub",
+  title: "Semester Credit & Backlog / ATKT Checker",
   description:
     "Calculate total credits, earned vs backlog/ATKT credits, and promotion eligibility percentage for GTU, engineering, and university credit systems.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "college promotion eligibility credits",
   ],
   alternates: { canonical: "/tools/atkt-credit-calculator" },
+  openGraph: {
+    title: "Semester Credit & Backlog / ATKT Checker",
+    description: "Calculate total credits, earned vs backlog/ATKT credits, and promotion eligibility percentage for GTU, engineering, and university credit systems.",
+    url: "/tools/atkt-credit-calculator",
+    type: "website",
+  },
 };
 
 export default function AtktCreditLayout({

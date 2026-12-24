@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "College Group Project & Task Tracker | FormSeva Hub",
+  title: "College Group Project & Task Tracker",
   description:
     "Organize semester group project modules, assign teammates, set due dates, and track Pending / In Progress / Done status locally in your browser.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "group project role splitter",
   ],
   alternates: { canonical: "/tools/group-project-tracker" },
+  openGraph: {
+    title: "College Group Project & Task Tracker",
+    description: "Organize semester group project modules, assign teammates, set due dates, and track Pending / In Progress / Done status locally in your browser.",
+    url: "/tools/group-project-tracker",
+    type: "website",
+  },
 };
 
 export default function GroupProjectTrackerLayout({

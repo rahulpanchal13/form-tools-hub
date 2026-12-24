@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Fluid Pressure, Continuity & Efflux Calculator | FormSeva Hub",
+  title: "Fluid Pressure, Continuity & Efflux Calculator",
   description:
     "Solve Fluid Mechanics numericals: Hydrostatic Pressure (P = P0 + ρgh), Continuity Equation (A1v1 = A2v2), and Torricelli Efflux Speed (v = √2gh).",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "jee neet fluid mechanics calculator",
   ],
   alternates: { canonical: "/tools/fluid-mechanics-calculator" },
+  openGraph: {
+    title: "Fluid Pressure, Continuity & Efflux Calculator",
+    description: "Solve Fluid Mechanics numericals: Hydrostatic Pressure (P = P0 + ρgh), Continuity Equation (A1v1 = A2v2), and Torricelli Efflux Speed (v = √2gh).",
+    url: "/tools/fluid-mechanics-calculator",
+    type: "website",
+  },
 };
 
 export default function FluidMechanicsLayout({

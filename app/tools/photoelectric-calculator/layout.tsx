@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Photoelectric Effect & de Broglie Wavelength Calculator | FormSeva Hub",
+  title: "Photoelectric Effect & de Broglie Wavelength Calculator",
   description:
     "Solve Einstein Photoelectric Equation (Kmax = hc/λ - φ), Stopping Potential V0, Threshold Wavelength, and de Broglie Wavelength (λ = h/mv) for Physics.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "jee neet modern physics calculator",
   ],
   alternates: { canonical: "/tools/photoelectric-calculator" },
+  openGraph: {
+    title: "Photoelectric Effect & de Broglie Wavelength Calculator",
+    description: "Solve Einstein Photoelectric Equation (Kmax = hc/λ - φ), Stopping Potential V0, Threshold Wavelength, and de Broglie Wavelength (λ = h/mv) for Physics.",
+    url: "/tools/photoelectric-calculator",
+    type: "website",
+  },
 };
 
 export default function PhotoelectricLayout({

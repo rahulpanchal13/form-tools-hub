@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { Share2 } from "lucide-react";
 import {
   Accordion,
@@ -34,6 +35,8 @@ export function SeoContentSection({
   relatedLinks = [],
 }: SeoContentSectionProps) {
   const { lang, t } = useLanguage();
+  const pathname = usePathname() || "/";
+  const pageUrl = `https://abhyastools.in${pathname}`;
 
   const localized = toolId ? TOOL_GUIDES[toolId]?.[lang] : undefined;
   const activeTitle = localized?.title ?? title;
@@ -53,11 +56,44 @@ export function SeoContentSection({
     })),
   };
 
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "AbhyasTools",
+        item: "https://abhyastools.in/",
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: title,
+        item: pageUrl,
+      },
+    ],
+  };
+
+  const appSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    name: title,
+    url: pageUrl,
+    applicationCategory: "EducationalApplication",
+    operatingSystem: "Any",
+    offers: {
+      "@type": "Offer",
+      price: "0",
+      priceCurrency: "INR",
+    },
+  };
+
   return (
     <Card className="mt-10">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify([faqSchema, breadcrumbSchema, appSchema]) }}
       />
       <CardHeader>
         <CardTitle className="text-lg">{activeTitle}</CardTitle>

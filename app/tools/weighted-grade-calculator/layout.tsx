@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Weighted Course Grade Calculator (Assignment + Midsem + Final) | FormSeva Hub",
+  title: "Weighted Course Grade Calculator (Assignment + Midsem + Final)",
   description:
     "Calculate your weighted course percentage from Assignments, Labs, Mid-Sem, and Final Exam weights instantly.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "college weighted average calculator",
   ],
   alternates: { canonical: "/tools/weighted-grade-calculator" },
+  openGraph: {
+    title: "Weighted Course Grade Calculator (Assignment + Midsem + Final)",
+    description: "Calculate your weighted course percentage from Assignments, Labs, Mid-Sem, and Final Exam weights instantly.",
+    url: "/tools/weighted-grade-calculator",
+    type: "website",
+  },
 };
 
 export default function WeightedGradeLayout({

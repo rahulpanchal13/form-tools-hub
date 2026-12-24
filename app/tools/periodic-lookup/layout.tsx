@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Periodic Table Element Lookup (1–36 Elements) | FormSeva Hub",
+  title: "Periodic Table Element Lookup (1–36 Elements)",
   description:
     "Search Hydrogen (1) to Krypton (36) elements for Atomic Number, Symbol, Atomic Mass, and Category — quick Chemistry revision for Class 11–12, JEE, and NEET.",
   keywords: [
@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     "atomic number symbol mass finder",
   ],
   alternates: { canonical: "/tools/periodic-lookup" },
+  openGraph: {
+    title: "Periodic Table Element Lookup (1–36 Elements)",
+    description: "Search Hydrogen (1) to Krypton (36) elements for Atomic Number, Symbol, Atomic Mass, and Category — quick Chemistry revision for Class 11–12, JEE, and NEET.",
+    url: "/tools/periodic-lookup",
+    type: "website",
+  },
 };
 
 export default function PeriodicLookupLayout({

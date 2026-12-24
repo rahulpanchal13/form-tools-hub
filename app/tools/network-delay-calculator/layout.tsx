@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Network Transmission & Propagation Delay Calculator | FormSeva Hub",
+  title: "Network Transmission & Propagation Delay Calculator",
   description:
     "Calculate Packet Transmission Delay (L/R), Propagation Delay (d/s), End-to-End Delay, and Bandwidth-Delay Product (BDP) for Computer Networks.",
   keywords: [
@@ -10,6 +10,12 @@ export const metadata: Metadata = {
     "computer networks gate engineering",
   ],
   alternates: { canonical: "/tools/network-delay-calculator" },
+  openGraph: {
+    title: "Network Transmission & Propagation Delay Calculator",
+    description: "Calculate Packet Transmission Delay (L/R), Propagation Delay (d/s), End-to-End Delay, and Bandwidth-Delay Product (BDP) for Computer Networks.",
+    url: "/tools/network-delay-calculator",
+    type: "website",
+  },
 };
 
 export default function NetworkDelayLayout({
