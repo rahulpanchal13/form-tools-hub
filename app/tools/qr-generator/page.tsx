@@ -206,7 +206,7 @@ export default function QrGeneratorPage() {
 
             {qrDataUrl && (
               <Button variant="success" size="lg" className="w-full" asChild>
-                <a href={qrDataUrl} download={`formseva-qr-${qrSize}px.png`}>
+                <a href={qrDataUrl} download={`abhyastools-qr-${qrSize}px.png`}>
                   <Download className="h-4 w-4" />
                   Download QR PNG ({qrSize}×{qrSize})
                 </a>
