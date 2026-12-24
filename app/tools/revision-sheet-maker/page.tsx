@@ -126,45 +126,45 @@ export default function RevisionSheetMakerPage() {
           </CardContent>
         </Card>
 
-        <div className="rounded-xl border border-border bg-white p-6 text-slate-900 shadow-sm print:border-none print:p-0 print:shadow-none">
-          <div className="border-b-2 border-slate-800 pb-3">
+        <div className="rounded-xl border border-border bg-card p-6 text-foreground shadow-sm print:border-none print:bg-white print:p-0 print:text-slate-900 print:shadow-none">
+          <div className="border-b-2 border-foreground/80 pb-3 print:border-slate-800">
             <div className="flex items-baseline justify-between gap-2">
               <h2 className="text-lg font-extrabold uppercase tracking-wide">
                 {subject || "Subject"}
               </h2>
-              <span className="text-xs font-medium text-slate-600">{date}</span>
+              <span className="text-xs font-medium text-muted-foreground print:text-slate-600">{date}</span>
             </div>
-            <p className="text-sm font-semibold text-slate-700">{topic || "Topic"}</p>
+            <p className="text-sm font-semibold text-foreground/80 print:text-slate-700">{topic || "Topic"}</p>
           </div>
 
           <div
-            className={`mt-4 grid gap-4 border-b border-slate-300 pb-4 ${
+            className={`mt-4 grid gap-4 border-b border-border pb-4 print:border-slate-300 ${
               style === "cornell" ? "grid-cols-3" : "grid-cols-2"
             }`}
           >
-            <div className="border-r border-slate-300 pr-3">
-              <div className="mb-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-500">
+            <div className="border-r border-border pr-3 print:border-slate-300">
+              <div className="mb-1.5 text-[11px] font-bold uppercase tracking-wider text-muted-foreground print:text-slate-500">
                 {style === "cornell" ? "Cues & Keywords" : "Formulas / Key Terms"}
               </div>
-              <pre className="whitespace-pre-wrap font-sans text-xs leading-relaxed text-slate-800">
+              <pre className="whitespace-pre-wrap font-sans text-xs leading-relaxed text-foreground/90 print:text-slate-800">
                 {cues}
               </pre>
             </div>
             <div className={style === "cornell" ? "col-span-2" : ""}>
-              <div className="mb-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-500">
+              <div className="mb-1.5 text-[11px] font-bold uppercase tracking-wider text-muted-foreground print:text-slate-500">
                 {style === "cornell" ? "Notes & Derivations" : "Explanation & Examples"}
               </div>
-              <pre className="whitespace-pre-wrap font-sans text-xs leading-relaxed text-slate-800">
+              <pre className="whitespace-pre-wrap font-sans text-xs leading-relaxed text-foreground/90 print:text-slate-800">
                 {notes}
               </pre>
             </div>
           </div>
 
-          <div className="mt-3 rounded-lg bg-slate-50 p-3">
-            <div className="mb-1 text-[11px] font-bold uppercase tracking-wider text-slate-500">
+          <div className="mt-3 rounded-lg bg-muted p-3 print:bg-slate-50">
+            <div className="mb-1 text-[11px] font-bold uppercase tracking-wider text-muted-foreground print:text-slate-500">
               Summary / Exam Tip
             </div>
-            <p className="whitespace-pre-wrap text-xs leading-relaxed text-slate-800">
+            <p className="whitespace-pre-wrap text-xs leading-relaxed text-foreground/90 print:text-slate-800">
               {summary}
             </p>
           </div>

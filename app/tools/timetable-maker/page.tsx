@@ -89,35 +89,35 @@ export default function TimetableMakerPage() {
       </Card>
 
       {/* Printable Timetable Sheet */}
-      <div className="overflow-x-auto rounded-xl border border-border bg-white p-5 text-slate-900 shadow-sm print:border-0 print:p-0 print:shadow-none">
+      <div className="overflow-x-auto rounded-xl border border-border bg-card p-5 text-foreground shadow-sm print:border-0 print:bg-white print:p-0 print:text-slate-900 print:shadow-none">
         <div className="mb-4 text-center">
-          <h2 className="text-xl font-extrabold text-slate-900">{title}</h2>
+          <h2 className="text-xl font-extrabold text-foreground print:text-slate-900">{title}</h2>
           {subtitle && (
-            <p className="mt-0.5 text-xs font-medium text-slate-600">{subtitle}</p>
+            <p className="mt-0.5 text-xs font-medium text-muted-foreground print:text-slate-600">{subtitle}</p>
           )}
         </div>
 
         <table className="w-full min-w-[680px] border-collapse text-sm">
           <thead>
-            <tr className="bg-slate-900 text-white">
-              <th className="border border-slate-700 px-3 py-2 text-left text-xs font-bold uppercase tracking-wider">
+            <tr className="bg-muted text-foreground print:bg-slate-900 print:text-white">
+              <th className="border border-border px-3 py-2 text-left text-xs font-bold uppercase tracking-wider print:border-slate-700">
                 Time Slot
               </th>
               {DAYS.map((day) => (
                 <th
                   key={day}
-                  className="border border-slate-700 px-3 py-2 text-center text-xs font-bold uppercase tracking-wider"
+                  className="border border-border px-3 py-2 text-center text-xs font-bold uppercase tracking-wider print:border-slate-700"
                 >
                   {day}
                 </th>
               ))}
-              <th className="no-print w-10 border border-slate-700 px-2 py-2" />
+              <th className="no-print w-10 border border-border px-2 py-2 print:border-slate-700" />
             </tr>
           </thead>
           <tbody>
             {rows.map((row, rIdx) => (
-              <tr key={rIdx} className={rIdx % 2 === 0 ? "bg-white" : "bg-slate-50"}>
-                <td className="border border-slate-300 p-1.5 font-semibold">
+              <tr key={rIdx} className={rIdx % 2 === 0 ? "bg-card print:bg-white" : "bg-muted/40 print:bg-slate-50"}>
+                <td className="border border-border p-1.5 font-semibold print:border-slate-300">
                   <input
                     value={row.time}
                     onChange={(e) => {
@@ -125,11 +125,11 @@ export default function TimetableMakerPage() {
                       copy[rIdx].time = e.target.value;
                       setRows(copy);
                     }}
-                    className="w-full bg-transparent px-1.5 py-1 text-xs font-semibold text-slate-800 outline-none focus:bg-indigo-50"
+                    className="w-full bg-transparent px-1.5 py-1 text-xs font-semibold text-foreground outline-none focus:bg-primary/10 print:text-slate-800"
                   />
                 </td>
                 {row.cells.map((cell, cIdx) => (
-                  <td key={cIdx} className="border border-slate-300 p-1.5 text-center">
+                  <td key={cIdx} className="border border-border p-1.5 text-center print:border-slate-300">
                     <input
                       value={cell}
                       placeholder="—"
@@ -138,18 +138,18 @@ export default function TimetableMakerPage() {
                         copy[rIdx].cells[cIdx] = e.target.value;
                         setRows(copy);
                       }}
-                      className="w-full bg-transparent px-1 py-1 text-center text-xs font-medium text-slate-800 outline-none focus:bg-indigo-50"
+                      className="w-full bg-transparent px-1 py-1 text-center text-xs font-medium text-foreground outline-none focus:bg-primary/10 print:text-slate-800"
                     />
                   </td>
                 ))}
-                <td className="no-print border border-slate-300 p-1 text-center">
+                <td className="no-print border border-border p-1 text-center print:border-slate-300">
                   <button
                     type="button"
                     disabled={rows.length <= 1}
                     onClick={() =>
                       setRows((prev) => prev.filter((_, i) => i !== rIdx))
                     }
-                    className="inline-flex h-7 w-7 items-center justify-center rounded text-slate-400 hover:text-red-600 disabled:opacity-30"
+                    className="inline-flex h-7 w-7 items-center justify-center rounded text-muted-foreground hover:text-destructive disabled:opacity-30"
                     aria-label="Remove row"
                   >
                     <Trash2 className="h-3.5 w-3.5" />

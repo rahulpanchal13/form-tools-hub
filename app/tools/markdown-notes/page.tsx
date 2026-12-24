@@ -23,7 +23,7 @@ function renderMarkdownSafe(md: string): string {
 
   const formatInline = (text: string) =>
     escapeHtml(text)
-      .replace(/`([^`]+)`/g, '<code class="rounded bg-slate-100 px-1 py-0.5 font-mono text-xs">$1</code>')
+      .replace(/`([^`]+)`/g, '<code class="rounded bg-muted px-1 py-0.5 font-mono text-xs text-foreground print:bg-slate-100 print:text-slate-900">$1</code>')
       .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
       .replace(/\*([^*]+)\*/g, "<em>$1</em>");
 
@@ -51,7 +51,7 @@ function renderMarkdownSafe(md: string): string {
       out.push(`<h1 class="mb-2 text-2xl font-extrabold">${formatInline(line.slice(2))}</h1>`);
     } else if (line.startsWith("> ")) {
       out.push(
-        `<blockquote class="my-2 border-l-4 border-slate-400 pl-3 italic text-slate-600">${formatInline(
+        `<blockquote class="my-2 border-l-4 border-border pl-3 italic text-muted-foreground print:border-slate-400 print:text-slate-600">${formatInline(
           line.slice(2)
         )}</blockquote>`
       );
@@ -130,7 +130,7 @@ export default function MarkdownNotesPage() {
           </CardContent>
         </Card>
 
-        <div className="rounded-xl border border-border bg-white p-6 text-slate-900 shadow-sm print:border-0 print:p-0 print:shadow-none">
+        <div className="rounded-xl border border-border bg-card p-6 text-foreground shadow-sm print:border-0 print:bg-white print:p-0 print:text-slate-900 print:shadow-none">
           <div
             className="text-sm"
             dangerouslySetInnerHTML={{ __html: htmlOutput }}

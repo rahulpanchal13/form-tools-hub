@@ -181,69 +181,69 @@ export default function FrontPageMakerPage() {
         </Card>
 
         {/* Live Printable A4 Preview */}
-        <div className="rounded-xl border border-border bg-white p-4 text-slate-900 shadow-sm print:border-0 print:p-0 print:shadow-none">
-          <div className="flex min-h-[640px] flex-col justify-between border-4 border-double border-slate-800 p-6 sm:p-8">
+        <div className="rounded-xl border border-border bg-card p-4 text-foreground shadow-sm print:border-0 print:bg-white print:p-0 print:text-slate-900 print:shadow-none">
+          <div className="flex min-h-[640px] flex-col justify-between border-4 border-double border-foreground/70 p-6 print:border-slate-800 sm:p-8">
             <div className="space-y-2 text-center">
-              <p className="text-xs font-bold uppercase tracking-widest text-slate-600">
+              <p className="text-xs font-bold uppercase tracking-widest text-muted-foreground print:text-slate-600">
                 {form.university || "University Name"}
               </p>
-              <h2 className="text-xl font-extrabold uppercase tracking-wide text-slate-900 sm:text-2xl">
+              <h2 className="text-xl font-extrabold uppercase tracking-wide text-foreground print:text-slate-900 sm:text-2xl">
                 {form.college || "College Name"}
               </h2>
-              <p className="text-sm font-semibold text-slate-700">
+              <p className="text-sm font-semibold text-foreground/80 print:text-slate-700">
                 {form.department || "Department"}
               </p>
             </div>
 
             <div className="my-8 space-y-4 text-center">
-              <div className="inline-block border-y-2 border-slate-800 px-6 py-2">
-                <span className="text-lg font-extrabold tracking-widest text-slate-900 sm:text-xl">
+              <div className="inline-block border-y-2 border-foreground/70 px-6 py-2 print:border-slate-800">
+                <span className="text-lg font-extrabold tracking-widest text-foreground print:text-slate-900 sm:text-xl">
                   {docKind}
                 </span>
               </div>
               <div className="space-y-1 pt-2">
-                <p className="text-xs font-semibold uppercase tracking-wider text-slate-500">
+                <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground print:text-slate-500">
                   Subject
                 </p>
-                <p className="text-lg font-bold text-slate-900">
+                <p className="text-lg font-bold text-foreground print:text-slate-900">
                   {form.subjectName}
                   {form.subjectCode ? ` (${form.subjectCode})` : ""}
                 </p>
               </div>
               {form.topicTitle && (
-                <p className="mx-auto max-w-md rounded-md bg-slate-100 px-4 py-2 text-sm font-medium text-slate-800">
+                <p className="mx-auto max-w-md rounded-md bg-muted px-4 py-2 text-sm font-medium text-foreground/90 print:bg-slate-100 print:text-slate-800">
                   {form.topicTitle}
                 </p>
               )}
             </div>
 
-            <div className="space-y-6 border-t border-slate-300 pt-5 text-sm">
+            <div className="space-y-6 border-t border-border pt-5 text-sm print:border-slate-300">
               <div className="grid grid-cols-2 gap-4">
                 <div className="space-y-1">
-                  <p className="text-xs font-bold uppercase tracking-wider text-slate-500">
+                  <p className="text-xs font-bold uppercase tracking-wider text-muted-foreground print:text-slate-500">
                     Submitted By
                   </p>
-                  <p className="font-bold text-slate-900">{form.studentName}</p>
-                  <p className="text-slate-700">
+                  <p className="font-bold text-foreground print:text-slate-900">{form.studentName}</p>
+                  <p className="text-foreground/80 print:text-slate-700">
                     Enrollment: <span className="font-semibold">{form.enrollmentNo}</span>
                   </p>
-                  <p className="text-slate-700">{form.semester}</p>
+                  <p className="text-foreground/80 print:text-slate-700">{form.semester}</p>
                 </div>
                 <div className="space-y-1 text-right">
-                  <p className="text-xs font-bold uppercase tracking-wider text-slate-500">
+                  <p className="text-xs font-bold uppercase tracking-wider text-muted-foreground print:text-slate-500">
                     Submitted To
                   </p>
-                  <p className="font-bold text-slate-900">{form.submittedTo}</p>
-                  <p className="text-slate-700">Academic Year: {form.academicYear}</p>
-                  <p className="text-slate-700">Date: {form.submissionDate}</p>
+                  <p className="font-bold text-foreground print:text-slate-900">{form.submittedTo}</p>
+                  <p className="text-foreground/80 print:text-slate-700">Academic Year: {form.academicYear}</p>
+                  <p className="text-foreground/80 print:text-slate-700">Date: {form.submissionDate}</p>
                 </div>
               </div>
 
-              <div className="flex items-end justify-between pt-8 text-xs font-semibold text-slate-600">
-                <span className="border-t border-slate-400 px-4 pt-1">
+              <div className="flex items-end justify-between pt-8 text-xs font-semibold text-muted-foreground print:text-slate-600">
+                <span className="border-t border-border px-4 pt-1 print:border-slate-400">
                   Student Signature
                 </span>
-                <span className="border-t border-slate-400 px-4 pt-1">
+                <span className="border-t border-border px-4 pt-1 print:border-slate-400">
                   Faculty Signature
                 </span>
               </div>

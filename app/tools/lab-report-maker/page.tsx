@@ -95,34 +95,34 @@ export default function LabReportMakerPage() {
           </CardContent>
         </Card>
 
-        <div className="rounded-xl border border-border bg-white p-7 text-slate-900 shadow-sm print:border-none print:p-0 print:shadow-none space-y-4">
-          <div className="flex items-baseline justify-between border-b-2 border-slate-800 pb-2">
+        <div className="space-y-4 rounded-xl border border-border bg-card p-7 text-foreground shadow-sm print:border-none print:bg-white print:p-0 print:text-slate-900 print:shadow-none">
+          <div className="flex items-baseline justify-between border-b-2 border-foreground/80 pb-2 print:border-slate-800">
             <div>
-              <div className="text-xs font-bold uppercase tracking-wider text-slate-500">{subject}</div>
+              <div className="text-xs font-bold uppercase tracking-wider text-muted-foreground print:text-slate-500">{subject}</div>
               <h2 className="text-lg font-extrabold">{expNo}</h2>
             </div>
-            <div className="text-xs font-medium text-slate-600">Date: {date}</div>
+            <div className="text-xs font-medium text-muted-foreground print:text-slate-600">Date: {date}</div>
           </div>
 
-          <div className="space-y-3 text-sm leading-relaxed text-slate-800">
+          <div className="space-y-3 text-sm leading-relaxed text-foreground/90 print:text-slate-800">
             <div>
-              <span className="font-bold uppercase text-xs text-slate-600">Aim: </span>
+              <span className="text-xs font-bold uppercase text-muted-foreground print:text-slate-600">Aim: </span>
               {aim}
             </div>
             <div>
-              <span className="font-bold uppercase text-xs text-slate-600">Apparatus Required: </span>
+              <span className="text-xs font-bold uppercase text-muted-foreground print:text-slate-600">Apparatus Required: </span>
               {apparatus}
             </div>
-            <div className="rounded-lg bg-slate-50 p-3 font-mono text-xs">
-              <span className="font-sans font-bold uppercase text-slate-600">Formula: </span>
+            <div className="rounded-lg bg-muted p-3 font-mono text-xs print:bg-slate-50">
+              <span className="font-sans font-bold uppercase text-muted-foreground print:text-slate-600">Formula: </span>
               {formula}
             </div>
             <div>
-              <span className="font-bold uppercase text-xs text-slate-600">Observation Summary: </span>
+              <span className="text-xs font-bold uppercase text-muted-foreground print:text-slate-600">Observation Summary: </span>
               {observations}
             </div>
-            <div className="border-t border-slate-200 pt-2">
-              <span className="font-bold uppercase text-xs text-slate-600">Result &amp; Conclusion: </span>
+            <div className="border-t border-border pt-2 print:border-slate-200">
+              <span className="text-xs font-bold uppercase text-muted-foreground print:text-slate-600">Result &amp; Conclusion: </span>
               {resultText}
             </div>
           </div>

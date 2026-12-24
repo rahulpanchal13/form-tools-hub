@@ -132,14 +132,14 @@ export default function RoomDutyRosterPage() {
         </CardContent>
       </Card>
 
-      <div className="rounded-xl border border-border bg-white p-6 text-slate-900 shadow-sm print:border-none print:p-0 print:shadow-none">
-        <h2 className="mb-4 border-b-2 border-slate-800 pb-2 text-lg font-extrabold">
+      <div className="rounded-xl border border-border bg-card p-6 text-foreground shadow-sm print:border-none print:bg-white print:p-0 print:text-slate-900 print:shadow-none">
+        <h2 className="mb-4 border-b-2 border-foreground/80 pb-2 text-lg font-extrabold print:border-slate-800">
           {roomTitle}
         </h2>
         <div className="overflow-x-auto">
           <table className="w-full border-collapse text-left text-sm">
             <thead>
-              <tr className="border-b border-slate-300 text-xs uppercase text-slate-600">
+              <tr className="border-b border-border text-xs uppercase text-muted-foreground print:border-slate-300 print:text-slate-600">
                 <th className="py-2 pr-3">Week</th>
                 {schedule.duties.map((d) => (
                   <th key={d} className="py-2 pr-3">
@@ -150,10 +150,10 @@ export default function RoomDutyRosterPage() {
             </thead>
             <tbody>
               {schedule.rows.map((r) => (
-                <tr key={r.week} className="border-b border-slate-200">
-                  <td className="py-2.5 pr-3 font-bold text-slate-800">{r.week}</td>
+                <tr key={r.week} className="border-b border-border/60 print:border-slate-200">
+                  <td className="py-2.5 pr-3 font-bold text-foreground print:text-slate-800">{r.week}</td>
                   {r.assignments.map((person, idx) => (
-                    <td key={idx} className="py-2.5 pr-3 font-medium text-slate-700">
+                    <td key={idx} className="py-2.5 pr-3 font-medium text-foreground/80 print:text-slate-700">
                       {person}
                     </td>
                   ))}

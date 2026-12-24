@@ -159,40 +159,40 @@ export default function ResumeBuilderPage() {
         </Card>
 
         {/* Live Printable ATS Resume Preview */}
-        <div className="rounded-xl border border-border bg-white p-6 text-slate-900 shadow-sm print:border-0 print:p-0 print:shadow-none sm:p-8">
-          <div className="border-b-2 border-slate-900 pb-3 text-center">
-            <h2 className="text-2xl font-extrabold uppercase tracking-wide text-slate-900">
+        <div className="rounded-xl border border-border bg-card p-6 text-foreground shadow-sm print:border-0 print:bg-white print:p-0 print:text-slate-900 print:shadow-none sm:p-8">
+          <div className="border-b-2 border-foreground/80 pb-3 text-center print:border-slate-900">
+            <h2 className="text-2xl font-extrabold uppercase tracking-wide text-foreground print:text-slate-900">
               {form.fullName}
             </h2>
             {form.headline && (
-              <p className="mt-0.5 text-xs font-semibold text-slate-700">
+              <p className="mt-0.5 text-xs font-semibold text-foreground/80 print:text-slate-700">
                 {form.headline}
               </p>
             )}
-            <p className="mt-1.5 text-[11px] text-slate-600">
+            <p className="mt-1.5 text-[11px] text-muted-foreground print:text-slate-600">
               {form.phone} • {form.email} • {form.location}
             </p>
             {form.links && (
-              <p className="text-[11px] font-medium text-slate-700">{form.links}</p>
+              <p className="text-[11px] font-medium text-foreground/80 print:text-slate-700">{form.links}</p>
             )}
           </div>
 
           <div className="mt-4 space-y-4 text-xs leading-relaxed">
             {form.summary && (
               <section>
-                <h3 className="border-b border-slate-300 pb-0.5 text-[11px] font-extrabold uppercase tracking-wider text-slate-800">
+                <h3 className="border-b border-border pb-0.5 text-[11px] font-extrabold uppercase tracking-wider text-foreground print:border-slate-300 print:text-slate-800">
                   Summary
                 </h3>
-                <p className="mt-1 text-slate-700">{form.summary}</p>
+                <p className="mt-1 text-foreground/80 print:text-slate-700">{form.summary}</p>
               </section>
             )}
 
             {form.education && (
               <section>
-                <h3 className="border-b border-slate-300 pb-0.5 text-[11px] font-extrabold uppercase tracking-wider text-slate-800">
+                <h3 className="border-b border-border pb-0.5 text-[11px] font-extrabold uppercase tracking-wider text-foreground print:border-slate-300 print:text-slate-800">
                   Education
                 </h3>
-                <p className="mt-1 whitespace-pre-line text-slate-700">
+                <p className="mt-1 whitespace-pre-line text-foreground/80 print:text-slate-700">
                   {form.education}
                 </p>
               </section>
@@ -200,10 +200,10 @@ export default function ResumeBuilderPage() {
 
             {form.skills && (
               <section>
-                <h3 className="border-b border-slate-300 pb-0.5 text-[11px] font-extrabold uppercase tracking-wider text-slate-800">
+                <h3 className="border-b border-border pb-0.5 text-[11px] font-extrabold uppercase tracking-wider text-foreground print:border-slate-300 print:text-slate-800">
                   Technical Skills
                 </h3>
-                <p className="mt-1 whitespace-pre-line text-slate-700">
+                <p className="mt-1 whitespace-pre-line text-foreground/80 print:text-slate-700">
                   {form.skills}
                 </p>
               </section>
@@ -211,10 +211,10 @@ export default function ResumeBuilderPage() {
 
             {form.projects && (
               <section>
-                <h3 className="border-b border-slate-300 pb-0.5 text-[11px] font-extrabold uppercase tracking-wider text-slate-800">
+                <h3 className="border-b border-border pb-0.5 text-[11px] font-extrabold uppercase tracking-wider text-foreground print:border-slate-300 print:text-slate-800">
                   Projects &amp; Experience
                 </h3>
-                <p className="mt-1 whitespace-pre-line text-slate-700">
+                <p className="mt-1 whitespace-pre-line text-foreground/80 print:text-slate-700">
                   {form.projects}
                 </p>
               </section>
@@ -222,10 +222,10 @@ export default function ResumeBuilderPage() {
 
             {form.achievements && (
               <section>
-                <h3 className="border-b border-slate-300 pb-0.5 text-[11px] font-extrabold uppercase tracking-wider text-slate-800">
+                <h3 className="border-b border-border pb-0.5 text-[11px] font-extrabold uppercase tracking-wider text-foreground print:border-slate-300 print:text-slate-800">
                   Achievements &amp; Certifications
                 </h3>
-                <p className="mt-1 whitespace-pre-line text-slate-700">
+                <p className="mt-1 whitespace-pre-line text-foreground/80 print:text-slate-700">
                   {form.achievements}
                 </p>
               </section>

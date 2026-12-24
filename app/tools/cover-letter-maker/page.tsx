@@ -143,8 +143,8 @@ ${senderName}`;
           </CardContent>
         </Card>
 
-        <div className="rounded-xl border border-border bg-white p-7 text-slate-900 shadow-sm print:border-none print:p-0 print:shadow-none">
-          <pre className="whitespace-pre-wrap font-sans text-sm leading-relaxed text-slate-800">
+        <div className="rounded-xl border border-border bg-card p-7 text-foreground shadow-sm print:border-none print:bg-white print:p-0 print:text-slate-900 print:shadow-none">
+          <pre className="whitespace-pre-wrap font-sans text-sm leading-relaxed text-foreground/90 print:text-slate-800">
             {letterText}
           </pre>
         </div>

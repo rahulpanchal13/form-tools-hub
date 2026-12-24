@@ -135,11 +135,11 @@ export default function RentReceiptPage() {
         </Card>
 
         {/* Printable White Paper Receipt */}
-        <div className="rounded-xl border-2 border-slate-300 bg-white p-8 text-slate-900 shadow-xs">
-          <div className="flex items-start justify-between border-b-2 border-slate-900 pb-4">
+        <div className="rounded-xl border-2 border-border bg-card p-8 text-foreground shadow-xs print:border-slate-300 print:bg-white print:text-slate-900">
+          <div className="flex items-start justify-between border-b-2 border-foreground/80 pb-4 print:border-slate-900">
             <div>
               <h2 className="text-xl font-bold uppercase tracking-wide">RENT RECEIPT</h2>
-              <p className="text-xs text-slate-600">For HRA / Residential Rent Purpose</p>
+              <p className="text-xs text-muted-foreground print:text-slate-600">For HRA / Residential Rent Purpose</p>
             </div>
             <div className="text-right text-xs">
               <p>
@@ -151,13 +151,13 @@ export default function RentReceiptPage() {
             </div>
           </div>
 
-          <div className="mt-6 space-y-4 text-sm leading-relaxed text-slate-800">
+          <div className="mt-6 space-y-4 text-sm leading-relaxed text-foreground/90 print:text-slate-800">
             <p>
               Received a sum of <strong>₹{formattedRent}/-</strong> from{" "}
               <strong>{form.tenantName}</strong> towards rent of the residential property
               located at:
             </p>
-            <p className="rounded-md bg-slate-100 p-3 text-xs font-medium text-slate-700">
+            <p className="rounded-md bg-muted p-3 text-xs font-medium text-foreground/80 print:bg-slate-100 print:text-slate-700">
               {form.address}
             </p>
             <div className="grid grid-cols-2 gap-2 text-xs">
@@ -175,18 +175,18 @@ export default function RentReceiptPage() {
             </div>
           </div>
 
-          <div className="mt-12 flex items-end justify-between border-t border-slate-200 pt-6">
-            <div className="flex h-14 w-24 items-center justify-center border border-dashed border-slate-400 text-center text-[10px] text-slate-500">
+          <div className="mt-12 flex items-end justify-between border-t border-border pt-6 print:border-slate-200">
+            <div className="flex h-14 w-24 items-center justify-center border border-dashed border-border text-center text-[10px] text-muted-foreground print:border-slate-400 print:text-slate-500">
               Revenue Stamp
               <br />
               (If Cash &gt; ₹5,000)
             </div>
             <div className="text-right text-xs">
-              <div className="mb-6 border-b border-slate-400 pb-1 text-slate-400">
+              <div className="mb-6 border-b border-border pb-1 text-muted-foreground print:border-slate-400 print:text-slate-400">
                 Signature
               </div>
-              <p className="font-bold text-slate-900">{form.landlordName}</p>
-              <p className="text-slate-600">(Landlord / Owner)</p>
+              <p className="font-bold text-foreground print:text-slate-900">{form.landlordName}</p>
+              <p className="text-muted-foreground print:text-slate-600">(Landlord / Owner)</p>
             </div>
           </div>
         </div>

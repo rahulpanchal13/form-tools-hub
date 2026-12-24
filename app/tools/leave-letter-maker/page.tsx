@@ -208,8 +208,8 @@ export default function LeaveLetterMakerPage() {
           </CardContent>
         </Card>
 
-        <div className="rounded-xl border border-border bg-white p-6 text-slate-900 shadow-sm print:border-0 print:p-0 print:shadow-none sm:p-8">
-          <pre className="whitespace-pre-wrap font-sans text-sm leading-relaxed text-slate-800">
+        <div className="rounded-xl border border-border bg-card p-6 text-foreground shadow-sm print:border-0 print:bg-white print:p-0 print:text-slate-900 print:shadow-none sm:p-8">
+          <pre className="whitespace-pre-wrap font-sans text-sm leading-relaxed text-foreground/90 print:text-slate-800">
             {letterText}
           </pre>
         </div>

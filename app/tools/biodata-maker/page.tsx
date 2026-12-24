@@ -99,27 +99,27 @@ export default function BiodataMakerPage() {
           </CardContent>
         </Card>
 
-        {/* Printable A4 Sheet (always crisp white paper) */}
-        <div className="rounded-xl border border-border bg-white p-8 text-slate-900 shadow-xs">
-          <div className="border-b-2 border-slate-900 pb-4">
-            <h2 className="text-2xl font-bold uppercase tracking-wide text-slate-900">
+        {/* Printable A4 Sheet (adapts to theme on screen, crisp white on print) */}
+        <div className="rounded-xl border border-border bg-card p-8 text-foreground shadow-xs print:border-0 print:bg-white print:p-0 print:text-slate-900 print:shadow-none">
+          <div className="border-b-2 border-foreground/80 pb-4 print:border-slate-900">
+            <h2 className="text-2xl font-bold uppercase tracking-wide text-foreground print:text-slate-900">
               {data.fullName}
             </h2>
-            <p className="mt-1 text-sm text-slate-600">
+            <p className="mt-1 text-sm text-muted-foreground print:text-slate-600">
               {data.phone} • {data.email} • {data.address}
             </p>
           </div>
 
-          <div className="mt-5 space-y-4 text-sm text-slate-800">
+          <div className="mt-5 space-y-4 text-sm text-foreground/90 print:text-slate-800">
             <div>
-              <h3 className="text-xs font-bold uppercase tracking-wider text-blue-700">
+              <h3 className="text-xs font-bold uppercase tracking-wider text-primary print:text-blue-700">
                 Career Objective
               </h3>
               <p className="mt-1 leading-relaxed">{data.objective}</p>
             </div>
 
             <div>
-              <h3 className="text-xs font-bold uppercase tracking-wider text-blue-700">
+              <h3 className="text-xs font-bold uppercase tracking-wider text-primary print:text-blue-700">
                 Personal Details
               </h3>
               <div className="mt-1.5 grid grid-cols-2 gap-y-1 text-sm">
@@ -133,20 +133,20 @@ export default function BiodataMakerPage() {
             </div>
 
             <div>
-              <h3 className="text-xs font-bold uppercase tracking-wider text-blue-700">
+              <h3 className="text-xs font-bold uppercase tracking-wider text-primary print:text-blue-700">
                 Education Qualification
               </h3>
               <p className="mt-1 leading-relaxed">{data.education}</p>
             </div>
 
             <div>
-              <h3 className="text-xs font-bold uppercase tracking-wider text-blue-700">
+              <h3 className="text-xs font-bold uppercase tracking-wider text-primary print:text-blue-700">
                 Key Skills
               </h3>
               <p className="mt-1 leading-relaxed">{data.skills}</p>
             </div>
 
-            <div className="pt-8 text-xs text-slate-500">
+            <div className="pt-8 text-xs text-muted-foreground print:text-slate-500">
               I hereby declare that the information furnished above is true to the best of
               my knowledge.
             </div>
