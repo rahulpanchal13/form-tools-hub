@@ -9,7 +9,13 @@ interface BeforeInstallPromptEvent extends Event {
   userChoice: Promise<{ outcome: "accepted" | "dismissed" }>;
 }
 
-export function InstallAppButton() {
+export function InstallAppButton({
+  className = "",
+  showLabelOnMobile = false,
+}: {
+  className?: string;
+  showLabelOnMobile?: boolean;
+}) {
   const [deferredPrompt, setDeferredPrompt] =
     useState<BeforeInstallPromptEvent | null>(null);
   const [isInstalled, setIsInstalled] = useState(false);
@@ -69,11 +75,11 @@ export function InstallAppButton() {
       size="sm"
       variant="outline"
       onClick={handleInstall}
-      className="gap-1.5 border-primary/40 text-primary hover:bg-primary/10"
+      className={`gap-1.5 border-primary/40 text-primary hover:bg-primary/10 ${className}`}
       title="Install AbhyasTools App"
     >
       <Download className="h-3.5 w-3.5" />
-      <span className="hidden sm:inline">Install App</span>
+      <span className={showLabelOnMobile ? "inline" : "hidden sm:inline"}>Install App</span>
     </Button>
   );
 }

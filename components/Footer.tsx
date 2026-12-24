@@ -4,6 +4,7 @@ import Link from "next/link";
 import { EXAM_PRESETS } from "@/lib/presets";
 import { TOOLS } from "@/lib/tools";
 import { useLanguage } from "@/components/LanguageProvider";
+import { InstallAppButton } from "@/components/InstallAppButton";
 
 export function Footer() {
   const { t } = useLanguage();
@@ -55,19 +56,24 @@ export function Footer() {
             © 2026 AbhyasTools. All processing happens locally in your browser. Not
             affiliated with any government body.
           </span>
-          <div className="flex flex-wrap items-center gap-4">
-            <Link href="/about" className="hover:text-foreground">
-              About
-            </Link>
-            <Link href="/privacy" className="hover:text-foreground">
-              Privacy Policy
-            </Link>
-            <Link href="/terms" className="hover:text-foreground">
-              Terms
-            </Link>
-            <Link href="/contact" className="hover:text-foreground">
-              Contact
-            </Link>
+          <div className="flex w-full flex-wrap items-center justify-between gap-4 sm:w-auto sm:justify-end">
+            <div className="flex flex-wrap items-center gap-4">
+              <Link href="/about" className="hover:text-foreground">
+                About
+              </Link>
+              <Link href="/privacy" className="hover:text-foreground">
+                Privacy Policy
+              </Link>
+              <Link href="/terms" className="hover:text-foreground">
+                Terms
+              </Link>
+              <Link href="/contact" className="hover:text-foreground">
+                Contact
+              </Link>
+            </div>
+            <div className="ml-auto sm:hidden">
+              <InstallAppButton showLabelOnMobile />
+            </div>
           </div>
         </div>
       </div>

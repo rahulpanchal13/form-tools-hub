@@ -99,7 +99,9 @@ export function Navbar() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <InstallAppButton />
+          <div className="hidden sm:block">
+            <InstallAppButton />
+          </div>
           {/* shadcn DropdownMenu Language Selector */}
           <DropdownMenu modal={false}>
             <DropdownMenuTrigger asChild>
