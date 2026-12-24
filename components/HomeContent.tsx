@@ -38,6 +38,26 @@ export function HomeContent() {
   const [recentIds, setRecentIds] = useState<string[]>([]);
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
   const loadMoreRef = useRef<HTMLDivElement | null>(null);
+  const isRestoringRef = useRef(false);
+  const didMountFilterRef = useRef(false);
+  const pendingScrollYRef = useRef<number | null>(null);
+
+  function saveHomeState(overrideScrollY?: number) {
+    try {
+      sessionStorage.setItem(
+        "abhyas_home_state",
+        JSON.stringify({
+          query,
+          selectedCategory,
+          selectedStream,
+          visibleCount,
+          scrollY: overrideScrollY ?? window.scrollY,
+        })
+      );
+    } catch {
+      // ignore
+    }
+  }
 
   useEffect(() => {
     try {
@@ -54,9 +74,64 @@ export function HomeContent() {
     } catch {
       // ignore
     }
+
+    try {
+      const navEntry = performance.getEntriesByType("navigation")[0] as
+        | PerformanceNavigationTiming
+        | undefined;
+      const isBackNav =
+        sessionStorage.getItem("abhyas_back_nav") === "1" ||
+        navEntry?.type === "back_forward";
+      sessionStorage.removeItem("abhyas_back_nav");
+
+      if (isBackNav) {
+        const raw = sessionStorage.getItem("abhyas_home_state");
+        if (raw) {
+          const parsed = JSON.parse(raw) as {
+            query?: string;
+            selectedCategory?: "All" | ToolMeta["category"];
+            selectedStream?: "All Streams" | ToolStream;
+            visibleCount?: number;
+            scrollY?: number;
+          };
+          const filterChanged =
+            (typeof parsed.query === "string" && parsed.query !== "") ||
+            Boolean(parsed.selectedCategory && parsed.selectedCategory !== "All") ||
+            Boolean(parsed.selectedStream && parsed.selectedStream !== "All Streams");
+          isRestoringRef.current = filterChanged;
+          if (typeof parsed.query === "string") setQuery(parsed.query);
+          if (parsed.selectedCategory) setSelectedCategory(parsed.selectedCategory);
+          if (parsed.selectedStream) setSelectedStream(parsed.selectedStream);
+          if (typeof parsed.visibleCount === "number" && parsed.visibleCount > PAGE_SIZE) {
+            setVisibleCount(parsed.visibleCount);
+          }
+          if (typeof parsed.scrollY === "number" && parsed.scrollY > 0) {
+            pendingScrollYRef.current = parsed.scrollY;
+          }
+        }
+      }
+    } catch {
+      // ignore
+    }
   }, []);
 
+  useEffect(() => {
+    let timer: ReturnType<typeof setTimeout> | null = null;
+    const onScroll = () => {
+      if (timer) clearTimeout(timer);
+      timer = setTimeout(() => {
+        saveHomeState(window.scrollY);
+      }, 150);
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => {
+      if (timer) clearTimeout(timer);
+      window.removeEventListener("scroll", onScroll);
+    };
+  });
+
   function trackRecent(id: string) {
+    saveHomeState(window.scrollY);
     setRecentIds((prev) => {
       const next = [id, ...prev.filter((item) => item !== id)].slice(0, 5);
       try {
@@ -122,13 +197,33 @@ export function HomeContent() {
   }, [query, selectedCategory, selectedStream, t.tools]);
 
   useEffect(() => {
+    if (!didMountFilterRef.current) {
+      didMountFilterRef.current = true;
+      return;
+    }
+    if (isRestoringRef.current) {
+      isRestoringRef.current = false;
+      return;
+    }
     setVisibleCount(PAGE_SIZE);
-  }, [query, selectedCategory]);
+  }, [query, selectedCategory, selectedStream]);
 
   const visibleTools = useMemo(
     () => filteredTools.slice(0, visibleCount),
     [filteredTools, visibleCount]
   );
+
+  useEffect(() => {
+    const targetY = pendingScrollYRef.current;
+    if (targetY === null) return;
+    const raf1 = requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        window.scrollTo({ top: targetY, behavior: "instant" });
+        pendingScrollYRef.current = null;
+      });
+    });
+    return () => cancelAnimationFrame(raf1);
+  }, [visibleTools.length]);
 
   const hasMore = visibleCount < filteredTools.length;
 

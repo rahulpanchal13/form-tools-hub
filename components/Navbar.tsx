@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Languages, Menu, Moon, Sun, X } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useLanguage } from "@/components/LanguageProvider";
 import { useTheme } from "@/components/ThemeProvider";
 import { InstallAppButton } from "@/components/InstallAppButton";
@@ -32,6 +32,18 @@ export function Navbar() {
   const { theme, toggleTheme } = useTheme();
 
   const currentLang = LANGUAGE_OPTIONS.find((l) => l.code === lang) ?? LANGUAGE_OPTIONS[0];
+
+  useEffect(() => {
+    const onPopState = () => {
+      try {
+        sessionStorage.setItem("abhyas_back_nav", "1");
+      } catch {
+        // ignore
+      }
+    };
+    window.addEventListener("popstate", onPopState);
+    return () => window.removeEventListener("popstate", onPopState);
+  }, []);
 
   const navLinks = [
     { href: "/", label: t.navAllTools },
