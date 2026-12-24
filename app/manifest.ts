@@ -4,10 +4,10 @@ export const dynamic = "force-static";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "FormSeva Hub — Exam & Sarkari Form Tools",
-    short_name: "FormSeva",
+    name: "AbhyasTools — 300+ Student, Exam & Utility Tools",
+    short_name: "AbhyasTools",
     description:
-      "22+ free client-side tools for OJAS, GPSC, SSC, UPSC, NEET, PAN & Passport forms.",
+      "300+ free client-side tools for College Students, Engineering, JEE/NEET & Sarkari Exams.",
     start_url: "/",
     display: "standalone",
     background_color: "#ffffff",

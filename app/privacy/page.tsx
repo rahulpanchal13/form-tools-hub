@@ -4,7 +4,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "Privacy Policy for FormSeva Hub. Learn how your photos, signatures, and PDF documents stay 100% private on your device.",
+    "Privacy Policy for AbhyasTools. Learn how your photos, signatures, and PDF documents stay 100% private on your device.",
   alternates: { canonical: "/privacy" },
 };
 
@@ -26,7 +26,7 @@ export default function PrivacyPolicyPage() {
         </CardHeader>
         <CardContent className="space-y-3 text-sm leading-relaxed text-muted-foreground">
           <p>
-            At <strong>FormSeva Hub</strong>, your document privacy is our top priority.
+            At <strong>AbhyasTools</strong>, your document privacy is our top priority.
             All image resizing, cropping, signature cleaning, KB compression, and PDF
             merging/conversion tools run entirely inside your own web browser using
             HTML5 Canvas and client-side JavaScript.

@@ -4,7 +4,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 export const metadata: Metadata = {
   title: "Terms of Use",
   description:
-    "Terms of Use and Disclaimer for FormSeva Hub exam and government form utility tools.",
+    "Terms of Use and Disclaimer for AbhyasTools exam and government form utility tools.",
   alternates: { canonical: "/terms" },
 };
 
@@ -26,7 +26,7 @@ export default function TermsPage() {
         </CardHeader>
         <CardContent className="space-y-3 text-sm leading-relaxed text-muted-foreground">
           <p>
-            FormSeva Hub is an independent, free online utility platform created to help
+            AbhyasTools is an independent, free online utility platform created to help
             students and job applicants prepare photos, signatures, and PDFs for online
             forms. We are <strong>not affiliated with any government department</strong>,
             OJAS, GPSC, SSC, UPSC, NTA, IBPS, or any examination authority.

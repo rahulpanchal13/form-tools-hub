@@ -59,7 +59,7 @@ export function InstallAppButton() {
     }
 
     alert(
-      "To install FormSeva Hub App:\n• On Chrome/Edge (PC): Click the Install icon in the right side of the address bar, or Menu (⋮) → Cast, save, and share → Install FormSeva Hub.\n• On Mobile: Tap Browser Menu (⋮) or Share → Add to Home screen."
+      "To install AbhyasTools App:\n• On Chrome/Edge (PC): Click the Install icon in the right side of the address bar, or Menu (⋮) → Cast, save, and share → Install AbhyasTools.\n• On Mobile: Tap Browser Menu (⋮) or Share → Add to Home screen."
     );
   }
 
@@ -70,7 +70,7 @@ export function InstallAppButton() {
       variant="outline"
       onClick={handleInstall}
       className="gap-1.5 border-primary/40 text-primary hover:bg-primary/10"
-      title="Install FormSeva Hub App"
+      title="Install AbhyasTools App"
     >
       <Download className="h-3.5 w-3.5" />
       <span className="hidden sm:inline">Install App</span>

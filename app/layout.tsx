@@ -7,16 +7,16 @@ import { LanguageProvider } from "@/components/LanguageProvider";
 import { ThemeProvider } from "@/components/ThemeProvider";
 
 const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL || "https://form-tools-hub.formseva.workers.dev";
+  process.env.NEXT_PUBLIC_SITE_URL || "https://abhyastools.in";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "FormSeva Hub — Exam & Sarkari Form Tools (Photo, Sign, PDF, Age Calc)",
-    template: "%s | FormSeva Hub",
+    default: "AbhyasTools — 300+ Free Student Study Tools, Calculators & Exam Helpers",
+    template: "%s | AbhyasTools",
   },
   description:
-    "Free, 100% private client-side tools for OJAS, GPSC, SSC, UPSC, NEET, IBPS, PAN & Passport forms. Resize photo to 15KB/20KB/50KB, add Date on Photo, merge PDFs & calculate exam age.",
+    "Free, 100% private browser tools for College Students, Engineering, JEE/NEET & Sarkari Exams (OJAS, SSC, UPSC). Photo/Sign Resizer, PDF Merger, SGPA, Physics/Maths & Daily Calculators.",
   keywords: [
     "OJAS photo resizer",
     "GPSC photo 15kb",
@@ -35,14 +35,14 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     url: siteUrl,
-    siteName: "FormSeva Hub",
-    title: "FormSeva Hub — Free Exam & Sarkari Form Tools",
+    siteName: "AbhyasTools",
+    title: "AbhyasTools — 300+ Free Student, Exam & Utility Tools",
     description:
-      "Resize photo & signature to exact KB (OJAS 15KB, SSC 20-50KB), add Date on Photo, merge PDFs, and calculate exam age — 100% private in your browser.",
+      "300+ free client-side tools for College Students, Engineering, JEE/NEET & Govt Exams — Photo/Sign Resizer, PDF Merger, SGPA & Daily Calculators.",
   },
   twitter: {
     card: "summary",
-    title: "FormSeva Hub — Exam & Sarkari Form Tools",
+    title: "AbhyasTools — Student Study Tools, Calculators & Exam Helpers",
     description:
       "Free 1-click Photo/Signature resizer, KB compressor, DOP maker, PDF merger & Age calculator for Indian exams.",
   },

@@ -1936,7 +1936,7 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
         {
           question: "Is there any watermark on the generated PDF?",
           answer:
-            "No, FormSeva Hub never adds any branding or watermark to your college front page.",
+            "No, AbhyasTools never adds any branding or watermark to your college front page.",
         },
         {
           question: "How do I save it as a PDF file on mobile or PC?",
@@ -2437,7 +2437,7 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
         {
           question: "Do I need to create an account?",
           answer:
-            "No, FormSeva Hub requires zero login and works offline as an installed PWA.",
+            "No, AbhyasTools requires zero login and works offline as an installed PWA.",
         },
       ],
     },

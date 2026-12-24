@@ -103,7 +103,7 @@ export function SeoContentSection({
                 onClick={() => {
                   const url = typeof window !== "undefined" ? window.location.href : "";
                   const msg = encodeURIComponent(
-                    `Check out this free Exam & Sarkari Form tool on FormSeva Hub: ${url}`
+                    `Check out this free student & exam tool on AbhyasTools: ${url}`
                   );
                   window.open(`https://wa.me/?text=${msg}`, "_blank", "noopener,noreferrer");
                 }}

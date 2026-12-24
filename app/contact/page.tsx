@@ -17,7 +17,7 @@ export default function ContactPage() {
 
   function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
-    const subject = encodeURIComponent(`FormSeva Hub Feedback from ${name || "User"}`);
+    const subject = encodeURIComponent(`AbhyasTools Feedback from ${name || "User"}`);
     const body = encodeURIComponent(
       `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`
     );
@@ -81,7 +81,7 @@ export default function ContactPage() {
             {sent && (
               <Alert variant="success">
                 Your email app has been opened with your message. Thank you for
-                contacting FormSeva Hub!
+                contacting AbhyasTools!
               </Alert>
             )}
 

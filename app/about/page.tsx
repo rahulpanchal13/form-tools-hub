@@ -6,7 +6,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "About FormSeva Hub — Free, 100% browser-based tools for Indian exam and sarkari form preparation.",
+    "About AbhyasTools — Free, 100% browser-based tools for Indian exam and sarkari form preparation.",
   alternates: { canonical: "/about" },
 };
 
@@ -15,7 +15,7 @@ export default function AboutPage() {
     <div className="mx-auto max-w-4xl space-y-6 px-4 py-8">
       <div>
         <h1 className="text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
-          About FormSeva Hub
+          About AbhyasTools
         </h1>
         <p className="mt-1.5 text-sm text-muted-foreground">
           Simple, fast, and 100% private tools built for students and job applicants.
@@ -34,7 +34,7 @@ export default function AboutPage() {
             merging marksheet PDFs, and calculating exact age on cut-off dates.
           </p>
           <p>
-            <strong>FormSeva Hub</strong> solves all of these in one clean, zero-login
+            <strong>AbhyasTools</strong> solves all of these in one clean, zero-login
             website available in <strong>English, ગુજરાતી, and हिन्दी</strong>. Because
             all processing runs locally inside your browser, your confidential documents
             never leave your phone or computer.

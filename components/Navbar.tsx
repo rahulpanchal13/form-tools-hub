@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { FileCheck2, Languages, Menu, Moon, Sun, X } from "lucide-react";
+import { Languages, Menu, Moon, Sun, X } from "lucide-react";
 import { useState } from "react";
 import { useLanguage } from "@/components/LanguageProvider";
 import { useTheme } from "@/components/ThemeProvider";
@@ -46,12 +46,29 @@ export function Navbar() {
     <header className="sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-4 py-3">
         <Link href="/" className="flex items-center gap-2.5">
-          <div className="flex h-9 w-9 items-center justify-center rounded-md bg-primary text-primary-foreground">
-            <FileCheck2 className="h-5 w-5" />
-          </div>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 128 128"
+            fill="none"
+            className="h-9 w-9 shrink-0 rounded-lg"
+            aria-hidden="true"
+          >
+            <defs>
+              <linearGradient id="navLogoGrad" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stopColor="#4f46e5" />
+                <stop offset="100%" stopColor="#312e81" />
+              </linearGradient>
+            </defs>
+            <rect width="128" height="128" rx="28" fill="url(#navLogoGrad)" />
+            <path d="M64 20L36 33l28 13 28-13-28-13z" fill="#fbbf24" />
+            <path d="M88 35v15" stroke="#fbbf24" strokeWidth="3" strokeLinecap="round" />
+            <circle cx="88" cy="52" r="3" fill="#fbbf24" />
+            <path d="M64 42L34 102h15l6.5-14h17L79 102h15L64 42zm-3.2 33l3.2-7.5 3.2 7.5h-6.4z" fill="#ffffff" />
+            <rect x="52" y="75" width="24" height="6" rx="3" fill="#10b981" />
+          </svg>
           <div>
             <span className="block text-[15px] font-bold leading-tight text-foreground">
-              FormSeva Hub
+              AbhyasTools
             </span>
             <span className="block text-[11px] font-medium text-muted-foreground">
               {t.brandSub}

@@ -4,7 +4,7 @@ export default function HomePage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    name: "FormSeva Hub",
+    name: "AbhyasTools",
     applicationCategory: "UtilitiesApplication",
     operatingSystem: "All",
     offers: {
@@ -13,7 +13,7 @@ export default function HomePage() {
       priceCurrency: "INR",
     },
     description:
-      "Free, 100% client-side tools for OJAS, GPSC, SSC, UPSC, NEET, IBPS, PAN and Passport exam forms: photo & signature resizer, KB compressor, Date on Photo, PDF merger, and age calculator.",
+      "300+ free, 100% client-side tools for College Students, Engineering, JEE/NEET, Commerce & Govt Exams (OJAS, SSC, UPSC).",
   };
 
   return (
