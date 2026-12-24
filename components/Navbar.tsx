@@ -38,7 +38,6 @@ export function Navbar() {
     { href: "/tools/photo-resizer", label: t.navPhotoSign },
     { href: "/tools/pdf-merger", label: t.navPdfMerger },
     { href: "/tools/percentage-cgpa", label: "CGPA Calc" },
-    { href: "/tools/gold-jewellery-bill-calculator", label: "Gold Bill" },
     { href: "/presets", label: t.navPresets },
   ];
 
