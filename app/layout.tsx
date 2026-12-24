@@ -3,6 +3,7 @@ import Script from "next/script";
 import "./globals.css";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
+import { InstallAppButton } from "@/components/InstallAppButton";
 import { LanguageProvider } from "@/components/LanguageProvider";
 import { ThemeProvider } from "@/components/ThemeProvider";
 
@@ -104,6 +105,12 @@ export default function RootLayout({
             <Navbar />
             <main className="flex-1">{children}</main>
             <Footer />
+            <div className="fixed bottom-4 right-4 z-40 sm:hidden no-print">
+              <InstallAppButton
+                showLabelOnMobile
+                className="rounded-full bg-background/95 px-3.5 shadow-lg backdrop-blur"
+              />
+            </div>
           </LanguageProvider>
         </ThemeProvider>
       </body>
