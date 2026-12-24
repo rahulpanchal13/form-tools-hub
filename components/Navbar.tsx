@@ -101,7 +101,7 @@ export function Navbar() {
         <div className="flex items-center gap-2">
           <InstallAppButton />
           {/* shadcn DropdownMenu Language Selector */}
-          <DropdownMenu>
+          <DropdownMenu modal={false}>
             <DropdownMenuTrigger asChild>
               <Button variant="outline" size="sm" className="gap-1.5">
                 <Languages className="h-4 w-4" aria-hidden="true" />
