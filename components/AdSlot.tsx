@@ -36,8 +36,8 @@ export function AdSlot({
 
   if (adsenseClient && slotId) {
     return (
-      <div className={`w-full overflow-hidden rounded-xl border border-slate-200 bg-white p-2 ${className}`}>
-        <p className="mb-1 text-center text-[10px] font-medium uppercase tracking-wider text-slate-400">
+      <div className={`w-full overflow-hidden rounded-xl border border-border bg-card p-2 ${className}`}>
+        <p className="mb-1 text-center text-[10px] font-medium uppercase tracking-wider text-muted-foreground">
           {label}
         </p>
         <ins
