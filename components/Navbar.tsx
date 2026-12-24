@@ -66,11 +66,11 @@ export function Navbar() {
             <path d="M64 42L34 102h15l6.5-14h17L79 102h15L64 42zm-3.2 33l3.2-7.5 3.2 7.5h-6.4z" fill="#ffffff" />
             <rect x="52" y="75" width="24" height="6" rx="3" fill="#10b981" />
           </svg>
-          <div>
-            <span className="block text-[15px] font-bold leading-tight text-foreground">
+          <div className="min-w-0">
+            <span className="block truncate text-[15px] font-bold leading-tight text-foreground">
               AbhyasTools
             </span>
-            <span className="block text-[11px] font-medium text-muted-foreground">
+            <span className="hidden text-[11px] font-medium text-muted-foreground sm:block">
               {t.brandSub}
             </span>
           </div>
