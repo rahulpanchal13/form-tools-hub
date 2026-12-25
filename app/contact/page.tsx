@@ -21,7 +21,7 @@ export default function ContactPage() {
     const body = encodeURIComponent(
       `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`
     );
-    window.location.href = `mailto:panchalrahul133@gmail.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:abhyastools@gmail.com?subject=${subject}&body=${body}`;
     setSent(true);
   }
 
@@ -32,7 +32,14 @@ export default function ContactPage() {
           Contact Us
         </h1>
         <p className="mt-1.5 text-sm text-muted-foreground">
-          Have a suggestion, new exam preset request, or feedback? Reach out to us below.
+          Have a suggestion, new exam preset request, or feedback? Reach out to us below or email us directly at{" "}
+          <a
+            href="mailto:abhyastools@gmail.com"
+            className="font-medium text-primary underline underline-offset-4 hover:text-primary/80"
+          >
+            abhyastools@gmail.com
+          </a>
+          .
         </p>
       </div>
 
