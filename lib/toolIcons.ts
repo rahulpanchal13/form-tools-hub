@@ -43,35 +43,19 @@ export interface ToolVisual {
   linkClass: string;
 }
 
+const BRAND_PALETTE = {
+  badgeClass: "bg-indigo-50 text-indigo-600 dark:bg-indigo-500/15 dark:text-indigo-400",
+  linkClass: "text-indigo-600 dark:text-indigo-400",
+};
+
 const PALETTES = {
-  indigo: {
-    badgeClass: "bg-indigo-500/10 text-indigo-600 dark:bg-indigo-400/15 dark:text-indigo-400",
-    linkClass: "text-indigo-600 dark:text-indigo-400",
-  },
-  sky: {
-    badgeClass: "bg-sky-500/10 text-sky-600 dark:bg-sky-400/15 dark:text-sky-400",
-    linkClass: "text-sky-600 dark:text-sky-400",
-  },
-  rose: {
-    badgeClass: "bg-rose-500/10 text-rose-600 dark:bg-rose-400/15 dark:text-rose-400",
-    linkClass: "text-rose-600 dark:text-rose-400",
-  },
-  amber: {
-    badgeClass: "bg-amber-500/10 text-amber-600 dark:bg-amber-400/15 dark:text-amber-400",
-    linkClass: "text-amber-600 dark:text-amber-400",
-  },
-  emerald: {
-    badgeClass: "bg-emerald-500/10 text-emerald-600 dark:bg-emerald-400/15 dark:text-emerald-400",
-    linkClass: "text-emerald-600 dark:text-emerald-400",
-  },
-  violet: {
-    badgeClass: "bg-violet-500/10 text-violet-600 dark:bg-violet-400/15 dark:text-violet-400",
-    linkClass: "text-violet-600 dark:text-violet-400",
-  },
-  teal: {
-    badgeClass: "bg-teal-500/10 text-teal-600 dark:bg-teal-400/15 dark:text-teal-400",
-    linkClass: "text-teal-600 dark:text-teal-400",
-  },
+  indigo: BRAND_PALETTE,
+  sky: BRAND_PALETTE,
+  rose: BRAND_PALETTE,
+  amber: BRAND_PALETTE,
+  emerald: BRAND_PALETTE,
+  violet: BRAND_PALETTE,
+  teal: BRAND_PALETTE,
 };
 
 const ICON_RULES: { match: RegExp; Icon: LucideIcon; palette: keyof typeof PALETTES }[] = [

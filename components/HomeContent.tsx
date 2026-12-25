@@ -468,7 +468,7 @@ export function HomeContent() {
                             <Icon className="h-5 w-5" />
                           </div>
                           <div className="flex items-center gap-1.5">
-                            <span className="rounded-full bg-muted px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">
+                            <span className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
                               {tool.category}
                             </span>
                             <button
