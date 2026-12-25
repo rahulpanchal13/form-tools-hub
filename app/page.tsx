@@ -4,21 +4,38 @@ import { EXAM_PRESETS } from "@/lib/presets";
 import { getToolStream, TOOL_STREAMS, TOOLS } from "@/lib/tools";
 
 export default function HomePage() {
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "WebApplication",
-    name: "AbhyasTools",
-    url: "https://abhyastools.in",
-    applicationCategory: "UtilitiesApplication",
-    operatingSystem: "All",
-    offers: {
-      "@type": "Offer",
-      price: "0",
-      priceCurrency: "INR",
+  const jsonLd = [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      name: "AbhyasTools",
+      alternateName: "abhyastools.in",
+      url: "https://abhyastools.in",
     },
-    description:
-      "300+ free, 100% client-side tools for College Students, Engineering, JEE/NEET, Commerce & Govt Exams (OJAS, SSC, UPSC).",
-  };
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      name: "AbhyasTools",
+      url: "https://abhyastools.in",
+      logo: "https://abhyastools.in/icon.svg",
+      email: "abhyastools@gmail.com",
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      name: "AbhyasTools",
+      url: "https://abhyastools.in",
+      applicationCategory: "UtilitiesApplication",
+      operatingSystem: "All",
+      offers: {
+        "@type": "Offer",
+        price: "0",
+        priceCurrency: "INR",
+      },
+      description:
+        "300+ free, 100% client-side tools for College Students, Engineering, JEE/NEET, Commerce & Govt Exams (OJAS, SSC, UPSC).",
+    },
+  ];
 
   const streams = TOOL_STREAMS.filter((s) => s !== "All Streams");
 
