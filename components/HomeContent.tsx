@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, History, Lock, Search, Star, X, Zap } from "lucide-react";
 import { getToolStream, TOOL_STREAMS, TOOLS, ToolMeta, ToolStream } from "@/lib/tools";
+import { getToolVisual } from "@/lib/toolIcons";
 import { EXAM_PRESETS } from "@/lib/presets";
 import { AdSlot } from "@/components/AdSlot";
 import { SeoContentSection } from "@/components/SeoContentSection";
@@ -450,6 +451,7 @@ export function HomeContent() {
               {visibleTools.map((tool) => {
                 const tr = t.tools[tool.id];
                 const isFav = favorites.includes(tool.id);
+                const { Icon, badgeClass, linkClass } = getToolVisual(tool);
                 return (
                   <Link
                     key={tool.id}
@@ -459,36 +461,40 @@ export function HomeContent() {
                   >
                     <Card className="flex h-full flex-col justify-between transition hover:border-foreground/40 hover:shadow-md">
                       <CardHeader className="pb-3">
-                        <div className="flex items-center justify-between gap-2">
-                          <span className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
-                            {tool.category}
-                          </span>
-                          <button
-                            type="button"
-                            onClick={(e) => toggleFavorite(tool.id, e)}
-                            aria-label={isFav ? "Unpin tool" : "Pin tool"}
-                            title={isFav ? "Unpin from top" : "Pin to top"}
-                            className="rounded p-1 text-muted-foreground transition hover:bg-muted hover:text-amber-500"
+                        <div className="mb-2.5 flex items-center justify-between gap-2">
+                          <div
+                            className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-xl ${badgeClass}`}
                           >
-                            <Star
-                              className={`h-4 w-4 ${
-                                isFav ? "fill-amber-400 text-amber-500" : ""
-                              }`}
-                            />
-                          </button>
+                            <Icon className="h-5 w-5" />
+                          </div>
+                          <div className="flex items-center gap-1.5">
+                            <span className="rounded-full bg-muted px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">
+                              {tool.category}
+                            </span>
+                            <button
+                              type="button"
+                              onClick={(e) => toggleFavorite(tool.id, e)}
+                              aria-label={isFav ? "Unpin tool" : "Pin tool"}
+                              title={isFav ? "Unpin from top" : "Pin to top"}
+                              className="rounded p-1 text-muted-foreground transition hover:bg-muted hover:text-amber-500"
+                            >
+                              <Star
+                                className={`h-4 w-4 ${
+                                  isFav ? "fill-amber-400 text-amber-500" : ""
+                                }`}
+                              />
+                            </button>
+                          </div>
                         </div>
-                        <CardTitle className="mt-1 text-[15px] font-semibold group-hover:underline">
+                        <CardTitle className="text-[17px] font-bold leading-snug text-foreground group-hover:underline">
                           {tr?.title ?? tool.title}
                         </CardTitle>
-                        <p className="text-xs font-medium text-emerald-600 dark:text-emerald-400">
+                        <p className="mt-1 line-clamp-2 text-[13px] leading-snug text-muted-foreground">
                           {tr?.hint ?? tool.gujaratiHint}
                         </p>
-                        <CardDescription className="pt-1 text-[13px] leading-relaxed">
-                          {tr?.desc ?? tool.description}
-                        </CardDescription>
                       </CardHeader>
                       <CardContent className="pt-0">
-                        <div className="flex items-center gap-1 text-xs font-semibold text-foreground">
+                        <div className={`flex items-center gap-1 text-xs font-bold ${linkClass}`}>
                           <span>{t.openTool}</span>
                           <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-1" />
                         </div>
