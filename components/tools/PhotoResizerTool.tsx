@@ -97,9 +97,14 @@ export function PhotoResizerTool({
   useEffect(() => {
     return () => {
       if (sourcePreview) URL.revokeObjectURL(sourcePreview);
+    };
+  }, [sourcePreview]);
+
+  useEffect(() => {
+    return () => {
       if (result?.url) URL.revokeObjectURL(result.url);
     };
-  }, [sourcePreview, result?.url]);
+  }, [result?.url]);
 
   const runResize = useCallback(
     async (
@@ -387,7 +392,18 @@ export function PhotoResizerTool({
                   </div>
 
                   <div className="space-y-1.5">
-                    <Label className="text-xs">Fit Mode</Label>
+                    <div className="flex items-center justify-between gap-2">
+                      <Label className="text-xs">Fit Mode</Label>
+                      {activePreset && (
+                        <button
+                          type="button"
+                          onClick={() => applyPreset(activePreset.slug)}
+                          className="cursor-pointer text-xs font-semibold text-primary hover:underline"
+                        >
+                          Reset settings
+                        </button>
+                      )}
+                    </div>
                     <div className="grid grid-cols-3 gap-2">
                       {(["cover", "contain", "stretch"] as FitMode[]).map((mode) => (
                         <Button
