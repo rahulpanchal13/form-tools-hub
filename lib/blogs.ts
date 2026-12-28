@@ -11,6 +11,7 @@ export interface BlogPost {
   category: string;
   readTime: string;
   publishedAt: string;
+  updatedAt?: string;
   keywords: string[];
   toolLinks: { href: string; label: string; desc: string }[];
   sections: BlogSection[];
@@ -26,6 +27,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Sarkari Exam Guides",
     readTime: "3 min read",
     publishedAt: "2026-12-28",
+    updatedAt: "2026-12-28",
     keywords: [
       "ojas photo size rules",
       "ojas signature 10kb to 15kb guide",
@@ -96,6 +98,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "SSC & Central Exams",
     readTime: "3 min read",
     publishedAt: "2026-12-28",
+    updatedAt: "2026-12-28",
     keywords: [
       "ssc photo date dop rules",
       "ssc cgl photo size 20kb to 50kb",

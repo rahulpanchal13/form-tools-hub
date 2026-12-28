@@ -65,7 +65,7 @@ export default function HomePage() {
           <div className="mt-5 space-y-6 border-t border-border pt-5">
             <div>
               <h2 className="mb-2 text-xs font-bold uppercase tracking-wider text-muted-foreground">
-                Official Exam Photo &amp; Signature Presets ({EXAM_PRESETS.length})
+                Exam Photo &amp; Signature Presets ({EXAM_PRESETS.length})
               </h2>
               <div className="flex flex-wrap gap-2">
                 {EXAM_PRESETS.map((preset) => (

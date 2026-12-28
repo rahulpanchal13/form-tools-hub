@@ -87,6 +87,21 @@ export default async function BlogDetailPage({
       />
 
       <div>
+        <nav
+          aria-label="Breadcrumb"
+          className="mb-3 flex flex-wrap items-center gap-1.5 text-xs text-muted-foreground"
+        >
+          <Link href="/" className="hover:text-foreground hover:underline">
+            AbhyasTools
+          </Link>
+          <span aria-hidden="true">/</span>
+          <Link href="/blog" className="hover:text-foreground hover:underline">
+            Guides
+          </Link>
+          <span aria-hidden="true">/</span>
+          <span className="truncate font-medium text-foreground">{post.title}</span>
+        </nav>
+
         <Link
           href="/blog"
           className="inline-flex items-center gap-1.5 text-xs font-semibold text-muted-foreground hover:text-foreground"

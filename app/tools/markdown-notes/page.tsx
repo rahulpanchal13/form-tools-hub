@@ -48,7 +48,7 @@ function renderMarkdownSafe(md: string): string {
     } else if (line.startsWith("## ")) {
       out.push(`<h2 class="mt-5 mb-1.5 text-lg font-bold border-b pb-1">${formatInline(line.slice(3))}</h2>`);
     } else if (line.startsWith("# ")) {
-      out.push(`<h1 class="mb-2 text-2xl font-extrabold">${formatInline(line.slice(2))}</h1>`);
+      out.push(`<div class="mb-2 text-2xl font-extrabold" role="heading" aria-level="1">${formatInline(line.slice(2))}</div>`);
     } else if (line.startsWith("> ")) {
       out.push(
         `<blockquote class="my-2 border-l-4 border-border pl-3 italic text-muted-foreground print:border-slate-400 print:text-slate-600">${formatInline(

@@ -56,24 +56,28 @@ export function SeoContentSection({
     })),
   };
 
-  const breadcrumbSchema = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: [
-      {
-        "@type": "ListItem",
-        position: 1,
-        name: "AbhyasTools",
-        item: "https://abhyastools.in/",
-      },
-      {
-        "@type": "ListItem",
-        position: 2,
-        name: title,
-        item: pageUrl,
-      },
-    ],
-  };
+  const showBreadcrumb = pathname !== "/";
+
+  const breadcrumbSchema = showBreadcrumb
+    ? {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "AbhyasTools",
+            item: "https://abhyastools.in/",
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: title,
+            item: pageUrl,
+          },
+        ],
+      }
+    : null;
 
   const appSchema = {
     "@context": "https://schema.org",
@@ -89,13 +93,29 @@ export function SeoContentSection({
     },
   };
 
+  const schemas = breadcrumbSchema
+    ? [faqSchema, breadcrumbSchema, appSchema]
+    : [faqSchema, appSchema];
+
   return (
     <Card className="mt-10">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify([faqSchema, breadcrumbSchema, appSchema]) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schemas) }}
       />
       <CardHeader>
+        {showBreadcrumb && (
+          <nav
+            aria-label="Breadcrumb"
+            className="mb-1 flex flex-wrap items-center gap-1.5 text-xs text-muted-foreground"
+          >
+            <Link href="/" className="hover:text-foreground hover:underline">
+              AbhyasTools
+            </Link>
+            <span aria-hidden="true">/</span>
+            <span className="font-medium text-foreground">{title}</span>
+          </nav>
+        )}
         <CardTitle className="text-lg">{activeTitle}</CardTitle>
       </CardHeader>
       <CardContent className="space-y-6">
