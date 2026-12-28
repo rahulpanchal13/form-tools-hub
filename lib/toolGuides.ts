@@ -1893,42 +1893,42 @@ export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
   },
   "attendance-calculator": {
     en: {
-      title: "How to Use the 75% Attendance & Bunk Calculator",
+      title: "How to Use the College Attendance Planner (Subject-Wise & Overall)",
       steps: [
-        "Enter your total Classes Attended and Total Classes Held so far.",
-        "Pick your required target (75%, 80%, 85%, or a custom percentage).",
-        "Instantly see how many classes you must attend in a row or how many lectures you can safely bunk.",
+        "Add your college subjects with Attended and Total lectures so far.",
+        "Set your required attendance target (75%, 80%, 85%, or any custom percentage).",
+        "Use +1 Present or +1 Absent (with Undo) to see lectures you must attend or can safely miss per subject and overall.",
       ],
       faqs: [
         {
           question: "How is required classes calculated?",
           answer:
-            "It solves (Attended + X) / (Total + X) ≥ Target% so you know the exact consecutive classes needed.",
+            "It solves (Attended + X) / (Total + X) ≥ Target% so you know the exact consecutive classes needed per subject and overall.",
         },
         {
           question: "Can I track individual subjects?",
           answer:
-            "Yes, use the Subject-Wise Quick Tracker table below the main calculator to track every course separately.",
+            "Yes, add all your subjects in the planner to track both per-subject and combined overall attendance.",
         },
       ],
     },
     gu: {
-      title: "75% એટેન્ડન્સ અને બંક કેલ્ક્યુલેટર કેવી રીતે વાપરવું",
+      title: "કોલેજ હાજરી પ્લાનર (વિષય મુજબ અને કુલ) કેવી રીતે વાપરવું",
       steps: [
-        "તમે અત્યાર સુધી ભરેલા લેક્ચર્સ (Attended) અને કુલ લેક્ચર્સ (Total) નાખો.",
-        "જરૂરી ટકાવારી પસંદ કરો (75%, 80%, કે 85%).",
-        "તરત જ જાણો કે 75% પૂરા કરવા વધુ કેટલા ક્લાસ ભરવા પડશે કે કેટલા બંક કરી શકાય.",
+        "તમારા દરેક વિષય સાથે ભરેલા (Attended) અને કુલ (Total) લેક્ચર્સ ઉમેરો.",
+        "જરૂરી ટાર્ગેટ ટકાવારી પસંદ કરો (75%, 80%, 85%, કે કસ્ટમ %).",
+        "+1 હાજર કે +1 ગેરહાજર (Undo સાથે) વાપરીને વિષય મુજબ અને કુલ હાજરી જુઓ.",
       ],
       faqs: [
         {
-          question: "શું હું દરેક વિષયની અલગ હાજરી ટ્રેક કરી શકું?",
+          question: "શું હું દરેક વિષયની અલગ અને કુલ હાજરી ટ્રેક કરી શકું?",
           answer:
-            "હા, નીચે આપેલા Subject-Wise Quick Tracker માં તમે દરેક વિષય ઉમેરીને અલગ હાજરી જોઈ શકો છો.",
+            "હા, પ્લાનરમાં તમારા બધા વિષયો ઉમેરીને વિષય મુજબ અને કુલ (Overall) હાજરી એકસાથે જોઈ શકો છો.",
         },
         {
           question: "જો મારી હાજરી 75% થી ઓછી હોય તો શું થાય?",
           answer:
-            "કેલ્ક્યુલેટર તમને ચોક્કસ બતાવશે કે સતત કેટલા વધુ લેક્ચર ભરવાથી હાજરી 75% થઈ જશે.",
+            "પ્લાનર તમને ચોક્કસ બતાવશે કે સતત કેટલા વધુ લેક્ચર ભરવાથી હાજરી ટાર્ગેટ સુધી પહોંચશે.",
         },
       ],
     },
