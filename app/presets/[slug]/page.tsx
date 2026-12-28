@@ -55,6 +55,7 @@ export default async function ExamPresetPage({ params }: PresetPageProps) {
       )}
 
       <SeoContentSection
+        toolId={preset.slug}
         breadcrumbTitle={
           preset.examName.endsWith("Resizer")
             ? preset.examName

@@ -32,6 +32,81 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 
+const RESIZER_UI = {
+  en: {
+    selectExam: "Select exam",
+    swipe: "Swipe presets →",
+    advanced: "Advanced settings",
+    reset: "Reset settings",
+    width: "Width (px)",
+    height: "Height (px)",
+    targetKb: "Target Size (KB)",
+    fitMode: "Fit Mode",
+    cover: "Crop & Fill",
+    contain: "Fit White BG",
+    stretch: "Stretch",
+    resizing: "Resizing & compressing your image...",
+    emptyPreview: "Your resized photo/signature will appear here.",
+    withinOfficial: (min: number, max: number) =>
+      `Size is within the official limit (${min}–${max} KB)`,
+    withinListed: (min: number, max: number) =>
+      `Size is within the listed limit (${min}–${max} KB)`,
+    outsideWarning: (size: string, min: number, max: number) =>
+      `Warning: ${size} is outside the ${min}–${max} KB limit.`,
+    noticeDisclaimer:
+      "Check your exam notice. A size check does not mean the form will accept the photo.",
+    downloadAnyway: "Download anyway",
+  },
+  gu: {
+    selectExam: "પરીક્ષા પસંદ કરો",
+    swipe: "સ્વાઇપ કરો →",
+    advanced: "એડવાન્સ સેટિંગ્સ",
+    reset: "સેટિંગ્સ રીસેટ કરો",
+    width: "પહોળાઈ (px)",
+    height: "ઊંચાઈ (px)",
+    targetKb: "ટાર્ગેટ સાઇઝ (KB)",
+    fitMode: "ફિટ મોડ",
+    cover: "ક્રોપ અને ફિલ",
+    contain: "સફેદ BG માં ફિટ",
+    stretch: "સ્ટ્રેચ",
+    resizing: "ઇમેજ રિસાઇઝ અને કોમ્પ્રેસ થઈ રહી છે...",
+    emptyPreview: "તમારો રિસાઇઝ થયેલો ફોટો/સહી અહીં દેખાશે.",
+    withinOfficial: (min: number, max: number) =>
+      `સાઇઝ સત્તાવાર મર્યાદામાં છે (${min}–${max} KB)`,
+    withinListed: (min: number, max: number) =>
+      `સાઇઝ જણાવેલ મર્યાદામાં છે (${min}–${max} KB)`,
+    outsideWarning: (size: string, min: number, max: number) =>
+      `ચેતવણી: ${size} એ ${min}–${max} KB ની મર્યાદાની બહાર છે.`,
+    noticeDisclaimer:
+      "તમારી પરીક્ષાની જાહેરાત ચકાસો. માત્ર સાઇઝ ચેકનો અર્થ એ નથી કે ફોર્મ ફોટો સ્વીકારશે જ.",
+    downloadAnyway: "તેમ છતાં ડાઉનલોડ કરો",
+  },
+  hi: {
+    selectExam: "परीक्षा चुनें",
+    swipe: "स्वाइप करें →",
+    advanced: "एडवांस सेटिंग्स",
+    reset: "सेटिंग्स रीसेट करें",
+    width: "चौड़ाई (px)",
+    height: "ऊंचाई (px)",
+    targetKb: "लक्ष्य साइज (KB)",
+    fitMode: "फिट मोड",
+    cover: "क्रॉप और फिल",
+    contain: "सफेद BG में फिट",
+    stretch: "स्ट्रेच",
+    resizing: "इमेज रिसाइज और कंप्रेस हो रही है...",
+    emptyPreview: "आपका रिसाइज किया हुआ फोटो/साइन यहां दिखेगा।",
+    withinOfficial: (min: number, max: number) =>
+      `साइज आधिकारिक सीमा के अंदर है (${min}–${max} KB)`,
+    withinListed: (min: number, max: number) =>
+      `साइज सूचीबद्ध सीमा के अंदर है (${min}–${max} KB)`,
+    outsideWarning: (size: string, min: number, max: number) =>
+      `चेतावनी: ${size} तय ${min}–${max} KB सीमा से बाहर है।`,
+    noticeDisclaimer:
+      "अपना परीक्षा नोटिफिकेशन जांचें। केवल साइज सही होने का मतलब यह नहीं कि फॉर्म फोटो स्वीकार ही करेगा।",
+    downloadAnyway: "फिर भी डाउनलोड करें",
+  },
+} as const;
+
 interface PhotoResizerToolProps {
   initialPresetSlug?: string;
   hidePresetBanner?: boolean;
@@ -45,7 +120,8 @@ export function PhotoResizerTool({
   allowedPresetSlugs,
   onPresetChange,
 }: PhotoResizerToolProps) {
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
+  const ui = RESIZER_UI[lang];
   const visiblePresets =
     allowedPresetSlugs && allowedPresetSlugs.length > 0
       ? EXAM_PRESETS.filter((p) => allowedPresetSlugs.includes(p.slug))
@@ -243,11 +319,11 @@ export function PhotoResizerTool({
         <CardHeader className="px-4 pb-2 pt-3 sm:px-6 sm:pb-3 sm:pt-5">
           <div className="flex items-center justify-between gap-2 whitespace-nowrap">
             <CardTitle className="text-sm sm:text-base">
-              <span className="sm:hidden">Select exam</span>
+              <span className="sm:hidden">{ui.selectExam}</span>
               <span className="hidden sm:inline">{t.step1Title}</span>
             </CardTitle>
             <span className="shrink-0 text-[11px] text-muted-foreground sm:hidden">
-              Swipe presets →
+              {ui.swipe}
             </span>
           </div>
         </CardHeader>
@@ -347,7 +423,7 @@ export function PhotoResizerTool({
               >
                 <span className="inline-flex items-center gap-1.5">
                   <SlidersHorizontal className="h-3.5 w-3.5 text-muted-foreground" />
-                  Advanced settings ({widthPx}×{heightPx} px • {targetKb} KB)
+                  {ui.advanced} ({widthPx}×{heightPx} px • {targetKb} KB)
                 </span>
                 <ChevronDown
                   className={`h-4 w-4 text-muted-foreground transition-transform ${
@@ -360,7 +436,7 @@ export function PhotoResizerTool({
                 <div className="space-y-3 border-t border-border px-3 pb-3 pt-3">
                   <div className="grid grid-cols-3 gap-2.5">
                     <div className="space-y-1">
-                      <Label className="text-xs">Width (px)</Label>
+                      <Label className="text-xs">{ui.width}</Label>
                       <Input
                         type="number"
                         min={20}
@@ -370,7 +446,7 @@ export function PhotoResizerTool({
                       />
                     </div>
                     <div className="space-y-1">
-                      <Label className="text-xs">Height (px)</Label>
+                      <Label className="text-xs">{ui.height}</Label>
                       <Input
                         type="number"
                         min={20}
@@ -380,7 +456,7 @@ export function PhotoResizerTool({
                       />
                     </div>
                     <div className="space-y-1">
-                      <Label className="text-xs">Target Size (KB)</Label>
+                      <Label className="text-xs">{ui.targetKb}</Label>
                       <Input
                         type="number"
                         min={5}
@@ -393,14 +469,14 @@ export function PhotoResizerTool({
 
                   <div className="space-y-1.5">
                     <div className="flex items-center justify-between gap-2">
-                      <Label className="text-xs">Fit Mode</Label>
+                      <Label className="text-xs">{ui.fitMode}</Label>
                       {activePreset && (
                         <button
                           type="button"
                           onClick={() => applyPreset(activePreset.slug)}
                           className="cursor-pointer text-xs font-semibold text-primary hover:underline"
                         >
-                          Reset settings
+                          {ui.reset}
                         </button>
                       )}
                     </div>
@@ -414,10 +490,10 @@ export function PhotoResizerTool({
                           onClick={() => setFitMode(mode)}
                         >
                           {mode === "cover"
-                            ? "Crop & Fill"
+                            ? ui.cover
                             : mode === "contain"
-                            ? "Fit White BG"
-                            : "Stretch"}
+                            ? ui.contain
+                            : ui.stretch}
                         </Button>
                       ))}
                     </div>
@@ -456,7 +532,7 @@ export function PhotoResizerTool({
                 <div className="flex flex-col items-center text-center text-muted-foreground">
                   <RefreshCw className="h-8 w-8 animate-spin text-primary" />
                   <p className="mt-2.5 text-xs font-medium text-foreground">
-                    Resizing &amp; compressing your image...
+                    {ui.resizing}
                   </p>
                 </div>
               ) : result ? (
@@ -483,16 +559,20 @@ export function PhotoResizerTool({
                         <div className="flex items-center justify-center gap-1.5 rounded-lg border border-emerald-500/30 bg-emerald-500/10 px-3 py-2 text-xs font-semibold text-emerald-700 dark:text-emerald-300">
                           <CheckCircle2 className="h-4 w-4 shrink-0" />
                           <span>
-                            Size is {limitPhrase} ({activePreset.minKb}–
-                            {activePreset.maxKb} KB)
+                            {activePreset.verifiedLimit
+                              ? ui.withinOfficial(activePreset.minKb, activePreset.maxKb)
+                              : ui.withinListed(activePreset.minKb, activePreset.maxKb)}
                           </span>
                         </div>
                       ) : (
                         <div className="flex items-center justify-center gap-1.5 rounded-lg border border-destructive/40 bg-destructive/10 px-3 py-2 text-xs font-semibold text-destructive">
                           <AlertTriangle className="h-4 w-4 shrink-0" />
                           <span>
-                            Warning: {formatBytes(result.sizeBytes)} is outside the{" "}
-                            {activePreset.minKb}–{activePreset.maxKb} KB limit.
+                            {ui.outsideWarning(
+                              formatBytes(result.sizeBytes),
+                              activePreset.minKb,
+                              activePreset.maxKb
+                            )}
                           </span>
                         </div>
                       )}
@@ -507,8 +587,7 @@ export function PhotoResizerTool({
                         </div>
                       )}
                       <p className="text-center text-[11px] text-muted-foreground">
-                        Check your exam notice. A size check does not mean the form will
-                        accept the photo.
+                        {ui.noticeDisclaimer}
                       </p>
                     </div>
                   )}
@@ -516,9 +595,7 @@ export function PhotoResizerTool({
               ) : (
                 <div className="text-center text-muted-foreground">
                   <ImageIcon className="mx-auto h-10 w-10 opacity-50" />
-                  <p className="mt-2 text-xs">
-                    Your resized photo/signature will appear here.
-                  </p>
+                  <p className="mt-2 text-xs">{ui.emptyPreview}</p>
                 </div>
               )}
             </div>
@@ -539,7 +616,7 @@ export function PhotoResizerTool({
                   download={`${selectedSlug}-${result.width}x${result.height}.jpg`}
                 >
                   <Download className="h-4 w-4" />
-                  {isAllMatch ? t.downloadJpg : "Download anyway"} (
+                  {isAllMatch ? t.downloadJpg : ui.downloadAnyway} (
                   {formatBytes(result.sizeBytes)})
                 </a>
               </Button>

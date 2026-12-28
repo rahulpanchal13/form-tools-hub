@@ -1,4 +1,5 @@
 import { Lang } from "@/lib/i18n";
+import { EXAM_PRESETS, ExamPreset } from "@/lib/presets";
 
 export interface ToolGuideContent {
   title: string;
@@ -6,7 +7,97 @@ export interface ToolGuideContent {
   faqs: { question: string; answer: string }[];
 }
 
+function buildPresetGuide(preset: ExamPreset): Record<Lang, ToolGuideContent> {
+  const catGu = preset.category === "Signature" ? "સહી" : "ફોટો";
+  const catHi = preset.category === "Signature" ? "हस्ताक्षर" : "फोटो";
+  const limitWordGu = preset.verifiedLimit ? "સત્તાવાર" : "જણાવેલ";
+  const limitWordHi = preset.verifiedLimit ? "आधिकारिक" : "सूचीबद्ध";
+
+  return {
+    en: {
+      title: `How to Resize ${preset.examName} (${preset.widthPx}×${preset.heightPx} px, ${preset.minKb}–${preset.maxKb} KB)`,
+      steps: [
+        `The ${preset.shortName} preset is already selected (${preset.widthPx}×${preset.heightPx} px, target ${preset.targetKb} KB; limit ${preset.minKb}–${preset.maxKb} KB).`,
+        `Upload your ${preset.category.toLowerCase()} image (JPG, PNG, or WebP) — your browser automatically resizes and compresses it right away.`,
+        `Optional: adjust the crop or open Advanced settings if needed, then click "Resize & Compress Now" to re-process.`,
+        `Check the size status and click "Download JPG" to save it for your form.`,
+      ],
+      faqs: [
+        {
+          question: `What is the required ${preset.examName} size in KB and pixels?`,
+          answer: `${preset.notes} Our tool targets ${preset.targetKb} KB at ${preset.widthPx}×${preset.heightPx} px in JPG format.`,
+        },
+        {
+          question: `Is my ${preset.category.toLowerCase()} uploaded to any server?`,
+          answer:
+            "No. Everything runs 100% locally in your browser using HTML5 Canvas, so your personal photo or signature never leaves your phone or computer.",
+        },
+        {
+          question: "What if my original photo is from a phone camera (2MB–5MB)?",
+          answer:
+            "No problem! You can upload a high-resolution mobile photo directly and our binary-search compressor will shrink it cleanly to the exact KB limit.",
+        },
+      ],
+    },
+    gu: {
+      title: `${preset.examName} રિસાઇઝ કેવી રીતે કરવો (${preset.widthPx}×${preset.heightPx} px, ${preset.minKb}–${preset.maxKb} KB)`,
+      steps: [
+        `${preset.shortName} પ્રીસેટ પહેલેથી જ પસંદ કરેલ છે (${preset.widthPx}×${preset.heightPx} px, ટાર્ગેટ ${preset.targetKb} KB; ${limitWordGu} મર્યાદા ${preset.minKb}–${preset.maxKb} KB).`,
+        `તમારો ${catGu} (JPG, PNG, અથવા WebP) અપલોડ કરો — બ્રાઉઝર આપમેળે તરત જ રિસાઇઝ અને કોમ્પ્રેસ કરી દેશે.`,
+        `જરૂર હોય તો ક્રોપ એડજસ્ટ કરો અથવા Advanced settings ખોલીને ફરી "રિસાઇઝ અને કોમ્પ્રેસ કરો" પર ક્લિક કરો.`,
+        `સાઇઝ સ્ટેટસ ચકાસો અને "JPG ડાઉનલોડ કરો" પર ક્લિક કરીને ફાઇલ સેવ કરો.`,
+      ],
+      faqs: [
+        {
+          question: `${preset.examName} માટે કેટલા KB અને પિક્સેલ જરૂરી છે?`,
+          answer: `${preset.shortName} માટે ${preset.widthPx}×${preset.heightPx} px અને ${preset.minKb}–${preset.maxKb} KB JPG સાઇઝ જરૂરી છે. અમારું ટૂલ ${preset.targetKb} KB ટાર્ગેટ રાખીને સાઇઝ તૈયાર કરે છે.`,
+        },
+        {
+          question: `શું મારો ${catGu} કોઈ સર્વર પર અપલોડ થાય છે?`,
+          answer:
+            "ના. બધું જ કામ 100% તમારા ફોન કે કોમ્પ્યુટરના બ્રાઉઝરમાં થાય છે, એટલે તમારો ફોટો કે સહી ક્યાંય અપલોડ થતા નથી.",
+        },
+        {
+          question: "ફોન કેમેરાથી પાડેલો મોટો (2MB–5MB) ફોટો ચાલશે?",
+          answer:
+            "હા, તમે સીધો હાઇ-રિઝોલ્યુશન મોબાઇલ ફોટો અપલોડ કરી શકો છો. અમારું ટૂલ તેને આપમેળે ચોક્કસ KB માં સેટ કરી દેશે.",
+        },
+      ],
+    },
+    hi: {
+      title: `${preset.examName} रिसाइज कैसे करें (${preset.widthPx}×${preset.heightPx} px, ${preset.minKb}–${preset.maxKb} KB)`,
+      steps: [
+        `${preset.shortName} प्रीसेट पहले से चुना हुआ है (${preset.widthPx}×${preset.heightPx} px, लक्ष्य ${preset.targetKb} KB; ${limitWordHi} सीमा ${preset.minKb}–${preset.maxKb} KB)।`,
+        `अपना ${catHi} (JPG, PNG, या WebP) अपलोड करें — आपका ब्राउज़र तुरंत अपने आप रिसाइज और कंप्रेस कर देगा।`,
+        `ज़रूरत हो तो क्रॉप या Advanced settings बदलें और फिर "रिसाइज और कंप्रेस करें" पर क्लिक करें।`,
+        `साइज स्टेटस जांचें और फॉर्म के लिए "JPG डाउनलोड करें" पर क्लिक करें।`,
+      ],
+      faqs: [
+        {
+          question: `${preset.examName} के लिए कितने KB और पिक्सेल चाहिए?`,
+          answer: `${preset.shortName} के लिए ${preset.widthPx}×${preset.heightPx} px और ${preset.minKb}–${preset.maxKb} KB JPG साइज जरूरी है। हमारा टूल ${preset.targetKb} KB लक्ष्य के साथ फाइल तैयार करता है।`,
+        },
+        {
+          question: `क्या मेरा ${catHi} किसी सर्वर पर अपलोड होता है?`,
+          answer:
+            "नहीं। सब कुछ 100% आपके फोन या कंप्यूटर के ब्राउज़र में ही होता है, आपकी फाइल कभी बाहर नहीं भेजी जाती।",
+        },
+        {
+          question: "क्या फोन कैमरे से खींचा बड़ा (2MB–5MB) फोटो भी चलेगा?",
+          answer:
+            "हां, आप सीधे हाई-रिज़ॉल्यूशन मोबाइल फोटो अपलोड कर सकते हैं, यह टूल उसे सटीक KB सीमा में बदल देगा।",
+        },
+      ],
+    },
+  };
+}
+
+const PRESET_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = Object.fromEntries(
+  EXAM_PRESETS.map((p) => [p.slug, buildPresetGuide(p)])
+);
+
 export const TOOL_GUIDES: Record<string, Record<Lang, ToolGuideContent>> = {
+  ...PRESET_GUIDES,
   "photo-resizer": {
     en: {
       title: "How to Resize Photo & Signature for Sarkari Forms",
