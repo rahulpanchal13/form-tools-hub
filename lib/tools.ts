@@ -53,7 +53,7 @@ export const TOOLS: ToolMeta[] = [
     title: "Exam Photo & Signature Resizer",
     gujaratiHint: "OJAS, SSC, UPSC, NEET, PAN mate 1-click size",
     description:
-      "Resize photo or signature to exact pixel dimensions and target KB (15KB, 20-50KB, 100KB) using official exam presets.",
+      "Resize photo or signature to exact pixel dimensions and target KB (10–15KB, 20–50KB, 100KB) using exam presets.",
     badge: "Most Popular",
     category: "Image & Photo",
   },

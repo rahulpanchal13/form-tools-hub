@@ -55,7 +55,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Why OJAS & GPSC Reject Photos During Form Upload",
         paragraphs: [
-          "Almost every Gujarat government recruitment portal—including OJAS, GPSC, GSSSB, and Police Bharti—enforces strict pixel dimensions and a tight 10KB–15KB file-size window. If your smartphone photo is 2MB or below 10KB, the portal rejects it immediately.",
+          "Almost every Gujarat government recruitment portal—including OJAS, GPSC, GSSSB, and Police Bharti—enforces strict pixel dimensions and a tight 10KB–15KB file-size window. If your file is too large (for example, a 2MB smartphone photo) or smaller than 10KB, the portal rejects it immediately.",
           "Using random compression apps often drops JPEG quality or shrinks the file under 10KB. The cleanest fix is resizing to the exact portal pixel dimensions first, then targeting 14KB (strictly within 10KB–15KB).",
         ],
       },
@@ -94,7 +94,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "ssc-photo-date-dop-and-kb-rules",
     title: "SSC CGL, CHSL & MTS Photo with Date (DOP) & 20–50KB Size Rules",
     description:
-      "Learn SSC photo upload rules: how to add Name & Date of Photo (DOP), exact 200x230 px dimensions, 20KB–50KB photo limit, and 10KB–20KB signature size.",
+      "SSC forms capture your photo live. Learn SSC signature rules (140×60 px, 10–20KB), and photo/DOP size rules (200×230 px, 20–50KB) in case your exam notice asks for an upload.",
     category: "SSC & Central Exams",
     readTime: "3 min read",
     publishedAt: "2026-12-28",
@@ -129,10 +129,10 @@ export const BLOG_POSTS: BlogPost[] = [
           "Staff Selection Commission (SSC) forms for CGL, CHSL, MTS, GD, and Stenographer reject thousands of applications every year due to blurred signatures, caps/spectacles in photos, or wrong KB limits.",
         ],
         bullets: [
-          "Live Photo Capture: In SSC application forms, the candidate photo is captured live. Check the official notice for each exam before preparing an upload file.",
-          "Photo Dimensions (where upload is required): 200 × 230 pixels (3.5 cm × 4.5 cm), JPEG format, strictly between 20KB and 50KB.",
+          "Live Photo Capture: In SSC application forms, the candidate photo is captured live. Resize a photo only if your specific exam notice asks for an upload.",
+          "Photo Dimensions (only if your notice asks for an upload): 200 × 230 pixels (3.5 cm × 4.5 cm), JPEG format, strictly between 20KB and 50KB.",
           "Signature Dimensions: 140 × 60 pixels (4.0 cm × 2.0 cm), JPEG format, strictly between 10KB and 20KB.",
-          "Date on Photo (DOP): Where required by a notice, should be clearly printed on a clean white strip at the bottom without covering your chin or chest.",
+          "Date on Photo (DOP): Only if required by your exam notice, print it on a clean white strip at the bottom without covering your chin or chest.",
         ],
       },
       {
@@ -151,7 +151,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         question: "Why does SSC reject photos below 20KB?",
         answer:
-          "SSC enforces a minimum 20KB floor to prevent low-resolution thumbnails. Our SSC preset targets 42KB right inside the 20KB–50KB window. Note that SSC forms now capture your photo live — always check the official notice for each exam.",
+          "SSC enforces a minimum 20KB floor to prevent low-resolution thumbnails. Our SSC preset targets 42KB right inside the 20KB–50KB window. Note that SSC forms capture your photo live — resize a photo only if the exam notice asks for an upload.",
       },
     ],
   },

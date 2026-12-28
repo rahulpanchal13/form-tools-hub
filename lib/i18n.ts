@@ -75,11 +75,11 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
       "All image & PDF processing runs inside your own browser. We never upload or store your Aadhar, marksheets, or photos.",
     trust2Title: "Exact KB Precision",
     trust2Desc:
-      "Smart compression hits strict portal limits like OJAS 15KB or SSC 20–50KB in seconds without blurry output.",
+      "Smart compression hits strict portal limits like OJAS 10–15KB or SSC 20–50KB in seconds without blurry output.",
     trust3Title: "Works on Mobile & PC",
     trust3Desc:
       "Installable as an Android/Desktop PWA app. Fill forms smoothly from your phone anytime.",
-    sizeChartTitle: "Official Exam Photo & Signature Size Chart (2026)",
+    sizeChartTitle: "Exam Photo & Signature Size Chart",
     sizeChartSub:
       "Quick reference for pixel dimensions and KB limits required on major Indian exam portals. Click any exam to resize in 1 click.",
     resizeNow: "Resize Now →",
@@ -101,13 +101,13 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
     homeGuideTitle: "How to Prepare Documents for Sarkari & Competitive Exam Forms",
     homeGuideSteps: [
       "Choose the required tool above (Photo & Signature Resizer, Exact KB Compressor, Date on Photo, or PDF Merger).",
-      "Select your exam preset (e.g. OJAS 15KB, SSC 20-50KB, UPSC, NEET, or PAN) or enter custom dimensions.",
+      "Select your exam preset (e.g. OJAS 10–15KB, SSC 20–50KB, UPSC, NEET, or PAN) or enter custom dimensions.",
       "Upload your photo, signature, or PDF directly from your phone or PC — nothing is uploaded to any server.",
       "Click Process / Compress and download the ready-to-upload JPG or PDF file instantly.",
     ],
     homeFaqs: [
       {
-        question: "How do I resize a photo under 15 KB for Gujarat OJAS & GPSC?",
+        question: "How do I resize a photo to 10–15 KB for Gujarat OJAS & GPSC?",
         answer:
           "Open our OJAS / GPSC Photo Resizer, upload your passport photo, and click Resize & Compress Now. It automatically sets 144×200 px and compresses the JPG to 10–15 KB (target 14 KB).",
       },
@@ -131,7 +131,7 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
       "photo-resizer": {
         title: "Exam Photo & Signature Resizer",
         hint: "1-click size for OJAS, SSC, UPSC, NEET, PAN",
-        desc: "Resize photo or signature to exact pixel dimensions and target KB (15KB, 20-50KB, 100KB) using official exam presets.",
+        desc: "Resize photo or signature to exact pixel dimensions and target KB (10–15KB, 20–50KB, 100KB) using exam presets.",
       },
       "kb-compressor": {
         title: "Exact KB Image Compressor",
@@ -1652,11 +1652,11 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
       "બધું પ્રોસેસિંગ તમારા બ્રાઉઝરમાં જ થાય છે. તમારું આધાર, માર્કશીટ કે ફોટો ક્યારેય સર્વર પર અપલોડ થતા નથી.",
     trust2Title: "ચોક્કસ KB સાઇઝ",
     trust2Desc:
-      "OJAS 15KB કે SSC 20–50KB જેવી ચુસ્ત પોર્ટલ લિમિટમાં ક્વોલિટી બગડ્યા વગર સેકન્ડોમાં સેટ થાય છે.",
+      "OJAS 10–15KB કે SSC 20–50KB જેવી ચુસ્ત પોર્ટલ લિમિટમાં ક્વોલિટી બગડ્યા વગર સેકન્ડોમાં સેટ થાય છે.",
     trust3Title: "મોબાઇલ અને PC બંનેમાં ચાલે",
     trust3Desc:
       "ફોનમાં જ સરળતાથી વાપરી શકાય અને PWA એપ તરીકે ઇન્સ્ટોલ પણ કરી શકાય છે.",
-    sizeChartTitle: "ઓફિશિયલ પરીક્ષા ફોટો અને સહી સાઇઝ ચાર્ટ (2026)",
+    sizeChartTitle: "પરીક્ષા ફોટો અને સહી સાઇઝ ચાર્ટ",
     sizeChartSub:
       "મુખ્ય પરીક્ષાઓ માટે જરૂરી પિક્સેલ અને KB સાઇઝની યાદી. 1 ક્લિકમાં રિસાઇઝ કરવા પરીક્ષા પર ક્લિક કરો.",
     resizeNow: "રિસાઇઝ કરો →",
@@ -1678,13 +1678,13 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
     homeGuideTitle: "સરકારી અને સ્પર્ધાત્મક પરીક્ષાના ફોર્મ માટે ડોક્યુમેન્ટ કેવી રીતે તૈયાર કરવા",
     homeGuideSteps: [
       "ઉપરથી જરૂરી ટૂલ પસંદ કરો (ફોટો અને સહી રિસાઇઝર, KB કોમ્પ્રેસર, ફોટો પર તારીખ, કે PDF મર્જર).",
-      "તમારી પરીક્ષાનો પ્રીસેટ પસંદ કરો (દા.ત. OJAS 15KB, SSC 20-50KB, UPSC, NEET, કે PAN) અથવા કસ્ટમ સાઇઝ નાખો.",
+      "તમારી પરીક્ષાનો પ્રીસેટ પસંદ કરો (દા.ત. OJAS 10–15KB, SSC 20–50KB, UPSC, NEET, કે PAN) અથવા કસ્ટમ સાઇઝ નાખો.",
       "તમારા ફોન કે PC માંથી ફોટો, સહી કે PDF અપલોડ કરો — કોઈ પણ ફાઇલ સર્વર પર અપલોડ થતી નથી.",
       "પ્રોસેસ / કોમ્પ્રેસ બટન દબાવીને તરત જ તૈયાર JPG કે PDF ફાઇલ ડાઉનલોડ કરો.",
     ],
     homeFaqs: [
       {
-        question: "ગુજરાત OJAS અને GPSC માટે ફોટો 15 KB થી ઓછો કેવી રીતે કરવો?",
+        question: "ગુજરાત OJAS અને GPSC માટે ફોટો 10–15 KB માં કેવી રીતે કરવો?",
         answer:
           "અમારું OJAS / GPSC Photo Resizer ખોલો, તમારો પાસપોર્ટ ફોટો અપલોડ કરો અને ક્રોપ સેટ કરીને Resize & Compress Now પર ક્લિક કરો. તે આપમેળે 144×200 px અને 10–15 KB ની વચ્ચે JPG સાઇઝ બનાવી દેશે.",
       },
@@ -1708,7 +1708,7 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
       "photo-resizer": {
         title: "પરીક્ષા ફોટો અને સહી રિસાઇઝર",
         hint: "OJAS, SSC, UPSC, NEET, PAN માટે 1-ક્લિક સાઇઝ",
-        desc: "ઓફિશિયલ પ્રીસેટ્સથી ફોટો કે સહીને ચોક્કસ પિક્સેલ અને KB (15KB, 20-50KB, 100KB) માં સેટ કરો.",
+        desc: "પરીક્ષા પ્રીસેટ્સથી ફોટો કે સહીને ચોક્કસ પિક્સેલ અને KB (10–15KB, 20–50KB, 100KB) માં સેટ કરો.",
       },
       "kb-compressor": {
         title: "ચોક્કસ KB ઇમેજ કોમ્પ્રેસર",
@@ -3229,11 +3229,11 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
       "सारा काम आपके ब्राउज़र में ही होता है। आपका आधार, मार्कशीट या फोटो कभी सर्वर पर अपलोड नहीं होता।",
     trust2Title: "सटीक KB साइज",
     trust2Desc:
-      "OJAS 15KB या SSC 20–50KB जैसी सख्त पोर्टल सीमा में बिना धुंधले हुए सेकंडों में सेट करें।",
+      "OJAS 10–15KB या SSC 20–50KB जैसी सख्त पोर्टल सीमा में बिना धुंधले हुए सेकंडों में सेट करें।",
     trust3Title: "मोबाइल और PC दोनों पर",
     trust3Desc:
       "अपने फोन से कभी भी आसानी से फॉर्म भरें और PWA ऐप के रूप में इंस्टॉल करें।",
-    sizeChartTitle: "आधिकारिक परीक्षा फोटो और साइन साइज चार्ट (2026)",
+    sizeChartTitle: "परीक्षा फोटो और साइन साइज चार्ट",
     sizeChartSub:
       "प्रमुख भारतीय परीक्षाओं के लिए पिक्सेल और KB सीमा की सूची। 1 क्लिक में रिसाइज करने के लिए क्लिक करें।",
     resizeNow: "रिसाइज करें →",
@@ -3255,13 +3255,13 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
     homeGuideTitle: "सरकारी और प्रतियोगी परीक्षा फॉर्म के लिए दस्तावेज़ कैसे तैयार करें",
     homeGuideSteps: [
       "ऊपर से आवश्यक टूल चुनें (फोटो व साइन रिसाइजर, KB कंप्रेसर, फोटो पर तारीख, या PDF मर्जर)।",
-      "अपनी परीक्षा का प्रीसेट चुनें (जैसे OJAS 15KB, SSC 20-50KB, UPSC, NEET, या PAN) या कस्टम साइज दर्ज करें।",
+      "अपनी परीक्षा का प्रीसेट चुनें (जैसे OJAS 10–15KB, SSC 20–50KB, UPSC, NEET, या PAN) या कस्टम साइज दर्ज करें।",
       "अपने फोन या PC से फोटो, हस्ताक्षर या PDF अपलोड करें — कोई भी फाइल सर्वर पर अपलोड नहीं होती।",
       "प्रोसेस / कंप्रेस पर क्लिक करें और तुरंत तैयार JPG या PDF फाइल डाउनलोड करें।",
     ],
     homeFaqs: [
       {
-        question: "गुजरात OJAS और GPSC के लिए फोटो 15 KB से कम कैसे करें?",
+        question: "गुजरात OJAS और GPSC के लिए फोटो 10–15 KB में कैसे करें?",
         answer:
           "हमारा OJAS / GPSC Photo Resizer खोलें, अपना पासपोर्ट फोटो अपलोड करें और Resize & Compress Now पर क्लिक करें। यह अपने आप 144×200 px और 10–15 KB के बीच JPG बना देगा।",
       },
@@ -3285,7 +3285,7 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
       "photo-resizer": {
         title: "परीक्षा फोटो और हस्ताक्षर रिसाइजर",
         hint: "OJAS, SSC, UPSC, NEET, PAN के लिए 1-क्लिक साइज",
-        desc: "आधिकारिक प्रीसेट से फोटो या साइन को सटीक पिक्सेल और KB (15KB, 20-50KB, 100KB) में बदलें।",
+        desc: "परीक्षा प्रीसेट से फोटो या साइन को सटीक पिक्सेल और KB (10–15KB, 20–50KB, 100KB) में बदलें।",
       },
       "kb-compressor": {
         title: "सटीक KB इमेज कंप्रेसर",

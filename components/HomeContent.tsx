@@ -629,7 +629,7 @@ export function HomeContent() {
         </CardContent>
       </Card>
 
-      {/* Official Exam Size Reference Table */}
+      {/* Exam Size Reference Table */}
       <Card>
         <CardHeader className="sm:px-6 sm:pt-6">
           <CardTitle className="text-lg font-bold">{t.sizeChartTitle}</CardTitle>
@@ -678,8 +678,8 @@ export function HomeContent() {
         faqs={t.homeFaqs}
         relatedLinks={[
           { href: "/tools/photo-resizer", label: t.tools["photo-resizer"]?.title ?? "Photo & Sign Resizer" },
-          { href: "/presets/ojas-photo-resizer", label: "OJAS 15KB Photo" },
-          { href: "/presets/ssc-photo-resizer", label: "SSC 20-50KB Photo" },
+          { href: "/presets/ojas-photo-resizer", label: "OJAS 10–15KB Photo" },
+          { href: "/presets/ssc-photo-resizer", label: "SSC 20–50KB Photo" },
           { href: "/tools/date-on-photo", label: t.tools["date-on-photo"]?.title ?? "Date on Photo (DOP)" },
           { href: "/tools/pdf-merger", label: t.tools["pdf-merger"]?.title ?? "PDF Merger" },
           { href: "/tools/age-calculator", label: t.tools["age-calculator"]?.title ?? "Exam Age Calculator" },

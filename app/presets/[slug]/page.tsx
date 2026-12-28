@@ -78,6 +78,11 @@ export default async function ExamPresetPage({ params }: PresetPageProps) {
       <PhotoResizerTool initialPresetSlug={preset.slug} hidePresetBanner />
 
       <SeoContentSection
+        breadcrumbTitle={
+          preset.examName.endsWith("Resizer")
+            ? preset.examName
+            : `${preset.examName} Resizer`
+        }
         title={`How to Resize ${preset.examName} (${preset.widthPx}×${preset.heightPx} px, ${preset.minKb}–${preset.maxKb} KB)`}
         steps={[
           `Upload your ${preset.category.toLowerCase()} image (JPG, PNG, or WebP) using the upload box above.`,

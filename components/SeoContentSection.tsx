@@ -13,6 +13,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { useLanguage } from "@/components/LanguageProvider";
 import { TOOL_GUIDES } from "@/lib/toolGuides";
+import { TOOLS } from "@/lib/tools";
 
 export interface FaqItem {
   question: string;
@@ -21,6 +22,7 @@ export interface FaqItem {
 
 interface SeoContentSectionProps {
   toolId?: string;
+  breadcrumbTitle?: string;
   title: string;
   steps: string[];
   faqs: FaqItem[];
@@ -29,6 +31,7 @@ interface SeoContentSectionProps {
 
 export function SeoContentSection({
   toolId,
+  breadcrumbTitle,
   title,
   steps,
   faqs,
@@ -42,6 +45,10 @@ export function SeoContentSection({
   const activeTitle = localized?.title ?? title;
   const activeSteps = localized?.steps ?? steps;
   const activeFaqs = localized?.faqs ?? faqs;
+  const resolvedBreadcrumbTitle =
+    breadcrumbTitle ??
+    (toolId ? TOOLS.find((tool) => tool.id === toolId)?.title : undefined) ??
+    title;
 
   const faqSchema = {
     "@context": "https://schema.org",
@@ -72,7 +79,7 @@ export function SeoContentSection({
           {
             "@type": "ListItem",
             position: 2,
-            name: title,
+            name: resolvedBreadcrumbTitle,
             item: pageUrl,
           },
         ],
@@ -113,7 +120,7 @@ export function SeoContentSection({
               AbhyasTools
             </Link>
             <span aria-hidden="true">/</span>
-            <span className="font-medium text-foreground">{title}</span>
+            <span className="font-medium text-foreground">{resolvedBreadcrumbTitle}</span>
           </nav>
         )}
         <CardTitle className="text-lg">{activeTitle}</CardTitle>
