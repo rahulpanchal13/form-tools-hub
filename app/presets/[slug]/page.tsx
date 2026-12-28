@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { EXAM_PRESETS, getPresetBySlug } from "@/lib/presets";
 import { PresetWorkspace } from "@/components/tools/PresetWorkspace";
@@ -38,6 +39,20 @@ export default async function ExamPresetPage({ params }: PresetPageProps) {
   return (
     <div className="mx-auto max-w-5xl px-4 py-8">
       <PresetWorkspace initialPreset={preset} />
+
+      {preset.slug.startsWith("ojas-") && (
+        <div className="mt-6 flex flex-wrap items-center justify-between gap-2 rounded-lg border border-primary/30 bg-primary/5 px-4 py-3 text-xs">
+          <span className="font-medium text-foreground">
+            Need OJAS Photo, Signature, PDF &amp; Document tools together?
+          </span>
+          <Link
+            href="/exams/ojas"
+            className="font-semibold text-primary hover:underline"
+          >
+            Open OJAS Exam Hub →
+          </Link>
+        </div>
+      )}
 
       <SeoContentSection
         breadcrumbTitle={

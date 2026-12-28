@@ -315,6 +315,9 @@ export function HomeContent() {
                 <Link href={`/presets/${preset.slug}`}>{preset.shortName}</Link>
               </Button>
             ))}
+            <Button variant="outline" size="sm" asChild>
+              <Link href="/exams/ojas">OJAS Exam Hub</Link>
+            </Button>
             <Button size="sm" asChild>
               <Link href="/presets">{t.viewAllPresets}</Link>
             </Button>

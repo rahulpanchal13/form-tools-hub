@@ -35,17 +35,23 @@ import { Label } from "@/components/ui/label";
 interface PhotoResizerToolProps {
   initialPresetSlug?: string;
   hidePresetBanner?: boolean;
+  allowedPresetSlugs?: string[];
   onPresetChange?: (slug: string) => void;
 }
 
 export function PhotoResizerTool({
   initialPresetSlug,
   hidePresetBanner = false,
+  allowedPresetSlugs,
   onPresetChange,
 }: PhotoResizerToolProps) {
   const { t } = useLanguage();
+  const visiblePresets =
+    allowedPresetSlugs && allowedPresetSlugs.length > 0
+      ? EXAM_PRESETS.filter((p) => allowedPresetSlugs.includes(p.slug))
+      : EXAM_PRESETS;
   const defaultPreset =
-    EXAM_PRESETS.find((p) => p.slug === initialPresetSlug) ?? EXAM_PRESETS[0];
+    visiblePresets.find((p) => p.slug === initialPresetSlug) ?? visiblePresets[0];
 
   const [selectedSlug, setSelectedSlug] = useState<string>(defaultPreset.slug);
   const [widthPx, setWidthPx] = useState<number>(defaultPreset.widthPx);
@@ -247,7 +253,7 @@ export function PhotoResizerTool({
               role="region"
               aria-label="Exam presets"
             >
-              {EXAM_PRESETS.map((preset) => {
+              {visiblePresets.map((preset) => {
                 const isSelected = preset.slug === selectedSlug;
                 return (
                   <Button

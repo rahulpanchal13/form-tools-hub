@@ -38,6 +38,11 @@ export function Footer() {
             {t.footerPresets}
           </h4>
           <ul className="mt-3 space-y-2 text-sm">
+            <li>
+              <Link href="/exams/ojas" className="font-medium text-primary hover:underline">
+                OJAS Exam Hub
+              </Link>
+            </li>
             {EXAM_PRESETS.slice(0, 5).map((preset) => (
               <li key={preset.slug}>
                 <Link href={`/presets/${preset.slug}`} className="hover:text-foreground">
