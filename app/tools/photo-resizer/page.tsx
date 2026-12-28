@@ -28,10 +28,10 @@ export default function PhotoResizerPage() {
         toolId="photo-resizer"
         title="How to Resize Photo & Signature for Sarkari Forms"
         steps={[
-          "Select your exam preset at the top (OJAS, GPSC, SSC, UPSC, NEET, IBPS, PAN, or Passport) or enter custom Width, Height, and Max KB.",
-          "Upload your passport photo or white-paper signature image.",
-          "Choose Fit Mode: 'Crop & Fill' for passport photos, or 'Fit White BG' for signatures.",
-          "Click 'Resize & Compress Now' and download the exact-KB JPG file.",
+          "Select your exam preset at the top (OJAS, GPSC, SSC, UPSC, NEET, IBPS, PAN, or Passport).",
+          "Upload your passport photo or white-paper signature image — it resizes and compresses automatically on upload.",
+          "Optional: open Advanced settings to adjust Width, Height, Target KB, or Fit Mode ('Crop & Fill' for photos, 'Fit White BG' for signatures), then click 'Resize & Compress Now'.",
+          "Check the size status and download your ready JPG file.",
         ]}
         faqs={[
           {

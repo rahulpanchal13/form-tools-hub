@@ -1,7 +1,16 @@
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
-import { Download, Image as ImageIcon, RefreshCw, Upload } from "lucide-react";
+import { useCallback, useEffect, useRef, useState } from "react";
+import {
+  AlertTriangle,
+  CheckCircle2,
+  ChevronDown,
+  Download,
+  Image as ImageIcon,
+  RefreshCw,
+  SlidersHorizontal,
+  Upload,
+} from "lucide-react";
 import { EXAM_PRESETS, ExamPreset, getPresetLimitLabel } from "@/lib/presets";
 import {
   compressCanvasToTargetKb,
@@ -26,11 +35,13 @@ import { Label } from "@/components/ui/label";
 interface PhotoResizerToolProps {
   initialPresetSlug?: string;
   hidePresetBanner?: boolean;
+  onPresetChange?: (slug: string) => void;
 }
 
 export function PhotoResizerTool({
   initialPresetSlug,
   hidePresetBanner = false,
+  onPresetChange,
 }: PhotoResizerToolProps) {
   const { t } = useLanguage();
   const defaultPreset =
@@ -43,6 +54,7 @@ export function PhotoResizerTool({
   const [fitMode, setFitMode] = useState<FitMode>(
     defaultPreset.category === "Signature" ? "contain" : "cover"
   );
+  const [showAdvanced, setShowAdvanced] = useState(false);
 
   const [sourceFile, setSourceFile] = useState<File | null>(null);
   const [sourcePreview, setSourcePreview] = useState<string | null>(null);
@@ -50,6 +62,10 @@ export function PhotoResizerTool({
   const [result, setResult] = useState<ProcessedImageResult | null>(null);
   const [processing, setProcessing] = useState(false);
   const [error, setError] = useState<string | null>(null);
+
+  const presetBtnRefs = useRef<Record<string, HTMLButtonElement | null>>({});
+  const isFirstScrollRef = useRef(true);
+  const resizeRunIdRef = useRef(0);
 
   const handleCropChange = useCallback((crop: CropArea) => {
     setCropArea(crop);
@@ -59,6 +75,19 @@ export function PhotoResizerTool({
     (p) => p.slug === selectedSlug
   );
 
+  // Scroll the selected preset button into view on mobile horizontal strip
+  useEffect(() => {
+    const btn = presetBtnRefs.current[selectedSlug];
+    if (btn) {
+      btn.scrollIntoView({
+        behavior: isFirstScrollRef.current ? "auto" : "smooth",
+        block: "nearest",
+        inline: "center",
+      });
+    }
+    isFirstScrollRef.current = false;
+  }, [selectedSlug]);
+
   useEffect(() => {
     return () => {
       if (sourcePreview) URL.revokeObjectURL(sourcePreview);
@@ -66,14 +95,75 @@ export function PhotoResizerTool({
     };
   }, [sourcePreview, result?.url]);
 
+  const runResize = useCallback(
+    async (
+      file: File,
+      w: number,
+      h: number,
+      kb: number,
+      mode: FitMode,
+      minKb?: number,
+      crop?: CropArea | null
+    ) => {
+      const runId = ++resizeRunIdRef.current;
+      setProcessing(true);
+      setError(null);
+      try {
+        const img = await loadImageFromFile(file);
+        if (runId !== resizeRunIdRef.current) return;
+        const canvas =
+          mode === "cover" && crop
+            ? renderCroppedCanvas(img, crop, w, h)
+            : renderImageToCanvas(img, w, h, mode);
+        const processed = await compressCanvasToTargetKb(
+          canvas,
+          kb,
+          "image/jpeg",
+          minKb
+        );
+        if (runId !== resizeRunIdRef.current) {
+          URL.revokeObjectURL(processed.url);
+          return;
+        }
+        setResult((prev) => {
+          if (prev?.url) URL.revokeObjectURL(prev.url);
+          return processed;
+        });
+      } catch (err) {
+        if (runId === resizeRunIdRef.current) {
+          setError(err instanceof Error ? err.message : "Failed to process image.");
+        }
+      } finally {
+        if (runId === resizeRunIdRef.current) {
+          setProcessing(false);
+        }
+      }
+    },
+    []
+  );
+
   function applyPreset(slug: string) {
     setSelectedSlug(slug);
+    onPresetChange?.(slug);
     const preset = EXAM_PRESETS.find((p) => p.slug === slug);
-    if (preset) {
-      setWidthPx(preset.widthPx);
-      setHeightPx(preset.heightPx);
-      setTargetKb(preset.targetKb);
-      setFitMode(preset.category === "Signature" ? "contain" : "cover");
+    if (!preset) return;
+    const nextFitMode: FitMode = preset.category === "Signature" ? "contain" : "cover";
+    setWidthPx(preset.widthPx);
+    setHeightPx(preset.heightPx);
+    setTargetKb(preset.targetKb);
+    setFitMode(nextFitMode);
+    setCropArea(null);
+
+    if (sourceFile) {
+      void runResize(
+        sourceFile,
+        preset.widthPx,
+        preset.heightPx,
+        preset.targetKb,
+        nextFitMode,
+        preset.minKb,
+        null
+      );
     }
   }
 
@@ -84,71 +174,111 @@ export function PhotoResizerTool({
     if (sourcePreview) URL.revokeObjectURL(sourcePreview);
     setSourceFile(file);
     setSourcePreview(URL.createObjectURL(file));
-    setResult(null);
+    setCropArea(null);
+    setResult((prev) => {
+      if (prev?.url) URL.revokeObjectURL(prev.url);
+      return null;
+    });
+
+    void runResize(
+      file,
+      widthPx,
+      heightPx,
+      targetKb,
+      fitMode,
+      activePreset?.minKb,
+      null
+    );
   }
 
-  async function handleProcess() {
+  function handleManualReprocess() {
     if (!sourceFile) {
       setError("Please upload a photo or signature image first.");
       return;
     }
-    setProcessing(true);
-    setError(null);
-    try {
-      const img = await loadImageFromFile(sourceFile);
-      const canvas =
-        fitMode === "cover" && cropArea
-          ? renderCroppedCanvas(img, cropArea, widthPx, heightPx)
-          : renderImageToCanvas(img, widthPx, heightPx, fitMode);
-      const processed = await compressCanvasToTargetKb(
-        canvas,
-        targetKb,
-        "image/jpeg",
-        activePreset?.minKb
-      );
-      setResult((prev) => {
-        if (prev?.url) URL.revokeObjectURL(prev.url);
-        return processed;
-      });
-    } catch (err) {
-      setError(err instanceof Error ? err.message : "Failed to process image.");
-    } finally {
-      setProcessing(false);
-    }
+    void runResize(
+      sourceFile,
+      widthPx,
+      heightPx,
+      targetKb,
+      fitMode,
+      activePreset?.minKb,
+      cropArea
+    );
   }
 
+  const isWithinLimit =
+    result && activePreset
+      ? result.sizeBytes >= activePreset.minKb * 1024 &&
+        result.sizeBytes <= activePreset.maxKb * 1024
+      : null;
+
+  const isDimensionMatch =
+    result && activePreset
+      ? result.width === activePreset.widthPx &&
+        result.height === activePreset.heightPx
+      : true;
+
+  const isAllMatch = Boolean(isWithinLimit) && isDimensionMatch;
+
+  const limitPhrase = activePreset?.verifiedLimit
+    ? "within the official limit"
+    : "within the listed limit";
+
   return (
-    <div className="space-y-6">
-      {/* Preset Selector */}
+    <div className="space-y-4 sm:space-y-6">
+      {/* Preset Selector: 1 side-scrolling line on mobile, wrapping on desktop */}
       <Card>
-        <CardHeader className="pb-3">
-          <div className="flex items-center justify-between gap-2">
-            <CardTitle>{t.step1Title}</CardTitle>
-            <span className="text-xs text-slate-500">Or customize below</span>
+        <CardHeader className="px-4 pb-2 pt-3 sm:px-6 sm:pb-3 sm:pt-5">
+          <div className="flex items-center justify-between gap-2 whitespace-nowrap">
+            <CardTitle className="text-sm sm:text-base">
+              <span className="sm:hidden">Select exam</span>
+              <span className="hidden sm:inline">{t.step1Title}</span>
+            </CardTitle>
+            <span className="shrink-0 text-[11px] text-muted-foreground sm:hidden">
+              Swipe presets →
+            </span>
           </div>
         </CardHeader>
-        <CardContent className="space-y-3">
-          <div className="flex flex-wrap gap-2">
-            {EXAM_PRESETS.map((preset) => {
-              const isSelected = preset.slug === selectedSlug;
-              return (
-                <Button
-                  key={preset.slug}
-                  type="button"
-                  size="sm"
-                  variant={isSelected ? "default" : "outline"}
-                  onClick={() => applyPreset(preset.slug)}
-                >
-                  {preset.shortName}
-                </Button>
-              );
-            })}
+        <CardContent className="space-y-2.5 px-4 pb-3 pt-0 sm:px-6 sm:pb-5">
+          <div className="relative">
+            <div
+              className="flex flex-nowrap gap-2 overflow-x-auto pb-1 pr-6 sm:flex-wrap sm:overflow-visible sm:pb-0 sm:pr-0"
+              role="region"
+              aria-label="Exam presets"
+            >
+              {EXAM_PRESETS.map((preset) => {
+                const isSelected = preset.slug === selectedSlug;
+                return (
+                  <Button
+                    key={preset.slug}
+                    ref={(el) => {
+                      presetBtnRefs.current[preset.slug] = el;
+                    }}
+                    type="button"
+                    size="sm"
+                    variant={isSelected ? "default" : "outline"}
+                    onClick={() => applyPreset(preset.slug)}
+                    className="shrink-0 whitespace-nowrap"
+                  >
+                    {preset.shortName}
+                  </Button>
+                );
+              })}
+            </div>
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-y-0 right-0 w-6 bg-gradient-to-l from-card to-transparent sm:hidden"
+            />
           </div>
 
           {activePreset && !hidePresetBanner && (
             <div className="space-y-2">
               {activePreset.warning && (
-                <Alert variant="default" className="border-amber-500/40 bg-amber-500/10 text-xs font-medium text-amber-800 dark:text-amber-300">
+                <Alert
+                  variant="default"
+                  className="border-amber-500/40 bg-amber-500/10 text-xs font-medium text-amber-800 dark:text-amber-300"
+                >
                   {activePreset.warning}
                 </Alert>
               )}
@@ -164,15 +294,15 @@ export function PhotoResizerTool({
       </Card>
 
       {/* Main Workspace */}
-      <div className="grid gap-6 lg:grid-cols-2">
+      <div className="grid gap-5 lg:grid-cols-2">
         {/* Input & Controls */}
         <Card>
-          <CardHeader>
-            <CardTitle>{t.step2Title}</CardTitle>
+          <CardHeader className="px-4 pb-2 pt-4 sm:px-6 sm:pt-6">
+            <CardTitle className="text-base sm:text-lg">{t.step2Title}</CardTitle>
           </CardHeader>
-          <CardContent className="space-y-5">
-            <label className="flex cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed border-border bg-muted/40 px-4 py-8 text-center transition hover:border-primary hover:bg-muted/70">
-              <Upload className="h-8 w-8 text-primary" />
+          <CardContent className="space-y-4 px-4 pb-4 sm:px-6 sm:pb-6">
+            <label className="flex cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed border-border bg-muted/40 px-4 py-5 text-center transition hover:border-primary hover:bg-muted/70 sm:py-7">
+              <Upload className="h-7 w-7 text-primary sm:h-8 sm:w-8" />
               <span className="mt-2 text-sm font-semibold text-foreground">
                 {sourceFile ? sourceFile.name : t.uploadLabel}
               </span>
@@ -196,58 +326,82 @@ export function PhotoResizerTool({
               />
             )}
 
-            <div className="grid grid-cols-3 gap-3">
-              <div className="space-y-1.5">
-                <Label>Width (px)</Label>
-                <Input
-                  type="number"
-                  min={20}
-                  max={3000}
-                  value={widthPx}
-                  onChange={(e) => setWidthPx(Number(e.target.value) || 120)}
+            {/* Collapsible Advanced Settings */}
+            <div className="rounded-lg border border-border bg-muted/20">
+              <button
+                type="button"
+                onClick={() => setShowAdvanced((v) => !v)}
+                aria-expanded={showAdvanced}
+                className="flex w-full cursor-pointer items-center justify-between px-3 py-2.5 text-left text-xs font-semibold text-foreground hover:bg-muted/40"
+              >
+                <span className="inline-flex items-center gap-1.5">
+                  <SlidersHorizontal className="h-3.5 w-3.5 text-muted-foreground" />
+                  Advanced settings ({widthPx}×{heightPx} px • {targetKb} KB)
+                </span>
+                <ChevronDown
+                  className={`h-4 w-4 text-muted-foreground transition-transform ${
+                    showAdvanced ? "rotate-180" : ""
+                  }`}
                 />
-              </div>
-              <div className="space-y-1.5">
-                <Label>Height (px)</Label>
-                <Input
-                  type="number"
-                  min={20}
-                  max={3000}
-                  value={heightPx}
-                  onChange={(e) => setHeightPx(Number(e.target.value) || 150)}
-                />
-              </div>
-              <div className="space-y-1.5">
-                <Label>Target Size (KB)</Label>
-                <Input
-                  type="number"
-                  min={5}
-                  max={2000}
-                  value={targetKb}
-                  onChange={(e) => setTargetKb(Number(e.target.value) || 15)}
-                />
-              </div>
-            </div>
+              </button>
 
-            <div className="space-y-1.5">
-              <Label>Fit Mode</Label>
-              <div className="grid grid-cols-3 gap-2">
-                {(["cover", "contain", "stretch"] as FitMode[]).map((mode) => (
-                  <Button
-                    key={mode}
-                    type="button"
-                    size="sm"
-                    variant={fitMode === mode ? "default" : "outline"}
-                    onClick={() => setFitMode(mode)}
-                  >
-                    {mode === "cover"
-                      ? "Crop & Fill"
-                      : mode === "contain"
-                      ? "Fit White BG"
-                      : "Stretch"}
-                  </Button>
-                ))}
-              </div>
+              {showAdvanced && (
+                <div className="space-y-3 border-t border-border px-3 pb-3 pt-3">
+                  <div className="grid grid-cols-3 gap-2.5">
+                    <div className="space-y-1">
+                      <Label className="text-xs">Width (px)</Label>
+                      <Input
+                        type="number"
+                        min={20}
+                        max={3000}
+                        value={widthPx}
+                        onChange={(e) => setWidthPx(Number(e.target.value) || 120)}
+                      />
+                    </div>
+                    <div className="space-y-1">
+                      <Label className="text-xs">Height (px)</Label>
+                      <Input
+                        type="number"
+                        min={20}
+                        max={3000}
+                        value={heightPx}
+                        onChange={(e) => setHeightPx(Number(e.target.value) || 150)}
+                      />
+                    </div>
+                    <div className="space-y-1">
+                      <Label className="text-xs">Target Size (KB)</Label>
+                      <Input
+                        type="number"
+                        min={5}
+                        max={2000}
+                        value={targetKb}
+                        onChange={(e) => setTargetKb(Number(e.target.value) || 15)}
+                      />
+                    </div>
+                  </div>
+
+                  <div className="space-y-1.5">
+                    <Label className="text-xs">Fit Mode</Label>
+                    <div className="grid grid-cols-3 gap-2">
+                      {(["cover", "contain", "stretch"] as FitMode[]).map((mode) => (
+                        <Button
+                          key={mode}
+                          type="button"
+                          size="sm"
+                          variant={fitMode === mode ? "default" : "outline"}
+                          onClick={() => setFitMode(mode)}
+                        >
+                          {mode === "cover"
+                            ? "Crop & Fill"
+                            : mode === "contain"
+                            ? "Fit White BG"
+                            : "Stretch"}
+                        </Button>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              )}
             </div>
 
             {error && (
@@ -259,7 +413,7 @@ export function PhotoResizerTool({
             <Button
               type="button"
               size="lg"
-              onClick={handleProcess}
+              onClick={handleManualReprocess}
               disabled={processing || !sourceFile}
               className="w-full"
             >
@@ -271,26 +425,71 @@ export function PhotoResizerTool({
 
         {/* Output Preview */}
         <Card className="flex flex-col justify-between">
-          <CardHeader>
-            <CardTitle>{t.step3Title}</CardTitle>
+          <CardHeader className="px-4 pb-2 pt-4 sm:px-6 sm:pt-6">
+            <CardTitle className="text-base sm:text-lg">{t.step3Title}</CardTitle>
           </CardHeader>
-          <CardContent className="flex flex-1 flex-col justify-between space-y-4">
-            <div className="flex min-h-[240px] flex-col items-center justify-center rounded-xl border border-border bg-muted/40 p-4">
-              {result ? (
+          <CardContent className="flex flex-1 flex-col justify-between space-y-4 px-4 pb-4 sm:px-6 sm:pb-6">
+            <div className="flex min-h-[210px] flex-col items-center justify-center rounded-xl border border-border bg-muted/40 p-4 sm:min-h-[240px]">
+              {processing ? (
+                <div className="flex flex-col items-center text-center text-muted-foreground">
+                  <RefreshCw className="h-8 w-8 animate-spin text-primary" />
+                  <p className="mt-2.5 text-xs font-medium text-foreground">
+                    Resizing &amp; compressing your image...
+                  </p>
+                </div>
+              ) : result ? (
                 <>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={result.url}
                     alt="Resized output"
-                    className="max-h-56 rounded-lg border border-border bg-white object-contain shadow-sm"
+                    className="max-h-52 rounded-lg border border-border bg-white object-contain shadow-sm sm:max-h-56"
                   />
                   <div className="mt-3 flex flex-wrap items-center justify-center gap-2">
-                    <Badge variant="success">Size: {formatBytes(result.sizeBytes)}</Badge>
-                    <Badge variant="secondary">
+                    <Badge variant={isWithinLimit ? "success" : "destructive"}>
+                      Size: {formatBytes(result.sizeBytes)}
+                    </Badge>
+                    <Badge variant={isDimensionMatch ? "secondary" : "destructive"}>
                       {result.width} × {result.height} px
                     </Badge>
                     <Badge variant="default">JPG</Badge>
                   </div>
+
+                  {activePreset && isWithinLimit !== null && (
+                    <div className="mt-3 w-full space-y-1.5">
+                      {isWithinLimit ? (
+                        <div className="flex items-center justify-center gap-1.5 rounded-lg border border-emerald-500/30 bg-emerald-500/10 px-3 py-2 text-xs font-semibold text-emerald-700 dark:text-emerald-300">
+                          <CheckCircle2 className="h-4 w-4 shrink-0" />
+                          <span>
+                            Size is {limitPhrase} ({activePreset.minKb}–
+                            {activePreset.maxKb} KB)
+                          </span>
+                        </div>
+                      ) : (
+                        <div className="flex items-center justify-center gap-1.5 rounded-lg border border-destructive/40 bg-destructive/10 px-3 py-2 text-xs font-semibold text-destructive">
+                          <AlertTriangle className="h-4 w-4 shrink-0" />
+                          <span>
+                            Warning: {formatBytes(result.sizeBytes)} is outside the{" "}
+                            {activePreset.minKb}–{activePreset.maxKb} KB limit.
+                          </span>
+                        </div>
+                      )}
+                      {!isDimensionMatch && (
+                        <div className="flex items-center justify-center gap-1.5 rounded-lg border border-amber-500/40 bg-amber-500/10 px-3 py-2 text-xs font-semibold text-amber-800 dark:text-amber-300">
+                          <AlertTriangle className="h-4 w-4 shrink-0" />
+                          <span>
+                            Dimensions ({result.width}×{result.height} px) differ from{" "}
+                            {activePreset.shortName} ({activePreset.widthPx}×
+                            {activePreset.heightPx} px).
+                          </span>
+                        </div>
+                      )}
+                      <p className="text-center text-[11px] text-muted-foreground">
+                        Check your exam notice. A size check does not mean the form will
+                        accept the photo.
+                      </p>
+                    </div>
+                  )}
                 </>
               ) : (
                 <div className="text-center text-muted-foreground">
@@ -302,14 +501,24 @@ export function PhotoResizerTool({
               )}
             </div>
 
-            {result && (
-              <Button variant="success" size="lg" className="w-full" asChild>
+            {result && !processing && (
+              <Button
+                variant={isAllMatch ? "success" : "default"}
+                size="lg"
+                className={
+                  isAllMatch
+                    ? "w-full"
+                    : "w-full bg-amber-600 text-white hover:bg-amber-700"
+                }
+                asChild
+              >
                 <a
                   href={result.url}
-                  download={`${selectedSlug}-${widthPx}x${heightPx}.jpg`}
+                  download={`${selectedSlug}-${result.width}x${result.height}.jpg`}
                 >
                   <Download className="h-4 w-4" />
-                  {t.downloadJpg} ({formatBytes(result.sizeBytes)})
+                  {isAllMatch ? t.downloadJpg : "Download anyway"} (
+                  {formatBytes(result.sizeBytes)})
                 </a>
               </Button>
             )}
