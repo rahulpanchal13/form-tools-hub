@@ -209,9 +209,25 @@ export function HomeContent() {
     setVisibleCount(PAGE_SIZE);
   }, [query, selectedCategory, selectedStream]);
 
+  const popularTools = useMemo(() => TOOLS.slice(0, 8), []);
+  const hasSearchQuery = query.trim().length > 0;
+  const isDefaultBrowse =
+    !hasSearchQuery &&
+    selectedCategory === "All" &&
+    selectedStream === "All Streams";
+
+  const orderedTools = useMemo(() => {
+    if (!isDefaultBrowse) return filteredTools;
+    const popularIds = new Set(popularTools.map((item) => item.id));
+    return [
+      ...filteredTools.filter((item) => !popularIds.has(item.id)),
+      ...filteredTools.filter((item) => popularIds.has(item.id)),
+    ];
+  }, [filteredTools, isDefaultBrowse, popularTools]);
+
   const visibleTools = useMemo(
-    () => filteredTools.slice(0, visibleCount),
-    [filteredTools, visibleCount]
+    () => orderedTools.slice(0, visibleCount),
+    [orderedTools, visibleCount]
   );
 
   useEffect(() => {
@@ -247,31 +263,25 @@ export function HomeContent() {
     return () => observer.disconnect();
   }, [hasMore, filteredTools.length]);
 
-  const popularTools = useMemo(() => TOOLS.slice(0, 8), []);
-  const isDefaultBrowse =
-    query.trim() === "" &&
-    selectedCategory === "All" &&
-    selectedStream === "All Streams";
-
   return (
     <>
-      {/* 1. Heading & Large Tool Search */}
-      <Card className="px-4 py-6 sm:px-8 sm:py-10">
-        <div className="flex flex-wrap items-center gap-2 text-xs font-semibold text-emerald-600 dark:text-emerald-400">
-          <span className="inline-flex items-center gap-1 rounded-full bg-primary/10 px-2.5 py-0.5 font-bold text-primary">
+      {/* 1. Heading & Large Tool Search (Centered) */}
+      <Card className="px-4 py-7 text-center sm:px-8 sm:py-10">
+        <div className="flex flex-wrap items-center justify-center gap-2 text-xs font-semibold text-emerald-600 dark:text-emerald-400">
+          <span className="inline-flex items-center gap-1 rounded-full bg-primary/10 px-3 py-0.5 font-bold text-primary">
             {TOOLS.length} Tools Live
           </span>
         </div>
 
-        <h1 className="mt-3 max-w-3xl text-2xl font-bold leading-snug text-foreground sm:text-4xl">
+        <h1 className="mx-auto mt-3 max-w-3xl text-2xl font-bold leading-snug text-foreground sm:text-4xl">
           {t.heroTitle}
         </h1>
-        <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
+        <p className="mx-auto mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
           {t.heroDesc}
         </p>
 
         {/* Large Tool Search Box */}
-        <div className="relative mt-6 max-w-2xl">
+        <div className="relative mx-auto mt-6 max-w-2xl">
           <Search className="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-muted-foreground" />
           <Input
             value={query}
@@ -293,27 +303,29 @@ export function HomeContent() {
         </div>
       </Card>
 
-      {/* 2. Exam Buttons (no KB numbers) */}
-      <section aria-label="Quick Exam Presets">
-        <p className="mb-2.5 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
-          {t.quickPresets}
-        </p>
-        <div className="flex flex-wrap gap-2">
-          {EXAM_PRESETS.slice(0, 7).map((preset) => (
-            <Button key={preset.slug} variant="outline" size="sm" asChild>
-              <Link href={`/presets/${preset.slug}`}>{preset.shortName}</Link>
+      {/* 2. Exam Buttons (hidden during active search so results stay near search box) */}
+      {!hasSearchQuery && (
+        <section aria-label="Quick Exam Presets">
+          <p className="mb-2.5 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+            {t.quickPresets}
+          </p>
+          <div className="flex flex-wrap gap-2">
+            {EXAM_PRESETS.slice(0, 7).map((preset) => (
+              <Button key={preset.slug} variant="outline" size="sm" asChild>
+                <Link href={`/presets/${preset.slug}`}>{preset.shortName}</Link>
+              </Button>
+            ))}
+            <Button size="sm" asChild>
+              <Link href="/presets">{t.viewAllPresets}</Link>
             </Button>
-          ))}
-          <Button size="sm" asChild>
-            <Link href="/presets">{t.viewAllPresets}</Link>
-          </Button>
-        </div>
-      </section>
+          </div>
+        </section>
+      )}
 
-      <AdSlot variant="banner" />
+      {!hasSearchQuery && <AdSlot variant="banner" />}
 
       {/* 3. Recently Used */}
-      {recentTools.length > 0 && (
+      {!hasSearchQuery && recentTools.length > 0 && (
         <section>
           <div className="mb-2.5 flex items-center gap-2">
             <History className="h-4 w-4 text-primary" />
@@ -335,7 +347,7 @@ export function HomeContent() {
       )}
 
       {/* Pinned Favorite Tools */}
-      {pinnedTools.length > 0 && (
+      {!hasSearchQuery && pinnedTools.length > 0 && (
         <section>
           <h2 className="mb-3 flex items-center gap-1.5 text-sm font-bold uppercase tracking-wider text-muted-foreground">
             <Star className="h-4 w-4 fill-amber-400 text-amber-500" />
