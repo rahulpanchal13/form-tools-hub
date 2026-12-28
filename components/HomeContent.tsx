@@ -29,7 +29,7 @@ import {
 const PAGE_SIZE = 16;
 
 export function HomeContent() {
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
   const [query, setQuery] = useState("");
   const [selectedCategory, setSelectedCategory] = useState<DisplayCategory>("All");
   const [selectedStream, setSelectedStream] = useState<"All Streams" | ToolStream>("All Streams");
@@ -316,10 +316,14 @@ export function HomeContent() {
               </Button>
             ))}
             <Button variant="outline" size="sm" asChild>
-              <Link href="/exams/ojas">OJAS Exam Hub</Link>
+              <Link href="/exams/ojas">
+                {lang === "gu" ? "OJAS પરીક્ષા હબ" : lang === "hi" ? "OJAS परीक्षा हब" : "OJAS Exam Hub"}
+              </Link>
             </Button>
             <Button variant="outline" size="sm" asChild>
-              <Link href="/exams/ojas/kit">OJAS Form Kit</Link>
+              <Link href="/exams/ojas/kit">
+                {lang === "gu" ? "OJAS ફોર્મ કિટ" : lang === "hi" ? "OJAS फॉर्म किट" : "OJAS Form Kit"}
+              </Link>
             </Button>
             <Button size="sm" asChild>
               <Link href="/presets">{t.viewAllPresets}</Link>

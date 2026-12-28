@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { getKitBySlug } from "@/lib/kits";
 import { ExamFormKitTool } from "@/components/tools/ExamFormKitTool";
+import { OjasKitHeader } from "@/components/tools/OjasKitHeader";
 
 export const metadata: Metadata = {
   title: "OJAS Exam Form Kit — Photo, Signature & Verification PDF in One Place",
@@ -30,37 +30,7 @@ export default function OjasKitPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
-
-      <div className="space-y-2.5">
-        <nav
-          aria-label="Breadcrumb"
-          className="flex flex-wrap items-center gap-1.5 text-xs text-muted-foreground"
-        >
-          <Link href="/" className="hover:text-foreground hover:underline">
-            AbhyasTools
-          </Link>
-          <span aria-hidden="true">/</span>
-          <Link href="/exams/ojas" className="hover:text-foreground hover:underline">
-            OJAS Exam Tools
-          </Link>
-          <span aria-hidden="true">/</span>
-          <span className="font-medium text-foreground">Exam Form Kit</span>
-        </nav>
-
-        <h1 className="text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
-          OJAS Exam Form Kit (Photo, Signature &amp; Verification PDF)
-        </h1>
-
-        <p className="text-sm text-muted-foreground">
-          Prepare all your OJAS form files on one page — everything runs locally in your browser
-          with no uploads and no login.
-        </p>
-        <p lang="gu" className="text-sm text-foreground/90">
-          તમારા OJAS ફોર્મ માટે ફોટો, સહી અને દસ્તાવેજ ચકાસણી માટેની PDF એક જ પેજ પર તૈયાર કરો —
-          બધું જ કામ તમારા બ્રાઉઝરમાં જ થાય છે.
-        </p>
-      </div>
-
+      <OjasKitHeader />
       <ExamFormKitTool kit={kit} />
     </div>
   );

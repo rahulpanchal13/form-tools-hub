@@ -16,6 +16,7 @@ import {
 } from "lucide-react";
 import { ExamKitConfig } from "@/lib/kits";
 import { getPresetBySlug } from "@/lib/presets";
+import { useLanguage } from "@/components/LanguageProvider";
 import {
   cleanSignatureToCanvas,
   compressCanvasToTargetKb,
@@ -56,7 +57,105 @@ function getImageErrorMessage(err: unknown): string {
   return `${msg || "Could not process image."} | ઇમેજ પ્રોસેસ થઈ શકી નથી.`;
 }
 
+const KIT_I18N = {
+  en: {
+    step1Title: (name: string) => `1. Passport Photo (${name})`,
+    step1Sub: (w: number, h: number, min: number, max: number) =>
+      `ફોટો અપલોડ કરો — આપમેળે ${w}×${h} px અને ${min}–${max} KB માં તૈયાર થઈ જશે.`,
+    uploadPhoto: "Upload Passport Photo (JPG, PNG, WebP)",
+    uploadPhotoGu: "પાસપોર્ટ ફોટો પસંદ કરો",
+    step2Title: (name: string) => `2. Signature (${name})`,
+    step2Sub: (min: number, max: number) =>
+      `સહી અપલોડ કરો — ઈચ્છો તો કાગળનું બેકગ્રાઉન્ડ સફેદ કરો અને ${min}–${max} KB માં તૈયાર કરો.`,
+    uploadSig: "Upload Signature Image (JPG, PNG, WebP)",
+    uploadSigGu: "કોરા સફેદ કાગળ પર કરેલી સહી અપલોડ કરો",
+    cleanLabel: "Clean white paper background before resizing",
+    cleanLabelGu: "(સહીનું બેકગ્રાઉન્ડ સફેદ કરો)",
+    step3Title: (name: string) => `3. Optional: Marksheets & Certificates (${name})`,
+    optionalBadge: "Optional",
+    step3Desc: "Keep ready for document verification. Merge PDFs or scanned photos into one PDF.",
+    step3Gu: "વૈકલ્પિક — દસ્તાવેજ ચકાસણી (Document Verification) માટે માર્કશીટ અને સર્ટિફિકેટ એક PDF માં તૈયાર રાખો.",
+    addDocs: "Add Marksheets / Certificates (PDF, JPG, PNG)",
+    addDocsGu: "એક અથવા વધુ PDF કે ફોટો ઉમેરો (અનલોક કરેલી PDF)",
+    compressLabel: "Compress PDF under (KB):",
+    createPdf: (name: string) => `Create ${name}`,
+    step4Title: (n: number) => `4. Ready Files Summary (${n} ready)`,
+    step4Sub: "ફોર્મમાં દરેક ફાઇલ અલગ-અલગ અપલોડ કરવાની હોય છે, એટલે નીચેથી દરેક ફાઇલ સીધી ડાઉનલોડ કરો.",
+    emptySummary: "Upload your photo or signature above to see your ready files here.",
+    downloadBtn: (name: string) => `Download ${name}`,
+    downloadAll: (n: number) => `Download all files (${n})`,
+    downloadAllNote:
+      "Some browsers may block multiple downloads at once — use the individual buttons above if needed.",
+    withinLimit: (min: number, max: number) => `Within official limit (${min}–${max} KB)`,
+    outsideLimit: (min: number, max: number) => `Outside ${min}–${max} KB limit`,
+  },
+  gu: {
+    step1Title: (name: string) => `1. પાસપોર્ટ ફોટો (${name})`,
+    step1Sub: (w: number, h: number, min: number, max: number) =>
+      `ફોટો અપલોડ કરો — આપમેળે ${w}×${h} px અને ${min}–${max} KB માં તૈયાર થઈ જશે.`,
+    uploadPhoto: "પાસપોર્ટ ફોટો અપલોડ કરો (JPG, PNG, WebP)",
+    uploadPhotoGu: "પાસપોર્ટ ફોટો પસંદ કરો",
+    step2Title: (name: string) => `2. સહી (${name})`,
+    step2Sub: (min: number, max: number) =>
+      `સહી અપલોડ કરો — ઈચ્છો તો કાગળનું બેકગ્રાઉન્ડ સફેદ કરો અને ${min}–${max} KB માં તૈયાર કરો.`,
+    uploadSig: "સહીનો ફોટો અપલોડ કરો (JPG, PNG, WebP)",
+    uploadSigGu: "કોરા સફેદ કાગળ પર કરેલી સહી અપલોડ કરો",
+    cleanLabel: "રિસાઇઝ કરતાં પહેલાં કાગળનું બેકગ્રાઉન્ડ સફેદ કરો",
+    cleanLabelGu: "",
+    step3Title: (name: string) => `3. વૈકલ્પિક: માર્કશીટ અને સર્ટિફિકેટ (${name})`,
+    optionalBadge: "વૈકલ્પિક",
+    step3Desc: "દસ્તાવેજ ચકાસણી (Document Verification) માટે માર્કશીટ અને સર્ટિફિકેટ એક PDF માં તૈયાર રાખો.",
+    step3Gu: "",
+    addDocs: "માર્કશીટ / સર્ટિફિકેટ ઉમેરો (PDF, JPG, PNG)",
+    addDocsGu: "એક અથવા વધુ PDF કે ફોટો ઉમેરો (અનલોક કરેલી PDF)",
+    compressLabel: "PDF સાઇઝ આનાથી ઓછી રાખો (KB):",
+    createPdf: (name: string) => `${name} બનાવો`,
+    step4Title: (n: number) => `4. તૈયાર ફાઇલો (${n} તૈયાર)`,
+    step4Sub: "ફોર્મમાં દરેક ફાઇલ અલગ-અલગ અપલોડ કરવાની હોય છે, એટલે નીચેથી દરેક ફાઇલ સીધી ડાઉનલોડ કરો.",
+    emptySummary: "તમારો ફોટો કે સહી ઉપર અપલોડ કરો એટલે તૈયાર ફાઇલો અહીં દેખાશે.",
+    downloadBtn: (name: string) => `${name} ડાઉનલોડ કરો`,
+    downloadAll: (n: number) => `બધી ફાઇલો ડાઉનલોડ કરો (${n})`,
+    downloadAllNote:
+      "કેટલાક બ્રાઉઝર એકસાથે વધુ ફાઇલો રોકી શકે છે — જરૂર પડે તો ઉપરના અલગ બટન વાપરો.",
+    withinLimit: (min: number, max: number) => `સત્તાવાર મર્યાદામાં છે (${min}–${max} KB)`,
+    outsideLimit: (min: number, max: number) => `${min}–${max} KB મર્યાદાની બહાર છે`,
+  },
+  hi: {
+    step1Title: (name: string) => `1. पासपोर्ट फोटो (${name})`,
+    step1Sub: (w: number, h: number, min: number, max: number) =>
+      `फोटो अपलोड करें — अपने आप ${w}×${h} px और ${min}–${max} KB में तैयार हो जाएगा।`,
+    uploadPhoto: "पासपोर्ट फोटो अपलोड करें (JPG, PNG, WebP)",
+    uploadPhotoGu: "पासपोर्ट फोटो चुनें",
+    step2Title: (name: string) => `2. हस्ताक्षर (${name})`,
+    step2Sub: (min: number, max: number) =>
+      `हस्ताक्षर अपलोड करें — चाहें तो बैकग्राउंड सफेद करें और ${min}–${max} KB में तैयार करें।`,
+    uploadSig: "हस्ताक्षर इमेज अपलोड करें (JPG, PNG, WebP)",
+    uploadSigGu: "सादे सफेद कागज पर किए गए हस्ताक्षर अपलोड करें",
+    cleanLabel: "रिसाइज करने से पहले कागज का बैकग्राउंड सफेद करें",
+    cleanLabelGu: "",
+    step3Title: (name: string) => `3. वैकल्पिक: मार्कशीट और सर्टिफिकेट (${name})`,
+    optionalBadge: "वैकल्पिक",
+    step3Desc: "डॉक्यूमेंट वेरिफिकेशन के लिए मार्कशीट और सर्टिफिकेट एक PDF में तैयार रखें।",
+    step3Gu: "",
+    addDocs: "मार्कशीट / सर्टिफिकेट जोड़ें (PDF, JPG, PNG)",
+    addDocsGu: "एक या अधिक PDF या फोटो जोड़ें (अनलॉक PDF)",
+    compressLabel: "PDF साइज इससे कम रखें (KB):",
+    createPdf: (name: string) => `${name} बनाएं`,
+    step4Title: (n: number) => `4. तैयार फाइलें (${n} तैयार)`,
+    step4Sub: "फॉर्म में हर फाइल अलग-अलग अपलोड करनी होती है, इसलिए नीचे से हर फाइल सीधे डाउनलोड करें।",
+    emptySummary: "अपना फोटो या हस्ताक्षर ऊपर अपलोड करें, तैयार फाइलें यहां दिखेंगी।",
+    downloadBtn: (name: string) => `${name} डाउनलोड करें`,
+    downloadAll: (n: number) => `सभी फाइलें डाउनलोड करें (${n})`,
+    downloadAllNote:
+      "कुछ ब्राउज़र एक साथ कई डाउनलोड रोक सकते हैं — जरूरत हो तो ऊपर के अलग बटन इस्तेमाल करें।",
+    withinLimit: (min: number, max: number) => `आधिकारिक सीमा में है (${min}–${max} KB)`,
+    outsideLimit: (min: number, max: number) => `${min}–${max} KB सीमा से बाहर है`,
+  },
+} as const;
+
 export function ExamFormKitTool({ kit }: ExamFormKitToolProps) {
+  const { lang } = useLanguage();
+  const ui = KIT_I18N[lang];
   const photoPreset = getPresetBySlug(kit.photoPresetSlug)!;
   const sigPreset = getPresetBySlug(kit.signaturePresetSlug)!;
 
@@ -371,26 +470,30 @@ export function ExamFormKitTool({ kit }: ExamFormKitToolProps) {
           <div className="flex flex-wrap items-center justify-between gap-2">
             <CardTitle className="flex items-center gap-2 text-base sm:text-lg">
               <ImageIcon className="h-5 w-5 text-primary" />
-              <span>1. Passport Photo ({kit.photoFileName})</span>
+              <span>{ui.step1Title(kit.photoFileName)}</span>
             </CardTitle>
             <Badge variant="secondary">
               {photoPreset.widthPx}×{photoPreset.heightPx} px • {photoPreset.minKb}–
               {photoPreset.maxKb} KB
             </Badge>
           </div>
-          <p lang="gu" className="text-xs text-muted-foreground">
-            ફોટો અપલોડ કરો — આપમેળે {photoPreset.widthPx}×{photoPreset.heightPx} px અને{" "}
-            {photoPreset.minKb}–{photoPreset.maxKb} KB માં તૈયાર થઈ જશે.
+          <p lang={lang === "hi" ? "hi" : "gu"} className="text-xs text-muted-foreground">
+            {ui.step1Sub(
+              photoPreset.widthPx,
+              photoPreset.heightPx,
+              photoPreset.minKb,
+              photoPreset.maxKb
+            )}
           </p>
         </CardHeader>
         <CardContent className="space-y-4">
           <label className="flex cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed border-border bg-muted/40 px-4 py-5 text-center transition hover:border-primary hover:bg-muted/70">
             <Upload className="h-6 w-6 text-primary" />
             <span className="mt-1.5 text-sm font-semibold text-foreground">
-              {photoFile ? photoFile.name : "Upload Passport Photo (JPG, PNG, WebP)"}
+              {photoFile ? photoFile.name : ui.uploadPhoto}
             </span>
-            <span lang="gu" className="mt-0.5 text-xs text-muted-foreground">
-              {photoFile ? `Original: ${formatBytes(photoFile.size)}` : "પાસપોર્ટ ફોટો પસંદ કરો"}
+            <span lang={lang === "hi" ? "hi" : "gu"} className="mt-0.5 text-xs text-muted-foreground">
+              {photoFile ? `Original: ${formatBytes(photoFile.size)}` : ui.uploadPhotoGu}
             </span>
             <input
               type="file"
@@ -433,12 +536,12 @@ export function ExamFormKitTool({ kit }: ExamFormKitToolProps) {
                 {photoWithinLimit ? (
                   <p className="flex items-center gap-1 font-semibold text-emerald-700 dark:text-emerald-300">
                     <CheckCircle2 className="h-3.5 w-3.5" />
-                    Within official limit ({photoPreset.minKb}–{photoPreset.maxKb} KB)
+                    {ui.withinLimit(photoPreset.minKb, photoPreset.maxKb)}
                   </p>
                 ) : (
                   <p className="flex items-center gap-1 font-semibold text-destructive">
                     <AlertTriangle className="h-3.5 w-3.5" />
-                    Outside {photoPreset.minKb}–{photoPreset.maxKb} KB limit
+                    {ui.outsideLimit(photoPreset.minKb, photoPreset.maxKb)}
                   </p>
                 )}
               </div>
@@ -453,26 +556,25 @@ export function ExamFormKitTool({ kit }: ExamFormKitToolProps) {
           <div className="flex flex-wrap items-center justify-between gap-2">
             <CardTitle className="flex items-center gap-2 text-base sm:text-lg">
               <Sparkles className="h-5 w-5 text-primary" />
-              <span>2. Signature ({kit.signatureFileName})</span>
+              <span>{ui.step2Title(kit.signatureFileName)}</span>
             </CardTitle>
             <Badge variant="secondary">
               {sigPreset.widthPx}×{sigPreset.heightPx} px • {sigPreset.minKb}–
               {sigPreset.maxKb} KB
             </Badge>
           </div>
-          <p lang="gu" className="text-xs text-muted-foreground">
-            સહી અપલોડ કરો — ઈચ્છો તો કાગળનું બેકગ્રાઉન્ડ સફેદ કરો અને {sigPreset.minKb}–
-            {sigPreset.maxKb} KB માં તૈયાર કરો.
+          <p lang={lang === "hi" ? "hi" : "gu"} className="text-xs text-muted-foreground">
+            {ui.step2Sub(sigPreset.minKb, sigPreset.maxKb)}
           </p>
         </CardHeader>
         <CardContent className="space-y-4">
           <label className="flex cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed border-border bg-muted/40 px-4 py-5 text-center transition hover:border-primary hover:bg-muted/70">
             <Upload className="h-6 w-6 text-primary" />
             <span className="mt-1.5 text-sm font-semibold text-foreground">
-              {sigFile ? sigFile.name : "Upload Signature Image (JPG, PNG, WebP)"}
+              {sigFile ? sigFile.name : ui.uploadSig}
             </span>
-            <span lang="gu" className="mt-0.5 text-xs text-muted-foreground">
-              {sigFile ? `Original: ${formatBytes(sigFile.size)}` : "કોરા સફેદ કાગળ પર કરેલી સહી અપલોડ કરો"}
+            <span lang={lang === "hi" ? "hi" : "gu"} className="mt-0.5 text-xs text-muted-foreground">
+              {sigFile ? `Original: ${formatBytes(sigFile.size)}` : ui.uploadSigGu}
             </span>
             <input
               type="file"
@@ -490,10 +592,12 @@ export function ExamFormKitTool({ kit }: ExamFormKitToolProps) {
               className="h-4 w-4 accent-primary"
             />
             <span>
-              Clean white paper background before resizing{" "}
-              <span lang="gu" className="text-muted-foreground">
-                (સહીનું બેકગ્રાઉન્ડ સફેદ કરો)
-              </span>
+              {ui.cleanLabel}{" "}
+              {ui.cleanLabelGu && (
+                <span lang="gu" className="text-muted-foreground">
+                  {ui.cleanLabelGu}
+                </span>
+              )}
             </span>
           </label>
 
@@ -548,12 +652,12 @@ export function ExamFormKitTool({ kit }: ExamFormKitToolProps) {
                 {sigWithinLimit ? (
                   <span className="flex items-center gap-1 font-semibold text-emerald-700 dark:text-emerald-300">
                     <CheckCircle2 className="h-3.5 w-3.5" />
-                    Within official limit ({sigPreset.minKb}–{sigPreset.maxKb} KB)
+                    {ui.withinLimit(sigPreset.minKb, sigPreset.maxKb)}
                   </span>
                 ) : (
                   <span className="flex items-center gap-1 font-semibold text-destructive">
                     <AlertTriangle className="h-3.5 w-3.5" />
-                    Outside {sigPreset.minKb}–{sigPreset.maxKb} KB limit
+                    {ui.outsideLimit(sigPreset.minKb, sigPreset.maxKb)}
                   </span>
                 )}
               </div>
@@ -568,26 +672,25 @@ export function ExamFormKitTool({ kit }: ExamFormKitToolProps) {
           <div className="flex flex-wrap items-center justify-between gap-2">
             <CardTitle className="flex items-center gap-2 text-base sm:text-lg">
               <FileText className="h-5 w-5 text-primary" />
-              <span>3. Optional: Marksheets &amp; Certificates ({kit.documentsFileName})</span>
+              <span>{ui.step3Title(kit.documentsFileName)}</span>
             </CardTitle>
-            <Badge variant="outline">Optional</Badge>
+            <Badge variant="outline">{ui.optionalBadge}</Badge>
           </div>
-          <p className="text-xs text-muted-foreground">
-            Keep ready for document verification. Merge PDFs or scanned photos into one PDF.
-          </p>
-          <p lang="gu" className="text-xs text-foreground/85">
-            વૈકલ્પિક — દસ્તાવેજ ચકાસણી (Document Verification) માટે માર્કશીટ અને સર્ટિફિકેટ એક PDF માં
-            તૈયાર રાખો.
-          </p>
+          <p className="text-xs text-muted-foreground">{ui.step3Desc}</p>
+          {ui.step3Gu && (
+            <p lang="gu" className="text-xs text-foreground/85">
+              {ui.step3Gu}
+            </p>
+          )}
         </CardHeader>
         <CardContent className="space-y-4">
           <label className="flex cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed border-border bg-muted/40 px-4 py-5 text-center transition hover:border-primary hover:bg-muted/70">
             <Upload className="h-6 w-6 text-primary" />
             <span className="mt-1.5 text-sm font-semibold text-foreground">
-              Add Marksheets / Certificates (PDF, JPG, PNG)
+              {ui.addDocs}
             </span>
-            <span lang="gu" className="mt-0.5 text-xs text-muted-foreground">
-              એક અથવા વધુ PDF કે ફોટો ઉમેરો (અનલોક કરેલી PDF)
+            <span lang={lang === "hi" ? "hi" : "gu"} className="mt-0.5 text-xs text-muted-foreground">
+              {ui.addDocsGu}
             </span>
             <input
               type="file"
@@ -653,7 +756,7 @@ export function ExamFormKitTool({ kit }: ExamFormKitToolProps) {
                     }}
                     className="h-4 w-4 accent-primary"
                   />
-                  <span>Compress PDF under (KB):</span>
+                  <span>{ui.compressLabel}</span>
                 </label>
                 <Input
                   type="number"
@@ -678,7 +781,7 @@ export function ExamFormKitTool({ kit }: ExamFormKitToolProps) {
                 <RefreshCw className={`h-4 w-4 ${docLoading ? "animate-spin" : ""}`} />
                 {docLoading
                   ? docProgress || "Building PDF..."
-                  : `Create ${kit.documentsFileName}`}
+                  : ui.createPdf(kit.documentsFileName)}
               </Button>
             </div>
           )}
@@ -705,16 +808,16 @@ export function ExamFormKitTool({ kit }: ExamFormKitToolProps) {
       <Card>
         <CardHeader className="pb-3">
           <CardTitle className="text-base sm:text-lg">
-            4. Ready Files Summary ({readyCount} ready)
+            {ui.step4Title(readyCount)}
           </CardTitle>
-          <p lang="gu" className="text-xs text-muted-foreground">
-            ફોર્મમાં દરેક ફાઇલ અલગ-અલગ અપલોડ કરવાની હોય છે, એટલે નીચેથી દરેક ફાઇલ સીધી ડાઉનલોડ કરો.
+          <p lang={lang === "hi" ? "hi" : "gu"} className="text-xs text-muted-foreground">
+            {ui.step4Sub}
           </p>
         </CardHeader>
         <CardContent className="space-y-4">
           {readyCount === 0 ? (
             <p className="rounded-lg border border-dashed border-border py-6 text-center text-xs text-muted-foreground">
-              Upload your photo or signature above to see your ready files here.
+              {ui.emptySummary}
             </p>
           ) : (
             <div className="space-y-3">
@@ -742,7 +845,7 @@ export function ExamFormKitTool({ kit }: ExamFormKitToolProps) {
                       onClick={() => setPhotoDownloaded(true)}
                     >
                       <Download className="h-4 w-4" />
-                      Download {kit.photoFileName}
+                      {ui.downloadBtn(kit.photoFileName)}
                     </a>
                   </Button>
                 </div>
@@ -772,7 +875,7 @@ export function ExamFormKitTool({ kit }: ExamFormKitToolProps) {
                       onClick={() => setSigDownloaded(true)}
                     >
                       <Download className="h-4 w-4" />
-                      Download {kit.signatureFileName}
+                      {ui.downloadBtn(kit.signatureFileName)}
                     </a>
                   </Button>
                 </div>
@@ -798,7 +901,7 @@ export function ExamFormKitTool({ kit }: ExamFormKitToolProps) {
                       onClick={() => setDocDownloaded(true)}
                     >
                       <Download className="h-4 w-4" />
-                      Download {kit.documentsFileName}
+                      {ui.downloadBtn(kit.documentsFileName)}
                     </a>
                   </Button>
                 </div>
@@ -814,11 +917,10 @@ export function ExamFormKitTool({ kit }: ExamFormKitToolProps) {
                     className="w-full"
                   >
                     <Download className="h-4 w-4" />
-                    Download all files ({readyCount})
+                    {ui.downloadAll(readyCount)}
                   </Button>
                   <p className="text-center text-[11px] text-muted-foreground">
-                    Some browsers may block multiple downloads at once — use the individual
-                    buttons above if needed.
+                    {ui.downloadAllNote}
                   </p>
                 </div>
               )}
@@ -826,10 +928,22 @@ export function ExamFormKitTool({ kit }: ExamFormKitToolProps) {
           )}
 
           <Alert className="border-amber-500/40 bg-amber-500/10 text-xs font-medium text-amber-800 dark:text-amber-300">
-            <p>Check your exam notice. A size check does not mean the form will accept the file.</p>
-            <p lang="gu" className="mt-0.5">
-              તમારી પરીક્ષાની જાહેરાત ચકાસો. માત્ર સાઇઝ ચેકનો અર્થ એ નથી કે ફોર્મ ફાઇલ સ્વીકારશે જ.
-            </p>
+            {lang === "hi" ? (
+              <p lang="hi">
+                अपनी परीक्षा का नोटिफिकेशन जांचें। केवल साइज सही होने का मतलब यह नहीं कि फॉर्म फाइल स्वीकार ही करेगा।
+              </p>
+            ) : lang === "gu" ? (
+              <p lang="gu">
+                તમારી પરીક્ષાની જાહેરાત ચકાસો. માત્ર સાઇઝ ચેકનો અર્થ એ નથી કે ફોર્મ ફાઇલ સ્વીકારશે જ.
+              </p>
+            ) : (
+              <>
+                <p>Check your exam notice. A size check does not mean the form will accept the file.</p>
+                <p lang="gu" className="mt-0.5">
+                  તમારી પરીક્ષાની જાહેરાત ચકાસો. માત્ર સાઇઝ ચેકનો અર્થ એ નથી કે ફોર્મ ફાઇલ સ્વીકારશે જ.
+                </p>
+              </>
+            )}
           </Alert>
         </CardContent>
       </Card>
