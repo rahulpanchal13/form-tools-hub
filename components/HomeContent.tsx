@@ -318,6 +318,9 @@ export function HomeContent() {
             <Button variant="outline" size="sm" asChild>
               <Link href="/exams/ojas">OJAS Exam Hub</Link>
             </Button>
+            <Button variant="outline" size="sm" asChild>
+              <Link href="/exams/ojas/kit">OJAS Form Kit</Link>
+            </Button>
             <Button size="sm" asChild>
               <Link href="/presets">{t.viewAllPresets}</Link>
             </Button>

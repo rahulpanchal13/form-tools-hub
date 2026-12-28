@@ -59,7 +59,7 @@ function canvasToBlob(
 export type FitMode = "cover" | "contain" | "stretch";
 
 export function renderImageToCanvas(
-  img: HTMLImageElement,
+  img: HTMLImageElement | HTMLCanvasElement,
   width: number,
   height: number,
   fitMode: FitMode = "contain"
@@ -78,7 +78,9 @@ export function renderImageToCanvas(
     return canvas;
   }
 
-  const imgRatio = img.naturalWidth / img.naturalHeight;
+  const naturalW = img instanceof HTMLImageElement ? img.naturalWidth : img.width;
+  const naturalH = img instanceof HTMLImageElement ? img.naturalHeight : img.height;
+  const imgRatio = naturalW / Math.max(1, naturalH);
   const targetRatio = canvas.width / canvas.height;
 
   let drawW = canvas.width;
@@ -296,4 +298,56 @@ export async function compressPhotoMaintainingRatio(
     throw new Error("Compression failed.");
   }
   return lastResult;
+}
+
+export function cleanSignatureToCanvas(
+  img: HTMLImageElement,
+  options?: { threshold?: number; inkMode?: "black" | "original"; maxW?: number }
+): HTMLCanvasElement {
+  const threshold = options?.threshold ?? 165;
+  const inkMode = options?.inkMode ?? "black";
+  const maxW = options?.maxW ?? 600;
+
+  const scale = img.naturalWidth > maxW ? maxW / img.naturalWidth : 1;
+  const w = Math.max(100, Math.round(img.naturalWidth * scale));
+  const h = Math.max(40, Math.round(img.naturalHeight * scale));
+
+  const canvas = document.createElement("canvas");
+  canvas.width = w;
+  canvas.height = h;
+  const ctx = canvas.getContext("2d");
+  if (!ctx) throw new Error("Canvas unavailable");
+
+  ctx.fillStyle = "#ffffff";
+  ctx.fillRect(0, 0, w, h);
+  ctx.drawImage(img, 0, 0, w, h);
+
+  const imageData = ctx.getImageData(0, 0, w, h);
+  const data = imageData.data;
+
+  for (let i = 0; i < data.length; i += 4) {
+    const r = data[i];
+    const g = data[i + 1];
+    const b = data[i + 2];
+    const lum = 0.299 * r + 0.587 * g + 0.114 * b;
+
+    if (lum >= threshold) {
+      data[i] = 255;
+      data[i + 1] = 255;
+      data[i + 2] = 255;
+    } else if (inkMode === "black") {
+      const factor = Math.max(0, lum / threshold);
+      const darkVal = Math.round(factor * 45);
+      data[i] = darkVal;
+      data[i + 1] = darkVal;
+      data[i + 2] = darkVal;
+    } else {
+      data[i] = Math.max(0, Math.round(r * 0.8));
+      data[i + 1] = Math.max(0, Math.round(g * 0.8));
+      data[i + 2] = Math.max(0, Math.round(b * 0.8));
+    }
+  }
+
+  ctx.putImageData(imageData, 0, 0);
+  return canvas;
 }

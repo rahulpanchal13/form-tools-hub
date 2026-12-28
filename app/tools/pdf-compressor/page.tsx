@@ -1,9 +1,9 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { PDFDocument } from "pdf-lib";
 import { Download, FileDown, Upload } from "lucide-react";
 import { formatBytes } from "@/lib/imageUtils";
+import { compressPdfToTargetKb, isPasswordProtectedPdfError } from "@/lib/pdfUtils";
 import { AdSlot } from "@/components/AdSlot";
 import { SeoContentSection } from "@/components/SeoContentSection";
 import { Alert } from "@/components/ui/alert";
@@ -30,60 +30,6 @@ export default function PdfCompressorPage() {
     };
   }, [outUrl]);
 
-  async function buildCompressedPdf(
-    pdfBytes: ArrayBuffer,
-    scale: number,
-    jpegQuality: number
-  ): Promise<{ blob: Blob; pages: number }> {
-    const pdfjsLib = await import("pdfjs-dist");
-    pdfjsLib.GlobalWorkerOptions.workerSrc = "/pdf.worker.min.mjs";
-
-    const loadingTask = pdfjsLib.getDocument({ data: pdfBytes.slice(0) });
-    const srcPdf = await loadingTask.promise;
-    const outPdf = await PDFDocument.create();
-
-    for (let p = 1; p <= srcPdf.numPages; p++) {
-      setProgressText(`Processing page ${p} of ${srcPdf.numPages}...`);
-      const page = await srcPdf.getPage(p);
-      const viewport = page.getViewport({ scale });
-
-      const canvas = document.createElement("canvas");
-      canvas.width = Math.max(1, Math.round(viewport.width));
-      canvas.height = Math.max(1, Math.round(viewport.height));
-      const ctx = canvas.getContext("2d");
-      if (!ctx) throw new Error("Canvas unavailable");
-
-      ctx.fillStyle = "#ffffff";
-      ctx.fillRect(0, 0, canvas.width, canvas.height);
-
-      await page.render({ canvasContext: ctx, viewport, canvas }).promise;
-
-      const jpgBlob = await new Promise<Blob>((resolve, reject) => {
-        canvas.toBlob(
-          (b) => (b ? resolve(b) : reject(new Error("Failed to encode page"))),
-          "image/jpeg",
-          jpegQuality
-        );
-      });
-
-      const jpgBytes = new Uint8Array(await jpgBlob.arrayBuffer());
-      const embedded = await outPdf.embedJpg(jpgBytes);
-      const outPage = outPdf.addPage([viewport.width, viewport.height]);
-      outPage.drawImage(embedded, {
-        x: 0,
-        y: 0,
-        width: viewport.width,
-        height: viewport.height,
-      });
-    }
-
-    const saved = await outPdf.save();
-    return {
-      blob: new Blob([new Uint8Array(saved)], { type: "application/pdf" }),
-      pages: srcPdf.numPages,
-    };
-  }
-
   async function handleCompress() {
     if (!file) return;
     setLoading(true);
@@ -98,38 +44,23 @@ export default function PdfCompressorPage() {
       }
 
       const rawBytes = await file.arrayBuffer();
-      const targetBytes = targetKb * 1024;
+      const res = await compressPdfToTargetKb(rawBytes, targetKb, setProgressText);
 
-      // Try progressive compression passes until under targetBytes
-      const passes: [number, number][] = [
-        [1.4, 0.72],
-        [1.15, 0.52],
-        [0.95, 0.36],
-        [0.75, 0.25],
-      ];
-
-      let bestBlob: Blob | null = null;
-      let pages = 0;
-
-      for (const [scale, quality] of passes) {
-        const res = await buildCompressedPdf(rawBytes, scale, quality);
-        bestBlob = res.blob;
-        pages = res.pages;
-        if (res.blob.size <= targetBytes) break;
-      }
-
-      if (!bestBlob) throw new Error("Compression failed.");
       if (outUrl) URL.revokeObjectURL(outUrl);
-      setOutUrl(URL.createObjectURL(bestBlob));
-      setOutSize(bestBlob.size);
-      setPageCount(pages);
+      setOutUrl(URL.createObjectURL(res.blob));
+      setOutSize(res.blob.size);
+      setPageCount(res.pages);
       setProgressText("");
     } catch (err) {
-      setError(
-        err instanceof Error
-          ? err.message
-          : "Could not compress PDF. Ensure it is not password-protected."
-      );
+      if (isPasswordProtectedPdfError(err)) {
+        setError("This PDF is password-protected. Please unlock it first.");
+      } else {
+        setError(
+          err instanceof Error
+            ? err.message
+            : "Could not compress PDF. Ensure it is not password-protected."
+        );
+      }
       setProgressText("");
     } finally {
       setLoading(false);

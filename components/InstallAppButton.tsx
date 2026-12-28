@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
 import { Download, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
@@ -20,6 +21,7 @@ export function InstallAppButton({
   showLabelOnMobile?: boolean;
   closable?: boolean;
 }) {
+  const pathname = usePathname();
   const [deferredPrompt, setDeferredPrompt] =
     useState<BeforeInstallPromptEvent | null>(null);
   const [isInstalled, setIsInstalled] = useState(false);
@@ -91,6 +93,14 @@ export function InstallAppButton({
     alert(
       "To install AbhyasTools App:\n• On Chrome/Edge (PC): Click the Install icon in the right side of the address bar, or Menu (⋮) → Cast, save, and share → Install AbhyasTools.\n• On Mobile: Tap Browser Menu (⋮) or Share → Add to Home screen."
     );
+  }
+
+  if (closable && pathname === "/exams/ojas/kit") {
+    return null;
+  }
+
+  if (closable && pathname === "/exams/ojas/kit") {
+    return null;
   }
 
   if (closable) {

@@ -1,9 +1,9 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { PDFDocument } from "pdf-lib";
 import { ArrowDown, ArrowUp, Download, FilePlus2, Layers, Trash2 } from "lucide-react";
 import { formatBytes } from "@/lib/imageUtils";
+import { isPasswordProtectedPdfError, mergePdfFiles } from "@/lib/pdfUtils";
 import { AdSlot } from "@/components/AdSlot";
 import { SeoContentSection } from "@/components/SeoContentSection";
 import { Alert } from "@/components/ui/alert";
@@ -54,31 +54,20 @@ export default function PdfMergerPage() {
     setLoading(true);
     setError(null);
     try {
-      const MAX_PDF_BYTES = 30 * 1024 * 1024;
-      const mergedPdf = await PDFDocument.create();
-      for (const file of files) {
-        if (file.type !== "application/pdf" && !file.name.toLowerCase().endsWith(".pdf")) {
-          throw new Error(`"${file.name}" is not a valid PDF file.`);
-        }
-        if (file.size > MAX_PDF_BYTES) {
-          throw new Error(`"${file.name}" exceeds the 30 MB safety limit.`);
-        }
-        const bytes = await file.arrayBuffer();
-        const pdf = await PDFDocument.load(bytes);
-        const copiedPages = await mergedPdf.copyPages(pdf, pdf.getPageIndices());
-        copiedPages.forEach((page) => mergedPdf.addPage(page));
-      }
-      const outBytes = await mergedPdf.save();
-      const blob = new Blob([new Uint8Array(outBytes)], { type: "application/pdf" });
+      const { blob } = await mergePdfFiles(files);
       if (mergedUrl) URL.revokeObjectURL(mergedUrl);
       setMergedUrl(URL.createObjectURL(blob));
       setMergedSize(blob.size);
     } catch (err) {
-      setError(
-        err instanceof Error
-          ? err.message
-          : "Failed to merge PDFs. Ensure files are not password-protected."
-      );
+      if (isPasswordProtectedPdfError(err)) {
+        setError("One of the PDFs is password-protected. Please unlock it first.");
+      } else {
+        setError(
+          err instanceof Error
+            ? err.message
+            : "Failed to merge PDFs. Ensure files are not password-protected."
+        );
+      }
     } finally {
       setLoading(false);
     }

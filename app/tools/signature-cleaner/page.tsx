@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { Download, Eraser, Sparkles, Upload } from "lucide-react";
 import {
+  cleanSignatureToCanvas,
   compressCanvasToTargetKb,
   formatBytes,
   loadImageFromFile,
@@ -38,52 +39,7 @@ export default function SignatureCleanerPage() {
     setError(null);
     try {
       const img = await loadImageFromFile(file);
-      // Scale signature to crisp max width 600px while preserving aspect ratio
-      const maxW = 600;
-      const scale = img.naturalWidth > maxW ? maxW / img.naturalWidth : 1;
-      const w = Math.max(100, Math.round(img.naturalWidth * scale));
-      const h = Math.max(40, Math.round(img.naturalHeight * scale));
-
-      const canvas = document.createElement("canvas");
-      canvas.width = w;
-      canvas.height = h;
-      const ctx = canvas.getContext("2d");
-      if (!ctx) throw new Error("Canvas unavailable");
-
-      ctx.fillStyle = "#ffffff";
-      ctx.fillRect(0, 0, w, h);
-      ctx.drawImage(img, 0, 0, w, h);
-
-      const imageData = ctx.getImageData(0, 0, w, h);
-      const data = imageData.data;
-
-      for (let i = 0; i < data.length; i += 4) {
-        const r = data[i];
-        const g = data[i + 1];
-        const b = data[i + 2];
-        const lum = 0.299 * r + 0.587 * g + 0.114 * b;
-
-        if (lum >= threshold) {
-          // Turn paper / shadow pure white
-          data[i] = 255;
-          data[i + 1] = 255;
-          data[i + 2] = 255;
-        } else if (inkMode === "black") {
-          // Deepen ink to crisp dark black/charcoal
-          const factor = Math.max(0, lum / threshold);
-          const darkVal = Math.round(factor * 45);
-          data[i] = darkVal;
-          data[i + 1] = darkVal;
-          data[i + 2] = darkVal;
-        } else {
-          // Darken original blue/black ink slightly for clarity
-          data[i] = Math.max(0, Math.round(r * 0.8));
-          data[i + 1] = Math.max(0, Math.round(g * 0.8));
-          data[i + 2] = Math.max(0, Math.round(b * 0.8));
-        }
-      }
-
-      ctx.putImageData(imageData, 0, 0);
+      const canvas = cleanSignatureToCanvas(img, { threshold, inkMode });
       const processed = await compressCanvasToTargetKb(canvas, targetKb, "image/jpeg");
       setResult((prev) => {
         if (prev?.url) URL.revokeObjectURL(prev.url);

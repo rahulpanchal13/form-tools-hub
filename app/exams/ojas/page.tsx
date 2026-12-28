@@ -151,6 +151,24 @@ export default function OjasExamHubPage() {
           ગુજરાત OJAS, GPSC અને GSSSB ભરતી ફોર્મ માટે પાસપોર્ટ ફોટો અને સહી એક જ જગ્યાએ 10–15 KB માં
           રિસાઇઝ કરો, સહીનું બેકગ્રાઉન્ડ ચોખ્ખું સફેદ બનાવો અને ડોક્યુમેન્ટ PDF તૈયાર કરો.
         </p>
+
+        <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-primary/30 bg-primary/10 px-4 py-3">
+          <div className="space-y-0.5 text-xs">
+            <p className="font-semibold text-foreground">
+              Prepare Photo, Signature &amp; Verification PDF together
+            </p>
+            <p lang="gu" className="text-muted-foreground">
+              એક જ પેજ પર OJAS ફોટો, સહી અને ડોક્યુમેન્ટ PDF તૈયાર કરો.
+            </p>
+          </div>
+          <Link
+            href="/exams/ojas/kit"
+            className="inline-flex shrink-0 items-center gap-1.5 rounded-lg bg-primary px-3.5 py-2 text-xs font-semibold text-primary-foreground transition hover:opacity-90"
+          >
+            Open OJAS Form Kit
+            <ArrowRight className="h-3.5 w-3.5" />
+          </Link>
+        </div>
       </div>
 
       {/* Rules Summary Cards from lib/presets.ts */}
