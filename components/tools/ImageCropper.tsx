@@ -17,6 +17,7 @@ export function ImageCropper({
   onCropChange,
 }: ImageCropperProps) {
   const containerRef = useRef<HTMLDivElement>(null);
+  const [containerWidth, setContainerWidth] = useState<number>(280);
   const [naturalSize, setNaturalSize] = useState<{ w: number; h: number }>({
     w: 0,
     h: 0,
@@ -39,14 +40,27 @@ export function ImageCropper({
     setRotation(0);
   }, [imageUrl]);
 
+  // Measure responsive container width so crop box never overflows 360px cards
+  useEffect(() => {
+    const el = containerRef.current;
+    if (!el) return;
+    const update = () => {
+      if (el.clientWidth > 0) setContainerWidth(Math.min(280, el.clientWidth));
+    };
+    update();
+    const ro = new ResizeObserver(update);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
+
   // Effective rotated image dimensions
   const swap = rotation % 180 !== 0;
   const effW = swap ? naturalSize.h : naturalSize.w;
   const effH = swap ? naturalSize.w : naturalSize.h;
 
-  // Frame size inside the preview box (max 280x240)
-  const boxW = 280;
-  const boxH = 240;
+  // Frame size inside the preview box (max 280x240, fits narrow 360px cards)
+  const boxW = containerWidth;
+  const boxH = 220;
   let frameW = boxW - 32;
   let frameH = frameW / aspectRatio;
   if (frameH > boxH - 32) {
@@ -120,7 +134,7 @@ export function ImageCropper({
   }
 
   return (
-    <div className="space-y-3 rounded-xl border border-border bg-muted/40 p-3">
+    <div className="w-full max-w-full space-y-3 overflow-hidden rounded-xl border border-border bg-muted/40 p-3">
       <div className="flex items-center justify-between text-xs text-muted-foreground">
         <span className="font-medium">Drag photo to adjust crop</span>
         <div className="flex items-center gap-1">
@@ -160,7 +174,7 @@ export function ImageCropper({
         onPointerMove={handlePointerMove}
         onPointerUp={handlePointerUp}
         onPointerCancel={handlePointerUp}
-        style={{ width: boxW, height: boxH }}
+        style={{ width: "100%", maxWidth: 280, height: boxH }}
         className="relative mx-auto cursor-grab touch-none select-none overflow-hidden rounded-lg bg-slate-900 active:cursor-grabbing"
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}

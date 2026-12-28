@@ -351,3 +351,172 @@ export function cleanSignatureToCanvas(
   ctx.putImageData(imageData, 0, 0);
   return canvas;
 }
+
+export interface DateOnPhotoOptions {
+  width: number;
+  height: number;
+  candidateName?: string;
+  photoDate?: string; // YYYY-MM-DD
+  cropArea?: CropArea | null;
+}
+
+function formatDopDisplayDate(iso: string): string {
+  if (!iso) return "";
+  const parts = iso.split("-");
+  if (parts.length !== 3) return iso;
+  return `${parts[2]}-${parts[1]}-${parts[0]}`;
+}
+
+function fitNameLines(
+  ctx: CanvasRenderingContext2D,
+  text: string,
+  maxWidth: number,
+  startFontPx: number,
+  minFontPx: number,
+  fontFamily: string
+): { lines: string[]; fontPx: number } {
+  const clean = text.trim();
+  if (!clean) return { lines: [], fontPx: startFontPx };
+
+  // Try 1 line from startFontPx down to minFontPx using integer px for clean glyph spacing
+  for (let size = Math.floor(startFontPx); size >= Math.floor(minFontPx); size -= 1) {
+    ctx.font = `600 ${size}px ${fontFamily}`;
+    if (ctx.measureText(clean).width <= maxWidth) {
+      return { lines: [clean], fontPx: size };
+    }
+  }
+
+  // Wrap into 2 balanced lines
+  const words = clean.split(/\s+/);
+  let bestSplit: [string, string] | null = null;
+  if (words.length >= 2) {
+    let bestDiff = Infinity;
+    for (let i = 1; i < words.length; i++) {
+      const l1 = words.slice(0, i).join(" ");
+      const l2 = words.slice(i).join(" ");
+      const diff = Math.abs(l1.length - l2.length);
+      if (diff < bestDiff) {
+        bestDiff = diff;
+        bestSplit = [l1, l2];
+      }
+    }
+  } else {
+    const mid = Math.ceil(clean.length / 2);
+    bestSplit = [clean.slice(0, mid), clean.slice(mid)];
+  }
+
+  const lines = bestSplit ?? [clean];
+  for (let size = Math.floor(minFontPx) + 1; size >= 7; size -= 1) {
+    ctx.font = `600 ${size}px ${fontFamily}`;
+    if (lines.every((line) => ctx.measureText(line).width <= maxWidth)) {
+      return { lines, fontPx: size };
+    }
+  }
+
+  return { lines, fontPx: 7 };
+}
+
+export function renderDateOnPhotoCanvas(
+  img: HTMLImageElement,
+  options: DateOnPhotoOptions
+): HTMLCanvasElement {
+  const outW = Math.max(1, Math.round(options.width));
+  const outH = Math.max(1, Math.round(options.height));
+  const rawName = (options.candidateName ?? "").trim();
+  const displayName = /[a-zA-Z]/.test(rawName) ? rawName.toUpperCase() : rawName;
+  const dateText = options.photoDate ? `DOP: ${formatDopDisplayDate(options.photoDate)}` : "";
+
+  const canvas = document.createElement("canvas");
+  canvas.width = outW;
+  canvas.height = outH;
+  const ctx = canvas.getContext("2d");
+  if (!ctx) throw new Error("Canvas unavailable");
+
+  ctx.fillStyle = "#ffffff";
+  ctx.fillRect(0, 0, outW, outH);
+
+  // If neither name nor date is provided, render plain photo
+  if (!displayName && !dateText) {
+    const plain = options.cropArea
+      ? renderCroppedCanvas(img, options.cropArea, outW, outH)
+      : renderImageToCanvas(img, outW, outH, "cover");
+    ctx.drawImage(plain, 0, 0);
+    return canvas;
+  }
+
+  const fontFamily = "'Segoe UI', Roboto, 'Noto Sans Gujarati', sans-serif";
+  if ("letterSpacing" in ctx) {
+    (ctx as CanvasRenderingContext2D & { letterSpacing: string }).letterSpacing = "0px";
+  }
+  const padX = Math.max(8, Math.round(outW * 0.06));
+  const maxTextW = outW - padX;
+  const startNameFont = Math.max(10, Math.round(outW * 0.068));
+  const minNameFont = Math.max(8, Math.round(outW * 0.055));
+
+  const { lines: nameLines, fontPx: nameFontPx } = fitNameLines(
+    ctx,
+    displayName,
+    maxTextW,
+    startNameFont,
+    minNameFont,
+    fontFamily
+  );
+
+  let dateFontPx = Math.max(8, Math.round(outW * 0.056));
+  if (dateText) {
+    for (let s = dateFontPx; s >= 7; s -= 1) {
+      ctx.font = `600 ${s}px ${fontFamily}`;
+      if (ctx.measureText(dateText).width <= maxTextW) {
+        dateFontPx = s;
+        break;
+      }
+    }
+  }
+
+  const lineGap = Math.max(2, Math.round(outH * 0.015));
+  const padY = Math.max(4, Math.round(outH * 0.025));
+  const nameBlockH = nameLines.length > 0 ? nameLines.length * (nameFontPx + lineGap) : 0;
+  const dateBlockH = dateText ? dateFontPx + lineGap : 0;
+  const stripH = Math.min(Math.round(outH * 0.34), Math.max(18, Math.round(padY * 2 + nameBlockH + dateBlockH)));
+  const photoAreaH = Math.max(20, outH - stripH);
+
+  const photoCanvas = options.cropArea
+    ? renderCroppedCanvas(img, options.cropArea, outW, photoAreaH)
+    : renderImageToCanvas(img, outW, photoAreaH, "cover");
+  ctx.drawImage(photoCanvas, 0, 0);
+
+  // Clean white strip at bottom (never covers face/chin above photoAreaH)
+  ctx.fillStyle = "#ffffff";
+  ctx.fillRect(0, photoAreaH, outW, stripH);
+
+  ctx.strokeStyle = "#0f172a";
+  ctx.lineWidth = Math.max(1, Math.round(outW / 180));
+  ctx.beginPath();
+  ctx.moveTo(0, photoAreaH);
+  ctx.lineTo(outW, photoAreaH);
+  ctx.stroke();
+
+  ctx.fillStyle = "#0f172a";
+  ctx.textAlign = "center";
+  ctx.textBaseline = "middle";
+
+  const totalContentH = nameBlockH + dateBlockH;
+  let y = photoAreaH + (stripH - totalContentH) / 2;
+
+  if (nameLines.length > 0) {
+    ctx.font = `600 ${nameFontPx}px ${fontFamily}`;
+    for (const line of nameLines) {
+      y += (nameFontPx + lineGap) / 2;
+      ctx.fillText(line, outW / 2, y);
+      y += (nameFontPx + lineGap) / 2;
+    }
+  }
+
+  if (dateText) {
+    ctx.font = `600 ${dateFontPx}px ${fontFamily}`;
+    y += (dateFontPx + lineGap) / 2;
+    ctx.fillText(dateText, outW / 2, y);
+  }
+
+  return canvas;
+}

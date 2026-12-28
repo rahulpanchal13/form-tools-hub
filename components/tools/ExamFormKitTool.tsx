@@ -20,11 +20,15 @@ import { useLanguage } from "@/components/LanguageProvider";
 import {
   cleanSignatureToCanvas,
   compressCanvasToTargetKb,
+  CropArea,
   formatBytes,
   loadImageFromFile,
   ProcessedImageResult,
+  renderCroppedCanvas,
+  renderDateOnPhotoCanvas,
   renderImageToCanvas,
 } from "@/lib/imageUtils";
+import { ImageCropper } from "@/components/tools/ImageCropper";
 import {
   compressPdfToTargetKb,
   isPasswordProtectedPdfError,
@@ -88,6 +92,14 @@ const KIT_I18N = {
       "Some browsers may block multiple downloads at once — use the individual buttons above if needed.",
     withinLimit: (min: number, max: number) => `Within official limit (${min}–${max} KB)`,
     outsideLimit: (min: number, max: number) => `Outside ${min}–${max} KB limit`,
+    dopToggle: "Add Name & Date on Photo (DOP)",
+    dopNotice: "Use only if your exam notice asks for it.",
+    dopNameLabel: "Name on photo (optional)",
+    dopNamePlaceholder: "e.g. RAHULBHAI PATEL",
+    dopDateLabel: "Date of photo (optional)",
+    dopFutureErr: "Future photo date is not allowed. | ભવિષ્યની તારીખ માન્ય નથી.",
+    dopCropHint: "Adjust photo crop above the name/date strip:",
+    dopUpdateBtn: "Update photo with crop",
   },
   gu: {
     step1Title: (name: string) => `1. પાસપોર્ટ ફોટો (${name})`,
@@ -119,6 +131,14 @@ const KIT_I18N = {
       "કેટલાક બ્રાઉઝર એકસાથે વધુ ફાઇલો રોકી શકે છે — જરૂર પડે તો ઉપરના અલગ બટન વાપરો.",
     withinLimit: (min: number, max: number) => `સત્તાવાર મર્યાદામાં છે (${min}–${max} KB)`,
     outsideLimit: (min: number, max: number) => `${min}–${max} KB મર્યાદાની બહાર છે`,
+    dopToggle: "ફોટો પર નામ અને તારીખ (DOP) ઉમેરો",
+    dopNotice: "તમારી પરીક્ષાની જાહેરાતમાં માંગ્યું હોય તો જ વાપરો.",
+    dopNameLabel: "ફોટો પર નામ (વૈકલ્પિક)",
+    dopNamePlaceholder: "દા.ત. રાહુલભાઈ પટેલ",
+    dopDateLabel: "ફોટો પાડ્યાની તારીખ (વૈકલ્પિક)",
+    dopFutureErr: "ભવિષ્યની તારીખ માન્ય નથી.",
+    dopCropHint: "નામ/તારીખ પટ્ટીની ઉપર ફોટો ક્રોપ સેટ કરો:",
+    dopUpdateBtn: "ક્રોપ સાથે ફોટો અપડેટ કરો",
   },
   hi: {
     step1Title: (name: string) => `1. पासपोर्ट फोटो (${name})`,
@@ -150,6 +170,14 @@ const KIT_I18N = {
       "कुछ ब्राउज़र एक साथ कई डाउनलोड रोक सकते हैं — जरूरत हो तो ऊपर के अलग बटन इस्तेमाल करें।",
     withinLimit: (min: number, max: number) => `आधिकारिक सीमा में है (${min}–${max} KB)`,
     outsideLimit: (min: number, max: number) => `${min}–${max} KB सीमा से बाहर है`,
+    dopToggle: "फोटो पर नाम और तारीख (DOP) जोड़ें",
+    dopNotice: "यदि आपके परीक्षा नोटिफिकेशन में मांगा गया हो तभी उपयोग करें।",
+    dopNameLabel: "फोटो पर नाम (वैकल्पिक)",
+    dopNamePlaceholder: "जैसे RAHULBHAI PATEL",
+    dopDateLabel: "फोटो की तारीख (वैकल्पिक)",
+    dopFutureErr: "भविष्य की तारीख मान्य नहीं है।",
+    dopCropHint: "नाम/तारीख पट्टी के ऊपर फोटो क्रॉप सेट करें:",
+    dopUpdateBtn: "क्रॉप के साथ फोटो अपडेट करें",
   },
 } as const;
 
@@ -161,10 +189,21 @@ export function ExamFormKitTool({ kit }: ExamFormKitToolProps) {
 
   // Step 1: Photo state (memory only)
   const [photoFile, setPhotoFile] = useState<File | null>(null);
+  const [photoPreviewUrl, setPhotoPreviewUrl] = useState<string | null>(null);
+  const [photoCrop, setPhotoCrop] = useState<CropArea | null>(null);
+  const [useDop, setUseDop] = useState(false);
+  const [dopName, setDopName] = useState("");
+  const [todayIso] = useState(() => new Date().toISOString().slice(0, 10));
+  const [dopDate, setDopDate] = useState(() => new Date().toISOString().slice(0, 10));
+  const [dopDateError, setDopDateError] = useState<string | null>(null);
   const [photoResult, setPhotoResult] = useState<ProcessedImageResult | null>(null);
   const [photoLoading, setPhotoLoading] = useState(false);
   const [photoError, setPhotoError] = useState<string | null>(null);
   const [photoDownloaded, setPhotoDownloaded] = useState(false);
+
+  const handlePhotoCropChange = useCallback((crop: CropArea) => {
+    setPhotoCrop(crop);
+  }, []);
 
   // Step 2: Signature state (memory only)
   const [sigFile, setSigFile] = useState<File | null>(null);
@@ -203,6 +242,12 @@ export function ExamFormKitTool({ kit }: ExamFormKitToolProps) {
 
   useEffect(() => {
     return () => {
+      if (photoPreviewUrl) URL.revokeObjectURL(photoPreviewUrl);
+    };
+  }, [photoPreviewUrl]);
+
+  useEffect(() => {
+    return () => {
       if (photoResult?.url) URL.revokeObjectURL(photoResult.url);
     };
   }, [photoResult?.url]);
@@ -225,38 +270,57 @@ export function ExamFormKitTool({ kit }: ExamFormKitToolProps) {
     };
   }, [docResult?.url]);
 
-  async function processPhoto(file: File) {
-    setPhotoLoading(true);
-    setPhotoError(null);
-    setPhotoDownloaded(false);
-    try {
-      if (!file.type.startsWith("image/")) {
-        throw new Error("Invalid file type.");
+  const processPhoto = useCallback(
+    async (
+      file: File,
+      dopEnabled: boolean,
+      nameVal: string,
+      dateVal: string,
+      cropVal: CropArea | null
+    ) => {
+      setPhotoLoading(true);
+      setPhotoError(null);
+      setPhotoDownloaded(false);
+      try {
+        if (!file.type.startsWith("image/")) {
+          throw new Error("Invalid file type.");
+        }
+        const img = await loadImageFromFile(file);
+        const canvas = dopEnabled
+          ? renderDateOnPhotoCanvas(img, {
+              width: photoPreset.widthPx,
+              height: photoPreset.heightPx,
+              candidateName: nameVal,
+              photoDate: dateVal,
+              cropArea: cropVal,
+            })
+          : cropVal
+          ? renderCroppedCanvas(img, cropVal, photoPreset.widthPx, photoPreset.heightPx)
+          : renderImageToCanvas(
+              img,
+              photoPreset.widthPx,
+              photoPreset.heightPx,
+              "cover"
+            );
+        const processed = await compressCanvasToTargetKb(
+          canvas,
+          photoPreset.targetKb,
+          "image/jpeg",
+          photoPreset.minKb
+        );
+        setPhotoResult((prev) => {
+          if (prev?.url) URL.revokeObjectURL(prev.url);
+          return processed;
+        });
+      } catch (err) {
+        setPhotoError(getImageErrorMessage(err));
+        setPhotoResult(null);
+      } finally {
+        setPhotoLoading(false);
       }
-      const img = await loadImageFromFile(file);
-      const canvas = renderImageToCanvas(
-        img,
-        photoPreset.widthPx,
-        photoPreset.heightPx,
-        "cover"
-      );
-      const processed = await compressCanvasToTargetKb(
-        canvas,
-        photoPreset.targetKb,
-        "image/jpeg",
-        photoPreset.minKb
-      );
-      setPhotoResult((prev) => {
-        if (prev?.url) URL.revokeObjectURL(prev.url);
-        return processed;
-      });
-    } catch (err) {
-      setPhotoError(getImageErrorMessage(err));
-      setPhotoResult(null);
-    } finally {
-      setPhotoLoading(false);
-    }
-  }
+    },
+    [photoPreset.heightPx, photoPreset.minKb, photoPreset.targetKb, photoPreset.widthPx]
+  );
 
   const processSignature = useCallback(
     async (file: File, shouldClean: boolean) => {
@@ -301,7 +365,40 @@ export function ExamFormKitTool({ kit }: ExamFormKitToolProps) {
     const f = e.target.files?.[0];
     if (!f) return;
     setPhotoFile(f);
-    void processPhoto(f);
+    setPhotoCrop(null);
+    if (photoPreviewUrl) URL.revokeObjectURL(photoPreviewUrl);
+    if (f.type.startsWith("image/")) {
+      setPhotoPreviewUrl(URL.createObjectURL(f));
+    } else {
+      setPhotoPreviewUrl(null);
+    }
+    void processPhoto(f, useDop, dopName, dopDate, null);
+  }
+
+  function handleToggleDop(next: boolean) {
+    setUseDop(next);
+    if (photoFile) {
+      void processPhoto(photoFile, next, dopName, dopDate, photoCrop);
+    }
+  }
+
+  function handleDopNameChange(val: string) {
+    setDopName(val);
+    if (photoFile && useDop) {
+      void processPhoto(photoFile, true, val, dopDate, photoCrop);
+    }
+  }
+
+  function handleDopDateChange(val: string) {
+    if (val && val > todayIso) {
+      setDopDateError(ui.dopFutureErr);
+      return;
+    }
+    setDopDateError(null);
+    setDopDate(val);
+    if (photoFile && useDop) {
+      void processPhoto(photoFile, true, dopName, val, photoCrop);
+    }
   }
 
   function handleSigChange(e: React.ChangeEvent<HTMLInputElement>) {
@@ -502,6 +599,78 @@ export function ExamFormKitTool({ kit }: ExamFormKitToolProps) {
               className="hidden"
             />
           </label>
+
+          <div className="space-y-2 rounded-lg border border-border bg-muted/30 p-3">
+            <label className="flex cursor-pointer items-center gap-2.5 text-xs font-medium text-foreground">
+              <input
+                type="checkbox"
+                checked={useDop}
+                onChange={(e) => handleToggleDop(e.target.checked)}
+                className="h-4 w-4 accent-primary"
+              />
+              <span>{ui.dopToggle}</span>
+            </label>
+            <p className="text-[11px] font-medium text-amber-700 dark:text-amber-300">
+              {ui.dopNotice}
+            </p>
+
+            {useDop && (
+              <div className="space-y-3 border-t border-border pt-2.5">
+                <div className="grid gap-2.5 sm:grid-cols-2">
+                  <div className="space-y-1">
+                    <label className="text-[11px] font-medium text-foreground">
+                      {ui.dopNameLabel}
+                    </label>
+                    <Input
+                      type="text"
+                      value={dopName}
+                      onChange={(e) => handleDopNameChange(e.target.value)}
+                      placeholder={ui.dopNamePlaceholder}
+                      className="h-8 text-xs"
+                    />
+                  </div>
+                  <div className="space-y-1">
+                    <label className="text-[11px] font-medium text-foreground">
+                      {ui.dopDateLabel}
+                    </label>
+                    <Input
+                      type="date"
+                      max={todayIso}
+                      value={dopDate}
+                      onChange={(e) => handleDopDateChange(e.target.value)}
+                      className="h-8 text-xs"
+                    />
+                  </div>
+                </div>
+                {dopDateError && (
+                  <p className="text-[11px] font-medium text-destructive">{dopDateError}</p>
+                )}
+
+                {photoPreviewUrl && (
+                  <div className="space-y-2">
+                    <p className="text-[11px] text-muted-foreground">{ui.dopCropHint}</p>
+                    <ImageCropper
+                      imageUrl={photoPreviewUrl}
+                      aspectRatio={photoPreset.widthPx / Math.max(1, photoPreset.heightPx - 40)}
+                      onCropChange={handlePhotoCropChange}
+                    />
+                    <Button
+                      type="button"
+                      size="sm"
+                      variant="outline"
+                      onClick={() =>
+                        photoFile &&
+                        void processPhoto(photoFile, true, dopName, dopDate, photoCrop)
+                      }
+                    >
+                      <RefreshCw className="h-3.5 w-3.5" />
+                      {ui.dopUpdateBtn}
+                    </Button>
+                  </div>
+                )}
+              </div>
+            )}
+          </div>
 
           {photoError && (
             <Alert variant="destructive" className="text-xs font-medium">

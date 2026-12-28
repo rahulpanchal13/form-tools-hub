@@ -8,7 +8,7 @@ import {
   formatBytes,
   loadImageFromFile,
   ProcessedImageResult,
-  renderCroppedCanvas,
+  renderDateOnPhotoCanvas,
 } from "@/lib/imageUtils";
 import { getPresetBySlug } from "@/lib/presets";
 import { ImageCropper } from "@/components/tools/ImageCropper";
@@ -45,80 +45,18 @@ export default function DateOnPhotoPage() {
     };
   }, [previewUrl, result?.url]);
 
-  function formatDisplayDate(iso: string) {
-    if (!iso) return "";
-    const [y, m, d] = iso.split("-");
-    return `${d}-${m}-${y}`;
-  }
-
   async function handleGenerate() {
     if (!file) return;
     setLoading(true);
     try {
       const img = await loadImageFromFile(file);
-      const outW = 350;
-      const outH = 450;
-      const stripH = 74;
-
-      const canvas = document.createElement("canvas");
-      canvas.width = outW;
-      canvas.height = outH;
-      const ctx = canvas.getContext("2d");
-      if (!ctx) throw new Error("Canvas unavailable");
-
-      ctx.fillStyle = "#ffffff";
-      ctx.fillRect(0, 0, outW, outH);
-
-      const photoAreaH = outH - stripH;
-      if (cropArea) {
-        const cropped = renderCroppedCanvas(img, cropArea, outW, photoAreaH);
-        ctx.drawImage(cropped, 0, 0);
-      } else {
-        const imgRatio = img.naturalWidth / img.naturalHeight;
-        const areaRatio = outW / photoAreaH;
-        let drawW = outW;
-        let drawH = photoAreaH;
-        let ox = 0;
-        let oy = 0;
-        if (imgRatio > areaRatio) {
-          drawH = photoAreaH;
-          drawW = photoAreaH * imgRatio;
-          ox = (outW - drawW) / 2;
-        } else {
-          drawW = outW;
-          drawH = outW / imgRatio;
-          oy = (photoAreaH - drawH) / 2;
-        }
-        ctx.save();
-        ctx.beginPath();
-        ctx.rect(0, 0, outW, photoAreaH);
-        ctx.clip();
-        ctx.drawImage(img, ox, oy, drawW, drawH);
-        ctx.restore();
-      }
-
-      ctx.fillStyle = "#ffffff";
-      ctx.fillRect(0, photoAreaH, outW, stripH);
-
-      ctx.strokeStyle = "#0f172a";
-      ctx.lineWidth = 2;
-      ctx.beginPath();
-      ctx.moveTo(0, photoAreaH);
-      ctx.lineTo(outW, photoAreaH);
-      ctx.stroke();
-
-      ctx.fillStyle = "#0f172a";
-      ctx.textAlign = "center";
-      ctx.font = "bold 20px Arial, sans-serif";
-      ctx.fillText(candidateName.trim().toUpperCase(), outW / 2, photoAreaH + 30, outW - 20);
-
-      ctx.font = "bold 18px Arial, sans-serif";
-      ctx.fillText(
-        `DOP: ${formatDisplayDate(photoDate)}`,
-        outW / 2,
-        photoAreaH + 58,
-        outW - 20
-      );
+      const canvas = renderDateOnPhotoCanvas(img, {
+        width: 350,
+        height: 450,
+        candidateName,
+        photoDate,
+        cropArea,
+      });
 
       const processed = await compressCanvasToTargetKb(
         canvas,
