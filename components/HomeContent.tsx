@@ -247,50 +247,72 @@ export function HomeContent() {
     return () => observer.disconnect();
   }, [hasMore, filteredTools.length]);
 
+  const popularTools = useMemo(() => TOOLS.slice(0, 8), []);
+  const isDefaultBrowse =
+    query.trim() === "" &&
+    selectedCategory === "All" &&
+    selectedStream === "All Streams";
+
   return (
     <>
-      {/* Clean shadcn Header Card */}
+      {/* 1. Heading & Large Tool Search */}
       <Card className="px-4 py-6 sm:px-8 sm:py-10">
         <div className="flex flex-wrap items-center gap-2 text-xs font-semibold text-emerald-600 dark:text-emerald-400">
           <span className="inline-flex items-center gap-1 rounded-full bg-primary/10 px-2.5 py-0.5 font-bold text-primary">
             {TOOLS.length} Tools Live
           </span>
-          <span className="inline-flex items-center gap-1.5">
-            <Lock className="h-3.5 w-3.5" />
-            {t.heroBadge}
-          </span>
         </div>
 
-        <h1 className="mt-3 max-w-3xl text-2xl font-bold leading-snug text-foreground sm:text-3xl">
+        <h1 className="mt-3 max-w-3xl text-2xl font-bold leading-snug text-foreground sm:text-4xl">
           {t.heroTitle}
         </h1>
-        <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-[15px]">
+        <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
           {t.heroDesc}
         </p>
 
-        {/* Quick Exam Presets */}
-        <div className="mt-6 border-t border-border pt-5">
-          <p className="mb-2.5 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
-            {t.quickPresets}
-          </p>
-          <div className="flex flex-wrap gap-2">
-            {EXAM_PRESETS.slice(0, 7).map((preset) => (
-              <Button key={preset.slug} variant="outline" size="sm" asChild>
-                <Link href={`/presets/${preset.slug}`}>
-                  {preset.shortName} ({preset.targetKb}KB)
-                </Link>
-              </Button>
-            ))}
-            <Button size="sm" asChild>
-              <Link href="/presets">{t.viewAllPresets}</Link>
-            </Button>
-          </div>
+        {/* Large Tool Search Box */}
+        <div className="relative mt-6 max-w-2xl">
+          <Search className="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-muted-foreground" />
+          <Input
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder="Search tools"
+            className="h-12 rounded-xl pl-11 pr-10 text-base shadow-xs"
+            aria-label="Search tools"
+          />
+          {query && (
+            <button
+              type="button"
+              onClick={() => setQuery("")}
+              className="absolute right-3.5 top-1/2 -translate-y-1/2 text-muted-foreground hover:text-foreground"
+              aria-label="Clear search"
+            >
+              <X className="h-5 w-5" />
+            </button>
+          )}
         </div>
       </Card>
 
+      {/* 2. Exam Buttons (no KB numbers) */}
+      <section aria-label="Quick Exam Presets">
+        <p className="mb-2.5 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+          {t.quickPresets}
+        </p>
+        <div className="flex flex-wrap gap-2">
+          {EXAM_PRESETS.slice(0, 7).map((preset) => (
+            <Button key={preset.slug} variant="outline" size="sm" asChild>
+              <Link href={`/presets/${preset.slug}`}>{preset.shortName}</Link>
+            </Button>
+          ))}
+          <Button size="sm" asChild>
+            <Link href="/presets">{t.viewAllPresets}</Link>
+          </Button>
+        </div>
+      </section>
+
       <AdSlot variant="banner" />
 
-      {/* Recently Used Tools */}
+      {/* 3. Recently Used */}
       {recentTools.length > 0 && (
         <section>
           <div className="mb-2.5 flex items-center gap-2">
@@ -344,42 +366,84 @@ export function HomeContent() {
         </section>
       )}
 
-      {/* Tools Grid */}
-      <section>
-        <div className="mb-4 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
-          <div>
+      {/* 4. 8 Popular Tools */}
+      {isDefaultBrowse && (
+        <section aria-label="Popular Tools">
+          <div className="mb-4">
             <h2 className="text-lg font-bold text-foreground sm:text-xl">
-              {t.allToolsTitle}{" "}
-              <span className="text-sm font-semibold text-primary">
-                ({filteredTools.length})
-              </span>
+              Popular Tools
             </h2>
             <p className="mt-0.5 text-[13px] text-muted-foreground sm:text-sm">
-              {t.allToolsSub}
+              Most used exam photo, PDF &amp; student calculators.
             </p>
           </div>
-
-          {/* Search Input */}
-          <div className="relative w-full sm:w-64">
-            <Search className="pointer-events-none absolute left-3 top-2.5 h-4 w-4 text-muted-foreground" />
-            <Input
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
-              placeholder={`Search ${TOOLS.length} tools (SGPA, OJAS, Gold, PDF...)`}
-              className="pl-9 pr-8"
-              aria-label="Search tools"
-            />
-            {query && (
-              <button
-                type="button"
-                onClick={() => setQuery("")}
-                className="absolute right-2.5 top-2.5 text-muted-foreground hover:text-foreground"
-                aria-label="Clear search"
-              >
-                <X className="h-4 w-4" />
-              </button>
-            )}
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {popularTools.map((tool) => {
+              const tr = t.tools[tool.id];
+              const isFav = favorites.includes(tool.id);
+              const { Icon, badgeClass, linkClass } = getToolVisual(tool);
+              return (
+                <Link
+                  key={tool.id}
+                  href={tool.href}
+                  onClick={() => trackRecent(tool.id)}
+                  className="group block h-full"
+                >
+                  <Card className="flex h-full flex-col justify-between transition hover:border-foreground/40 hover:shadow-md">
+                    <CardHeader className="pb-3">
+                      <div className="mb-2.5 flex items-center justify-between gap-2">
+                        <div
+                          className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl ${badgeClass}`}
+                        >
+                          <Icon className="h-5 w-5" />
+                        </div>
+                        <button
+                          type="button"
+                          onClick={(e) => toggleFavorite(tool.id, e)}
+                          aria-label={isFav ? "Unpin tool" : "Pin tool"}
+                          title={isFav ? "Unpin from top" : "Pin to top"}
+                          className="rounded p-1 text-muted-foreground transition hover:bg-muted hover:text-amber-500"
+                        >
+                          <Star
+                            className={`h-4 w-4 ${
+                              isFav ? "fill-amber-400 text-amber-500" : ""
+                            }`}
+                          />
+                        </button>
+                      </div>
+                      <CardTitle className="text-[16px] font-bold leading-snug text-foreground group-hover:underline">
+                        {tr?.title ?? tool.title}
+                      </CardTitle>
+                      <p className="mt-1 line-clamp-2 text-[12.5px] leading-snug text-muted-foreground">
+                        {tr?.hint ?? tool.gujaratiHint}
+                      </p>
+                    </CardHeader>
+                    <CardContent className="pt-0">
+                      <div className={`flex items-center gap-1 text-xs font-bold ${linkClass}`}>
+                        <span>{t.openTool}</span>
+                        <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-1" />
+                      </div>
+                    </CardContent>
+                  </Card>
+                </Link>
+              );
+            })}
           </div>
+        </section>
+      )}
+
+      {/* 5. Categories & All Tools */}
+      <section>
+        <div className="mb-4">
+          <h2 className="text-lg font-bold text-foreground sm:text-xl">
+            {t.allToolsTitle}{" "}
+            <span className="text-sm font-semibold text-primary">
+              ({filteredTools.length})
+            </span>
+          </h2>
+          <p className="mt-0.5 text-[13px] text-muted-foreground sm:text-sm">
+            {t.allToolsSub}
+          </p>
         </div>
 
         {/* Category Filter Tabs */}
