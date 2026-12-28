@@ -56,6 +56,9 @@ export function Footer() {
             affiliated with any government body.
           </span>
           <div className="flex flex-wrap items-center gap-4">
+            <Link href="/blog" className="hover:text-foreground">
+              Guides
+            </Link>
             <Link href="/about" className="hover:text-foreground">
               About
             </Link>

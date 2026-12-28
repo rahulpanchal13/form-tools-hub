@@ -51,6 +51,7 @@ export function Navbar() {
     { href: "/tools/pdf-merger", label: t.navPdfMerger },
     { href: "/tools/percentage-cgpa", label: "CGPA Calc" },
     { href: "/presets", label: t.navPresets },
+    { href: "/blog", label: "Guides" },
   ];
 
   return (
