@@ -120,6 +120,10 @@ export default function PdfUnlockerPage() {
         </p>
       </div>
 
+      <Alert className="border-amber-500/40 bg-amber-500/10 text-xs font-medium text-amber-800 dark:text-amber-300">
+        You need your PDF password.
+      </Alert>
+
       <Card>
         <CardContent className="space-y-5 p-6">
           <label className="flex cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed border-border bg-muted/40 px-4 py-8 text-center transition hover:border-primary hover:bg-muted/70">

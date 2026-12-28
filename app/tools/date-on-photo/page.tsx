@@ -10,6 +10,7 @@ import {
   ProcessedImageResult,
   renderCroppedCanvas,
 } from "@/lib/imageUtils";
+import { getPresetBySlug } from "@/lib/presets";
 import { ImageCropper } from "@/components/tools/ImageCropper";
 import { AdSlot } from "@/components/AdSlot";
 import { SeoContentSection } from "@/components/SeoContentSection";
@@ -24,7 +25,8 @@ export default function DateOnPhotoPage() {
   const [cropArea, setCropArea] = useState<CropArea | null>(null);
   const [candidateName, setCandidateName] = useState("XYZ");
   const [photoDate, setPhotoDate] = useState("2026-01-01");
-  const [targetKb, setTargetKb] = useState(40);
+  const sscPhotoPreset = getPresetBySlug("ssc-photo-resizer");
+  const [targetKb, setTargetKb] = useState(sscPhotoPreset?.targetKb ?? 42);
   const [result, setResult] = useState<ProcessedImageResult | null>(null);
   const [loading, setLoading] = useState(false);
 
@@ -118,7 +120,12 @@ export default function DateOnPhotoPage() {
         outW - 20
       );
 
-      const processed = await compressCanvasToTargetKb(canvas, targetKb, "image/jpeg");
+      const processed = await compressCanvasToTargetKb(
+        canvas,
+        targetKb,
+        "image/jpeg",
+        sscPhotoPreset?.minKb
+      );
       setResult((prev) => {
         if (prev?.url) URL.revokeObjectURL(prev.url);
         return processed;
@@ -138,6 +145,11 @@ export default function DateOnPhotoPage() {
           Add a crisp white bottom strip with your Name and Date of Photo (DOP) for SSC,
           Railway, and state government exam forms.
         </p>
+        {sscPhotoPreset?.warning && (
+          <div className="mt-3 rounded-lg border border-amber-500/40 bg-amber-500/10 px-3 py-2 text-xs font-medium text-amber-800 dark:text-amber-300">
+            {sscPhotoPreset.warning}
+          </div>
+        )}
       </div>
 
       <div className="grid gap-6 md:grid-cols-2">

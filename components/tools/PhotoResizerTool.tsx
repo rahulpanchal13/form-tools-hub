@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 import { Download, Image as ImageIcon, RefreshCw, Upload } from "lucide-react";
-import { EXAM_PRESETS, ExamPreset } from "@/lib/presets";
+import { EXAM_PRESETS, ExamPreset, getPresetLimitLabel } from "@/lib/presets";
 import {
   compressCanvasToTargetKb,
   CropArea,
@@ -25,9 +25,13 @@ import { Label } from "@/components/ui/label";
 
 interface PhotoResizerToolProps {
   initialPresetSlug?: string;
+  hidePresetBanner?: boolean;
 }
 
-export function PhotoResizerTool({ initialPresetSlug }: PhotoResizerToolProps) {
+export function PhotoResizerTool({
+  initialPresetSlug,
+  hidePresetBanner = false,
+}: PhotoResizerToolProps) {
   const { t } = useLanguage();
   const defaultPreset =
     EXAM_PRESETS.find((p) => p.slug === initialPresetSlug) ?? EXAM_PRESETS[0];
@@ -36,7 +40,9 @@ export function PhotoResizerTool({ initialPresetSlug }: PhotoResizerToolProps) {
   const [widthPx, setWidthPx] = useState<number>(defaultPreset.widthPx);
   const [heightPx, setHeightPx] = useState<number>(defaultPreset.heightPx);
   const [targetKb, setTargetKb] = useState<number>(defaultPreset.targetKb);
-  const [fitMode, setFitMode] = useState<FitMode>("cover");
+  const [fitMode, setFitMode] = useState<FitMode>(
+    defaultPreset.category === "Signature" ? "contain" : "cover"
+  );
 
   const [sourceFile, setSourceFile] = useState<File | null>(null);
   const [sourcePreview, setSourcePreview] = useState<string | null>(null);
@@ -94,7 +100,12 @@ export function PhotoResizerTool({ initialPresetSlug }: PhotoResizerToolProps) {
         fitMode === "cover" && cropArea
           ? renderCroppedCanvas(img, cropArea, widthPx, heightPx)
           : renderImageToCanvas(img, widthPx, heightPx, fitMode);
-      const processed = await compressCanvasToTargetKb(canvas, targetKb, "image/jpeg");
+      const processed = await compressCanvasToTargetKb(
+        canvas,
+        targetKb,
+        "image/jpeg",
+        activePreset?.minKb
+      );
       setResult((prev) => {
         if (prev?.url) URL.revokeObjectURL(prev.url);
         return processed;
@@ -134,10 +145,20 @@ export function PhotoResizerTool({ initialPresetSlug }: PhotoResizerToolProps) {
             })}
           </div>
 
-          {activePreset && (
-            <Alert variant="default" className="text-xs font-medium">
-              <strong>{activePreset.examName}:</strong> {activePreset.notes}
-            </Alert>
+          {activePreset && !hidePresetBanner && (
+            <div className="space-y-2">
+              {activePreset.warning && (
+                <Alert variant="default" className="border-amber-500/40 bg-amber-500/10 text-xs font-medium text-amber-800 dark:text-amber-300">
+                  {activePreset.warning}
+                </Alert>
+              )}
+              <Alert variant="default" className="text-xs font-medium">
+                <strong>{activePreset.examName}:</strong> {activePreset.notes}{" "}
+                <span className="font-semibold">
+                  {getPresetLimitLabel(activePreset)} • Target: {activePreset.targetKb} KB.
+                </span>
+              </Alert>
+            </div>
           )}
         </CardContent>
       </Card>
@@ -197,7 +218,7 @@ export function PhotoResizerTool({ initialPresetSlug }: PhotoResizerToolProps) {
                 />
               </div>
               <div className="space-y-1.5">
-                <Label>Max Size (KB)</Label>
+                <Label>Target Size (KB)</Label>
                 <Input
                   type="number"
                   min={5}

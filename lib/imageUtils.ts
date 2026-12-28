@@ -167,12 +167,47 @@ export function renderCroppedCanvas(
   return canvas;
 }
 
+function padJpegToMinBytes(blob: Blob, minBytes: number): Promise<Blob> {
+  return blob.arrayBuffer().then((buf) => {
+    if (buf.byteLength >= minBytes) return blob;
+    const src = new Uint8Array(buf);
+    // Verify JPEG EOI marker (0xFF 0xD9) at the end
+    if (src.length < 4 || src[src.length - 2] !== 0xff || src[src.length - 1] !== 0xd9) {
+      return blob;
+    }
+
+    const totalNeeded = minBytes - src.length;
+    const chunks: Uint8Array[] = [src.subarray(0, src.length - 2)];
+    let remaining = totalNeeded;
+
+    // Insert standard JPEG COM (0xFF 0xFE) segments before EOI
+    while (remaining > 0) {
+      // Each COM segment adds 4 header bytes (FF FE LL LL) + payload bytes
+      const payloadLen = Math.min(65530, Math.max(1, remaining - 4));
+      const segLen = payloadLen + 2; // length field includes the 2 length bytes
+      const seg = new Uint8Array(payloadLen + 4);
+      seg[0] = 0xff;
+      seg[1] = 0xfe;
+      seg[2] = (segLen >> 8) & 0xff;
+      seg[3] = segLen & 0xff;
+      seg.fill(0x20, 4);
+      chunks.push(seg);
+      remaining -= seg.length;
+    }
+
+    chunks.push(new Uint8Array([0xff, 0xd9]));
+    return new Blob(chunks as BlobPart[], { type: "image/jpeg" });
+  });
+}
+
 export async function compressCanvasToTargetKb(
   canvas: HTMLCanvasElement,
   targetKb: number,
-  mimeType: "image/jpeg" | "image/png" = "image/jpeg"
+  mimeType: "image/jpeg" | "image/png" = "image/jpeg",
+  minKb?: number
 ): Promise<ProcessedImageResult> {
   const targetBytes = targetKb * 1024;
+  const minBytes = minKb && minKb > 0 ? Math.min(minKb * 1024, targetBytes) : 0;
 
   if (mimeType === "image/png") {
     const blob = await canvasToBlob(canvas, "image/png", 1);
@@ -187,7 +222,7 @@ export async function compressCanvasToTargetKb(
   }
 
   let low = 0.08;
-  let high = 0.96;
+  let high = 0.98;
   let bestBlob: Blob | null = null;
   let bestQuality = 0.85;
 
@@ -207,6 +242,21 @@ export async function compressCanvasToTargetKb(
   if (!bestBlob) {
     bestBlob = await canvasToBlob(canvas, "image/jpeg", 0.06);
     bestQuality = 0.06;
+  }
+
+  // If output is below minBytes (e.g. OJAS 10 KB floor), try max quality first, then pad COM segment
+  if (minBytes > 0 && bestBlob.size < minBytes) {
+    const maxQBlob = await canvasToBlob(canvas, "image/jpeg", 1.0);
+    if (maxQBlob.size <= targetBytes && maxQBlob.size >= minBytes) {
+      bestBlob = maxQBlob;
+      bestQuality = 1.0;
+    } else {
+      const baseBlob = maxQBlob.size <= targetBytes ? maxQBlob : bestBlob;
+      // Add a small +128B buffer above minBytes so KB display is cleanly >= minKb
+      const desiredMin = Math.min(targetBytes, minBytes + 128);
+      bestBlob = await padJpegToMinBytes(baseBlob, desiredMin);
+      if (maxQBlob.size <= targetBytes) bestQuality = 1.0;
+    }
   }
 
   return {

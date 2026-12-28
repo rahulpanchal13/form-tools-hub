@@ -22,25 +22,25 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "ojas-gpsc-photo-signature-size-rules",
     title: "OJAS & GPSC Photo and Signature Size Rules 2026 (Step-by-Step Guide)",
     description:
-      "Complete guide to OJAS, GPSC, and GSSSB passport photo & signature dimensions (120x150 px, 15KB limit), format rules, and how to resize them cleanly without blur.",
+      "Complete guide to OJAS, GPSC, and GSSSB passport photo (144×200 px) & signature (300×100 px) dimensions, 10–15KB limit, and how to resize them cleanly without blur.",
     category: "Sarkari Exam Guides",
     readTime: "3 min read",
     publishedAt: "2026-12-28",
     keywords: [
       "ojas photo size rules",
-      "ojas signature 15kb guide",
-      "gpsc photo dimensions 120x150",
+      "ojas signature 10kb to 15kb guide",
+      "gpsc photo dimensions 144x200",
       "gsssb photo upload error fix",
     ],
     toolLinks: [
       {
         href: "/presets/ojas-photo-resizer",
-        label: "OJAS / GPSC Photo Resizer (120×150, ≤15KB)",
+        label: "OJAS / GPSC Photo Resizer (144×200, 10–15KB)",
         desc: "1-click official OJAS passport photo preset",
       },
       {
         href: "/presets/ojas-signature-resizer",
-        label: "OJAS Signature Resizer (120×80, ≤15KB)",
+        label: "OJAS Signature Resizer (300×100, 10–15KB)",
         desc: "1-click official OJAS signature preset",
       },
       {
@@ -53,8 +53,8 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Why OJAS & GPSC Reject Photos During Form Upload",
         paragraphs: [
-          "Almost every Gujarat government recruitment portal—including OJAS, GPSC, GSSSB, and Police Bharti—enforces strict pixel dimensions and a tight 15KB file-size ceiling. If your smartphone photo is 2MB or has the wrong aspect ratio, the portal either rejects it immediately or stretches your face.",
-          "Using random compression apps often drops JPEG quality below readable levels. The cleanest fix is resizing to the exact portal pixel dimensions first, then targeting 12KB–14KB.",
+          "Almost every Gujarat government recruitment portal—including OJAS, GPSC, GSSSB, and Police Bharti—enforces strict pixel dimensions and a tight 10KB–15KB file-size window. If your smartphone photo is 2MB or below 10KB, the portal rejects it immediately.",
+          "Using random compression apps often drops JPEG quality or shrinks the file under 10KB. The cleanest fix is resizing to the exact portal pixel dimensions first, then targeting 14KB (strictly within 10KB–15KB).",
         ],
       },
       {
@@ -63,8 +63,8 @@ export const BLOG_POSTS: BlogPost[] = [
           "Before uploading on OJAS, double-check these standard specifications:",
         ],
         bullets: [
-          "Passport Photo: 120 × 150 pixels (approx. 3.5 cm × 4.5 cm), JPG/JPEG format, under 15KB.",
-          "Signature: 120 × 80 pixels (black or dark blue pen on plain white paper), JPG/JPEG format, under 15KB.",
+          "Passport Photo: 144 × 200 pixels (5 cm high × 3.6 cm wide), JPG/JPEG format, strictly 10KB–15KB.",
+          "Signature: 300 × 100 pixels (2.5 cm high × 7.5 cm wide, black or dark blue pen on plain white paper), JPG/JPEG format, strictly 10KB–15KB.",
           "Background: Light or plain white background with clear visibility of both ears and eyes.",
         ],
       },
@@ -126,9 +126,10 @@ export const BLOG_POSTS: BlogPost[] = [
           "Staff Selection Commission (SSC) forms for CGL, CHSL, MTS, GD, and Stenographer reject thousands of applications every year due to blurred signatures, caps/spectacles in photos, or wrong KB limits.",
         ],
         bullets: [
-          "Photo Dimensions: 200 × 230 pixels (3.5 cm × 4.5 cm), JPEG format, strictly between 20KB and 50KB.",
+          "Live Photo Capture: In SSC application forms, the candidate photo is captured live. Check the official notice for each exam before preparing an upload file.",
+          "Photo Dimensions (where upload is required): 200 × 230 pixels (3.5 cm × 4.5 cm), JPEG format, strictly between 20KB and 50KB.",
           "Signature Dimensions: 140 × 60 pixels (4.0 cm × 2.0 cm), JPEG format, strictly between 10KB and 20KB.",
-          "Date on Photo (DOP): Should be clearly printed on a clean white strip at the bottom without covering your chin or chest.",
+          "Date on Photo (DOP): Where required by a notice, should be clearly printed on a clean white strip at the bottom without covering your chin or chest.",
         ],
       },
       {
@@ -147,7 +148,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         question: "Why does SSC reject photos below 20KB?",
         answer:
-          "SSC enforces a minimum 20KB floor to prevent low-resolution thumbnails. Our SSC preset targets ~35KB right inside the 20KB–50KB window.",
+          "SSC enforces a minimum 20KB floor to prevent low-resolution thumbnails. Our SSC preset targets 42KB right inside the 20KB–50KB window. Note that SSC forms now capture your photo live — always check the official notice for each exam.",
       },
     ],
   },

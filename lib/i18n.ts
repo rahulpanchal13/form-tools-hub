@@ -109,7 +109,7 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
       {
         question: "How do I resize a photo under 15 KB for Gujarat OJAS & GPSC?",
         answer:
-          "Open our OJAS / GPSC Photo Resizer, upload your passport photo, and click Resize & Compress Now. It automatically sets 120×150 px and compresses the JPG under 15 KB.",
+          "Open our OJAS / GPSC Photo Resizer, upload your passport photo, and click Resize & Compress Now. It automatically sets 144×200 px and compresses the JPG to 10–15 KB (target 14 KB).",
       },
       {
         question: "Are my Aadhar card, marksheets, and photos safe on AbhyasTools?",
@@ -1686,7 +1686,7 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
       {
         question: "ગુજરાત OJAS અને GPSC માટે ફોટો 15 KB થી ઓછો કેવી રીતે કરવો?",
         answer:
-          "અમારું OJAS / GPSC Photo Resizer ખોલો, તમારો પાસપોર્ટ ફોટો અપલોડ કરો અને ક્રોપ સેટ કરીને Resize & Compress Now પર ક્લિક કરો. તે આપમેળે 120×150 px અને 15 KB થી ઓછી JPG સાઇઝ બનાવી દેશે.",
+          "અમારું OJAS / GPSC Photo Resizer ખોલો, તમારો પાસપોર્ટ ફોટો અપલોડ કરો અને ક્રોપ સેટ કરીને Resize & Compress Now પર ક્લિક કરો. તે આપમેળે 144×200 px અને 10–15 KB ની વચ્ચે JPG સાઇઝ બનાવી દેશે.",
       },
       {
         question: "શું મારું આધાર કાર્ડ, માર્કશીટ અને ફોટો AbhyasTools પર સુરક્ષિત છે?",
@@ -3263,7 +3263,7 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
       {
         question: "गुजरात OJAS और GPSC के लिए फोटो 15 KB से कम कैसे करें?",
         answer:
-          "हमारा OJAS / GPSC Photo Resizer खोलें, अपना पासपोर्ट फोटो अपलोड करें और Resize & Compress Now पर क्लिक करें। यह अपने आप 120×150 px और 15 KB से कम JPG बना देगा।",
+          "हमारा OJAS / GPSC Photo Resizer खोलें, अपना पासपोर्ट फोटो अपलोड करें और Resize & Compress Now पर क्लिक करें। यह अपने आप 144×200 px और 10–15 KB के बीच JPG बना देगा।",
       },
       {
         question: "क्या मेरा आधार कार्ड, मार्कशीट और फोटो AbhyasTools पर सुरक्षित हैं?",

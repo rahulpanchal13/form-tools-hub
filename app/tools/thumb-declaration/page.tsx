@@ -9,6 +9,7 @@ import {
   ProcessedImageResult,
   renderImageToCanvas,
 } from "@/lib/imageUtils";
+import { getPresetLimitLabel, THUMB_DECLARATION_PRESETS } from "@/lib/presets";
 import { AdSlot } from "@/components/AdSlot";
 import { SeoContentSection } from "@/components/SeoContentSection";
 import { Alert } from "@/components/ui/alert";
@@ -18,40 +19,15 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 
-const PRESETS = [
-  {
-    id: "ibps-thumb",
-    label: "IBPS / SBI Left Thumb (240×240, 20–50KB)",
-    width: 240,
-    height: 240,
-    targetKb: 42,
-    note: "IBPS/SBI Left Thumb Impression: 240×240 px, 20 KB to 50 KB JPG.",
-  },
-  {
-    id: "ibps-decl",
-    label: "IBPS / SBI Declaration (800×400, 50–100KB)",
-    width: 800,
-    height: 400,
-    targetKb: 85,
-    note: "IBPS/SBI Hand-Written Declaration: 800×400 px, 50 KB to 100 KB JPG.",
-  },
-  {
-    id: "neet-thumb",
-    label: "NEET Thumb Impression (240×240, 10–200KB)",
-    width: 240,
-    height: 240,
-    targetKb: 80,
-    note: "NTA NEET Left & Right Thumb Impression: 10 KB to 200 KB JPG.",
-  },
-  {
-    id: "rrb-decl",
-    label: "Railway / SSC Declaration (800×400, 50–100KB)",
-    width: 800,
-    height: 400,
-    targetKb: 80,
-    note: "Railway RRB / SSC Hand-Written Declaration: 50 KB to 100 KB JPG.",
-  },
-];
+const PRESETS = THUMB_DECLARATION_PRESETS.map((p) => ({
+  id: p.slug,
+  label: `${p.shortName} (${p.widthPx}×${p.heightPx}, ${p.minKb}–${p.maxKb}KB)`,
+  width: p.widthPx,
+  height: p.heightPx,
+  minKb: p.minKb,
+  targetKb: p.targetKb,
+  note: `${p.notes} ${getPresetLimitLabel(p)} • Target: ${p.targetKb} KB.`,
+}));
 
 const OFFICIAL_DECL_TEXT =
   "I, _______ (Name of the candidate), hereby declare that all the information submitted by me in the application form is correct, true and valid. I will present the supporting documents as and when required.";
@@ -110,7 +86,12 @@ export default function ThumbDeclarationPage() {
         }
       }
 
-      const res = await compressCanvasToTargetKb(canvas, targetKb, "image/jpeg");
+      const res = await compressCanvasToTargetKb(
+        canvas,
+        targetKb,
+        "image/jpeg",
+        activePreset.minKb
+      );
       setResult((prev) => {
         if (prev?.url) URL.revokeObjectURL(prev.url);
         return res;

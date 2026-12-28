@@ -159,6 +159,10 @@ export default function PhotoBgChangerPage() {
         </p>
       </div>
 
+      <Alert className="border-amber-500/40 bg-amber-500/10 text-xs font-medium text-amber-800 dark:text-amber-300">
+        Check your exam notice. Edited photos or drawn signatures may be rejected.
+      </Alert>
+
       <div className="grid gap-6 md:grid-cols-2">
         <Card>
           <CardHeader>

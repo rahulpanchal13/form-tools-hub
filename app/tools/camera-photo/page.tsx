@@ -10,6 +10,7 @@ import {
   ProcessedImageResult,
   renderCroppedCanvas,
 } from "@/lib/imageUtils";
+import { CAMERA_PRESET_SLUGS, EXAM_PRESETS } from "@/lib/presets";
 import { ImageCropper } from "@/components/tools/ImageCropper";
 import { AdSlot } from "@/components/AdSlot";
 import { SeoContentSection } from "@/components/SeoContentSection";
@@ -20,12 +21,18 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 
-const CAMERA_PRESETS = [
-  { label: "OJAS (120×150, 15KB)", w: 120, h: 150, kb: 14 },
-  { label: "SSC (200×230, 20–50KB)", w: 200, h: 230, kb: 42 },
-  { label: "UPSC (400×400, 100KB)", w: 400, h: 400, kb: 100 },
-  { label: "Passport (413×531, 80KB)", w: 413, h: 531, kb: 80 },
-];
+const CAMERA_PRESETS = CAMERA_PRESET_SLUGS.map((slug) => {
+  const p = EXAM_PRESETS.find((item) => item.slug === slug)!;
+  return {
+    slug: p.slug,
+    label: `${p.shortName.replace(" Photo", "")} (${p.widthPx}×${p.heightPx}, ${p.minKb}–${p.maxKb}KB)`,
+    w: p.widthPx,
+    h: p.heightPx,
+    minKb: p.minKb,
+    kb: p.targetKb,
+    warning: p.warning,
+  };
+});
 
 export default function CameraPhotoPage() {
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -37,9 +44,9 @@ export default function CameraPhotoPage() {
   const [capturedFile, setCapturedFile] = useState<File | null>(null);
   const [cropArea, setCropArea] = useState<CropArea | null>(null);
 
-  const [widthPx, setWidthPx] = useState(200);
-  const [heightPx, setHeightPx] = useState(230);
-  const [targetKb, setTargetKb] = useState(42);
+  const [widthPx, setWidthPx] = useState(CAMERA_PRESETS[1].w);
+  const [heightPx, setHeightPx] = useState(CAMERA_PRESETS[1].h);
+  const [targetKb, setTargetKb] = useState(CAMERA_PRESETS[1].kb);
   const [result, setResult] = useState<ProcessedImageResult | null>(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -128,7 +135,15 @@ export default function CameraPhotoPage() {
     try {
       const img = await loadImageFromFile(capturedFile);
       const canvas = renderCroppedCanvas(img, cropArea, widthPx, heightPx);
-      const processed = await compressCanvasToTargetKb(canvas, targetKb, "image/jpeg");
+      const matchedPreset = CAMERA_PRESETS.find(
+        (p) => p.w === widthPx && p.h === heightPx
+      );
+      const processed = await compressCanvasToTargetKb(
+        canvas,
+        targetKb,
+        "image/jpeg",
+        matchedPreset?.minKb
+      );
       setResult((prev) => {
         if (prev?.url) URL.revokeObjectURL(prev.url);
         return processed;
@@ -156,22 +171,29 @@ export default function CameraPhotoPage() {
         <CardHeader className="pb-3">
           <CardTitle>1. Select Exam Preset</CardTitle>
         </CardHeader>
-        <CardContent className="flex flex-wrap gap-2">
-          {CAMERA_PRESETS.map((p) => (
-            <Button
-              key={p.label}
-              type="button"
-              size="sm"
-              variant={widthPx === p.w && heightPx === p.h ? "default" : "outline"}
-              onClick={() => {
-                setWidthPx(p.w);
-                setHeightPx(p.h);
-                setTargetKb(p.kb);
-              }}
-            >
-              {p.label}
-            </Button>
-          ))}
+        <CardContent className="space-y-3">
+          <div className="flex flex-wrap gap-2">
+            {CAMERA_PRESETS.map((p) => (
+              <Button
+                key={p.label}
+                type="button"
+                size="sm"
+                variant={widthPx === p.w && heightPx === p.h ? "default" : "outline"}
+                onClick={() => {
+                  setWidthPx(p.w);
+                  setHeightPx(p.h);
+                  setTargetKb(p.kb);
+                }}
+              >
+                {p.label}
+              </Button>
+            ))}
+          </div>
+          {CAMERA_PRESETS.find((p) => p.w === widthPx && p.h === heightPx)?.warning && (
+            <Alert className="border-amber-500/40 bg-amber-500/10 text-xs font-medium text-amber-800 dark:text-amber-300">
+              {CAMERA_PRESETS.find((p) => p.w === widthPx && p.h === heightPx)?.warning}
+            </Alert>
+          )}
         </CardContent>
       </Card>
 

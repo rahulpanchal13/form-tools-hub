@@ -183,6 +183,10 @@ export default function DigitalSignaturePage() {
         </p>
       </div>
 
+      <Alert className="border-amber-500/40 bg-amber-500/10 text-xs font-medium text-amber-800 dark:text-amber-300">
+        Check your exam notice. Edited photos or drawn signatures may be rejected.
+      </Alert>
+
       <Card>
         <CardContent className="space-y-5 p-6">
           {/* Controls */}
