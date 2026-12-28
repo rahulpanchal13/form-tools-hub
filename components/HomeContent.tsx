@@ -2,9 +2,14 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
-import { ArrowRight, CheckCircle2, History, Lock, Search, Star, X, Zap } from "lucide-react";
+import { CheckCircle2, History, Lock, Search, Star, X, Zap } from "lucide-react";
 import { getToolStream, TOOL_STREAMS, TOOLS, ToolMeta, ToolStream } from "@/lib/tools";
-import { getToolVisual } from "@/lib/toolIcons";
+import {
+  DISPLAY_CATEGORIES,
+  DisplayCategory,
+  getDisplayCategory,
+  getToolVisual,
+} from "@/lib/toolIcons";
 import { EXAM_PRESETS } from "@/lib/presets";
 import { AdSlot } from "@/components/AdSlot";
 import { SeoContentSection } from "@/components/SeoContentSection";
@@ -21,19 +26,12 @@ import {
   TableRow,
 } from "@/components/ui/table";
 
-const CATEGORIES: ("All" | ToolMeta["category"])[] = [
-  "All",
-  "Image & Photo",
-  "PDF & Docs",
-  "Calculators",
-];
-
-const PAGE_SIZE = 12;
+const PAGE_SIZE = 16;
 
 export function HomeContent() {
   const { t } = useLanguage();
   const [query, setQuery] = useState("");
-  const [selectedCategory, setSelectedCategory] = useState<"All" | ToolMeta["category"]>("All");
+  const [selectedCategory, setSelectedCategory] = useState<DisplayCategory>("All");
   const [selectedStream, setSelectedStream] = useState<"All Streams" | ToolStream>("All Streams");
   const [favorites, setFavorites] = useState<string[]>([]);
   const [recentIds, setRecentIds] = useState<string[]>([]);
@@ -90,7 +88,7 @@ export function HomeContent() {
         if (raw) {
           const parsed = JSON.parse(raw) as {
             query?: string;
-            selectedCategory?: "All" | ToolMeta["category"];
+            selectedCategory?: DisplayCategory;
             selectedStream?: "All Streams" | ToolStream;
             visibleCount?: number;
             scrollY?: number;
@@ -174,7 +172,8 @@ export function HomeContent() {
   const filteredTools = useMemo(() => {
     const q = query.trim().toLowerCase();
     return TOOLS.filter((tool) => {
-      if (selectedCategory !== "All" && tool.category !== selectedCategory) {
+      const displayCat = getDisplayCategory(tool);
+      if (selectedCategory !== "All" && displayCat !== selectedCategory) {
         return false;
       }
       if (selectedStream !== "All Streams" && getToolStream(tool) !== selectedStream) {
@@ -187,6 +186,7 @@ export function HomeContent() {
         tool.description,
         tool.gujaratiHint,
         tool.category,
+        displayCat,
         tr?.title ?? "",
         tr?.hint ?? "",
         tr?.desc ?? "",
@@ -389,11 +389,11 @@ export function HomeContent() {
               Most used exam photo, PDF &amp; student calculators.
             </p>
           </div>
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-4">
             {popularTools.map((tool) => {
               const tr = t.tools[tool.id];
               const isFav = favorites.includes(tool.id);
-              const { Icon, badgeClass, linkClass } = getToolVisual(tool);
+              const { Icon, badgeClass } = getToolVisual(tool);
               return (
                 <Link
                   key={tool.id}
@@ -402,12 +402,12 @@ export function HomeContent() {
                   className="group block h-full"
                 >
                   <Card className="flex h-full flex-col justify-between transition hover:border-foreground/40 hover:shadow-md">
-                    <CardHeader className="pb-3">
-                      <div className="mb-2.5 flex items-center justify-between gap-2">
+                    <CardHeader className="p-4">
+                      <div className="mb-2 flex items-center justify-between gap-2">
                         <div
-                          className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl ${badgeClass}`}
+                          className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-lg ${badgeClass}`}
                         >
-                          <Icon className="h-5 w-5" />
+                          <Icon className="h-4.5 w-4.5" />
                         </div>
                         <button
                           type="button"
@@ -423,19 +423,13 @@ export function HomeContent() {
                           />
                         </button>
                       </div>
-                      <CardTitle className="text-[16px] font-bold leading-snug text-foreground group-hover:underline">
+                      <CardTitle className="text-[15px] font-bold leading-snug text-foreground group-hover:underline">
                         {tr?.title ?? tool.title}
                       </CardTitle>
-                      <p className="mt-1 line-clamp-2 text-[12.5px] leading-snug text-muted-foreground">
+                      <p className="mt-1 line-clamp-2 text-xs leading-snug text-muted-foreground">
                         {tr?.hint ?? tool.gujaratiHint}
                       </p>
                     </CardHeader>
-                    <CardContent className="pt-0">
-                      <div className={`flex items-center gap-1 text-xs font-bold ${linkClass}`}>
-                        <span>{t.openTool}</span>
-                        <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-1" />
-                      </div>
-                    </CardContent>
                   </Card>
                 </Link>
               );
@@ -458,18 +452,19 @@ export function HomeContent() {
           </p>
         </div>
 
-        {/* Category Filter Tabs */}
-        <div className="mb-3 flex flex-wrap gap-2">
-          {CATEGORIES.map((cat) => {
+        {/* Category Filter Tabs (single-line horizontal scroll on mobile) */}
+        <div className="mb-3 flex flex-nowrap gap-2 overflow-x-auto pb-1.5 sm:flex-wrap sm:overflow-visible sm:pb-0">
+          {DISPLAY_CATEGORIES.map((cat) => {
             const count =
               cat === "All"
                 ? TOOLS.length
-                : TOOLS.filter((item) => item.category === cat).length;
+                : TOOLS.filter((item) => getDisplayCategory(item) === cat).length;
             return (
               <Button
                 key={cat}
                 type="button"
                 size="sm"
+                className="shrink-0"
                 variant={selectedCategory === cat ? "default" : "outline"}
                 onClick={() => setSelectedCategory(cat)}
               >
@@ -480,8 +475,8 @@ export function HomeContent() {
         </div>
 
         {/* Stream-wise Filter Tabs */}
-        <div className="mb-5 flex flex-wrap items-center gap-1.5">
-          <span className="mr-1 text-xs font-semibold text-muted-foreground">Stream:</span>
+        <div className="mb-5 flex flex-nowrap items-center gap-1.5 overflow-x-auto pb-1.5 sm:flex-wrap sm:overflow-visible sm:pb-0">
+          <span className="mr-1 shrink-0 text-xs font-semibold text-muted-foreground">Stream:</span>
           {TOOL_STREAMS.map((st) => {
             const count =
               st === "All Streams"
@@ -493,7 +488,7 @@ export function HomeContent() {
                 type="button"
                 size="sm"
                 variant={selectedStream === st ? "secondary" : "ghost"}
-                className="h-7 px-2.5 text-xs"
+                className="h-7 shrink-0 px-2.5 text-xs"
                 onClick={() => setSelectedStream(st)}
               >
                 {st} ({count})
@@ -523,11 +518,11 @@ export function HomeContent() {
           </Card>
         ) : (
           <>
-            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-4">
               {visibleTools.map((tool) => {
                 const tr = t.tools[tool.id];
                 const isFav = favorites.includes(tool.id);
-                const { Icon, badgeClass, linkClass } = getToolVisual(tool);
+                const { Icon, badgeClass, displayCategory } = getToolVisual(tool);
                 return (
                   <Link
                     key={tool.id}
@@ -536,16 +531,16 @@ export function HomeContent() {
                     className="group block h-full"
                   >
                     <Card className="flex h-full flex-col justify-between transition hover:border-foreground/40 hover:shadow-md">
-                      <CardHeader className="pb-3">
-                        <div className="mb-2.5 flex items-center justify-between gap-2">
+                      <CardHeader className="p-4">
+                        <div className="mb-2 flex items-center justify-between gap-2">
                           <div
-                            className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-xl ${badgeClass}`}
+                            className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-lg ${badgeClass}`}
                           >
-                            <Icon className="h-5 w-5" />
+                            <Icon className="h-4.5 w-4.5" />
                           </div>
-                          <div className="flex items-center gap-1.5">
-                            <span className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
-                              {tool.category}
+                          <div className="flex items-center gap-1">
+                            <span className="max-w-[120px] truncate text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">
+                              {displayCategory}
                             </span>
                             <button
                               type="button"
@@ -562,19 +557,13 @@ export function HomeContent() {
                             </button>
                           </div>
                         </div>
-                        <CardTitle className="text-[17px] font-bold leading-snug text-foreground group-hover:underline">
+                        <CardTitle className="text-[15px] font-bold leading-snug text-foreground group-hover:underline">
                           {tr?.title ?? tool.title}
                         </CardTitle>
-                        <p className="mt-1 line-clamp-2 text-[13px] leading-snug text-muted-foreground">
+                        <p className="mt-1 line-clamp-2 text-xs leading-snug text-muted-foreground">
                           {tr?.hint ?? tool.gujaratiHint}
                         </p>
                       </CardHeader>
-                      <CardContent className="pt-0">
-                        <div className={`flex items-center gap-1 text-xs font-bold ${linkClass}`}>
-                          <span>{t.openTool}</span>
-                          <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-1" />
-                        </div>
-                      </CardContent>
                     </Card>
                   </Link>
                 );

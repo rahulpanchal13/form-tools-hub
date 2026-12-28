@@ -111,11 +111,8 @@ export default function RootLayout({
             <Navbar />
             <main className="flex-1">{children}</main>
             <Footer />
-            <div className="fixed bottom-4 right-4 z-40 sm:hidden no-print">
-              <InstallAppButton
-                showLabelOnMobile
-                className="rounded-full bg-background/95 px-3.5 shadow-lg backdrop-blur"
-              />
+            <div className="fixed bottom-3 right-3 z-40 sm:hidden no-print">
+              <InstallAppButton showLabelOnMobile closable />
             </div>
           </LanguageProvider>
         </ThemeProvider>

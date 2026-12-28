@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Download } from "lucide-react";
+import { Download, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 interface BeforeInstallPromptEvent extends Event {
@@ -9,19 +9,34 @@ interface BeforeInstallPromptEvent extends Event {
   userChoice: Promise<{ outcome: "accepted" | "dismissed" }>;
 }
 
+const DISMISS_KEY = "abhyas_install_dismissed";
+
 export function InstallAppButton({
   className = "",
   showLabelOnMobile = false,
+  closable = false,
 }: {
   className?: string;
   showLabelOnMobile?: boolean;
+  closable?: boolean;
 }) {
   const [deferredPrompt, setDeferredPrompt] =
     useState<BeforeInstallPromptEvent | null>(null);
   const [isInstalled, setIsInstalled] = useState(false);
+  const [dismissed, setDismissed] = useState(false);
 
   useEffect(() => {
     if (typeof window === "undefined") return;
+
+    if (closable) {
+      try {
+        if (localStorage.getItem(DISMISS_KEY) === "1") {
+          setDismissed(true);
+        }
+      } catch {
+        // ignore
+      }
+    }
 
     if (window.matchMedia("(display-mode: standalone)").matches) {
       setIsInstalled(true);
@@ -52,7 +67,16 @@ export function InstallAppButton({
     };
   }, []);
 
-  if (isInstalled) return null;
+  if (isInstalled || (closable && dismissed)) return null;
+
+  function handleDismiss() {
+    setDismissed(true);
+    try {
+      localStorage.setItem(DISMISS_KEY, "1");
+    } catch {
+      // ignore
+    }
+  }
 
   async function handleInstall() {
     if (deferredPrompt) {
@@ -66,6 +90,33 @@ export function InstallAppButton({
 
     alert(
       "To install AbhyasTools App:\n• On Chrome/Edge (PC): Click the Install icon in the right side of the address bar, or Menu (⋮) → Cast, save, and share → Install AbhyasTools.\n• On Mobile: Tap Browser Menu (⋮) or Share → Add to Home screen."
+    );
+  }
+
+  if (closable) {
+    return (
+      <div
+        className={`inline-flex items-center gap-1 rounded-full border border-primary/35 bg-background/95 py-1 pl-2.5 pr-1.5 text-xs font-semibold text-primary shadow-md backdrop-blur ${className}`}
+      >
+        <button
+          type="button"
+          onClick={handleInstall}
+          className="inline-flex items-center gap-1.5 hover:opacity-85"
+          title="Install AbhyasTools App"
+        >
+          <Download className="h-3.5 w-3.5" />
+          <span>Install</span>
+        </button>
+        <button
+          type="button"
+          onClick={handleDismiss}
+          aria-label="Close install prompt"
+          title="Hide"
+          className="ml-0.5 rounded-full p-0.5 text-muted-foreground hover:bg-muted hover:text-foreground"
+        >
+          <X className="h-3.5 w-3.5" />
+        </button>
+      </div>
     );
   }
 
