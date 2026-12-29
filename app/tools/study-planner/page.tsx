@@ -119,7 +119,7 @@ const COPY: Record<
     addSubjectPlaceholder: "Add subject (e.g. Biology)",
     addSubjectBtn: "Add",
     weakBadge: "Weak",
-    markWeak: "Weak?",
+    markWeak: "Mark weak",
     updatePlanBtn: "Generate Suggested Plan",
     shiftMissedBtn: "Shift Missed Days Forward",
     deleteDataBtn: "Delete my data",

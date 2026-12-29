@@ -1,20 +1,21 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "75% Attendance Calculator (Bunk & Required Classes)",
+  title: "Subject-Wise 75% Attendance Calculator (Bunk & Required Classes)",
   description:
-    "Calculate how many classes you must attend to reach 75% attendance or how many lectures you can safely bunk in college. Instant, free, and mobile-friendly.",
+    "Subject-wise 75% Attendance Calculator for college students. Track attended vs total lectures per subject and overall, and see classes to attend or safely miss.",
   keywords: [
+    "subject wise 75 attendance calculator",
     "75 attendance calculator",
     "bunk calculator",
     "college attendance percentage calculator",
     "how many classes to attend for 75 percent",
-    "gtu attendance calculator",
   ],
   alternates: { canonical: "/tools/attendance-calculator" },
   openGraph: {
-    title: "75% Attendance Calculator (Bunk & Required Classes)",
-    description: "Calculate how many classes you must attend to reach 75% attendance or how many lectures you can safely bunk in college. Instant, free, and mobile-friendly.",
+    title: "Subject-Wise 75% Attendance Calculator (Bunk & Required Classes)",
+    description:
+      "Subject-wise 75% Attendance Calculator for college students. Track attended vs total lectures per subject and overall, and see classes to attend or safely miss.",
     url: "/tools/attendance-calculator",
     type: "website",
   },

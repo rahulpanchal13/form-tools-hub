@@ -117,9 +117,9 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
           "Yes, 100% safe. All image resizing, KB compression, and PDF merging happens locally inside your own browser using HTML5 Canvas and pdf-lib. Your files never leave your device.",
       },
       {
-        question: "How do I add Name and Date of Photo (DOP) for SSC forms?",
+        question: "Do SSC forms need Name and Date of Photo (DOP)?",
         answer:
-          "Use our Name & Date on Photo (DOP) Maker, upload your photo, type your name and photo date, and download the JPG with a clean white bottom strip.",
+          "SSC forms capture the photo live during form filling. Use our Name & Date on Photo (DOP) Maker only if your exam notice specifically asks for a photo upload with name and date.",
       },
       {
         question: "Can I merge multiple marksheet PDFs into one PDF for free?",
@@ -1694,9 +1694,9 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
           "હા, 100% સુરક્ષિત. ફોટો રિસાઇઝ, KB કોમ્પ્રેસ અને PDF મર્જ બધું તમારા જ બ્રાઉઝરમાં થાય છે. તમારી ફાઇલો તમારા ડિવાઇસની બહાર જતી નથી.",
       },
       {
-        question: "SSC ફોર્મ માટે ફોટો પર નામ અને તારીખ (DOP) કેવી રીતે લખવી?",
+        question: "શું SSC ફોર્મમાં ફોટો પર નામ અને તારીખ (DOP) જરૂરી છે?",
         answer:
-          "અમારું Name & Date on Photo (DOP) ટૂલ ખોલો, ફોટો અપલોડ કરો, તમારું નામ અને તારીખ નાખો અને સફેદ પટ્ટી સાથે JPG ડાઉનલોડ કરો.",
+          "SSC ફોર્મમાં ફોટો લાઇવ કેપ્ચર થાય છે. જો તમારી પરીક્ષાની નોટિસમાં ખાસ નામ અને તારીખ સાથે ફોટો અપલોડ કરવાનું કહ્યું હોય તો જ Name & Date on Photo (DOP) ટૂલનો ઉપયોગ કરો.",
       },
       {
         question: "શું હું એકથી વધુ માર્કશીટ PDF ને ફ્રીમાં 1 PDF માં જોડી શકું?",
@@ -3271,9 +3271,9 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
           "हाँ, 100% सुरक्षित। फोटो रिसाइज, KB कंप्रेस और PDF मर्ज सब कुछ आपके ही ब्राउज़र में होता है। आपकी फाइलें कभी आपके डिवाइस से बाहर नहीं जातीं।",
       },
       {
-        question: "SSC फॉर्म के लिए फोटो पर नाम और तारीख (DOP) कैसे जोड़ें?",
+        question: "क्या SSC फॉर्म में फोटो पर नाम और तारीख (DOP) ज़रूरी है?",
         answer:
-          "हमारा Name & Date on Photo (DOP) टूल खोलें, फोटो अपलोड करें, अपना नाम और तारीख लिखें और नीचे सफेद पट्टी के साथ JPG डाउनलोड करें।",
+          "SSC फॉर्म में फोटो लाइव कैप्चर होता है। यदि आपकी परीक्षा की नोटिस में विशेष रूप से नाम और तारीख वाला फोटो अपलोड करने को कहा गया हो, तभी Name & Date on Photo (DOP) टूल का उपयोग करें।",
       },
       {
         question: "क्या मैं कई मार्कशीट PDF को फ्री में एक PDF में जोड़ सकता हूँ?",

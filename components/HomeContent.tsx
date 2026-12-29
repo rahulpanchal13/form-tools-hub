@@ -659,7 +659,14 @@ export function HomeContent() {
             <TableBody>
               {EXAM_PRESETS.map((p) => (
                 <TableRow key={p.slug}>
-                  <TableCell className="font-medium text-foreground">{p.examName}</TableCell>
+                  <TableCell className="font-medium text-foreground">
+                    <div>{p.examName}</div>
+                    {p.liveCapture && (
+                      <div className="mt-0.5 text-[11px] font-normal text-amber-700 dark:text-amber-300">
+                        Live capture in the form; upload only if the notice asks.
+                      </div>
+                    )}
+                  </TableCell>
                   <TableCell className="text-muted-foreground">{p.category}</TableCell>
                   <TableCell className="font-mono text-xs text-muted-foreground">
                     {p.widthPx} × {p.heightPx} px

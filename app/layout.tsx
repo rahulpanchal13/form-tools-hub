@@ -37,9 +37,6 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: siteUrl,
     siteName: "AbhyasTools",
-    title: "AbhyasTools — 300+ Free Student, Exam & Utility Tools",
-    description:
-      "300+ free client-side tools for College Students, Engineering, JEE/NEET & Govt Exams — Photo/Sign Resizer, PDF Merger, SGPA & Daily Calculators.",
     images: [
       {
         url: "/og-image.png",
@@ -51,9 +48,6 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AbhyasTools — Student Study Tools, Calculators & Exam Helpers",
-    description:
-      "Free 1-click Photo/Signature resizer, KB compressor, DOP maker, PDF merger & Age calculator for Indian exams.",
     images: ["/og-image.png"],
   },
   robots: {
