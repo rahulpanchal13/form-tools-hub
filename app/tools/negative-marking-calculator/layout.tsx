@@ -1,19 +1,21 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Competitive Exam Negative Marking Calculator",
+  title: "Negative Marking Calculator (1/3, 1/4, +4/-1 Presets)",
   description:
-    "Calculate exact exam score, negative deduction, and accuracy percentage for JEE, NEET, GPSC, SSC, and UPSC with presets (+4/-1, +1/-0.25, +2/-0.66).",
+    "Free online Negative Marking Calculator for 1/3 (-0.33), 1/4 (-0.25), and +4/-1 exams. Calculate net marks, negative deduction, and accuracy % for UPSC, SSC, MPSC, GPSC, JEE & NEET.",
   keywords: [
+    "negative marking calculator",
+    "1 3 negative marking calculator",
     "negative marking calculator jee neet",
     "gpsc ssc negative marks calculator",
     "exam accuracy and score calculator",
-    "competitive exam marks estimator",
   ],
   alternates: { canonical: "/tools/negative-marking-calculator" },
   openGraph: {
-    title: "Competitive Exam Negative Marking Calculator",
-    description: "Calculate exact exam score, negative deduction, and accuracy percentage for JEE, NEET, GPSC, SSC, and UPSC with presets (+4/-1, +1/-0.25, +2/-0.66).",
+    title: "Negative Marking Calculator (1/3, 1/4, +4/-1 Presets)",
+    description:
+      "Free online Negative Marking Calculator for 1/3 (-0.33), 1/4 (-0.25), and +4/-1 exams. Calculate net marks, negative deduction, and accuracy % for UPSC, SSC, MPSC, GPSC, JEE & NEET.",
     url: "/tools/negative-marking-calculator",
     type: "website",
   },
