@@ -1,18 +1,20 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Lecture Video Playback Speed Time-Saver",
+  title: "Playback Speed Calculator — Watch Time at 1.25x, 1.5x, 1.75x & 2x",
   description:
-    "Calculate exact watch duration and minutes saved when watching recorded lectures or playlists at 1.25×, 1.5×, 1.75×, or 2× playback speed.",
+    "Free Playback Speed Calculator for videos, lectures, and playlists. Instantly calculate total watch time and time saved at 1.25x, 1.5x, 1.75x, or 2x speed.",
   keywords: [
-    "playback speed calculator lecture time",
-    "video watch time at 1.5x 2x speed",
+    "playback speed calculator",
+    "video watch time at 1.75x speed",
+    "lecture speed calculator 1.25x 1.5x 2x",
     "student lecture planner",
   ],
   alternates: { canonical: "/tools/playback-speed-calculator" },
   openGraph: {
-    title: "Lecture Video Playback Speed Time-Saver",
-    description: "Calculate exact watch duration and minutes saved when watching recorded lectures or playlists at 1.25×, 1.5×, 1.75×, or 2× playback speed.",
+    title: "Playback Speed Calculator — Watch Time at 1.25x, 1.5x, 1.75x & 2x",
+    description:
+      "Free Playback Speed Calculator for videos, lectures, and playlists. Instantly calculate total watch time and time saved at 1.25x, 1.5x, 1.75x, or 2x speed.",
     url: "/tools/playback-speed-calculator",
     type: "website",
   },
